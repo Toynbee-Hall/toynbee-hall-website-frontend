@@ -29,6 +29,8 @@ The shared header, navigation, footer and standard page banners are part of the 
 
 **Variants:** The homepage sets `"variant": "full-bleed"` on its `hero` block for a full-width photo with a localised orange gradient behind the white heading. Standard page introductions use the shared `PageBanner` and their template selects the layout. See the visual examples at `/style-guide/#banners`.
 
+**Background video:** On the homepage and brand pages, a `hero` can add `"video": { "src": "/video/…/clip.mp4", "type": "video/mp4" }` for a muted, looping background video (rendered by `components/HeroVideo.tsx`). The hero `image` is required alongside it: it is the poster and the fallback, shown until the video plays, if it fails to load, and when the visitor prefers reduced motion or has Save-Data on (the video is then only downloaded if they press play). The video is decorative (`aria-hidden`), so the image keeps the alt text. A 44px pause / play button sits at the top right of the banner (bottom right on the full-screen homepage hero, where the overlay header takes the top). Keep clips short (10–20 seconds), silent, without burnt-in text, and compressed to roughly 5–10MB at 720p or 1080p.
+
 ### 2. Audience pathway / service card grid
 
 **Use for:** “I’m looking for…” homepage choices, advice topic navigation, community programmes, ways to support, research themes.
@@ -200,7 +202,7 @@ Where relevant, blocks should use structured fields rather than custom markup:
 
 | Block `type` | Inventory pattern | Notes |
 |---|---|---|
-| `hero` | 1. Hero / page introduction | The homepage uses `"variant": "full-bleed"` for white text over a photo gradient. |
+| `hero` | 1. Hero / page introduction | The homepage uses `"variant": "full-bleed"` for white text over a photo gradient. Optional `video` (`src`, `type`) adds a muted looping background video on brand renders, with `image` as its poster and fallback. |
 | `cardGrid` | 2. Audience pathway / service card grid | Optional intro, in-page `id`, numbering and approved tint `theme` per card. Set `columns` to 2 or 3 for an explicit desktop arrangement and `imageStyle: "icon"` for compact graphics. Values and strategy cards can omit links. On brand pages and the homepage, set `"align": "center"` to centre the heading and intro above the cards. |
 | `imageText` | 3. Image-and-text feature | Image left or right. Optional `editorial` variant and `headingAccent`. |
 | `splitBanner` | Split banner (orange and photograph) | Half orange panel with a white heading, deep-slate label and body, logo watermark and an optional white action, beside a photo. Set `"theme": "navy"` for a navy panel with white copy (used for the heritage introduction). On the homepage and brand pages, `"theme": "yellow"`, `"orange-tint"` or `"blue-tint"` gives a yellow, orange or blue tint panel with a navy heading and grey copy, `"theme": "light-blue"` a light blue panel with a navy heading and deep slate copy, and `"theme": "white"` a white panel inside the page width with a navy heading, grey copy and the photograph set in the page at its own proportions (no crop or fade). The homepage history banner uses `"white"`. Set `imagePosition` to `"left"` to swap sides. |

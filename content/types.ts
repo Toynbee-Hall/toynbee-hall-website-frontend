@@ -25,7 +25,12 @@ export type QuoteGridBlock = {
   items: { quote: string; name: string; detail?: string; image?: Media }[];
 };
 export type CalloutBlock = { type: 'callout'; heading: string; body: string; link?: Link; /** Brand pages: centre the copy and action */ align?: 'center' };
-export type HeroBlock = { type: 'hero'; variant?: 'full-bleed'; eyebrow?: string; headingLines: string[]; body?: string; image?: Media; link?: Link; secondaryLink?: Link };
+export type HeroBlock = {
+  type: 'hero'; variant?: 'full-bleed'; eyebrow?: string; headingLines: string[]; body?: string; image?: Media;
+  /** Muted looping background video; `image` is its poster and fallback (required for the video to show). Rendered by the brand blocks only */
+  video?: { src: string; type?: string };
+  link?: Link; secondaryLink?: Link;
+};
 export type CardGridBlock = {
   type: 'cardGrid'; variant?: 'pathways'; id?: string; eyebrow?: string; heading?: string; headingAccent?: string; intro?: string; numbered?: boolean;
   columns?: 2 | 3; imageStyle?: 'icon';

@@ -273,6 +273,23 @@
             "image": {
               "$ref": "#/$defs/media"
             },
+            "video": {
+              "type": "object",
+              "description": "Muted looping background video. The hero image is its poster and fallback.",
+              "required": [
+                "src"
+              ],
+              "properties": {
+                "src": {
+                  "type": "string"
+                },
+                "type": {
+                  "type": "string",
+                  "description": "MIME type; defaults to video/mp4."
+                }
+              },
+              "additionalProperties": false
+            },
             "link": {
               "$ref": "#/$defs/link"
             },

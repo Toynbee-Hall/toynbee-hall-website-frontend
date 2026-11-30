@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import type { ContentBlock, Link, Media, TintTheme } from '../content/types';
 import Timeline from './Timeline';
+import HeroVideo from './HeroVideo';
 
 /*
  * Renders the shared content blocks using only the Toynbee Hall Brand Guidelines (2024):
@@ -87,7 +88,7 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
           {block.body && <p>{block.body}</p>}
           {(block.link || block.secondaryLink) && <div className="bi-actions">{block.link && <Button link={block.link}/>}{block.secondaryLink && <TextLink link={block.secondaryLink}/>}</div>}
         </div>
-        {block.image && <Figure image={block.image} className="bi-cover-media"/>}
+        {block.image && (block.video ? <HeroVideo video={block.video} image={block.image}/> : <Figure image={block.image} className="bi-cover-media"/>)}
       </section>;
     }
 
