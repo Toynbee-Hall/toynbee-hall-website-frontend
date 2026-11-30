@@ -78,6 +78,10 @@
 .bi-button { display: inline-flex; align-items: center; min-height: 48px; padding: 12px 22px; border: 0; font: inherit; font-size: 16px; font-weight: 600; line-height: 1.2; text-decoration: none; cursor: pointer; }
 .bi .bi-button-navy { background: var(--bi-navy); color: var(--bi-white); }
 .bi .bi-button-navy:hover { background: var(--bi-black); color: var(--bi-white); }
+/* Buttons to a section further down the page end in a downward arrow */
+.bi-button[href^="#"]::after { width: 16px; height: 16px; margin-left: 10px; background: currentColor; content: ''; -webkit-mask: var(--bi-arrow-down) center / contain no-repeat; mask: var(--bi-arrow-down) center / contain no-repeat; }
+.bi { --bi-arrow-down: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 2v12M3 9l5 5 5-5'/%3E%3C/svg%3E"); }
+@media (prefers-reduced-motion: no-preference) { .bi-button[href^="#"]::after { transition: transform .2s ease; } .bi-button[href^="#"]:hover::after { transform: translateY(3px); } }
 .bi .bi-button-white { background: var(--bi-white); color: var(--bi-navy); }
 .bi .bi-button-white:hover { background: var(--bi-blue-tint); color: var(--bi-navy); }
 .bi-text-link { display: inline-flex; align-items: center; min-height: 44px; font-weight: 600; text-decoration: none; }

@@ -9,7 +9,7 @@
         "alt": "Toynbee Hall’s Victorian red-brick building and courtyard garden in East London."
       },
       "video": { "src": "/video/home/toynbee-hall-hero.mp4", "type": "video/mp4" },
-      "link": { "label": "I am looking for…", "href": "#looking-for" }
+      "link": { "label": "I am looking for", "href": "#looking-for" }
     },
     {
       "type": "cardGrid",
