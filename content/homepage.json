@@ -167,6 +167,64 @@
       "submitLabel": "Subscribe"
     },
     {
+      "type": "cardGrid",
+      "align": "center",
+      "id": "awards",
+      "heading": "Awards and recognition",
+      "intro": "In 2026, Toynbee Hall and the Debt Free Advice partnership we lead have been recognised nationally for our advice, our technology and our teams.",
+      "imageStyle": "logo",
+      "items": [
+        {
+          "meta": "Winner · 2026",
+          "title": "Institute of Money Advisers",
+          "description": "Innovation & Impact Award for Adviser Intelligence, the tools we built to cut admin for Debt Free Advice advisers.",
+          "href": "https://www.toynbeehall.org.uk/01/07/2026/debt-free-advice-partnership-led-by-toynbee-hall-wins-national-innovation-award-for-improving-debt-advice/",
+          "linkLabel": "Read the story",
+          "image": { "src": "/images/awards/logo-placeholders/institute-of-money-advisers.svg", "alt": "" }
+        },
+        {
+          "meta": "Winner · 2026",
+          "title": "Credit Strategy Collections & Vulnerability Awards",
+          "description": "Debt Advice Provider of the Year, and Best Vulnerable Customer Support Team for our Mental Health Crisis Breathing Space team.",
+          "href": "https://www.toynbeehall.org.uk/24/11/2026/our-debt-free-advice-partnership-celebrates-four-award-wins-in-2026/",
+          "linkLabel": "Read the story",
+          "image": { "src": "/images/awards/logo-placeholders/credit-strategy.svg", "alt": "" }
+        },
+        {
+          "meta": "Gold · 2026",
+          "title": "UK Contact Centre Forum Awards",
+          "description": "Gold awards for Going the Extra Mile and Best Use of Technology, won by the Debt Free Advice partnership.",
+          "href": "https://www.toynbeehall.org.uk/24/11/2026/our-debt-free-advice-partnership-celebrates-four-award-wins-in-2026/",
+          "linkLabel": "Read the story",
+          "image": { "src": "/images/awards/logo-placeholders/ukccf.svg", "alt": "" }
+        },
+        {
+          "meta": "Highly commended · 2026",
+          "title": "National Charity Awards",
+          "description": "Highly commended for UK Charity of the Year and for the Technology for Good Award.",
+          "href": "https://www.toynbeehall.org.uk/24/11/2026/toynbee-hall-receives-double-recognition-at-the-national-charity-awards-2026/",
+          "linkLabel": "Read the story",
+          "image": { "src": "/images/awards/logo-placeholders/national-charity-awards.svg", "alt": "" }
+        },
+        {
+          "meta": "Shortlisted · 2026",
+          "title": "Charity Times Awards",
+          "description": "Charity of the Year (£1m–£10m), Best Use of Technology, Charity Collaboration of the Year and Supporting Leader of the Year.",
+          "href": "https://www.toynbeehall.org.uk/16/07/2026/five-national-award-nominations-for-toynbee-hall-and-its-debt-free-advice-partnership/",
+          "linkLabel": "Read the story",
+          "image": { "src": "/images/awards/logo-placeholders/charity-times.svg", "alt": "" }
+        },
+        {
+          "meta": "Shortlisted · 2026",
+          "title": "Third Sector Awards",
+          "description": "Frontline Team of the Year, for more than 100 Debt Free Advice advisers across 18 charities.",
+          "href": "https://www.toynbeehall.org.uk/16/07/2026/five-national-award-nominations-for-toynbee-hall-and-its-debt-free-advice-partnership/",
+          "linkLabel": "Read the story",
+          "image": { "src": "/images/awards/logo-placeholders/third-sector.svg", "alt": "" }
+        }
+      ]
+    },
+    {
       "type": "logoGrid",
       "label": "Our funders and partners",
       "logos": [

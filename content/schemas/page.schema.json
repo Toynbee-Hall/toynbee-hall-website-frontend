@@ -337,7 +337,11 @@
               ]
             },
             "imageStyle": {
-              "const": "icon"
+              "enum": [
+                "icon",
+                "logo"
+              ],
+              "description": "icon: compact graphics in roundels. logo: an organisation's logo or badge on a white plate (brand blocks only)."
             },
             "items": {
               "type": "array",

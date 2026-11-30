@@ -94,17 +94,18 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
 
     case 'cardGrid': {
       const icons = block.imageStyle === 'icon';
+      const logos = block.imageStyle === 'logo';
       const pathways = block.variant === 'pathways';
       const count = block.items.length;
       const columns = block.columns ?? (count === 5 ? 5 : count % 3 === 0 ? 3 : count === 4 ? 4 : 2);
       return <section className={`bi-block${pathways ? ' bi-block-pathways' : ''}${block.align === 'center' ? ' bi-block-centred' : ''}`} id={block.id}>
         {(block.eyebrow || block.heading || block.intro) && <div className="bi-block-head">{block.eyebrow && <Label>{block.eyebrow}</Label>}{block.heading && <Heading heading={block.heading} accent={block.headingAccent}/>}{block.intro && <p className="bi-lead">{block.intro}</p>}</div>}
-        <ul className={`bi-cards bi-cols-${columns}${pathways ? ' bi-cards-pathways' : ''}`}>{block.items.map((card, i) => {
+        <ul className={`bi-cards bi-cols-${columns}${pathways ? ' bi-cards-pathways' : ''}${logos ? ' bi-cards-logos' : ''}`}>{block.items.map((card, i) => {
           /* Homepage pathways: a navy lead card (any card with a theme), then white cards with an orange top rule */
           const surface = pathways ? (card.theme ? 'solid-navy' : 'pathway-plain') : `tint-${tintFor(card.theme, i, icons)}`;
           const linkLabel = card.linkLabel ?? 'Learn more';
           return <li key={`${card.title}-${i}`}><article className={`bi-card bi-${surface}`}>
-            {card.image && (icons ? <Roundel src={card.image.src}/> : isRoundelIcon(card.image.src) ? <img className="bi-roundel-image" src={card.image.src} alt="" width="72" height="72" loading="lazy"/> : <Figure image={card.image} className="bi-card-media"/>)}
+            {card.image && (icons ? <Roundel src={card.image.src}/> : logos ? <span className="bi-card-logo"><img src={card.image.src} alt={card.image.alt} loading="lazy"/></span> : isRoundelIcon(card.image.src) ? <img className="bi-roundel-image" src={card.image.src} alt="" width="72" height="72" loading="lazy"/> : <Figure image={card.image} className="bi-card-media"/>)}
             {block.numbered && !pathways && <span className="bi-card-number" aria-hidden="true">{i + 1}</span>}
             {card.meta && <Label>{card.meta}</Label>}
             <h3>{card.href ? <a href={card.href}>{card.title}</a> : card.title}</h3>

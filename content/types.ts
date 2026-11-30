@@ -33,7 +33,9 @@ export type HeroBlock = {
 };
 export type CardGridBlock = {
   type: 'cardGrid'; variant?: 'pathways'; id?: string; eyebrow?: string; heading?: string; headingAccent?: string; intro?: string; numbered?: boolean;
-  columns?: 2 | 3; imageStyle?: 'icon';
+  columns?: 2 | 3;
+  /** 'icon': compact graphics in roundels. 'logo': an organisation's logo or badge on a white plate above white cards (brand blocks only) */
+  imageStyle?: 'icon' | 'logo';
   /** Brand pages: centre the heading and intro above the cards */
   align?: 'center';
   items: { title: string; description?: string; href?: string; linkLabel?: string; theme?: TintTheme; image?: Media; meta?: string }[];
