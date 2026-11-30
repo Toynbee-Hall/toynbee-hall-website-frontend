@@ -20,10 +20,6 @@
         "href": "/news-and-blogs/"
       },
       {
-        "label": "Our history",
-        "href": "/our-history/"
-      },
-      {
         "label": "Our impact",
         "href": "/our-impact/"
       },
@@ -72,7 +68,7 @@
     ]
   },
   {
-    "title": "What’s on",
+    "title": "Community centre",
     "href": "/whats-on/",
     "links": [
       {
