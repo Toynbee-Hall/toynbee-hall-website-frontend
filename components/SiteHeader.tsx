@@ -11,9 +11,15 @@ const slugify = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-')
  * Shared site header. On desktop each section opens its links on hover or keyboard focus.
  * On smaller screens the menu button opens a panel where each section expands on its own,
  * and the secondary quick links move into the panel.
+ *
+ * `overlay` (homepage): the header is fixed over the full-screen hero with white links on a
+ * fade from deep slate to transparent, so the video runs up behind it. Once the hero has
+ * scrolled under the header, or the menu panel is open, it fades to a white header that compacts
+ * into a single row (no quick links, Donate and search beside the navigation) with a smaller badge.
  */
-export default function SiteHeader() {
+export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
   const [menuOpen, setMenuOpen] = useState(false);
+  const [solid, setSolid] = useState(false);
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const primaryLinks = site.headerLinks.filter(link => link.primary);
   const secondaryLinks = site.headerLinks.filter(link => !link.primary);
@@ -26,9 +32,24 @@ export default function SiteHeader() {
     return () => document.removeEventListener('keydown', onKey);
   }, [menuOpen]);
 
-  return <>
-    <a className="skip-link" href="#main">{site.shared.skipLink}</a>
-    <header className="header wrap">
+  /* Overlay header: turn solid once the first section on the page has scrolled under it */
+  useEffect(() => {
+    if (!overlay) return;
+    /* Measured against the full header height, so the compact solid header does not flip it back */
+    let fullHeight = 0;
+    const update = () => {
+      const hero = document.getElementById('main')?.firstElementChild;
+      const bar = document.querySelector('.header-bar');
+      if (bar && !bar.classList.contains('header-bar-solid')) fullHeight = bar.getBoundingClientRect().height;
+      setSolid((hero?.getBoundingClientRect().bottom ?? 0) - fullHeight <= 0);
+    };
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    window.addEventListener('resize', update);
+    return () => { window.removeEventListener('scroll', update); window.removeEventListener('resize', update); };
+  }, [overlay]);
+
+  const header = <header className="header wrap">
       <a className="brand" href="/" aria-label={`${site.name} home`}>
         <img className="brand-logo" src={logo.approvedAsset} width={logo.width} height={logo.height} alt=""/>
       </a>
@@ -67,6 +88,10 @@ export default function SiteHeader() {
           <div className="navigation-extras">{secondaryLinks.map(link => <a href={link.href} key={link.href}>{link.label}</a>)}</div>
         </nav>
       </div>
-    </header>
+    </header>;
+
+  return <>
+    <a className="skip-link" href="#main">{site.shared.skipLink}</a>
+    {overlay ? <div className={`header-bar header-bar-overlay${solid || menuOpen ? ' header-bar-solid' : ''}`}>{header}</div> : header}
   </>;
 }

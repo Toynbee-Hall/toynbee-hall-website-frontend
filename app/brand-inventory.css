@@ -470,6 +470,10 @@
 .bi-section-hero:first-child { padding-top: 0; }
 .bi-section-hero .bi-cover { min-height: clamp(420px, 48vw, 720px); }
 .bi-section-hero .bi-cover-copy { padding: clamp(32px, 5vw, 72px) var(--bi-inset); }
+/* Homepage hero: fills the screen, running up behind the fixed overlay header */
+.bi-home .bi-section-hero:first-child .bi-cover { align-items: center; min-height: 100vh; min-height: 100svh; }
+.bi-home .bi-section-hero:first-child .bi-cover-copy { padding-top: 136px; padding-bottom: clamp(48px, 8vh, 96px); }
+.bi-home .bi-section-hero:first-child .bi-video-toggle { top: auto; bottom: clamp(48px, 8vh, 96px); }
 .bi-section-newsletterSignup .bi-form-section { padding: clamp(40px, 6vw, 72px) var(--bi-inset); }
 /* Split banner on the homepage and brand pages: the panel runs to the window edge with its copy aligned to the page width.
    The photograph runs past the page content's edge, up to a wider banner max width (--split-max), and fades slowly

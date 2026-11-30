@@ -94,6 +94,36 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .search, .mobile-menu { display: inline-grid; place-items: center; min-width: 44px; min-height: 44px; padding: 0; border: 0; background: transparent; color: var(--navy); font-size: 24px; cursor: pointer; }
 .mobile-menu { display: none; }
 @media (prefers-reduced-motion: reduce) { .header-shortcut::after, .nav-chevron { transition: none; } }
+/* Overlay header (homepage): fixed over the full-screen hero with white links on a deep slate fade,
+   turning into the usual white header once the hero has scrolled under it or the menu is open */
+html:has(.header-bar-overlay) { scroll-padding-top: 136px; }
+.header-bar-overlay { position: fixed; z-index: 15; inset: 0 0 auto; background: transparent; transition: background-color .3s ease, box-shadow .3s ease; }
+.header-bar-overlay::before { position: absolute; z-index: -1; inset: 0 0 -64px; background: linear-gradient(to bottom, color-mix(in srgb, var(--deep-slate) 72%, transparent), color-mix(in srgb, var(--deep-slate) 30%, transparent) 60%, transparent); content: ''; pointer-events: none; transition: opacity .3s ease; }
+.header-bar-overlay:not(.header-bar-solid) :is(.header-shortcuts, .navigation, .search, .mobile-menu) { color: var(--white); }
+.header-bar-overlay:not(.header-bar-solid) .navigation { border-top-color: color-mix(in srgb, var(--white) 35%, transparent); }
+.header-bar-overlay:not(.header-bar-solid) .mobile-menu { border-color: var(--white); }
+.header-bar-overlay:not(.header-bar-solid) :is(a, button):focus-visible { outline-color: var(--white); }
+.header-bar-overlay :is(.header-shortcuts, .navigation, .search, .mobile-menu) { transition: color .3s ease, border-color .3s ease; }
+.header-bar-overlay .dropdown { color: var(--navy); }
+.header-bar-solid { background: var(--white); box-shadow: 0 1px 0 var(--border), 0 8px 24px color-mix(in srgb, var(--navy) 8%, transparent); }
+.header-bar-solid::before { opacity: 0; }
+/* Once solid, the header compacts into one row: the quick links drop out, Donate and search join the end of
+   the main navigation, and the badge shrinks to the shorter bar */
+.header-bar-overlay .header { transition: min-height .3s ease; }
+.header-bar-overlay .brand-logo { transition: width .3s ease; }
+.header-bar-solid .header { min-height: 72px; }
+.header-bar-solid .header .brand-logo { width: 56px; }
+@media (min-width: 901px) {
+  .header-bar-solid .header-links { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 30px); padding-block: 0; }
+  .header-bar-solid .header-controls { order: 2; }
+  .header-bar-solid .header-shortcut { display: none; }
+  .header-bar-solid .navigation { padding-top: 0; border-top: 0; }
+}
+@media (max-width: 900px) {
+  .header-bar-solid .header { min-height: 64px; padding-block: 4px; }
+  .header-bar-solid .header .brand-logo { width: 48px; }
+}
+@media (prefers-reduced-motion: reduce) { .header-bar-overlay .header, .header-bar-overlay .brand-logo, .header-bar-overlay, .header-bar-overlay::before, .header-bar-overlay :is(.header-shortcuts, .navigation, .search, .mobile-menu) { transition: none; } }
 
 .hero { min-height: 565px; position: relative; overflow: hidden; background: var(--white); }
 .hero-image { position: absolute; inset: 0 0 0 40%; }
