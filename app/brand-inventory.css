@@ -53,7 +53,7 @@
 :where(.bi) a:hover { color: var(--bi-black); }
 .bi :is(a, button, input, select, textarea, summary):focus-visible { outline: 3px solid var(--bi-navy); outline-offset: 3px; }
 .bi :is(.bi-solid-navy, .bi-quote-band, .bi-appeal, .bi-type-band, .bi-split-navy .bi-split-copy) :is(a, button):focus-visible { outline-color: var(--bi-white); }
-.bi :is(.bi-solid-orange, .bi-split:not(.bi-split-navy, .bi-split-yellow, .bi-split-orange-tint, .bi-split-blue-tint, .bi-split-light-blue) .bi-split-copy) :is(a, button):focus-visible { outline-color: var(--bi-black); }
+.bi :is(.bi-solid-orange, .bi-split:not(.bi-split-navy, .bi-split-yellow, .bi-split-orange-tint, .bi-split-blue-tint, .bi-split-light-blue, .bi-split-white) .bi-split-copy) :is(a, button):focus-visible { outline-color: var(--bi-black); }
 
 .bi-wrap { width: min(var(--bi-width), calc(100% - 2 * var(--bi-gutter))); margin-inline: auto; }
 .bi-nowrap { white-space: nowrap; }
@@ -227,6 +227,15 @@
 .bi-split-light-blue .bi-split-copy { background: var(--bi-light-blue); }
 .bi-split-light-blue .bi-split-copy h2 { color: var(--bi-navy); }
 .bi-split-light-blue .bi-split-copy :is(.bi-label, p) { color: var(--deep-slate); }
+/* White panel: the photograph is set in the page at its own proportions (no cover crop or fade), beside navy and grey copy */
+.bi-split-white { align-items: center; gap: clamp(24px, 4vw, 56px); min-height: 0; }
+.bi-split-white .bi-split-copy { padding: 0; background: var(--bi-white); }
+/* Same text colours as the other white sections: navy label, orange heading, grey body */
+.bi-split-white .bi-split-copy .bi-label { color: var(--bi-navy); }
+.bi-split-white .bi-split-copy h2 { color: var(--bi-orange); }
+.bi-split-white .bi-split-copy > p:not(.bi-label) { color: var(--bi-grey); }
+.bi-split-white .bi-split-media { min-height: 0; margin: 0; }
+.bi-split-white .bi-split-media img { position: static; height: auto; }
 
 /* Page banner: the standard page header, as on /free-advice/ */
 .bi-page-banner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); align-items: stretch; padding: 24px clamp(42px, 6vw, 76px) 30px 24px; background: var(--bi-orange-tint); }
@@ -474,9 +483,15 @@
   .bi-section-splitBanner .bi-split-media { -webkit-mask-image: linear-gradient(to right, #000 40%, transparent 100%); mask-image: linear-gradient(to right, #000 40%, transparent 100%); }
   .bi-section-splitBanner .bi-split-image-left .bi-split-media { -webkit-mask-image: linear-gradient(to left, #000 40%, transparent 100%); mask-image: linear-gradient(to left, #000 40%, transparent 100%); }
 }
+/* The white banner sits inside the page width like other in-page blocks, with no fade on the photograph */
+.bi-section-splitBanner .bi-split.bi-split-white { width: min(var(--bi-width), calc(100% - 2 * var(--bi-gutter))); min-height: 0; margin-inline: auto; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+.bi-section-splitBanner .bi-split-white .bi-split-copy { padding: 0; }
+.bi-section-splitBanner .bi-split-white .bi-split-media { -webkit-mask-image: none; mask-image: none; }
 @media (max-width: 900px) {
   .bi-section-splitBanner .bi-split, .bi-section-splitBanner .bi-split-image-left { width: auto; min-height: 0; margin-left: 0; grid-template-columns: minmax(0, 1fr); }
   .bi-section-splitBanner .bi-split-copy, .bi-section-splitBanner .bi-split-image-left .bi-split-copy { padding: 32px var(--split-inset) 40px; }
+  .bi-section-splitBanner .bi-split.bi-split-white { grid-template-columns: minmax(0, 1fr); }
+  .bi-section-splitBanner .bi-split.bi-split-white .bi-split-copy { padding: 0; }
 }
 
 /* Page rhythm on the homepage and brand pages. Blocks with "align": "center" centre their heading (callouts centre
