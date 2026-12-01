@@ -5,7 +5,7 @@
   "intro": "Your support makes a world of difference to the individuals, families and communities we work with. There are lots of ways to get involved.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/07/MicrosoftTeams-image-4-scaled.jpg",
+    "src": "/wp-content/uploads/2024/07/MicrosoftTeams-image-4-scaled.jpg",
     "alt": "Toynbee Hall and Cleary Gottlieb teams at the London Legal Walk 2024"
   },
   "banner": "full-bleed",
@@ -27,7 +27,7 @@
           "href": "/get-involved/support-us/fundraise-for-us/",
           "linkLabel": "Start fundraising",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/04/cropped-IMG_20220403_090356-1414x1080-1.jpg",
+            "src": "/wp-content/uploads/2022/04/cropped-IMG_20220403_090356-1414x1080-1.jpg",
             "alt": "Toynbee Hall supporters taking part in a sponsored run"
           }
         },
@@ -37,7 +37,7 @@
           "href": "/get-involved/volunteer/",
           "linkLabel": "Volunteer with us",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/07/cropped-toynebee-219.jpg",
+            "src": "/wp-content/uploads/2024/07/cropped-toynebee-219.jpg",
             "alt": "A Community Centre volunteer"
           }
         },
@@ -47,7 +47,7 @@
           "href": "/get-involved/corporate-partnerships/",
           "linkLabel": "Partner with us",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/03/cropped-ToynbeeGottliebGroup02-240305.jpg",
+            "src": "/wp-content/uploads/2024/03/cropped-ToynbeeGottliebGroup02-240305.jpg",
             "alt": "Toynbee Hall’s advice team with Cleary Gottlieb colleagues celebrating the Free Legal Advice Centre"
           }
         },
@@ -97,7 +97,7 @@
         "text": "Toynbee Hall needs the contact information you provide to contact you with the latest news, events and updates. You may unsubscribe from these communications at any time. For information on how to unsubscribe, as well as our privacy practices and commitment to protecting your privacy, you can read our",
         "link": {
           "label": "data protection policy here.",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/Data-Protection-Policy-v3.0.pdf"
+          "href": "/wp-content/uploads/2024/09/Data-Protection-Policy-v3.0.pdf"
         }
       },
       "instructions": "Please complete the fields below:",

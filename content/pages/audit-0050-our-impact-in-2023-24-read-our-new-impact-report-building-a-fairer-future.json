@@ -4,7 +4,7 @@
   "title": "Our impact in 2023-24: Read our new impact report, Building a fairer future",
   "intro": "We are excited to launch our new Impact Report to reveal insights from our work over the past year and assess its impact",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/11/Read-our-new-Impact-Report-23-24-news-article.png",
+    "src": "/wp-content/uploads/2024/11/Read-our-new-Impact-Report-23-24-news-article.png",
     "alt": "Our impact in 2023-24: Read our new impact report, Building a fairer future — Toynbee Hall"
   },
   "template": "article",
@@ -19,7 +19,7 @@
           "links": [
             {
               "text": "2023-24 impact report",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/11/4538_ToynbeeHall_ImpactReport_AW-FINAL-DIGITAL-VERSION-11-11-24-1.pdf"
+              "href": "/wp-content/uploads/2024/11/4538_ToynbeeHall_ImpactReport_AW-FINAL-DIGITAL-VERSION-11-11-24-1.pdf"
             }
           ]
         },

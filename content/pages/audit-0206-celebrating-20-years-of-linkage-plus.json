@@ -4,7 +4,7 @@
   "title": "Celebrating 20 years of LinkAge Plus",
   "intro": "Toynbee Hall is marking 20 years of our LinkAge Plus programme, celebrating two decades of supporting older people across Tower Hamlets to stay connected, active and part of their communities. Our LinkAge Plus programme offers a wide range of activities designed to build connection – including yoga, walking groups and exercise classes, as well as… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/04/LinkAge-Plus-actitivity-session-at-Toynbee-Hall-Community-Centre-scaled-e1744019097251.jpg",
+    "src": "/wp-content/uploads/2025/04/LinkAge-Plus-actitivity-session-at-Toynbee-Hall-Community-Centre-scaled-e1744019097251.jpg",
     "alt": "Two older women stretching and dancing in a hall with one man playing the drums."
   },
   "template": "article",
@@ -43,7 +43,7 @@
           "links": [
             {
               "text": "Read the report here.",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/06/20YearsOfLinkagePlusFinal.pdf"
+              "href": "/wp-content/uploads/2026/06/20YearsOfLinkagePlusFinal.pdf"
             }
           ]
         },

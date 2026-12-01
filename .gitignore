@@ -43,3 +43,7 @@ coverage/
 
 # Server-only secrets (staging basic-auth password file)
 nginx-auth/
+
+# WordPress media library: served by nginx from the server uploads folder, not stored in git
+# (see docs/wordpress-uploads.md)
+public/wp-content/

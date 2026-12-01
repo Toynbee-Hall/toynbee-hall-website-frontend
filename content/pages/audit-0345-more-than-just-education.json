@@ -4,7 +4,7 @@
   "title": "New blog: More than just education",
   "intro": "In this blog, peer researchers reflect on on their participatory action research project on adult education in London.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/More-than-just-education-feature-image.png",
+    "src": "/wp-content/uploads/2022/02/More-than-just-education-feature-image.png",
     "alt": "More than just education"
   },
   "template": "article",
@@ -49,7 +49,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-cover-image-e1646049438959.png",
+            "src": "/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-cover-image-e1646049438959.png",
             "alt": "More than just education report"
           }
         },
@@ -59,7 +59,7 @@
           "links": [
             {
               "text": "You can read the More than just education report here",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-Digital.pdf"
+              "href": "/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-Digital.pdf"
             }
           ]
         }

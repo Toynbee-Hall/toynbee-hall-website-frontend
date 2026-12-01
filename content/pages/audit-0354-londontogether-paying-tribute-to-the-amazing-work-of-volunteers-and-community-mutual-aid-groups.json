@@ -4,7 +4,7 @@
   "title": "#LondonTogether – Paying tribute to the amazing work of volunteers and community mutual aid groups",
   "intro": "Since the lockdown began, we’ve been overwhelmed by the numbers of volunteers willing to help and want to pay tribute to them and the community mutual aid groups. As part of the #LondonTogether campaign. The Mayor of London, Sadiq Khan, is inviting Londoners to share he inspiring examples of courage, kindness and generosity being shown… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/04/April-E-News-Image-for-website.png",
+    "src": "/wp-content/uploads/2020/04/April-E-News-Image-for-website.png",
     "alt": "Thank you to all the amazing volunteers and mutual aid groups"
   },
   "template": "article",
@@ -50,7 +50,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/04/WhatsApp-Image-2020-04-21-at-12.01.27-1024x768.jpeg",
+            "src": "/wp-content/uploads/2020/04/WhatsApp-Image-2020-04-21-at-12.01.27-1024x768.jpeg",
             "alt": "Photograph from Toynbee Hall"
           }
         },

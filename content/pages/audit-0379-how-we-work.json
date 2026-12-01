@@ -19,7 +19,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/09/IMG_5739.jpg",
+            "src": "/wp-content/uploads/2022/09/IMG_5739.jpg",
             "alt": "Women speaking in the hall",
             "caption": "IMG_5739"
           }
@@ -40,7 +40,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/12/cropped-cropped-IMG_4504.jpg",
+            "src": "/wp-content/uploads/2019/12/cropped-cropped-IMG_4504.jpg",
             "alt": "Our Impact in 2019 - Cover image",
             "caption": "cropped-cropped-IMG_4504.jpg"
           }

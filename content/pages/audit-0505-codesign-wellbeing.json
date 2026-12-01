@@ -6,7 +6,7 @@
   "intro": "Co-designed emotional wellbeing activities for young people aged 14 to 22 in Tower Hamlets and their families.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-cropped-Parents-emotional-support-wall-scaled-1.jpg",
+    "src": "/wp-content/uploads/2025/02/cropped-cropped-Parents-emotional-support-wall-scaled-1.jpg",
     "alt": "Notes from parents and young people on a wall at a Thriving Together workshop"
   },
   "blocks": [
@@ -126,7 +126,7 @@
       "resources": [
         {
           "title": "“The crisis makes us more alone”: full report",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-Toynbee-Hall-peer-research-report-Feb-2025.pdf",
+          "href": "/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-Toynbee-Hall-peer-research-report-Feb-2025.pdf",
           "format": "PDF",
           "date": "February 2025"
         }

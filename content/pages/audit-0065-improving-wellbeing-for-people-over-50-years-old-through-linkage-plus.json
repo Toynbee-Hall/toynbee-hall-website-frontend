@@ -4,7 +4,7 @@
   "title": "Improving wellbeing for people over 50 years old through LinkAge Plus",
   "intro": "What is LinkAge Plus? Emily, our Community Partnerships Manager, explains more.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/04/LinkAge-Plus-actitivity-session-at-Toynbee-Hall-Community-Centre-scaled-e1744019097251.jpg",
+    "src": "/wp-content/uploads/2025/04/LinkAge-Plus-actitivity-session-at-Toynbee-Hall-Community-Centre-scaled-e1744019097251.jpg",
     "alt": "Two older women stretching and dancing in a hall with one man playing the drums."
   },
   "template": "article",
@@ -16,7 +16,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/04/Emily-Bird-Community-Partnerships-Manager.jpg",
+            "src": "/wp-content/uploads/2025/04/Emily-Bird-Community-Partnerships-Manager.jpg",
             "alt": "Young woman talking to someone out of shot"
           }
         },

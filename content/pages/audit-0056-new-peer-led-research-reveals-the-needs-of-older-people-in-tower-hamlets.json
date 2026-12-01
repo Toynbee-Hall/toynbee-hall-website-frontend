@@ -114,7 +114,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/09/PAR-report-front-cover-212x300.png",
+            "src": "/wp-content/uploads/2018/09/PAR-report-front-cover-212x300.png",
             "alt": "Photograph from Toynbee Hall"
           }
         },

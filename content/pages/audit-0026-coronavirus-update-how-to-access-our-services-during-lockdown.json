@@ -4,7 +4,7 @@
   "title": "Coronavirus update: How to access our services post lockdown – December update",
   "intro": "Find out what the local tier system means and how we can still provide help and support.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/11/COVID-service-update-December-update.gif",
+    "src": "/wp-content/uploads/2020/11/COVID-service-update-December-update.gif",
     "alt": "How to safely access our services December update"
   },
   "template": "article",
@@ -20,7 +20,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/11/Tier-2-rules-1024x576.jpg",
+            "src": "/wp-content/uploads/2020/11/Tier-2-rules-1024x576.jpg",
             "alt": "Tier 2 - high Alert"
           }
         },
@@ -65,7 +65,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/11/DFL-lockdown-guide-image-1024x575.jpg",
+            "src": "/wp-content/uploads/2020/11/DFL-lockdown-guide-image-1024x575.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -100,7 +100,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/11/FLAC-lockdown-guide-image1-1024x576.png",
+            "src": "/wp-content/uploads/2020/11/FLAC-lockdown-guide-image1-1024x576.png",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -147,7 +147,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/11/City-Advice-banner-image-lockdown-guide-1024x636.png",
+            "src": "/wp-content/uploads/2020/11/City-Advice-banner-image-lockdown-guide-1024x636.png",
             "alt": "City Advice - the free advice service for the City of London Mask image"
           }
         },
@@ -168,7 +168,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/11/Web-edit-lockdown-guide.jpg",
+            "src": "/wp-content/uploads/2020/11/Web-edit-lockdown-guide.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -286,7 +286,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/11/s960_Job_retention_scheme.jpg",
+            "src": "/wp-content/uploads/2020/11/s960_Job_retention_scheme.jpg",
             "alt": "S960_Job_retention_scheme"
           }
         },

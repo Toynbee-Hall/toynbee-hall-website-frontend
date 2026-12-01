@@ -17,17 +17,17 @@
       "resources": [
         {
           "title": "Our People report 2026",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/09/People-Report-2026.pdf",
+          "href": "/wp-content/uploads/2026/09/People-Report-2026.pdf",
           "format": "PDF",
           "date": "September 2026",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/09/cropped-Screenshot-2026-09-23-142505.png",
+            "src": "/wp-content/uploads/2026/09/cropped-Screenshot-2026-09-23-142505.png",
             "alt": "Front cover of the Our People report"
           }
         },
         {
           "title": "Equality, diversity and inclusion strategy 2025–27",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/01/EDI-Strategy-2025-27.pdf",
+          "href": "/wp-content/uploads/2025/01/EDI-Strategy-2025-27.pdf",
           "format": "PDF",
           "date": "January 2025"
         }
@@ -42,7 +42,7 @@
           "title": "Matt Dronfield",
           "meta": "Interim Chief Executive",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/11/cropped-Matt-D.jpg",
+            "src": "/wp-content/uploads/2022/11/cropped-Matt-D.jpg",
             "alt": "Matt Dronfield"
           }
         },
@@ -50,7 +50,7 @@
           "title": "Elizabeth Stevenson",
           "meta": "Head of Fundraising and Communications",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/03/cropped-Lizzie-headshot26-scaled-1.jpg",
+            "src": "/wp-content/uploads/2026/03/cropped-Lizzie-headshot26-scaled-1.jpg",
             "alt": "Elizabeth Stevenson"
           }
         },
@@ -62,7 +62,7 @@
           "title": "Stephanie Ebohon",
           "meta": "Head of People and Culture",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/08/cropped-Stephanie-Headshot.jpg",
+            "src": "/wp-content/uploads/2025/08/cropped-Stephanie-Headshot.jpg",
             "alt": "Stephanie Ebohon"
           }
         },
@@ -70,7 +70,7 @@
           "title": "Katie Taylor",
           "meta": "Director of Policy, Research and Communities",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/03/cropped-Katie-headshot26-scaled-1.jpg",
+            "src": "/wp-content/uploads/2026/03/cropped-Katie-headshot26-scaled-1.jpg",
             "alt": "Katie Taylor"
           }
         }

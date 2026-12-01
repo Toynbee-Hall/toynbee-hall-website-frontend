@@ -6,7 +6,7 @@
   "intro": "Celebrate Christmas 2026 at Toynbee Hall, a restored heritage venue minutes from Aldgate East, with canapés and bubbles or a three-course Christmas dinner.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
+    "src": "/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
     "alt": "The Ashbee Hall with tall leaded windows"
   },
   "blocks": [
@@ -39,7 +39,7 @@
           "title": "Canapés and bubbles",
           "description": "Handcrafted festive canapés with sparkling bubbles. Perfect for team drinks, client gatherings or a lighter Christmas party.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/12.png",
+            "src": "/wp-content/uploads/2025/10/12.png",
             "alt": ""
           }
         },
@@ -48,7 +48,7 @@
           "title": "Christmas dinner",
           "description": "A classic three-course Christmas dinner of seasonal favourites, ideal for sit-down celebrations or corporate Christmas lunches.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/10.png",
+            "src": "/wp-content/uploads/2025/10/10.png",
             "alt": ""
           }
         }

@@ -4,7 +4,7 @@
   "title": "Five national award nominations for Toynbee Hall and its Debt Free Advice partnership",
   "intro": "Toynbee Hall and the Debt Free Advice partnership have been shortlisted for five national charity awards, recognising our approach to tackling poverty and financial insecurity through advice, community programmes, research, innovation and partnership. The nominations span two of the charity sector’s most respected awards programmes – the Charity Times Awards 2026 and the Third Sector Awards 2026 – marking another landmark year for Toynbee Hall. … Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/07/SCP02819-1-1-scaled.jpg",
+    "src": "/wp-content/uploads/2026/07/SCP02819-1-1-scaled.jpg",
     "alt": "Five national award nominations for Toynbee Hall and its Debt Free Advice partnership — Toynbee Hall"
   },
   "template": "article",
@@ -25,7 +25,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/07/CharityTimesShortlist-1-1024x1024.png",
+            "src": "/wp-content/uploads/2026/07/CharityTimesShortlist-1-1024x1024.png",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -44,7 +44,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/07/ThirdSectorShortlist-1.png",
+            "src": "/wp-content/uploads/2026/07/ThirdSectorShortlist-1.png",
             "alt": "Photograph from Toynbee Hall"
           }
         },

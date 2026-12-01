@@ -4,7 +4,7 @@
   "title": "Debt Free Advice video kiosk arrives at HMP Brixton",
   "intro": "The country’s first ever video advice kiosk has been installed at HMP Brixton to connect prisoners with expert advisors.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/03/Kiosk-Brixton-4.jpg",
+    "src": "/wp-content/uploads/2024/03/Kiosk-Brixton-4.jpg",
     "alt": "Debt Free Advice Advisor on the other end ready to speak to users."
   },
   "template": "article",
@@ -37,7 +37,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/03/Kiosk-KC-3.jpg",
+            "src": "/wp-content/uploads/2024/03/Kiosk-KC-3.jpg",
             "alt": "The video advice kiosk is also launched at community hubs and libraries, such as Kensington and Chelsea Town Hall."
           }
         },
@@ -56,7 +56,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/03/Kiosk-Brixton-6.jpg",
+            "src": "/wp-content/uploads/2024/03/Kiosk-Brixton-6.jpg",
             "alt": "HMP Brixton staff talking with Debt Free Advice and Money and Pensions Service"
           }
         }

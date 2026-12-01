@@ -4,7 +4,7 @@
   "title": "We’re here to ensure that no one feels like they’re on their own this winter – Toynbee Hall Christmas Appeal 2020",
   "intro": "For all of us, this Christmas will be like no other. But for many in our local community, the pandemic and changing restrictions is meaning many new and additional challenges, from increased isolation and loneliness, rising winter costs on reduced incomes, to the difficult choices that result from needing to protect livelihoods and the health… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/12/Toynbee-Hall_Tw.png",
+    "src": "/wp-content/uploads/2020/12/Toynbee-Hall_Tw.png",
     "alt": "The Toynbee Hall Christmas Appeal"
   },
   "template": "article",
@@ -50,7 +50,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/11/Halls-at-night-Credit-Kristjan-Byfield-1024x768.jpg",
+            "src": "/wp-content/uploads/2020/11/Halls-at-night-Credit-Kristjan-Byfield-1024x768.jpg",
             "alt": "Image of Toynbee Hall at dusk"
           }
         }

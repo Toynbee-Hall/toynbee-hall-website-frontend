@@ -4,7 +4,7 @@
   "title": "Nasrat’s reflections on Participatory Action Research into the transition to net zero for low-income consumers",
   "intro": "This speech was delivered as part of Ofgem’s presentation to the Social Research Association annual conference on 15.06.23.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/06/MicrosoftTeams-image-17-scaled.jpg",
+    "src": "/wp-content/uploads/2023/06/MicrosoftTeams-image-17-scaled.jpg",
     "alt": "Nasrat delivers speech at Ofgem’s presentation to the Social Research Association annual conference"
   },
   "template": "article",
@@ -36,7 +36,7 @@
           "links": [
             {
               "text": "You can read the findings from this report here",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/09/Toynbee-Hall_Net_Zero_Report_29_09_2022.pdf"
+              "href": "/wp-content/uploads/2022/09/Toynbee-Hall_Net_Zero_Report_29_09_2022.pdf"
             }
           ]
         },

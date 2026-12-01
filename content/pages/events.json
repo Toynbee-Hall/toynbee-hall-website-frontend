@@ -5,7 +5,7 @@
   "intro": "Historic, affordable halls and meeting rooms for hire in East London, minutes from Aldgate East and Liverpool Street. Every booking supports our charitable work.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-ToynbeeHall-LectureHall2-1.jpeg",
+    "src": "/wp-content/uploads/2025/09/cropped-ToynbeeHall-LectureHall2-1.jpeg",
     "alt": "The wood-panelled Lecture Hall set up for an event"
   },
   "banner": "full-bleed",
@@ -23,47 +23,47 @@
       "type": "imageGallery",
       "images": [
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/ToynbeeHall-LectureHall2.jpeg",
+          "src": "/wp-content/uploads/2025/09/ToynbeeHall-LectureHall2.jpeg",
           "alt": "The empty Lecture Hall, with wood-panelled walls, tall windows and a fireplace"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
+          "src": "/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
           "alt": "The empty Ashbee Hall, with tall windows, a fireplace and a long table"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/ToynbeeC2-77-scaled-e1760359616687.jpg",
+          "src": "/wp-content/uploads/2025/09/ToynbeeC2-77-scaled-e1760359616687.jpg",
           "alt": "A meeting room with a long table and chairs"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/P1043656-scaled.jpg",
+          "src": "/wp-content/uploads/2025/09/P1043656-scaled.jpg",
           "alt": "A speaker addressing an audience seated at round tables in the Lecture Hall"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/05/Bee-presenting-at-Community-Research-findings-launch.jpg",
+          "src": "/wp-content/uploads/2020/05/Bee-presenting-at-Community-Research-findings-launch.jpg",
           "alt": "Bee presenting at the launch of community research findings"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/DFAJuly24-10.jpg",
+          "src": "/wp-content/uploads/2024/09/DFAJuly24-10.jpg",
           "alt": "Attendees enjoying refreshments during an event in the Ashbee Hall"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/THPanel58of89.jpg",
+          "src": "/wp-content/uploads/2025/11/THPanel58of89.jpg",
           "alt": "A panel discussion on stage in the Lecture Hall"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/THPanel88of89.jpg",
+          "src": "/wp-content/uploads/2025/11/THPanel88of89.jpg",
           "alt": "An audience member asking a question at an event in the Lecture Hall"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/P1043727-scaled.jpg",
+          "src": "/wp-content/uploads/2025/09/P1043727-scaled.jpg",
           "alt": "A workshop with people seated at tables in the Lecture Hall"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/06/2019-PAR-Launch-Ashbee.jpg",
+          "src": "/wp-content/uploads/2020/06/2019-PAR-Launch-Ashbee.jpg",
           "alt": "The Ashbee Hall set up for an event"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/THPanel50of89.jpg",
+          "src": "/wp-content/uploads/2025/12/THPanel50of89.jpg",
           "alt": "A speaker on stage in front of a seated audience in the Lecture Hall"
         }
       ],
@@ -80,7 +80,7 @@
           "href": "/events/the-lecture-hall/",
           "linkLabel": "About the Lecture Hall",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-ToynbeeHall-LectureHall2-1.jpeg",
+            "src": "/wp-content/uploads/2025/09/cropped-ToynbeeHall-LectureHall2-1.jpeg",
             "alt": "The wood-panelled Lecture Hall set up for an event"
           }
         },
@@ -90,7 +90,7 @@
           "href": "/events/the-ashbee-hall/",
           "linkLabel": "About the Ashbee Hall",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
+            "src": "/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
             "alt": "The Ashbee Hall with tall leaded windows"
           }
         },
@@ -100,7 +100,7 @@
           "href": "/events/meeting-room-1-2-3/",
           "linkLabel": "About the meeting rooms",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-cropped-Meeting-Room-1-Ground-Floor-1-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/09/cropped-cropped-Meeting-Room-1-Ground-Floor-1-scaled-1.jpg",
             "alt": "A ground-floor meeting room at Toynbee Hall"
           }
         }
@@ -154,7 +154,7 @@
           "href": "/events/event-catering/",
           "linkLabel": "About catering",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-Event-catering-2.jpg",
+            "src": "/wp-content/uploads/2025/09/cropped-Event-catering-2.jpg",
             "alt": ""
           }
         },
@@ -162,7 +162,7 @@
           "title": "AV and tech",
           "description": "Microphones, lecterns, projectors, screens and more.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-P1043698-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/09/cropped-P1043698-scaled-1.jpg",
             "alt": ""
           }
         },
@@ -170,7 +170,7 @@
           "title": "Exclusive use",
           "description": "Hire the whole venue for a private function, or book several rooms.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-SCP00024-Edit-1-1-1-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/09/cropped-SCP00024-Edit-1-1-1-scaled-1.jpg",
             "alt": ""
           }
         },
@@ -178,7 +178,7 @@
           "title": "Event production",
           "description": "Event co-ordination from our specialist in-house events team.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-IMG_4792-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/09/cropped-IMG_4792-scaled-1.jpg",
             "alt": ""
           }
         }
@@ -217,27 +217,27 @@
       "label": "Trusted by organisations in every sector",
       "logos": [
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/Core-Local-Trust-trusting-local-people-transparent-green-1.png",
+          "src": "/wp-content/uploads/2025/09/Core-Local-Trust-trusting-local-people-transparent-green-1.png",
           "alt": "Local Trust"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/CBD-RGB-Primary-Green.png",
+          "src": "/wp-content/uploads/2025/09/CBD-RGB-Primary-Green.png",
           "alt": "Connected by Data"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/caf-master-logo_orange.png",
+          "src": "/wp-content/uploads/2025/10/caf-master-logo_orange.png",
           "alt": "Charities Aid Foundation"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/QM_logo_Blue_RGB.png",
+          "src": "/wp-content/uploads/2025/10/QM_logo_Blue_RGB.png",
           "alt": "Queen Mary University of London"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/YIF_Logo_Light_RGB_1200px.png",
+          "src": "/wp-content/uploads/2025/09/YIF_Logo_Light_RGB_1200px.png",
           "alt": "Youth Investment Fund"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/Koreo-Logo@2x-2.png",
+          "src": "/wp-content/uploads/2025/09/Koreo-Logo@2x-2.png",
           "alt": "Koreo"
         }
       ]

@@ -4,7 +4,7 @@
   "title": "Walk in their Shoes – A personal history tour",
   "intro": "On Tuesday 28th May, the Walk in Their Shoes tours began with local volunteers sharing and leading their own personal history tour of the East End. After establishing a route around the East End as a group, with Toynbee Hall at the centre, volunteers chose their favourite spots and places that have impacted on their… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/05/IMG_3397.jpg",
+    "src": "/wp-content/uploads/2019/05/IMG_3397.jpg",
     "alt": "One of the first walking in their shoes tours"
   },
   "template": "article",
@@ -29,7 +29,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/05/Walking-in-their-shoes-map-1024x858.jpg",
+            "src": "/wp-content/uploads/2019/05/Walking-in-their-shoes-map-1024x858.jpg",
             "alt": "Walking in their shoes map created by Residential Voluntary Artist, Kayleigh"
           }
         },

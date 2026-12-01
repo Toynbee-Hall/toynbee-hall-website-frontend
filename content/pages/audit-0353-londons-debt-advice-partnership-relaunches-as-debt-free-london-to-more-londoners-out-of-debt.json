@@ -4,7 +4,7 @@
   "title": "London’s debt advice partnership relaunches as Debt Free London to help more Londoners out of debt",
   "intro": "Debt Free London (formerly known as Capitalise) is making its service easier to find, understand and use. It has helped over 250,000 people since launching in 2006, however, debt is still a growing problem across the capital. Capitalise, a London-wide partnership of organisations led by Toynbee Hall and funded by the Money & Pensions Service… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/04/Debt-Free-London-Bus-Ad.png",
+    "src": "/wp-content/uploads/2019/04/Debt-Free-London-Bus-Ad.png",
     "alt": "Debt Free London Bus Ad"
   },
   "template": "article",
@@ -50,7 +50,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/04/Debt-free-London-logo-grey-text-1024x171.png",
+            "src": "/wp-content/uploads/2019/04/Debt-free-London-logo-grey-text-1024x171.png",
             "alt": "Debt Free London"
           }
         },

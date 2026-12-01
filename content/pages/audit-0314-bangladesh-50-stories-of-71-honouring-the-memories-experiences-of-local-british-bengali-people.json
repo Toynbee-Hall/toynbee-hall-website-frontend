@@ -4,7 +4,7 @@
   "title": "Bangladesh 50: Honouring the memories & experiences of local British Bengali people",
   "intro": "In honour of the 50th anniversary 1971 Bangladesh War of Independence, Toynbee Hall has developed a year-long programme that brings stories and experiences of Tower Hamlets Bengali communities to the forefront of the anniversary celebrations.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/04/Bengali-Health-Advisory-Service-draft-1.jpg",
+    "src": "/wp-content/uploads/2021/04/Bengali-Health-Advisory-Service-draft-1.jpg",
     "alt": "Bengali Health Advisory Service Meeting 1984"
   },
   "template": "article",
@@ -48,7 +48,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/03/Story-Competition-2021-15-724x1024.png",
+            "src": "/wp-content/uploads/2021/03/Story-Competition-2021-15-724x1024.png",
             "alt": "Stories of 71 - Story Competition"
           }
         },

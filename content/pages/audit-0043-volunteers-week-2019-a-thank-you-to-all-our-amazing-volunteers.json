@@ -4,7 +4,7 @@
   "title": "Volunteers Week 2019 – A thank you to all our amazing volunteers",
   "intro": "This Volunteers Week, we would like to take the opportunity to thank every single volunteer for their invaluable efforts across all of our work and celebrate their immense contribution. Last year over 300 volunteers gave up nearly 17,000 hours of their time to help us deliver vital services, such as our Free Legal Advice Centre,… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/06/NCVO-Vol-week-Logo-2019-colour-with-tagline-large.jpg",
+    "src": "/wp-content/uploads/2019/06/NCVO-Vol-week-Logo-2019-colour-with-tagline-large.jpg",
     "alt": "Volunteers Week 2019 – A thank you to all our amazing volunteers — Toynbee Hall"
   },
   "template": "article",
@@ -54,7 +54,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/06/IMG_2543.jpg",
+            "src": "/wp-content/uploads/2019/06/IMG_2543.jpg",
             "alt": "An Evening of Storytelling at Toynbee Hall"
           }
         },

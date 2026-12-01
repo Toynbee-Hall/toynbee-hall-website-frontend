@@ -20,7 +20,7 @@
           "href": "https://debtfreeadvice.com/understanding-debt/rent-difficulties",
           "linkLabel": "About rent arrears",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Rent-arrears-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/Rent-arrears-135-x-135.png",
             "alt": ""
           }
         },
@@ -29,7 +29,7 @@
           "href": "https://debtfreeadvice.com/understanding-debt/council-tax-difficulties",
           "linkLabel": "About council tax debt",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Council-tax-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/Council-tax-135-x-135.png",
             "alt": ""
           }
         },
@@ -38,7 +38,7 @@
           "href": "https://debtfreeadvice.com/understanding-debt/utility-bills",
           "linkLabel": "About utility bill debt",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Utilities-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/Utilities-135-x-135.png",
             "alt": ""
           }
         },
@@ -47,7 +47,7 @@
           "href": "https://debtfreeadvice.com/understanding-debt/credit-cards",
           "linkLabel": "About credit card debt",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Credit-card-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/Credit-card-135-x-135.png",
             "alt": ""
           }
         },
@@ -56,7 +56,7 @@
           "href": "https://debtfreeadvice.com/understanding-debt/loans",
           "linkLabel": "About loan debt",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/loan-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/loan-135-x-135.png",
             "alt": ""
           }
         }
@@ -73,7 +73,7 @@
           "href": "https://debtfreeadvice.com/get-advice",
           "linkLabel": "Request a callback",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/by-phone-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/by-phone-135-x-135.png",
             "alt": ""
           }
         },
@@ -83,7 +83,7 @@
           "href": "tel:08008085700",
           "linkLabel": "Call 0800 808 5700",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/by-phone-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/by-phone-135-x-135.png",
             "alt": ""
           }
         },
@@ -91,7 +91,7 @@
           "title": "On WhatsApp",
           "description": "Can’t talk? Send us a WhatsApp message on 0800 808 5700.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/WhatsApp-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/WhatsApp-135-x-135.png",
             "alt": ""
           }
         },
@@ -101,7 +101,7 @@
           "href": "https://debtfreeadvice.com/video",
           "linkLabel": "Use video advice",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Video-and-webchat-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/Video-and-webchat-135-x-135.png",
             "alt": ""
           }
         },
@@ -111,7 +111,7 @@
           "href": "https://debtfreeadvice.com/find-advice",
           "linkLabel": "Find your nearest centre",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/In-person-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/In-person-135-x-135.png",
             "alt": ""
           }
         }

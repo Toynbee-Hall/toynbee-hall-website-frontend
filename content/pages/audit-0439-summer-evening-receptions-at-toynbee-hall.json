@@ -6,7 +6,7 @@
   "intro": "Relaxed standing receptions with drinks and canapés in one of East London’s most distinctive heritage venues.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-ToynbeeHall-LectureHall2-1.jpeg",
+    "src": "/wp-content/uploads/2025/09/cropped-ToynbeeHall-LectureHall2-1.jpeg",
     "alt": "The wood-panelled Lecture Hall set up for an event"
   },
   "blocks": [
@@ -74,27 +74,27 @@
       "type": "imageGallery",
       "images": [
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/ToynbeeHall-LectureHall2.jpeg",
+          "src": "/wp-content/uploads/2025/09/ToynbeeHall-LectureHall2.jpeg",
           "alt": "The empty Lecture Hall, with wood-panelled walls, tall windows and a fireplace"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/IMG_4784-scaled.jpg",
+          "src": "/wp-content/uploads/2025/09/IMG_4784-scaled.jpg",
           "alt": "Long dining tables laid for a dinner in the Lecture Hall"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/P1043656-scaled.jpg",
+          "src": "/wp-content/uploads/2025/09/P1043656-scaled.jpg",
           "alt": "A speaker addressing an audience seated at round tables in the Lecture Hall"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/06/2019-PAR-Launch-Ashbee.jpg",
+          "src": "/wp-content/uploads/2020/06/2019-PAR-Launch-Ashbee.jpg",
           "alt": "The Ashbee Hall set up for an event"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/slider30/IMG_2341.jpeg",
+          "src": "/wp-content/uploads/slider30/IMG_2341.jpeg",
           "alt": "Guests at a drinks reception in the Ashbee Hall"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/DFAJuly24-10.jpg",
+          "src": "/wp-content/uploads/2024/09/DFAJuly24-10.jpg",
           "alt": "Attendees enjoying refreshments during an event in the Ashbee Hall"
         }
       ],
@@ -112,7 +112,7 @@
           "href": "/events/event-catering/",
           "linkLabel": "About catering",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-Event-catering-2.jpg",
+            "src": "/wp-content/uploads/2025/09/cropped-Event-catering-2.jpg",
             "alt": ""
           }
         },
@@ -120,7 +120,7 @@
           "title": "AV and tech",
           "description": "Microphones, lecterns, projectors, screens and more.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-P1043698-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/09/cropped-P1043698-scaled-1.jpg",
             "alt": ""
           }
         },
@@ -128,7 +128,7 @@
           "title": "Exclusive use",
           "description": "Hire the whole venue for a private function, or book several rooms.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-SCP00024-Edit-1-1-1-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/09/cropped-SCP00024-Edit-1-1-1-scaled-1.jpg",
             "alt": ""
           }
         },
@@ -136,7 +136,7 @@
           "title": "Event production",
           "description": "Event co-ordination from our specialist in-house events team.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-IMG_4792-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/09/cropped-IMG_4792-scaled-1.jpg",
             "alt": ""
           }
         }
@@ -153,7 +153,7 @@
           "href": "/events/the-lecture-hall/",
           "linkLabel": "About the Lecture Hall",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-ToynbeeHall-LectureHall2-1.jpeg",
+            "src": "/wp-content/uploads/2025/09/cropped-ToynbeeHall-LectureHall2-1.jpeg",
             "alt": "The wood-panelled Lecture Hall set up for an event"
           }
         },
@@ -163,7 +163,7 @@
           "href": "/events/the-ashbee-hall/",
           "linkLabel": "About the Ashbee Hall",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
+            "src": "/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
             "alt": "The Ashbee Hall with tall leaded windows"
           }
         },
@@ -173,7 +173,7 @@
           "href": "/events/meeting-room-1-2-3/",
           "linkLabel": "About the meeting rooms",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-cropped-Meeting-Room-1-Ground-Floor-1-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/09/cropped-cropped-Meeting-Room-1-Ground-Floor-1-scaled-1.jpg",
             "alt": "A ground-floor meeting room at Toynbee Hall"
           }
         }

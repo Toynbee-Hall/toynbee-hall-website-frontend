@@ -4,7 +4,7 @@
   "title": "Keepsake of a Killer: Bringing Our History to Life Through Theatre",
   "intro": "This November, Toynbee Hall are proud to host the murder mystery, ‘Keepsake of a Killer’ an immersive theatrical experience that brings our rich history and ongoing social mission to life. Set within our historic Lecture Hall, the production explores themes of social reform, inequality, and justice through a gripping combination of drama and interactive storytelling.… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/Sergeant-Tom-and-Lantern-9-scaled.jpg",
+    "src": "/wp-content/uploads/2025/11/Sergeant-Tom-and-Lantern-9-scaled.jpg",
     "alt": "Keepsake of a Killer: Bringing Our History to Life Through Theatre — Toynbee Hall"
   },
   "template": "article",
@@ -20,7 +20,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/The-Constable-Gives-His-Statement-1024x576.jpg",
+            "src": "/wp-content/uploads/2025/11/The-Constable-Gives-His-Statement-1024x576.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -35,7 +35,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/Henrietta-and-Lantern-768x1024.jpg",
+            "src": "/wp-content/uploads/2025/11/Henrietta-and-Lantern-768x1024.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -50,7 +50,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/The-Victims-Father-Awaits-Her-8-796x1024.jpeg",
+            "src": "/wp-content/uploads/2025/11/The-Victims-Father-Awaits-Her-8-796x1024.jpeg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -75,7 +75,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/Beulah-Ring-and-Lantern-768x1024.jpg",
+            "src": "/wp-content/uploads/2025/11/Beulah-Ring-and-Lantern-768x1024.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         }

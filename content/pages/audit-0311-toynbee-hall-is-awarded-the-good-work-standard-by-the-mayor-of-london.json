@@ -4,7 +4,7 @@
   "title": "Toynbee Hall is awarded the Good Work Standard by the Mayor of London",
   "intro": "We are delighted to be recognised by the Mayor of London and become one of the first employers in London to be awarded the Good Work Standard. On Wednesday 26th February, staff and volunteers were presented with a plaque by Charlotte Rayner from the Greater London Authority (GLA) to acknowledge our commitment to our staff… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/02/Web-edit.jpg",
+    "src": "/wp-content/uploads/2020/02/Web-edit.jpg",
     "alt": "Toynbee Hall awarded the Good Work Standard"
   },
   "template": "article",
@@ -47,7 +47,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/02/Good-Work-Standard-Logo-1.png",
+            "src": "/wp-content/uploads/2020/02/Good-Work-Standard-Logo-1.png",
             "alt": "The Good Work Standard Logo"
           }
         }

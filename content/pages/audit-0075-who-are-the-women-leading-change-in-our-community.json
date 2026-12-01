@@ -28,7 +28,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/03/aneita-996x1024.jpg",
+            "src": "/wp-content/uploads/2022/03/aneita-996x1024.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -59,7 +59,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/03/nasarat-edited.jpg",
+            "src": "/wp-content/uploads/2022/03/nasarat-edited.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -89,7 +89,7 @@
             },
             {
               "text": "Pandemic Stories",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/Pandemic-Stories-Full-Report-August-2021.pdf"
+              "href": "/wp-content/uploads/2021/08/Pandemic-Stories-Full-Report-August-2021.pdf"
             }
           ]
         },

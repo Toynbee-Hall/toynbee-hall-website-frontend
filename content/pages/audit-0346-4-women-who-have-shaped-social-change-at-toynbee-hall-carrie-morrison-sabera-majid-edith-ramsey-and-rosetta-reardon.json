@@ -4,7 +4,7 @@
   "title": "4 Women Who Have Shaped Social Change at Toynbee Hall: Carrie Morrison, Sabera Majid, Edith Ramsey, and Rosetta Reardon",
   "intro": "The crucial and pathbreaking work of Toynbee Hall’s founder, Henrietta Barnett is well known. However, some of the stories of other women in Toynbee Hall’s history who have been fundamental in driving positive social change while they worked or volunteered in the East End have not had the same attention. As part of Women’s History… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/03/Playgroup-Toynbee-1994.jpg",
+    "src": "/wp-content/uploads/2022/03/Playgroup-Toynbee-1994.jpg",
     "alt": "4 Women Who Have Shaped Social Change at Toynbee Hall: Carrie Morrison, Sabera Majid, Edith Ramsey, and Rosetta Reardon — Toynbee Hall"
   },
   "template": "article",
@@ -35,7 +35,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/03/Playgroup-Toynbee-1994-1024x747.jpg",
+            "src": "/wp-content/uploads/2022/03/Playgroup-Toynbee-1994-1024x747.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -65,7 +65,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/03/Rosetta-Reardon-and-family-742x1024.jpg",
+            "src": "/wp-content/uploads/2022/03/Rosetta-Reardon-and-family-742x1024.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -85,7 +85,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/03/Carrie-Morrison.jpg",
+            "src": "/wp-content/uploads/2022/03/Carrie-Morrison.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },

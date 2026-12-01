@@ -58,7 +58,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/12/Thumbnail-image.png",
+            "src": "/wp-content/uploads/2019/12/Thumbnail-image.png",
             "alt": "2019 Impact Review - Our year in numbers"
           }
         },

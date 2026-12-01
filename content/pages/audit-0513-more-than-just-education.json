@@ -6,7 +6,7 @@
   "intro": "A participatory action research project on adult education in London, commissioned by the Greater London Authority. Published February 2022.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/cropped-More-than-just-education-feature-image.png",
+    "src": "/wp-content/uploads/2022/02/cropped-More-than-just-education-feature-image.png",
     "alt": "More than just education"
   },
   "blocks": [
@@ -24,11 +24,11 @@
       "resources": [
         {
           "title": "More than just education: full report",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-Digital.pdf",
+          "href": "/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-Digital.pdf",
           "format": "PDF",
           "date": "February 2022",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/cropped-More-than-just-education-feature-image.png",
+            "src": "/wp-content/uploads/2022/02/cropped-More-than-just-education-feature-image.png",
             "alt": "Cover of the More than just education report"
           }
         },
@@ -38,7 +38,7 @@
           "format": "Podcast, 42 minutes",
           "date": "February 2022",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/03/cropped-cropped-cropped-More-than-just-education-podcast-social-media.png",
+            "src": "/wp-content/uploads/2022/03/cropped-cropped-cropped-More-than-just-education-podcast-social-media.png",
             "alt": "More than just education podcast artwork"
           }
         }

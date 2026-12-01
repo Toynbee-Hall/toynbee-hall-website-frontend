@@ -4,7 +4,7 @@
   "title": "Guest Blog: The role of participation in the production of knowledge",
   "intro": "By Priscila Hernandez, Project Officer on Thrive LDN’s research & evaluation team.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/04/Copy-of-RS-Announcment-Wordpress-feature-image-size-1200-x-628-1.png",
+    "src": "/wp-content/uploads/2023/04/Copy-of-RS-Announcment-Wordpress-feature-image-size-1200-x-628-1.png",
     "alt": "head shot of author Priscila Hernandez, Project officer on Thrive LDN’s research & evaluation team. Photographed wearing a Venezuelan flag inspired jacket."
   },
   "template": "article",
@@ -59,7 +59,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/04/Miro_1-1024x479.jpg",
+            "src": "/wp-content/uploads/2023/04/Miro_1-1024x479.jpg",
             "alt": "Miro board screenshot from a session with peer researchers on their lived experience of emotional support from families in the context of cost-of-living pressures."
           }
         },

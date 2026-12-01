@@ -20,6 +20,8 @@ services:
     volumes:
       - ./nginx.conf:/etc/nginx/nginx.conf:ro
       - /var/www/toynbee/explore-toynbee-hall:/var/www/explore:ro
+      # WordPress media library (uploaded separately, not in git), served at /wp-content/uploads/
+      - /var/www/toynbee/uploads:/var/www/uploads:ro
       - ./certbot/conf:/etc/letsencrypt:ro
       - ./certbot/www:/var/www/certbot:ro
       - ./nginx-auth:/etc/nginx/auth:ro

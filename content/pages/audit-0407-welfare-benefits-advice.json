@@ -6,7 +6,7 @@
   "intro": "City Advice gives free, impartial advice to help you understand which benefits you are entitled to and to challenge benefit decisions.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
+    "src": "/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
     "alt": "A City Advice session taking place, with an adviser and client sitting at a desk"
   },
   "blocks": [

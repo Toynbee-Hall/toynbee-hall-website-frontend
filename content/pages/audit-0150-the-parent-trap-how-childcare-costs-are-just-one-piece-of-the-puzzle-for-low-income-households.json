@@ -4,7 +4,7 @@
   "title": "The Parent Trap: How childcare costs are just one piece of the puzzle for low-income households",
   "intro": "Following today’s Budget, our Research and Policy team reflect on what else needs to change to support parents into decent work.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/03/Copy-of-RS-Announcment-Wordpress-feature-image-size-1200-x-628.png",
+    "src": "/wp-content/uploads/2023/03/Copy-of-RS-Announcment-Wordpress-feature-image-size-1200-x-628.png",
     "alt": "coloured childrens blocks spelling childcare"
   },
   "template": "article",
@@ -48,7 +48,7 @@
           "links": [
             {
               "text": "More Than Just an Education",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-Digital.pdf"
+              "href": "/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-Digital.pdf"
             }
           ]
         },
@@ -66,7 +66,7 @@
           "links": [
             {
               "text": "Tower Hamlets Poverty Review",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/10/Toynbee-Hall-Tower-Hamlets-Poverty-Review-Report-Oct-21.pdf"
+              "href": "/wp-content/uploads/2021/10/Toynbee-Hall-Tower-Hamlets-Poverty-Review-Report-Oct-21.pdf"
             }
           ]
         },

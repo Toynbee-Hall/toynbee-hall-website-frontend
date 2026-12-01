@@ -6,7 +6,7 @@
   "intro": "City Advice is a free advice service for people who live in the City of London Square Mile or on a City of London Corporation estate.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
+    "src": "/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
     "alt": "A City Advice session taking place, with an adviser and client sitting at a desk"
   },
   "blocks": [
@@ -115,7 +115,7 @@
           "title": "Read our help guides",
           "href": "/cityadvice/helpguides/",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/How-to-cope-with-the-Cost-of-Living-Crisis-Part-1-thumbnail.jpg",
+            "src": "/wp-content/uploads/2024/01/How-to-cope-with-the-Cost-of-Living-Crisis-Part-1-thumbnail.jpg",
             "alt": "Cover of the How to cope with the Cost of Living Crisis guide"
           }
         }
@@ -157,7 +157,7 @@
       "label": "City Advice is funded by",
       "logos": [
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/01/cropped-COL_LOGO_2COL_BLK_CMYK_HI.png",
+          "src": "/wp-content/uploads/2019/01/cropped-COL_LOGO_2COL_BLK_CMYK_HI.png",
           "alt": "City of London"
         }
       ]

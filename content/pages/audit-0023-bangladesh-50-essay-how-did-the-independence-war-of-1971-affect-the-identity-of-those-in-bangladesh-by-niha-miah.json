@@ -4,7 +4,7 @@
   "title": "Bangladesh 50 Essay: How did the independence war of 1971 affect the identity of those in Bangladesh by Niha Miah",
   "intro": "Celebrating Bangladeshi heritage on the 50th anniversary of the Bangladesh war, struggle and subsequent Independence",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/Niha-Design-005-scaled.jpg",
+    "src": "/wp-content/uploads/2021/08/Niha-Design-005-scaled.jpg",
     "alt": "Bangladesh 50 Essay"
   },
   "template": "article",
@@ -56,7 +56,7 @@
           "links": [
             {
               "text": "Continue reading here",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/Niha-Miah-How-did-the-independence-war-of-1971-affect-the-identity-of-those-in-Bangladesh.pdf"
+              "href": "/wp-content/uploads/2021/08/Niha-Miah-How-did-the-independence-war-of-1971-affect-the-identity-of-those-in-Bangladesh.pdf"
             }
           ]
         }

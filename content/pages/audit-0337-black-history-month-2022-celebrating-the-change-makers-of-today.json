@@ -114,7 +114,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/08/5-1024x1024.png",
+            "src": "/wp-content/uploads/2022/08/5-1024x1024.png",
             "alt": "Art and Heritage for social change poster"
           }
         },
@@ -163,7 +163,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/10/We-Wear-our-passports-on-our-faces-event..png",
+            "src": "/wp-content/uploads/2022/10/We-Wear-our-passports-on-our-faces-event..png",
             "alt": "Crowd gathered inside Toynbee Hall at the We Wear our Passports on our faces event"
           }
         },

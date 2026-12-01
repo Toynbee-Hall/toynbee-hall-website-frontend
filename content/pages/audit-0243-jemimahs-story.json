@@ -4,7 +4,7 @@
   "title": "Jemimah’s Story",
   "intro": "Jemimah started as a participant on our Community Money Mentors course and now, she’s teaching it.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/01/IMG_2657-web.jpg",
+    "src": "/wp-content/uploads/2019/01/IMG_2657-web.jpg",
     "alt": "Graduates from a Money Mentors Course"
   },
   "template": "article",
@@ -47,7 +47,7 @@
           "links": [
             {
               "text": "2018 Impact Review",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/01/TH_IMPACT_REVIEW_2018_Low-res-digital-version-for-website.pdf"
+              "href": "/wp-content/uploads/2019/01/TH_IMPACT_REVIEW_2018_Low-res-digital-version-for-website.pdf"
             }
           ]
         }

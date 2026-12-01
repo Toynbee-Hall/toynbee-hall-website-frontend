@@ -4,7 +4,7 @@
   "title": "Mental Health Awareness Week, 9-15 May 2022: Tackling loneliness",
   "intro": "Mental Health Awareness Week, hosted by the Mental Health Foundation. Together we can tackle loneliness.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/05/MHAW22-UK-Twitter.jpg",
+    "src": "/wp-content/uploads/2022/05/MHAW22-UK-Twitter.jpg",
     "alt": "Mental Health Awareness Week 2022"
   },
   "template": "article",
@@ -84,7 +84,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/05/William.jpg",
+            "src": "/wp-content/uploads/2022/05/William.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },

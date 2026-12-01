@@ -4,7 +4,7 @@
   "title": "The Big Give Christmas Challenge is live! Double your donation at no extra cost",
   "intro": "Today we launch our Big Give Christmas Challenge. Donations received between 29 Nov – 6 Dec will automatically be doubled.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/11/BG-Blog-featured-image.jpg",
+    "src": "/wp-content/uploads/2022/11/BG-Blog-featured-image.jpg",
     "alt": "Blue bubble on a yellow background which reads Double Your donation"
   },
   "template": "article",
@@ -46,7 +46,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/11/BG-Quote-graphic-1024x512.jpg",
+            "src": "/wp-content/uploads/2022/11/BG-Quote-graphic-1024x512.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },

@@ -25,7 +25,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/03/cropped-Picture7.jpg",
+            "src": "/wp-content/uploads/2024/03/cropped-Picture7.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "cropped-Picture7.jpg"
           }
@@ -41,7 +41,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/03/cropped-Thomas-headshot26-scaled-1.jpg",
+            "src": "/wp-content/uploads/2026/03/cropped-Thomas-headshot26-scaled-1.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "cropped-Untitled-design-2.png"
           }
@@ -57,7 +57,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/02/cropped-cropped-Sam-Thomas-150-x-172.png",
+            "src": "/wp-content/uploads/2021/02/cropped-cropped-Sam-Thomas-150-x-172.png",
             "alt": "Photograph from Toynbee Hall",
             "caption": "cropped-cropped-Sam-Thomas-150-x-172.png"
           }
@@ -77,7 +77,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/03/cropped-Picture8.png",
+            "src": "/wp-content/uploads/2024/03/cropped-Picture8.png",
             "alt": "Yu-Shan Chiu",
             "caption": "Yu-Shan Chiu"
           }
@@ -93,7 +93,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/06/cropped-Damola-Olaleye.jpg",
+            "src": "/wp-content/uploads/2024/06/cropped-Damola-Olaleye.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "cropped-Damola-Olaleye.jpg"
           }
@@ -109,7 +109,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/06/cropped-Liam-Keogh.jpg",
+            "src": "/wp-content/uploads/2024/06/cropped-Liam-Keogh.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "cropped-Liam-Keogh.jpg"
           }
@@ -133,7 +133,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/03/cropped-Claire-headshot26-scaled-1.jpg",
+            "src": "/wp-content/uploads/2026/03/cropped-Claire-headshot26-scaled-1.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "cropped-cropped-Untitled-design-2.png"
           }
@@ -149,7 +149,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/03/cropped-Trustee-Nicholas.jpg",
+            "src": "/wp-content/uploads/2026/03/cropped-Trustee-Nicholas.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "cropped-Trustee-Nicholas.jpg"
           }
@@ -169,7 +169,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/03/cropped-Trustee-Luis.png",
+            "src": "/wp-content/uploads/2026/03/cropped-Trustee-Luis.png",
             "alt": "Photograph from Toynbee Hall",
             "caption": "cropped-Trustee-Luis.png"
           }
@@ -193,7 +193,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/05/cropped-Camile-Claros-scaled-1.jpg",
+            "src": "/wp-content/uploads/2026/05/cropped-Camile-Claros-scaled-1.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "Camile Claros"
           }
@@ -213,7 +213,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/03/cropped-cropped-Kubi-002-scaled-1.jpg",
+            "src": "/wp-content/uploads/2026/03/cropped-cropped-Kubi-002-scaled-1.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "Kubi (002)"
           }

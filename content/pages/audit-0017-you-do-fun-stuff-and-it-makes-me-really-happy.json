@@ -12,7 +12,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/Rachel-D-1-e1739875179173.png",
+            "src": "/wp-content/uploads/2025/02/Rachel-D-1-e1739875179173.png",
             "alt": "Rachel Davies"
           }
         },
@@ -84,7 +84,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/IMG_4117-576x1024.png",
+            "src": "/wp-content/uploads/2025/02/IMG_4117-576x1024.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -120,7 +120,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/decapo-music.jpg",
+            "src": "/wp-content/uploads/2025/02/decapo-music.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },

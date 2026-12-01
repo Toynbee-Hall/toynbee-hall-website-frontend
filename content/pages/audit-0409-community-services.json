@@ -6,7 +6,7 @@
   "intro": "A warm, welcoming space at Toynbee Hall with a full programme of free and inclusive social, physical and learning activities, shaped by the people who use it.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/05/songbirds-2023-e1720092376209.jpg",
+    "src": "/wp-content/uploads/2023/05/songbirds-2023-e1720092376209.jpg",
     "alt": "Singing class in the Toynbee Hall Community Centre"
   },
   "banner": "full-bleed",
@@ -53,11 +53,11 @@
       "type": "imageGallery",
       "images": [
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/cropped-toynebee-117-scaled-2.jpg",
+          "src": "/wp-content/uploads/2023/12/cropped-toynebee-117-scaled-2.jpg",
           "alt": "An English National Ballet class in the Community Centre"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/07/cropped-Linkage-Plus-lol-2.jpg",
+          "src": "/wp-content/uploads/2018/07/cropped-Linkage-Plus-lol-2.jpg",
           "alt": "People laughing together at a LinkAge Plus session"
         }
       ]
@@ -91,7 +91,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/12/cropped-Linkage-Map-for-website-4.png",
+            "src": "/wp-content/uploads/2018/12/cropped-Linkage-Map-for-website-4.png",
             "alt": "Map of Tower Hamlets showing the five LinkAge Plus centres"
           }
         }

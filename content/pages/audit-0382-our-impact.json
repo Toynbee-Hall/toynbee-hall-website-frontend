@@ -6,7 +6,7 @@
   "intro": "Read our latest impact report, Building a fairer future, and see what we achieved with people in East London and across the capital in 2024–25.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/toynebee-8-scaled.jpg",
+    "src": "/wp-content/uploads/2023/12/toynebee-8-scaled.jpg",
     "alt": "Advice client receives advice in the Toynbee Hall advice centre"
   },
   "blocks": [
@@ -17,11 +17,11 @@
       "resources": [
         {
           "title": "Building a fairer future: Impact Report 2024–25",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/02/FINAL-VERSION_Impact-Report-2024-2025.pdf",
+          "href": "/wp-content/uploads/2026/02/FINAL-VERSION_Impact-Report-2024-2025.pdf",
           "format": "PDF",
           "date": "2024–25",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/02/A-Impact-Website.png",
+            "src": "/wp-content/uploads/2026/02/A-Impact-Website.png",
             "alt": "Cover of the Toynbee Hall Impact Report 2024–25"
           }
         }
@@ -99,15 +99,15 @@
       "type": "imageGallery",
       "images": [
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/toynebee-8-scaled.jpg",
+          "src": "/wp-content/uploads/2023/12/toynebee-8-scaled.jpg",
           "alt": "An advice client receives advice in the Toynbee Hall advice centre"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
+          "src": "/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
           "alt": "An adviser and client talking at a desk in the advice centre"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/cropped-cropped-cropped-WhatsApp-Image-2024-09-18-at-12.15.49-1-2-scaled-1.jpeg",
+          "src": "/wp-content/uploads/2025/12/cropped-cropped-cropped-WhatsApp-Image-2024-09-18-at-12.15.49-1-2-scaled-1.jpeg",
           "alt": "A community event at Toynbee Hall"
         }
       ]
@@ -139,49 +139,49 @@
       "resources": [
         {
           "title": "Impact Report 2023–24",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/11/4538_ToynbeeHall_ImpactReport_AW-FINAL-DIGITAL-VERSION-11-11-24.pdf",
+          "href": "/wp-content/uploads/2024/11/4538_ToynbeeHall_ImpactReport_AW-FINAL-DIGITAL-VERSION-11-11-24.pdf",
           "format": "PDF",
           "date": "2023–24",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/cropped-4538_ToynbeeHall_ImpactReport_V2-1-1_Page_01-scaled-e1705406798457.jpg",
+            "src": "/wp-content/uploads/2023/12/cropped-4538_ToynbeeHall_ImpactReport_V2-1-1_Page_01-scaled-e1705406798457.jpg",
             "alt": "Cover of the Impact Report 2023–24"
           }
         },
         {
           "title": "Impact Report 2020–21",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/07/TH_2021_1806_digital.pdf",
+          "href": "/wp-content/uploads/2021/07/TH_2021_1806_digital.pdf",
           "format": "PDF",
           "date": "2020–21",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/11/Website-thumbnail-scaled.jpg",
+            "src": "/wp-content/uploads/2022/11/Website-thumbnail-scaled.jpg",
             "alt": "Cover of the Impact Report 2020–21"
           }
         },
         {
           "title": "Impact Review 2019",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/12/2019-Impact-Review-FINAL-DIGITAL-VERSION.pdf",
+          "href": "/wp-content/uploads/2019/12/2019-Impact-Review-FINAL-DIGITAL-VERSION.pdf",
           "format": "PDF",
           "date": "2019"
         },
         {
           "title": "Impact Review 2018",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/01/TH_IMPACT_REVIEW_2018_Low-res-digital-version-for-website.pdf",
+          "href": "/wp-content/uploads/2019/01/TH_IMPACT_REVIEW_2018_Low-res-digital-version-for-website.pdf",
           "format": "PDF",
           "date": "2018"
         },
         {
           "title": "Impact Review 2017",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/08/2017-Impact-Review.pdf",
+          "href": "/wp-content/uploads/2018/08/2017-Impact-Review.pdf",
           "format": "PDF",
           "date": "2017",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/08/cropped-2016-IR-thumbnail-2.jpg",
+            "src": "/wp-content/uploads/2018/08/cropped-2016-IR-thumbnail-2.jpg",
             "alt": "Cover of the Impact Review 2017"
           }
         },
         {
           "title": "Impact Review 2016",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/08/2016-Impact-Review.pdf",
+          "href": "/wp-content/uploads/2018/08/2016-Impact-Review.pdf",
           "format": "PDF",
           "date": "2016"
         }
@@ -193,7 +193,7 @@
       "items": [
         {
           "label": "Annual Report and Accounts 2022–23 (PDF)",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/Tonybee-Hall-2022-23-Annual-Report-and-Accounts.pdf"
+          "href": "/wp-content/uploads/2023/12/Tonybee-Hall-2022-23-Annual-Report-and-Accounts.pdf"
         }
       ]
     },
@@ -207,7 +207,7 @@
         "text": "Toynbee Hall needs the contact information you provide to contact you with the latest news, events and updates. You may unsubscribe from these communications at any time. For information on how to unsubscribe, as well as our privacy practices and commitment to protecting your privacy, you can read our",
         "link": {
           "label": "data protection policy here.",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/Data-Protection-Policy-v3.0.pdf"
+          "href": "/wp-content/uploads/2024/09/Data-Protection-Policy-v3.0.pdf"
         }
       },
       "instructions": "Please complete the fields below:",

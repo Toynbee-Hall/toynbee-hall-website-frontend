@@ -6,7 +6,7 @@
   "intro": "Developing accessible and empowering debt advice services: participatory action research with people with experience of problem debt. Published October 2021.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/Toynbee-Hall-x-DFL-Were-not-on-a-conveyer-belt-images-0-scaled.jpg",
+    "src": "/wp-content/uploads/2025/02/Toynbee-Hall-x-DFL-Were-not-on-a-conveyer-belt-images-0-scaled.jpg",
     "alt": "Cover of the We’re not on a conveyor belt report"
   },
   "blocks": [
@@ -16,11 +16,11 @@
       "resources": [
         {
           "title": "“We’re not on a conveyor belt”: developing accessible and empowering debt advice services",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/Toynbee-Hall-x-DFL-Were-not-on-a-conveyer-belt-3.pdf",
+          "href": "/wp-content/uploads/2025/02/Toynbee-Hall-x-DFL-Were-not-on-a-conveyer-belt-3.pdf",
           "format": "PDF",
           "date": "October 2021",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/Toynbee-Hall-x-DFL-Were-not-on-a-conveyer-belt-images-0-scaled.jpg",
+            "src": "/wp-content/uploads/2025/02/Toynbee-Hall-x-DFL-Were-not-on-a-conveyer-belt-images-0-scaled.jpg",
             "alt": "Cover of the We’re not on a conveyor belt report"
           }
         }
@@ -55,7 +55,7 @@
       "type": "imageGallery",
       "images": [
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/03/cropped-Kiosk-Brixton-4.jpg",
+          "src": "/wp-content/uploads/2024/03/cropped-Kiosk-Brixton-4.jpg",
           "alt": "A Debt Free Advice adviser on screen at a video advice kiosk, ready to speak to users"
         }
       ]

@@ -4,7 +4,7 @@
   "title": "VODCAST: Interview with local author and historian John Walker",
   "intro": "In this Vodcast local historian John Walker speaks to to us about his recently released book Out of Sight, Out of Mind: Abuse, Neglect and Fire in a London Children’s Workhouse, 1854-1907.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/03/Whitechapel-Children-Henrietta-Barnet.jpg",
+    "src": "/wp-content/uploads/2022/03/Whitechapel-Children-Henrietta-Barnet.jpg",
     "alt": "A court in Whitechapel and some of its children inhabitants"
   },
   "template": "article",
@@ -28,7 +28,7 @@
           "links": [
             {
               "text": "Henrietta Barnett",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/03/Henrietta_Barnett_online_version.pdf"
+              "href": "/wp-content/uploads/2019/03/Henrietta_Barnett_online_version.pdf"
             },
             {
               "text": "William Crooks",

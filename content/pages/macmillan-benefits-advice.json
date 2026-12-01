@@ -33,7 +33,7 @@
           "title": "Benefits",
           "description": "Find out which benefits you’re entitled to, and get expert help with your application.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/DebtMoney-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/DebtMoney-135-x-135.png",
             "alt": ""
           }
         },
@@ -41,7 +41,7 @@
           "title": "Charitable grants",
           "description": "Get funding from charities to ease the financial burden during your treatment.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/charitable-grants-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/charitable-grants-135-x-135.png",
             "alt": ""
           }
         },
@@ -49,7 +49,7 @@
           "title": "Healthcare and travel costs",
           "description": "Get help with unexpected health-related costs, such as travel to hospital appointments and treatment.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Healthcare-travel-expenses-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/Healthcare-travel-expenses-135-x-135.png",
             "alt": ""
           }
         },
@@ -57,7 +57,7 @@
           "title": "Household budgeting",
           "description": "Manage your household and fuel costs and make the most of the help available.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Household-budgeting-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/Household-budgeting-135-x-135.png",
             "alt": ""
           }
         },
@@ -65,7 +65,7 @@
           "title": "Transport concessions",
           "description": "Understand and apply for travel concessions, including a Blue Badge for disabled parking.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Transport-privileges-135-x-135.png",
+            "src": "/wp-content/uploads/2024/01/Transport-privileges-135-x-135.png",
             "alt": ""
           }
         },
@@ -73,7 +73,7 @@
           "title": "Other issues",
           "description": "We can help with debt, employment or housing issues, or refer you to specialist advisers.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Benefits-135x135-1.png",
+            "src": "/wp-content/uploads/2024/01/Benefits-135x135-1.png",
             "alt": ""
           }
         }
@@ -101,7 +101,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Macmillan-Map.png",
+            "src": "/wp-content/uploads/2024/01/Macmillan-Map.png",
             "alt": "Map of London with Tower Hamlets, Hackney, Newham and the City of London highlighted"
           }
         },

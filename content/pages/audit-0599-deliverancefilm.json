@@ -4,7 +4,7 @@
   "title": "Deliverance - Film Screening & Panel Talk - Toynbee Hall",
   "intro": "A film by grassroots filmmaker Maria Andrews, Deliverance explores our local fast food delivery system and digital platform economy. Deliverance records local voices of riders and restaurants. It centres on several characters : Adam, ex rider and fair work campaigner, Jabed, one of the first employees of Deliveroo, who, disillusioned by their exploitation, became an activist… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/06/Deliverance-Film-Screening-thumbnail-image.jpg",
+    "src": "/wp-content/uploads/2023/06/Deliverance-Film-Screening-thumbnail-image.jpg",
     "alt": "Deliverance - Film Screening & Panel Talk - Toynbee Hall — Toynbee Hall"
   },
   "template": "event",
@@ -21,7 +21,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/06/Deliverance-Film-Screening-thumbnail-image.jpg",
+            "src": "/wp-content/uploads/2023/06/Deliverance-Film-Screening-thumbnail-image.jpg",
             "alt": "Group of Uber workers protesting with signs and banners"
           }
         },

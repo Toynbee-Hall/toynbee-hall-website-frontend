@@ -4,7 +4,7 @@
   "title": "Toynbee Hall secures funding to help support local people through the Covid-19 pandemic",
   "intro": "A grant of £58,000 has been awarded through the Covid-19 Community-Led Organisations Recovery Scheme (CCLORS)",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/11/Halls-at-night-Credit-Kristjan-Byfield-scaled.jpg",
+    "src": "/wp-content/uploads/2020/11/Halls-at-night-Credit-Kristjan-Byfield-scaled.jpg",
     "alt": "Image of Toynbee Hall at dusk"
   },
   "template": "article",
@@ -55,14 +55,14 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/11/digital-white-background.png",
+            "src": "/wp-content/uploads/2020/11/digital-white-background.png",
             "alt": "National Lottery Community Fund"
           }
         },
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/11/power-to-change_transparent.png",
+            "src": "/wp-content/uploads/2020/11/power-to-change_transparent.png",
             "alt": "Photograph from Toynbee Hall"
           }
         }

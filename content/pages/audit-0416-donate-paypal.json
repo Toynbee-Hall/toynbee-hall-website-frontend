@@ -4,7 +4,7 @@
   "title": "Donate – Paypal",
   "intro": "A donation to Toynbee Hall can make a world of difference to the individuals, families and communities that we work with.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/cropped-toynebee-6-web-1.jpg",
+    "src": "/wp-content/uploads/2024/01/cropped-toynebee-6-web-1.jpg",
     "alt": "two women helping each other in a Linkage Plus sewing class"
   },
   "template": "brand",
@@ -25,7 +25,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/03/cropped-toynebee-50.jpg",
+            "src": "/wp-content/uploads/2024/03/cropped-toynebee-50.jpg",
             "alt": "Local residents taking part in an seated exercise session in the Toynbee Hall Community Centre",
             "caption": "cropped-toynebee-50.jpg"
           }
@@ -33,7 +33,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/cropped-toynebee-6-web-1.jpg",
+            "src": "/wp-content/uploads/2024/01/cropped-toynebee-6-web-1.jpg",
             "alt": "two women helping each other in a Linkage Plus sewing class",
             "caption": "cropped-toynebee-6-web-1.jpg"
           }
@@ -41,7 +41,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/07/cropped-cropped-homepage-slider-i-am-looking-for.jpg",
+            "src": "/wp-content/uploads/2023/07/cropped-cropped-homepage-slider-i-am-looking-for.jpg",
             "alt": "Yesmin speaks during panel discussion at Financial health exchange event",
             "caption": "cropped-cropped-homepage-slider-i-am-looking-for.jpg"
           }

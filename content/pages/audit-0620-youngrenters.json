@@ -6,7 +6,7 @@
   "intro": "Young renters’ peer research into the challenges of renting privately in East London as a young person. Report published December 2021.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/11/cropped-cropped-IMG_4983-e1693405579771.jpg",
+    "src": "/wp-content/uploads/2021/11/cropped-cropped-IMG_4983-e1693405579771.jpg",
     "alt": "Young peer researchers from the Rent-Move-Repeat project"
   },
   "blocks": [
@@ -24,26 +24,26 @@
       "resources": [
         {
           "title": "Rent-Move-Repeat: young private renters report",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/12/Young-Private-Renters-Report_v4-_DEC_21.pdf",
+          "href": "/wp-content/uploads/2021/12/Young-Private-Renters-Report_v4-_DEC_21.pdf",
           "format": "PDF",
           "date": "December 2021",
           "summary": "Findings and co-designed recommendations, supported by the Berkeley Foundation."
         },
         {
           "title": "Our participatory action research approach",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/05/Rent-Move-Repeat-Participatory-Action-Research-Approach-FINAL.pdf",
+          "href": "/wp-content/uploads/2022/05/Rent-Move-Repeat-Participatory-Action-Research-Approach-FINAL.pdf",
           "format": "PDF",
           "date": "May 2022",
           "summary": "What we learned about running the project with peer researchers."
         },
         {
           "title": "Exploring landlords’ relationships with young renters in London",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/11/Solent-Landlord-Report-2021.pdf",
+          "href": "/wp-content/uploads/2021/11/Solent-Landlord-Report-2021.pdf",
           "format": "PDF",
           "date": "November 2021",
           "summary": "Interviews with private landlords by students from Solent University.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/11/Solent-report-cover-image.png",
+            "src": "/wp-content/uploads/2021/11/Solent-report-cover-image.png",
             "alt": "Cover of the Solent University landlords report"
           }
         }
@@ -164,21 +164,21 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/11/Mikey-email.gif",
+            "src": "/wp-content/uploads/2021/11/Mikey-email.gif",
             "alt": "Animated GIF from the Rent-Move-Repeat microsite showing an email from a landlord"
           }
         },
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/11/Ikea.gif",
+            "src": "/wp-content/uploads/2021/11/Ikea.gif",
             "alt": "Animated GIF from the Rent-Move-Repeat microsite about furniture from Ikea"
           }
         },
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/11/Address-change.gif",
+            "src": "/wp-content/uploads/2021/11/Address-change.gif",
             "alt": "Animated GIF from the Rent-Move-Repeat microsite about changing address again"
           }
         }

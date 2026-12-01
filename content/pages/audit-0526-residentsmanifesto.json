@@ -6,7 +6,7 @@
   "intro": "Ten ideas for a brighter, poverty-free future that we shape together, co-designed with Tower Hamlets residents before the 2022 mayoral election. Published April 2022.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/04/1.png",
+    "src": "/wp-content/uploads/2022/04/1.jpg",
     "alt": "Aerial view of Tower Hamlets"
   },
   "blocks": [
@@ -24,7 +24,7 @@
       "resources": [
         {
           "title": "A Tower Hamlets Residents’ Manifesto",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/04/ResidentsManifesto2022_Policy-Document-PDF.pdf",
+          "href": "/wp-content/uploads/2022/04/ResidentsManifesto2022_Policy-Document-PDF.pdf",
           "format": "PDF",
           "date": "April 2022"
         },

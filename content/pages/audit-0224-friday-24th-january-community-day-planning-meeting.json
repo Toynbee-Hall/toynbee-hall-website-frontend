@@ -4,7 +4,7 @@
   "title": "Friday 24th January – Community Day Planning Meeting",
   "intro": "What do people in East London think Toynbee Hall could do to help make Tower Hamlets a happier and fairer place? On 15th February, we are holding a community day. The day is an opportunity for us to listen. What do people in East London think Toynbee Hall could do to help make Tower Hamlets… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/01/IMG_0822.jpg",
+    "src": "/wp-content/uploads/2020/01/IMG_0822.jpg",
     "alt": "Community Day Planning Meeting"
   },
   "template": "article",
@@ -46,7 +46,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/01/Community-Day-Planning-Leaflet-BM-Edit-722x1024.jpg",
+            "src": "/wp-content/uploads/2020/01/Community-Day-Planning-Leaflet-BM-Edit-722x1024.jpg",
             "alt": "Community Day Planning Meeting Friday 24th January"
           }
         }

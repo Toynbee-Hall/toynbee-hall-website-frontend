@@ -4,7 +4,7 @@
   "title": "Magic Me’s The Magnificent Art Factory by Young and Senior Creators",
   "intro": "Year 4 pupils from Christ Church Primary School and older people from Toynbee Hall’s Wellbeing Centre showcased their artwork created in collaboration. On Thursday 5th December Year 4 pupils from Christ Church Primary School and older people from Toynbee Hall’s Wellbeing Centre showcased The Magnificent Art Factory that they had co-created to relatives and visitors… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/12/20191205_154321-scaled.jpg",
+    "src": "/wp-content/uploads/2019/12/20191205_154321-scaled.jpg",
     "alt": "Magic Me's The Magnificent Art Factory"
   },
   "template": "article",
@@ -41,7 +41,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/12/ELCUgw_W4AAX0fS-1024x768.jpg",
+            "src": "/wp-content/uploads/2019/12/ELCUgw_W4AAX0fS-1024x768.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },

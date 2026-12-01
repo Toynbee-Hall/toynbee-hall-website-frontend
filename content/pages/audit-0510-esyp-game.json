@@ -6,7 +6,7 @@
   "intro": "An interactive story game, co-designed with our young peer researchers, about the emotional challenges facing a 17-year-old from a low-income family.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-One-young-person-talks-to-another-in-white-room-2-scaled-1.jpg",
+    "src": "/wp-content/uploads/2025/02/cropped-One-young-person-talks-to-another-in-white-room-2-scaled-1.jpg",
     "alt": "Two young women talking at a desk"
   },
   "blocks": [
@@ -16,7 +16,7 @@
       "body": "The game opens full screen in a new tab. You make choices for the main character by selecting an option, using a mouse, touch or the keyboard.",
       "link": {
         "label": "Play the game",
-        "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/Support-Quest.html"
+        "href": "/wp-content/uploads/2025/10/Support-Quest.html"
       }
     },
     {
@@ -51,13 +51,13 @@
       "resources": [
         {
           "title": "“The crisis makes us more alone”: full report",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-Toynbee-Hall-peer-research-report-Feb-2025.pdf",
+          "href": "/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-Toynbee-Hall-peer-research-report-Feb-2025.pdf",
           "format": "PDF",
           "date": "February 2025"
         },
         {
           "title": "Executive summary",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-executive-summary-1.pdf",
+          "href": "/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-executive-summary-1.pdf",
           "format": "PDF",
           "date": "February 2025"
         },

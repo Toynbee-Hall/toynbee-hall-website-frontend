@@ -4,7 +4,7 @@
   "title": "London Challenge Poverty Week: We jointly ask Mayor of London candidates to put tackling poverty at the heart of their manifestos",
   "intro": "Alongside many other organisations, we co-sign this letter to candidates to be Mayor of London in 2024. This week (Monday 16 October – Sunday 22 October) is London Challenge Poverty Week, where organisations across London come together to put the spotlight on the reality of poverty in London and to campaign collectively for meaningful change. … Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/10/Copy-of-LCPW-Twitter-Post-Template-.png",
+    "src": "/wp-content/uploads/2023/10/Copy-of-LCPW-Twitter-Post-Template-.png",
     "alt": "London Challenge Poverty Week header image"
   },
   "template": "article",
@@ -65,7 +65,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/10/LCPW-1024x1024.jpg",
+            "src": "/wp-content/uploads/2023/10/LCPW-1024x1024.jpg",
             "alt": "London Challenge Poverty Week Themes for the week."
           }
         }

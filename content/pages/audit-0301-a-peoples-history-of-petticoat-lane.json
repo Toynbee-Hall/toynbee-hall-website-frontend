@@ -4,7 +4,7 @@
   "title": "A Peoples History of Petticoat Lane",
   "intro": "Toynbee Hall are offering paid opportunities to create exhibitions, events and creative community happenings on Petticoat Lane.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/05/Commissioning-a-Peoples-History-of-Petticoat-Lane-cover.png",
+    "src": "/wp-content/uploads/2022/05/Commissioning-a-Peoples-History-of-Petticoat-Lane-cover.png",
     "alt": "Commissioning a Peoples History of Petticoat Lane cover"
   },
   "template": "article",
@@ -53,7 +53,7 @@
           "links": [
             {
               "text": "This pack",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/05/Commissioning-a-Peoples-History-of-Petticoat-Lane.pdf"
+              "href": "/wp-content/uploads/2022/05/Commissioning-a-Peoples-History-of-Petticoat-Lane.pdf"
             }
           ]
         },
@@ -91,7 +91,7 @@
           "links": [
             {
               "text": "Download [6.69 MB]",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/05/Commissioning-a-Peoples-History-of-Petticoat-Lane.pdf"
+              "href": "/wp-content/uploads/2022/05/Commissioning-a-Peoples-History-of-Petticoat-Lane.pdf"
             }
           ]
         },

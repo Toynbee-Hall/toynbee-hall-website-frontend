@@ -6,7 +6,7 @@
   "intro": "When you hire a space at Toynbee Hall, our trusted catering partners can provide high-quality, locally sourced menus for every kind of event.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-Event-catering-2.jpg",
+    "src": "/wp-content/uploads/2025/09/cropped-Event-catering-2.jpg",
     "alt": "Catering laid out for an event at Toynbee Hall"
   },
   "blocks": [
@@ -28,7 +28,7 @@
           "title": "Trade",
           "description": "Modern British catering with a gourmet twist: think truffle-cheese puffs, pastrami sandwiches, seasonal salads and chocolate brownies. Perfect for corporate lunches, networking events or private celebrations.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/Screenshot-2025-11-24-093107.png",
+            "src": "/wp-content/uploads/2025/11/Screenshot-2025-11-24-093107.png",
             "alt": "Food from Trade"
           }
         },
@@ -36,7 +36,7 @@
           "title": "Karma Cans",
           "description": "Fresh, seasonal and sustainable meals. Tiffin-style dishes such as chickpea curry bowls, roasted vegetable sandwiches and carrot cake suit board meetings, conferences and casual gatherings.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/Screenshot-2025-11-24-093341.png",
+            "src": "/wp-content/uploads/2025/11/Screenshot-2025-11-24-093341.png",
             "alt": "Food from Karma Cans"
           }
         },
@@ -44,7 +44,7 @@
           "title": "OiTij Jo Kitchen",
           "description": "Authentic Bangladeshi flavours, from lamb kebabs and vegetable samosas to jeera pilau and traditional halwa. A great choice for receptions, community events or full dinner menus.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/Screenshot-2025-11-24-093643.png",
+            "src": "/wp-content/uploads/2025/11/Screenshot-2025-11-24-093643.png",
             "alt": "Food from OiTij Jo Kitchen"
           }
         },
@@ -52,7 +52,7 @@
           "title": "Shoots & Leaves",
           "description": "Vibrant, modern catering with fresh, sustainable ingredients: sharing platters, seasonal salads and canapés for creative workshops, networking events and intimate celebrations.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/Screenshot-2025-11-24-093906.png",
+            "src": "/wp-content/uploads/2025/11/Screenshot-2025-11-24-093906.png",
             "alt": "Food from Shoots & Leaves"
           }
         }
@@ -78,7 +78,7 @@
           "href": "/events/the-lecture-hall/",
           "linkLabel": "About the Lecture Hall",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-ToynbeeHall-LectureHall2-1.jpeg",
+            "src": "/wp-content/uploads/2025/09/cropped-ToynbeeHall-LectureHall2-1.jpeg",
             "alt": "The wood-panelled Lecture Hall set up for an event"
           }
         },
@@ -88,7 +88,7 @@
           "href": "/events/the-ashbee-hall/",
           "linkLabel": "About the Ashbee Hall",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
+            "src": "/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
             "alt": "The Ashbee Hall with tall leaded windows"
           }
         },
@@ -98,7 +98,7 @@
           "href": "/events/meeting-room-1-2-3/",
           "linkLabel": "About the meeting rooms",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-cropped-Meeting-Room-1-Ground-Floor-1-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/09/cropped-cropped-Meeting-Room-1-Ground-Floor-1-scaled-1.jpg",
             "alt": "A ground-floor meeting room at Toynbee Hall"
           }
         }
@@ -109,27 +109,27 @@
       "label": "Trusted by organisations in every sector",
       "logos": [
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/Core-Local-Trust-trusting-local-people-transparent-green-1.png",
+          "src": "/wp-content/uploads/2025/09/Core-Local-Trust-trusting-local-people-transparent-green-1.png",
           "alt": "Local Trust"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/CBD-RGB-Primary-Green.png",
+          "src": "/wp-content/uploads/2025/09/CBD-RGB-Primary-Green.png",
           "alt": "Connected by Data"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/caf-master-logo_orange.png",
+          "src": "/wp-content/uploads/2025/10/caf-master-logo_orange.png",
           "alt": "Charities Aid Foundation"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/QM_logo_Blue_RGB.png",
+          "src": "/wp-content/uploads/2025/10/QM_logo_Blue_RGB.png",
           "alt": "Queen Mary University of London"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/YIF_Logo_Light_RGB_1200px.png",
+          "src": "/wp-content/uploads/2025/09/YIF_Logo_Light_RGB_1200px.png",
           "alt": "Youth Investment Fund"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/Koreo-Logo@2x-2.png",
+          "src": "/wp-content/uploads/2025/09/Koreo-Logo@2x-2.png",
           "alt": "Koreo"
         }
       ]

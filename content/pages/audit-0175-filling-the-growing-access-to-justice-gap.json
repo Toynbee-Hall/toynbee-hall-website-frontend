@@ -4,7 +4,7 @@
   "title": "Filling the growing access to justice gap",
   "intro": "A speech made at the Toynbee Hall Free Legal Advice Centre’s 120th Anniversary event by Lord Neuberger, the former President of the Supreme Court of the United Kingdom. The two fundamental pillars on which any modern civilised society rests are democracy and the rule of law. Democracy requires that the country’s lawmakers can be removed… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/10/For-LN-blog.jpg",
+    "src": "/wp-content/uploads/2018/10/For-LN-blog.jpg",
     "alt": "Lord Neuberger delivers speech at FLAC 120 event"
   },
   "template": "article",
@@ -37,7 +37,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/10/IMG_2407.jpg",
+            "src": "/wp-content/uploads/2018/10/IMG_2407.jpg",
             "alt": "Lord Neuberger presents awards to FLAC volunteers"
           }
         },
@@ -92,7 +92,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/10/IMG_2306-300x200.jpg",
+            "src": "/wp-content/uploads/2018/10/IMG_2306-300x200.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },

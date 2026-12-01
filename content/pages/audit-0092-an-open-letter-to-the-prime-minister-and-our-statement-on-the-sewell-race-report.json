@@ -4,7 +4,7 @@
   "title": "An open letter to the Prime Minister and our statement on the Sewell Race Report",
   "intro": "We affirm our support as a signatory of an open letter to the Prime Minister challenging the findings of the report. This is why it is important for us.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/04/Runnymede-race-report-letter.jpg",
+    "src": "/wp-content/uploads/2021/04/Runnymede-race-report-letter.jpg",
     "alt": "Open letter to Boris Johnson"
   },
   "template": "article",
@@ -40,7 +40,7 @@
             },
             {
               "text": "here",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/02/ToynbeeHall_Ourpeople_Jan2021Published.pdf"
+              "href": "/wp-content/uploads/2021/02/ToynbeeHall_Ourpeople_Jan2021Published.pdf"
             }
           ]
         },

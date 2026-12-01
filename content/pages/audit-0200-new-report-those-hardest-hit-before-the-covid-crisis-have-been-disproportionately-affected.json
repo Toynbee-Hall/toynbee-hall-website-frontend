@@ -4,7 +4,7 @@
   "title": "New Report: Those hardest hit before the Covid crisis have been disproportionately affected",
   "intro": "Findings from the Pandemic Stories Peer Research project show that the pandemic has widened pre-existing inequalities in new report from Toynbee Hall and Thrive LDN.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/03/iStock-467657271.jpg",
+    "src": "/wp-content/uploads/2021/03/iStock-467657271.jpg",
     "alt": "New Report: Those hardest hit before the Covid crisis have been disproportionately affected — Toynbee Hall"
   },
   "template": "article",
@@ -71,7 +71,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/03/Thrive-ToynbeeHall-Pandemic-Stories-report_Page_1-724x1024.jpg",
+            "src": "/wp-content/uploads/2021/03/Thrive-ToynbeeHall-Pandemic-Stories-report_Page_1-724x1024.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },

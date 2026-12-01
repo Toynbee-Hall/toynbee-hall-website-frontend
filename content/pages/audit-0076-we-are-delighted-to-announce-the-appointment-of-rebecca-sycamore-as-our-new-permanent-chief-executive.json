@@ -4,7 +4,7 @@
   "title": "We are delighted to announce the appointment of Rebecca Sycamore as our new permanent Chief Executive",
   "intro": "Rebecca becomes the organisation’s first permanent female Chief Executive since we were founded in 1884.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/03/RS-Announcment-Wordpress-feature-image-size-1200-x-628-1.png",
+    "src": "/wp-content/uploads/2023/03/RS-Announcment-Wordpress-feature-image-size-1200-x-628-1.png",
     "alt": "Rebecca Sycamore alongside quote"
   },
   "template": "article",
@@ -50,7 +50,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/03/7M4A8112-1024x683.jpg",
+            "src": "/wp-content/uploads/2023/03/7M4A8112-1024x683.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },

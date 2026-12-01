@@ -4,7 +4,7 @@
   "title": "New report: Londoners disproportionately affected by the COVID-19 crisis must be involved in future policy-making",
   "intro": "The Pandemic Stories report explores the experiences of Londoners disproportionately affected by the COVID-19 crisis",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/Pandemic-Stories-cover-image.jpg",
+    "src": "/wp-content/uploads/2021/08/Pandemic-Stories-cover-image.jpg",
     "alt": "Pandemic Stories Full Findings"
   },
   "template": "article",
@@ -32,7 +32,7 @@
             },
             {
               "text": "The report",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/Pandemic-Stories-Full-Report-August-2021.pdf"
+              "href": "/wp-content/uploads/2021/08/Pandemic-Stories-Full-Report-August-2021.pdf"
             }
           ]
         },
@@ -79,7 +79,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/cropped-Pandemic-Stories-003_Page_01-727x1024.jpg",
+            "src": "/wp-content/uploads/2021/08/cropped-Pandemic-Stories-003_Page_01-727x1024.jpg",
             "alt": "Pandemic Stories full findings cover"
           }
         },
@@ -89,7 +89,7 @@
           "links": [
             {
               "text": "You can read the full report here",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/Pandemic-Stories-Full-Report-August-2021.pdf"
+              "href": "/wp-content/uploads/2021/08/Pandemic-Stories-Full-Report-August-2021.pdf"
             }
           ]
         }

@@ -6,7 +6,7 @@
   "intro": "From hosting a coffee morning to running a marathon, we can support you to fundraise for people facing injustice and inequality.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/04/cropped-IMG_20220403_090356-1414x1080-1.jpg",
+    "src": "/wp-content/uploads/2022/04/cropped-IMG_20220403_090356-1414x1080-1.jpg",
     "alt": "Toynbee Hall supporters taking part in a sponsored run"
   },
   "blocks": [
@@ -114,7 +114,7 @@
         "text": "Toynbee Hall needs the contact information you provide to contact you with the latest news, events and updates. You may unsubscribe from these communications at any time. For information on how to unsubscribe, as well as our privacy practices and commitment to protecting your privacy, you can read our",
         "link": {
           "label": "data protection policy here.",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/Data-Protection-Policy-v3.0.pdf"
+          "href": "/wp-content/uploads/2024/09/Data-Protection-Policy-v3.0.pdf"
         }
       },
       "instructions": "Please complete the fields below:",

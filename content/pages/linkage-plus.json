@@ -6,7 +6,7 @@
   "intro": "If you’re aged 50 or over and live in Tower Hamlets, LinkAge Plus is for you: friendly, accessible classes, activities and practical support across five community hubs.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/cropped-cropped-toynebee-6-web-1.jpg",
+    "src": "/wp-content/uploads/2024/01/cropped-cropped-toynebee-6-web-1.jpg",
     "alt": "Two women helping each other in a LinkAge Plus sewing class"
   },
   "blocks": [
@@ -33,7 +33,7 @@
           "links": [
             {
               "text": "referral guide",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/08/LinkAge-Plus-Information-Referral-Process-2025.pdf"
+              "href": "/wp-content/uploads/2025/08/LinkAge-Plus-Information-Referral-Process-2025.pdf"
             }
           ]
         }
@@ -46,7 +46,7 @@
       "resources": [
         {
           "title": "Community Centre timetable: autumn 2026",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/Autumn-Timetable-for-Community-Centre-1.pdf",
+          "href": "/wp-content/uploads/2026/10/Autumn-Timetable-for-Community-Centre-1.pdf",
           "format": "PDF",
           "date": "Autumn 2026"
         }
@@ -62,7 +62,7 @@
           "title": "Fitness and physical activity",
           "description": "Including yoga, line dancing, seated exercise, tai chi and English National Ballet classes.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/47-e1765816955936.png",
+            "src": "/wp-content/uploads/2025/12/47-e1765816955936.png",
             "alt": ""
           }
         },
@@ -70,7 +70,7 @@
           "title": "Social and learning activities",
           "description": "Including bingo, singing, darts, pool, and arts and crafts.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/48-e1765816995120.png",
+            "src": "/wp-content/uploads/2025/12/48-e1765816995120.png",
             "alt": ""
           }
         },
@@ -78,7 +78,7 @@
           "title": "Healthy living workshops",
           "description": "On topics such as diabetes, diet and nutrition, and preventing falls.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/49-e1765817038288.png",
+            "src": "/wp-content/uploads/2025/12/49-e1765817038288.png",
             "alt": ""
           }
         },
@@ -86,7 +86,7 @@
           "title": "IT and digital support",
           "description": "Help with using a computer, filling in forms and more.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/50-e1765817086150.png",
+            "src": "/wp-content/uploads/2025/12/50-e1765817086150.png",
             "alt": ""
           }
         },
@@ -94,7 +94,7 @@
           "title": "Celebrations and gatherings",
           "description": "Including Christmas, Eid and other events throughout the year.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/51-e1765817159313.png",
+            "src": "/wp-content/uploads/2025/12/51-e1765817159313.png",
             "alt": ""
           }
         },
@@ -102,7 +102,7 @@
           "title": "Help to access support",
           "description": "On a wide range of topics, including Blue Badges and benefit applications.",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/53-e1765817198481.png",
+            "src": "/wp-content/uploads/2025/12/53-e1765817198481.png",
             "alt": ""
           }
         }
@@ -112,11 +112,11 @@
       "type": "imageGallery",
       "images": [
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/04/LinkAge-Plus-actitivity-session-at-Toynbee-Hall-Community-Centre-scaled-e1744019097251.jpg",
+          "src": "/wp-content/uploads/2025/04/LinkAge-Plus-actitivity-session-at-Toynbee-Hall-Community-Centre-scaled-e1744019097251.jpg",
           "alt": "Two older women stretching and dancing in a hall, with a man playing the drums"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/cropped-cropped-toynebee-6-web-1.jpg",
+          "src": "/wp-content/uploads/2024/01/cropped-cropped-toynebee-6-web-1.jpg",
           "alt": "Two women helping each other in a LinkAge Plus sewing class"
         }
       ]
@@ -201,7 +201,7 @@
       "resources": [
         {
           "title": "20 Years of LinkAge Plus",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/06/20-Years-of-LinkAge-Plus-Report_FINAL_June-2026.pdf.pdf",
+          "href": "/wp-content/uploads/2026/06/20-Years-of-LinkAge-Plus-Report_FINAL_June-2026.pdf.pdf",
           "format": "PDF",
           "date": "June 2026"
         }

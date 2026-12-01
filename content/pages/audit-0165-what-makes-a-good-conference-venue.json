@@ -68,7 +68,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/02/1.jpg",
+            "src": "/wp-content/uploads/2020/02/1.jpg",
             "alt": "Toynbee Hall"
           }
         },
@@ -94,7 +94,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/06/Lecture-Speaker-Lecturen-Reverse-Landscape-Windows-Theatre.jpg",
+            "src": "/wp-content/uploads/2020/06/Lecture-Speaker-Lecturen-Reverse-Landscape-Windows-Theatre.jpg",
             "alt": "conference speaker"
           }
         },
@@ -130,7 +130,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/06/ToynbeeC2-21-1.jpg",
+            "src": "/wp-content/uploads/2020/06/ToynbeeC2-21-1.jpg",
             "alt": "catering at conference"
           }
         },

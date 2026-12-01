@@ -4,7 +4,7 @@
   "title": "Introducing the new East End Influencers and their first blog post – The £5 Lunch Challenge",
   "intro": "Over the summer we asked local people to share their experiences of East London, challenge assumptions and be part of our fight for a fairer London, by becoming East End Influencers. The Influencers will be asked to blog, vlog and create a range of online content for Toynbee Hall that reflects all aspects of life… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/09/stencil.default.jpg",
+    "src": "/wp-content/uploads/2018/09/stencil.default.jpg",
     "alt": "Introducing the new East End Influencers and their first blog post – The £5 Lunch Challenge — Toynbee Hall"
   },
   "template": "article",
@@ -33,7 +33,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/09/Samira-Johnson-300x259.jpg",
+            "src": "/wp-content/uploads/2018/09/Samira-Johnson-300x259.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -72,7 +72,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/09/Alexandra-Mitrica-300x199.jpg",
+            "src": "/wp-content/uploads/2018/09/Alexandra-Mitrica-300x199.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },

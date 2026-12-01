@@ -4,7 +4,7 @@
   "title": "Ordinary People, Extraordinary Stories Creative Clinic",
   "intro": "We’re running a free two day Creative Clinic for 16 to 19 year olds",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/02/Ordinary-People-Extraordinary-Stories.png",
+    "src": "/wp-content/uploads/2019/02/Ordinary-People-Extraordinary-Stories.png",
     "alt": "two day free youth Creative Clinic"
   },
   "template": "article",
@@ -39,7 +39,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/03/Creative-Clinic-flyer-March-2019-724x1024.jpg",
+            "src": "/wp-content/uploads/2019/03/Creative-Clinic-flyer-March-2019-724x1024.jpg",
             "alt": "Ordinary People, Extraordinary Stories\n\nCalling 16 - year old Tower Hamlets Residents\n\nCome along to LMA & Toynbee Hall's Creative Clinic\n\nFriday 15th and Saturday 16th March 2019 at Toynbee Hall, 28 Commercial Street, London, E1 6LS.\n\nCreate new tales in the form of scripts, prose, poetry, lyrics, you choose!"
           }
         }

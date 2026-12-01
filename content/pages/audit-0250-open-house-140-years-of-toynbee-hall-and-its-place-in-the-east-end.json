@@ -4,7 +4,7 @@
   "title": "Open House – 140 years of Toynbee Hall and its place in the East End",
   "intro": "On Saturday 14th September join us for a curated set of activities as part of the Open House Festival, celebrating the history of Toynbee Hall and its place in the local area.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/08/140-Years-and-beyond-Open-House-1200-x-628-px.png",
+    "src": "/wp-content/uploads/2024/08/140-Years-and-beyond-Open-House-1200-x-628-px.png",
     "alt": "Open House – 140 years of Toynbee Hall and its place in the East End — Toynbee Hall"
   },
   "template": "article",
@@ -43,7 +43,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/08/Toynbee-Hall-1-1024x667.png",
+            "src": "/wp-content/uploads/2024/08/Toynbee-Hall-1-1024x667.png",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -86,7 +86,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/08/Toynbee-Hall-DS.jpg",
+            "src": "/wp-content/uploads/2024/08/Toynbee-Hall-DS.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },

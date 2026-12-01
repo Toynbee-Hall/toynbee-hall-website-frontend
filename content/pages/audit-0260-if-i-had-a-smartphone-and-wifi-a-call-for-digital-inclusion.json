@@ -4,7 +4,7 @@
   "title": "“If I had a smartphone and Wifi…”: A call for digital inclusion",
   "intro": "Bee is a member of Toynbee Hall’s Community Centre. She is also one of our community researchers taking action to improve safety and togetherness in Tower Hamlets. In this blog, Bee talks about her difficulties with data limits, what has helped her to get connected online, and learns from one of her friends who doesn’t… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/05/Bee-presenting-at-Community-Research-findings-launch.jpg",
+    "src": "/wp-content/uploads/2020/05/Bee-presenting-at-Community-Research-findings-launch.jpg",
     "alt": "Bee presenting at Community Research findings launch"
   },
   "template": "article",
@@ -29,7 +29,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/05/IMG_20200416_150128-768x1024.jpg",
+            "src": "/wp-content/uploads/2020/05/IMG_20200416_150128-768x1024.jpg",
             "alt": "“If I had a smartphone and Wifi …”: A call for digital inclusion - Bee's blog page 3"
           }
         },
@@ -172,7 +172,7 @@
           "links": [
             {
               "text": "Participatory Action Research project",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/09/You-dont-really-know-people-till-you-talk-to-them-Older-Peoples-Participatory-Action-Research-FINAL-REPORT.pdf"
+              "href": "/wp-content/uploads/2018/09/You-dont-really-know-people-till-you-talk-to-them-Older-Peoples-Participatory-Action-Research-FINAL-REPORT.pdf"
             }
           ]
         },

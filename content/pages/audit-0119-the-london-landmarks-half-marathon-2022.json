@@ -4,7 +4,7 @@
   "title": "Run for Team Toynbee Hall in the London Landmarks Half Marathon",
   "intro": "Join Team Toynbee Hall in this iconic race through central London on Sunday 3rd April 2022 The London Landmarks Half Marathon is a closed road central London run. 14,500 runners will start on Pall Mall, finish by Downing Street and have fabulous views of London’s most iconic landmarks including Big Ben, St Paul’s Cathedral, Nelson’s… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/LLHM2022_CharityPartnerShareables_map-e1644321911744.png",
+    "src": "/wp-content/uploads/2021/08/LLHM2022_CharityPartnerShareables_map-e1644321911744.png",
     "alt": "Run for Team Toynbee Hall in the London Landmarks Half Marathon — Toynbee Hall"
   },
   "template": "article",
@@ -34,7 +34,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/LLHM2022_CharityPartnerShareables_Logo_yellowbg-1024x410.png",
+            "src": "/wp-content/uploads/2021/08/LLHM2022_CharityPartnerShareables_Logo_yellowbg-1024x410.png",
             "alt": "Photograph from Toynbee Hall"
           }
         },

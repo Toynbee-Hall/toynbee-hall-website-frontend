@@ -64,7 +64,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/08/Michael-Pickles.png",
+            "src": "/wp-content/uploads/2020/08/Michael-Pickles.png",
             "alt": "Michael Pickles"
           }
         },
@@ -99,7 +99,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/08/Angela-Dietrich.png",
+            "src": "/wp-content/uploads/2020/08/Angela-Dietrich.jpg",
             "alt": "Angela Dietrich"
           }
         },

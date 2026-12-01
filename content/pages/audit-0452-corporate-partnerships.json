@@ -6,7 +6,7 @@
   "intro": "A corporate partnership with Toynbee Hall benefits your company, your employees and people living in poverty in East London.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/03/cropped-ToynbeeGottliebGroup02-240305.jpg",
+    "src": "/wp-content/uploads/2024/03/cropped-ToynbeeGottliebGroup02-240305.jpg",
     "alt": "Toynbee Hall’s advice team with Cleary Gottlieb colleagues celebrating the Free Legal Advice Centre"
   },
   "blocks": [
@@ -31,7 +31,7 @@
         {
           "title": "Pro bono",
           "description": "Use your employees’ skills and experience to help us provide better services, for example by supporting our Free Legal Advice Centre.",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/03/Toynbee-Hall-Free-Legal-Advice-Centre-Prospectus-spring-2025.pdf",
+          "href": "/wp-content/uploads/2025/03/Toynbee-Hall-Free-Legal-Advice-Centre-Prospectus-spring-2025.pdf",
           "linkLabel": "Read the Free Legal Advice Centre prospectus (PDF)"
         },
         {

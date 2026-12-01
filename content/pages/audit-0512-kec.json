@@ -4,7 +4,7 @@
   "title": "Knowledge Exchange Circle",
   "intro": "A new forum for knowledge exchange and co-production that aims to address social issues in East London and beyond.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/cropped-Pandemic-Stories-cover-image.jpg",
+    "src": "/wp-content/uploads/2021/08/cropped-Pandemic-Stories-cover-image.jpg",
     "alt": "Pandemic Stories Full Findings"
   },
   "template": "brand",
@@ -24,7 +24,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-Knowledge-Exchange-Circle.jpg",
+            "src": "/wp-content/uploads/2025/02/cropped-Knowledge-Exchange-Circle.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "cropped-Knowledge-Exchange-Circle.jpg"
           }
@@ -46,7 +46,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/Knowledge-Exchange-Circle-Visual-Notes.jpg",
+            "src": "/wp-content/uploads/2025/02/Knowledge-Exchange-Circle-Visual-Notes.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "Knowledge Exchange Circle Visual Notes"
           }

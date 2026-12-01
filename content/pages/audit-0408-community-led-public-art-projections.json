@@ -4,7 +4,7 @@
   "title": "Community Led Public Art Projections",
   "intro": "We have installed a high-spec projector on our premises for outdoor projection, which will be a community asset – for local people to submit and select creative works that are projected across Mallon Gardens onto the building opposite from us.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/02/20230210_173252-scaled.jpg",
+    "src": "/wp-content/uploads/2023/02/20230210_173252-scaled.jpg",
     "alt": "Your Artwork Here projected onto wall in front of city skyline"
   },
   "template": "brand",
@@ -29,7 +29,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/02/20230210_173252-scaled.jpg",
+            "src": "/wp-content/uploads/2023/02/20230210_173252-scaled.jpg",
             "alt": "Your Artwork Here projected onto wall in front of city skyline",
             "caption": "20230210_173252"
           }
@@ -83,7 +83,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/10/WhatsApp-Image-2022-10-18-at-15.46.59.jpeg",
+            "src": "/wp-content/uploads/2022/10/WhatsApp-Image-2022-10-18-at-15.46.59.jpeg",
             "alt": "Example of artwork projected onto wall",
             "caption": "WhatsApp Image 2022-10-18 at 15.46.59"
           }
@@ -100,7 +100,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/10/cropped-Untitled-design-2-e1666166303202.png",
+            "src": "/wp-content/uploads/2022/10/cropped-Untitled-design-2-e1666166303202.png",
             "alt": "White wall for projections",
             "caption": "White wall for projections"
           }

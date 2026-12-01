@@ -6,7 +6,7 @@
   "intro": "Thank you for confirming that you’d like to stay in touch with Toynbee Hall and hear about our latest campaigns, news and events.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/02/IMG_4850.jpg",
+    "src": "/wp-content/uploads/2020/02/IMG_4850.jpg",
     "alt": "The Toynbee Hall garden"
   },
   "banner": "text",

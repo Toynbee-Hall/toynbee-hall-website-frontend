@@ -4,7 +4,7 @@
   "title": "The Legacy of 1971: how the Bangladesh independence war influenced the anti-racist movement in East London by Ansar Ahmed Ullah",
   "intro": "Ansar recently collaborated with Toynbee Hall in celebrating Bangladesh’s’ 50 anniversary",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/09/Rafique-Ullah-brick-lane-1978.jpg",
+    "src": "/wp-content/uploads/2021/09/Rafique-Ullah-brick-lane-1978.jpg",
     "alt": "Rafique-Ullah-brick-lane-1978"
   },
   "template": "article",
@@ -42,7 +42,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/09/Ferdous-Rahman-1024x577.jpg",
+            "src": "/wp-content/uploads/2021/09/Ferdous-Rahman-1024x577.jpg",
             "alt": "Ferdous-Rahman"
           }
         },
@@ -61,7 +61,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/09/1-Aug-71-Ferdous-Rahman.jpg",
+            "src": "/wp-content/uploads/2021/09/1-Aug-71-Ferdous-Rahman.jpg",
             "alt": "1-Aug-71-Ferdous-Rahman"
           }
         },
@@ -108,7 +108,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/09/Rafique-Ullah-brick-lane-1978.jpg",
+            "src": "/wp-content/uploads/2021/09/Rafique-Ullah-brick-lane-1978.jpg",
             "alt": "Rafique-Ullah-brick-lane-1978"
           }
         },

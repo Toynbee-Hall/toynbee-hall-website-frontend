@@ -4,7 +4,7 @@
   "title": "Coproducing Universal Credit Disability Benefits",
   "intro": "Participatory action research (PAR) to protect Disabled people in a changing system.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/11/Website-thumbnail-scaled-e1755181761492.jpg",
+    "src": "/wp-content/uploads/2022/11/Website-thumbnail-scaled-e1755181761492.jpg",
     "alt": "Coproducing Universal Credit Disability Benefits — Toynbee Hall"
   },
   "template": "brand",
@@ -50,7 +50,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/06/cropped-Housing-1-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/06/cropped-Housing-1-scaled-1.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "Housing 1"
           }
@@ -58,7 +58,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/11/cropped-Website-thumbnail-scaled-e1755181761492-1.jpg",
+            "src": "/wp-content/uploads/2022/11/cropped-Website-thumbnail-scaled-e1755181761492-1.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "Website thumbnail"
           }

@@ -4,7 +4,7 @@
   "title": "London Legal Walk 10x Challenge",
   "intro": "On Monday 5th October, Staff and Volunteers from Toynbee Hall took part in the London Legal Support Trust’s virtual London Legal Walk 10 x Challenge to raise funds for the Free Legal Advice Centre. Although they were all participating separately, the team walked, ran and cycled more than 150 km, a fantastic effort! Toynbee Hall’s… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/10/Miry-2.jpg",
+    "src": "/wp-content/uploads/2020/10/Miry-2.jpg",
     "alt": "People participating in the London Legal Walk"
   },
   "template": "article",
@@ -48,28 +48,28 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/10/Miry-1-768x1024.jpg",
+            "src": "/wp-content/uploads/2020/10/Miry-1-768x1024.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/10/Stephanie-1-1-768x1024.jpg",
+            "src": "/wp-content/uploads/2020/10/Stephanie-1-1-768x1024.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/10/stephanie-2-1-768x1024.jpg",
+            "src": "/wp-content/uploads/2020/10/stephanie-2-1-768x1024.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         },
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/10/Stephanie-3-1-768x1024.jpg",
+            "src": "/wp-content/uploads/2020/10/Stephanie-3-1-768x1024.jpg",
             "alt": "Photograph from Toynbee Hall"
           }
         }

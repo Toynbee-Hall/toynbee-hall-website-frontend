@@ -4,7 +4,7 @@
   "title": "London Challenge Poverty Week: Solve poverty to tackle the climate crisis",
   "intro": "Joan Grant is an active member of the Toynbee Hall community. Joan has trained to be a Community Money Mentor and is one of the Expert by Experience contributors to our programme with Fair by Design.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/10/iStock_000070766317_Medium.jpg",
+    "src": "/wp-content/uploads/2019/10/iStock_000070766317_Medium.jpg",
     "alt": "To solve poverty, we must tackle the climate crisis."
   },
   "template": "article",
@@ -87,7 +87,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/10/Greenhouse-gas-emissions-by-sector-1024x576.jpg",
+            "src": "/wp-content/uploads/2019/10/Greenhouse-gas-emissions-by-sector-1024x576.jpg",
             "alt": "Greenhouse gas emissions by sector"
           }
         },

@@ -4,7 +4,7 @@
   "title": "More than just education: New report highlights systemic barriers to adult education facing Londoners",
   "intro": "The findings of a participatory action research project on adult education in London reveal system barriers and outline how access to adult education can be improved",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/News-feature-image.png",
+    "src": "/wp-content/uploads/2022/02/News-feature-image.png",
     "alt": "More than just education"
   },
   "template": "article",
@@ -24,7 +24,7 @@
           "links": [
             {
               "text": "More than just education",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-Digital.pdf"
+              "href": "/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-Digital.pdf"
             }
           ]
         },
@@ -86,7 +86,7 @@
           "links": [
             {
               "text": "You can read the More than just education report here.",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-Digital.pdf"
+              "href": "/wp-content/uploads/2022/02/TH-GLA-Adult-Education-Report-Feb22-Digital.pdf"
             }
           ]
         }

@@ -22,7 +22,7 @@
           "format": "Project page · Income and employment",
           "summary": "A PAR project with Disabled people across England and Wales exploring changes to Universal Credit’s health element.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/11/cropped-cropped-Website-thumbnail-scaled-e1755181761492-1.jpg",
+            "src": "/wp-content/uploads/2022/11/cropped-cropped-Website-thumbnail-scaled-e1755181761492-1.jpg",
             "alt": ""
           }
         },
@@ -33,7 +33,7 @@
           "format": "Project page · Housing and the environment",
           "summary": "Young disabled people in North-East London leading research to transform temporary accommodation, with Disability Rights UK and funded by Trust for London.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/cropped-Better-TA-Project-Logo.jpeg",
+            "src": "/wp-content/uploads/2026/10/cropped-Better-TA-Project-Logo.jpeg",
             "alt": ""
           }
         },
@@ -44,7 +44,7 @@
           "format": "Project page · Health, social care and community",
           "summary": "Wellbeing activities for young people and their families, building on our Emotional Support for Young People research.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-cropped-cropped-Parents-emotional-support-wall-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/02/cropped-cropped-cropped-Parents-emotional-support-wall-scaled-1.jpg",
             "alt": ""
           }
         },
@@ -55,7 +55,7 @@
           "format": "Briefings · Policy",
           "summary": "Concise, evidence-based briefings for Members of Parliament.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/cropped-Untitled-design.png",
+            "src": "/wp-content/uploads/2026/10/cropped-Untitled-design.png",
             "alt": ""
           }
         },
@@ -66,7 +66,7 @@
           "format": "Project page · Social and financial inclusion",
           "summary": "UK-wide research with people who rely on cash. Fieldwork finished; the final report is being completed.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/09/cropped-Beyond-Age-and-Income-thumbnail.png",
+            "src": "/wp-content/uploads/2019/09/cropped-Beyond-Age-and-Income-thumbnail.png",
             "alt": ""
           }
         }
@@ -78,12 +78,12 @@
       "resources": [
         {
           "title": "Co-designed PIP survey findings",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/PIP-Survey-Findings-DRUK-Toynbee-Hall-Commission-on-Social-Security.pdf",
+          "href": "/wp-content/uploads/2026/10/PIP-Survey-Findings-DRUK-Toynbee-Hall-Commission-on-Social-Security.pdf",
           "date": "September 2026",
           "format": "Report (PDF) · Income and employment",
           "summary": "Findings from a survey of more than 2,000 Disabled people, circulated by MPs to their constituents, with Disability Rights UK and the Commission on Social Security.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/cropped-Untitled-design-1.png",
+            "src": "/wp-content/uploads/2026/10/cropped-Untitled-design-1.png",
             "alt": ""
           }
         },
@@ -94,7 +94,7 @@
           "format": "Project page · Health, social care and community",
           "summary": "Supporting Switchback’s Experts by Experience to investigate the impact of recall within the probation system.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-190701_EBE_162202.jpg",
+            "src": "/wp-content/uploads/2025/02/cropped-190701_EBE_162202.jpg",
             "alt": ""
           }
         },
@@ -105,7 +105,7 @@
           "format": "Project page · Health, social care and community",
           "summary": "The impact of the cost-of-living crisis on young people’s access to emotional support from their families, with Thrive LDN and funded by the Health Foundation.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-cropped-One-young-person-talks-to-another-in-white-room-2-scaled-2.jpg",
+            "src": "/wp-content/uploads/2025/02/cropped-cropped-One-young-person-talks-to-another-in-white-room-2-scaled-2.jpg",
             "alt": ""
           }
         },
@@ -116,7 +116,7 @@
           "format": "Project page · Health, social care and community",
           "summary": "Young prison leavers’ experiences of mental health after release, and co-designed solutions.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-WhatsApp-Image-2025-02-24-at-21.26.35.jpeg",
+            "src": "/wp-content/uploads/2025/02/cropped-WhatsApp-Image-2025-02-24-at-21.26.35.jpeg",
             "alt": ""
           }
         },
@@ -127,7 +127,7 @@
           "format": "Project page · Social and financial inclusion",
           "summary": "Co-designed gatherings where people affected by an issue, policymakers and stakeholders share knowledge and build relationships on equal terms.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-Knowledge-Exchange-Circle-1.jpg",
+            "src": "/wp-content/uploads/2025/02/cropped-Knowledge-Exchange-Circle-1.jpg",
             "alt": ""
           }
         },
@@ -138,40 +138,40 @@
           "format": "Project page · Health, social care and community",
           "summary": "Peer researchers aged 60 and over explored how cafes and pubs can support older people’s social connections, with the University of Surrey.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-toolkit-for-age-inclusive-hospitality-venues-1-images-0-scaled-1.jpg",
+            "src": "/wp-content/uploads/2025/02/cropped-toolkit-for-age-inclusive-hospitality-venues-1-images-0-scaled-1.jpg",
             "alt": ""
           }
         },
         {
           "title": "Inclusive Design in Action",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/06/FBD-Ofgem-Toynbee-Hall-Inclusive-Design-in-Action-FINAL-April-2023-2.pdf",
+          "href": "/wp-content/uploads/2023/06/FBD-Ofgem-Toynbee-Hall-Inclusive-Design-in-Action-FINAL-April-2023-2.pdf",
           "date": "May 2023",
           "format": "Case study (PDF) · Housing and the environment",
           "summary": "Why inclusive design should shape policy, drawing on our net zero research.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-FBD-Inclusive-Design-in-action-cover-e1705419539602.jpg",
+            "src": "/wp-content/uploads/2025/02/cropped-FBD-Inclusive-Design-in-action-cover-e1705419539602.jpg",
             "alt": ""
           }
         },
         {
           "title": "Building Marginalised Residents’ Power in Local Change-Making",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/01/ToynbeeHall-PAR-Guidance-Report.Digital.RGB_-1.pdf",
+          "href": "/wp-content/uploads/2023/01/ToynbeeHall-PAR-Guidance-Report.Digital.RGB_-1.pdf",
           "date": "January 2023",
           "format": "Guidance (PDF) · Health, social care and community",
           "summary": "Practical approaches for local authorities, community safety partnerships, housing associations and community organisations.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/01/cropped-ToynbeeHall-PAR-Guidance-Report.Digital.RGB_Page_01.jpg",
+            "src": "/wp-content/uploads/2023/01/cropped-ToynbeeHall-PAR-Guidance-Report.Digital.RGB_Page_01.jpg",
             "alt": ""
           }
         },
         {
           "title": "Net Zero Transition for Low-income Consumers",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/09/Toynbee-Hall_Net_Zero_Report_29_09_2022.pdf",
+          "href": "/wp-content/uploads/2022/09/Toynbee-Hall_Net_Zero_Report_29_09_2022.pdf",
           "date": "September 2022",
           "format": "Report (PDF) · Housing and the environment",
           "summary": "Research with peer researchers affected by fuel poverty, Fair by Design and Ofgem on making the transition to net zero fairer.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/09/cropped-Net-zero-cover-2.png",
+            "src": "/wp-content/uploads/2022/09/cropped-Net-zero-cover-2.png",
             "alt": ""
           }
         },
@@ -182,7 +182,7 @@
           "format": "News story · Health, social care and community",
           "summary": "Peer researchers explored residents’ concerns about community safety and connection in Tower Hamlets over two years.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/01/cropped-cropped-WhatsApp-Image-2022-05-19-at-1.00.02-PM-3-1.jpeg",
+            "src": "/wp-content/uploads/2023/01/cropped-cropped-WhatsApp-Image-2022-05-19-at-1.00.02-PM-3-1.jpeg",
             "alt": ""
           }
         },
@@ -193,7 +193,7 @@
           "format": "Project page · Social and financial inclusion",
           "summary": "Ten ideas for the next Mayor of Tower Hamlets, co-designed with residents before the 2022 local elections.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/04/cropped-cropped-1-1.png",
+            "src": "/wp-content/uploads/2022/04/cropped-cropped-1-1.png",
             "alt": ""
           }
         },
@@ -204,7 +204,7 @@
           "format": "Project page · Income and employment",
           "summary": "Adult education research commissioned by the Greater London Authority to inform the Skills Roadmap for London.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/cropped-cropped-More-than-just-education-feature-image.png",
+            "src": "/wp-content/uploads/2022/02/cropped-cropped-More-than-just-education-feature-image.png",
             "alt": ""
           }
         },
@@ -215,7 +215,7 @@
           "format": "Project page · Housing and the environment",
           "summary": "Research with 23 peer researchers into the risks young people face when renting privately in East London.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/11/cropped-cropped-IMG_4983-e1693405579771.jpg",
+            "src": "/wp-content/uploads/2021/11/cropped-cropped-IMG_4983-e1693405579771.jpg",
             "alt": ""
           }
         },
@@ -226,18 +226,18 @@
           "format": "Project page · Social and financial inclusion",
           "summary": "Peer researchers with experience of problem debt co-designed accessible and empowering advice services.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/11/cropped-Were-not-on-a-conveyor-belt.png",
+            "src": "/wp-content/uploads/2021/11/cropped-Were-not-on-a-conveyor-belt.png",
             "alt": ""
           }
         },
         {
           "title": "Tower Hamlets Poverty Review",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/10/Toynbee-Hall-Tower-Hamlets-Poverty-Review-Report-Oct-21.pdf",
+          "href": "/wp-content/uploads/2021/10/Toynbee-Hall-Tower-Hamlets-Poverty-Review-Report-Oct-21.pdf",
           "date": "October 2021",
           "format": "Report (PDF) · Income and employment",
           "summary": "Commissioned by the London Borough of Tower Hamlets to identify the drivers of poverty and solutions with low-income residents.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/10/cropped-cropped-Tower-Hamlets-Poverty-Review-front-cover.png",
+            "src": "/wp-content/uploads/2021/10/cropped-cropped-Tower-Hamlets-Poverty-Review-front-cover.png",
             "alt": ""
           }
         },
@@ -248,18 +248,18 @@
           "format": "Project page · Health, social care and community",
           "summary": "Londoners hardest hit by the COVID-19 pandemic and their recommendations for a fairer future.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/cropped-cropped-Pandemic-Stories-cover-image.jpg",
+            "src": "/wp-content/uploads/2021/08/cropped-cropped-Pandemic-Stories-cover-image.jpg",
             "alt": ""
           }
         },
         {
           "title": "“You don’t really know people till you talk to them”",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/09/You-dont-really-know-people-till-you-talk-to-them-Older-Peoples-Participatory-Action-Research-FINAL-REPORT.pdf",
+          "href": "/wp-content/uploads/2018/09/You-dont-really-know-people-till-you-talk-to-them-Older-Peoples-Participatory-Action-Research-FINAL-REPORT.pdf",
           "date": "September 2018",
           "format": "Report (PDF) · Health, social care and community",
           "summary": "The needs of older residents in Tower Hamlets, and ideas for more responsive services.",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/06/cropped-IMG_0850.jpg",
+            "src": "/wp-content/uploads/2018/06/cropped-IMG_0850.jpg",
             "alt": ""
           }
         }

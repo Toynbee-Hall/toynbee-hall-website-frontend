@@ -4,7 +4,7 @@
   "title": "Mark Carney discusses challenges around money with Community Money Mentors",
   "intro": "At Toynbee Hall, we believe in the importance of putting real lived experiences into the heart of our services and sharing that experience with decision makers. Yesterday, we welcomed Mark Carney, Governor of the Bank of England to Toynbee Hall to meet a group of Community Money Mentors who shared their experiences and discussed issues… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/02/IMG_3128-web-story.jpg",
+    "src": "/wp-content/uploads/2019/02/IMG_3128-web-story.jpg",
     "alt": "Community Money Mentors share their experiences with money with Mark Carney, Governor of the Bank of England"
   },
   "template": "article",
@@ -24,7 +24,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/02/IMG_3125-web-story-1024x682.jpg",
+            "src": "/wp-content/uploads/2019/02/IMG_3125-web-story-1024x682.jpg",
             "alt": "Mark Carney, Governor of the Bank of England meets with Community Money Mentors"
           }
         },

@@ -6,7 +6,7 @@
   "intro": "Participatory action research into the experiences of Londoners hardest hit by the COVID-19 crisis, and their policy recommendations for a fairer future. Published August 2021.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/03/cropped-Pandemic-Stories-tall-1.jpg",
+    "src": "/wp-content/uploads/2021/03/cropped-Pandemic-Stories-tall-1.jpg",
     "alt": "East London skyline at sunrise with the Pandemic Stories heading and a microphone icon"
   },
   "blocks": [
@@ -24,17 +24,17 @@
       "resources": [
         {
           "title": "Pandemic Stories: full report",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/Pandemic-Stories-Full-Report-August-2021.pdf",
+          "href": "/wp-content/uploads/2021/08/Pandemic-Stories-Full-Report-August-2021.pdf",
           "format": "PDF",
           "date": "August 2021",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/08/cropped-Pandemic-Stories-003_Page_01.jpg",
+            "src": "/wp-content/uploads/2022/08/cropped-Pandemic-Stories-003_Page_01.jpg",
             "alt": "Cover of the Pandemic Stories report"
           }
         },
         {
           "title": "Executive summary",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/03/Thrive-ToynbeeHall-Pandemic-Stories-report.pdf",
+          "href": "/wp-content/uploads/2021/03/Thrive-ToynbeeHall-Pandemic-Stories-report.pdf",
           "format": "PDF",
           "date": "March 2021"
         },

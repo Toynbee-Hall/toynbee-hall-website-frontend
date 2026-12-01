@@ -4,7 +4,7 @@
   "title": "Proms at St Jude’s 2023: North London’s world-class music and literary festival",
   "intro": "The Festival, which supports Toynbee Hall, is back for 2023 for it’s 30th year from Saturday 24 June to Sunday 2 July.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/04/Toynbee-Hall-volunteer-at-Proms-2022.jpg",
+    "src": "/wp-content/uploads/2023/04/Toynbee-Hall-volunteer-at-Proms-2022.jpg",
     "alt": "Toynbee Hall youth project worker talks to attendee at Proms at St Jude's Festival"
   },
   "template": "article",
@@ -55,7 +55,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/04/Fantasia-Orchestra-opens-the-Festival-in-2023-Credit-Frank-Noon-1024x682.jpg",
+            "src": "/wp-content/uploads/2023/04/Fantasia-Orchestra-opens-the-Festival-in-2023-Credit-Frank-Noon-1024x682.jpg",
             "alt": "Fantasia Orchestra opens the Festival in 2023. Credit Frank Noon."
           }
         },

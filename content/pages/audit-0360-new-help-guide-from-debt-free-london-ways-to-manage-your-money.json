@@ -4,7 +4,7 @@
   "title": "New help guide from Debt Free London – Practical tips to maximise your money",
   "intro": "A help guide with ways to increase income and reduce expenditure to stop your debts increasing by Necla Bakirci, Quality Assurance Manager at Debt Free London Debt Free London is a partnership of 21 charities across London, led by Toynbee Hall that has provided free,independent advice – since 2006 we’ve helped over 250,000 ordinary Londoners… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/07/DFL-ways-to-manage-your-money.png",
+    "src": "/wp-content/uploads/2020/07/DFL-ways-to-manage-your-money.png",
     "alt": "Debt Free London - Ways to Manage your Money"
   },
   "template": "article",
@@ -34,14 +34,14 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/04/Debt-free-London-logo-grey-text-300x50.png",
+            "src": "/wp-content/uploads/2019/04/Debt-free-London-logo-grey-text-300x50.png",
             "alt": "Debt Free London"
           }
         },
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/07/Money-and-Pensions-Service-1024x432.jpg",
+            "src": "/wp-content/uploads/2020/07/Money-and-Pensions-Service-1024x432.jpg",
             "alt": "Money and Pensions Service"
           }
         }

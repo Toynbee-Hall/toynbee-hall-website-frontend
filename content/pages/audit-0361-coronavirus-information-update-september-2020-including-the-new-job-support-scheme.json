@@ -220,7 +220,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/04/Council-Tax-Support-LBTH-Poster-1024x1024.jpg",
+            "src": "/wp-content/uploads/2020/04/Council-Tax-Support-LBTH-Poster-1024x1024.jpg",
             "alt": "Support with Council Tax - London Borough of Tower Hamlets"
           }
         },

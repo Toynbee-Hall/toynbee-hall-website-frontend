@@ -4,7 +4,7 @@
   "title": "The legacy of ex-FLAC volunteer John Clark",
   "intro": "An ex-volunteer at the Free Legal Advice Centre (FLAC) has left his mark on Toynbee Hall with a gift in his will of £25,000. John Clark, who dedicated a quarter of a century to helping people access justice, left a forward thinking gift which will help ensure that people in future years are supported through… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/10/LMA_4683_IMG_05_07_001_016-680x1024-e1552301236709.jpg",
+    "src": "/wp-content/uploads/2018/10/LMA_4683_IMG_05_07_001_016-680x1024-e1552301236709.jpg",
     "alt": "The legacy of ex-FLAC volunteer John Clark — Toynbee Hall"
   },
   "template": "article",
@@ -28,7 +28,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/10/IMG_2338-1.jpg",
+            "src": "/wp-content/uploads/2018/10/IMG_2338-1.jpg",
             "alt": "FLAC 120 - Legal Advice Heroes"
           }
         },
@@ -43,7 +43,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/10/For-LN-blog.jpg",
+            "src": "/wp-content/uploads/2018/10/For-LN-blog.jpg",
             "alt": "Lord Neuberger delivers speech at FLAC 120 event"
           }
         },

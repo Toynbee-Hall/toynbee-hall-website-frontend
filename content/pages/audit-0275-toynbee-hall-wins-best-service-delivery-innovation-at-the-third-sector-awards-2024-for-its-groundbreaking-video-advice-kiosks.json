@@ -4,7 +4,7 @@
   "title": "Toynbee Hall Wins Best Service Delivery Innovation at the Third Sector Awards 2024 for Groundbreaking Video Advice Kiosks",
   "intro": "Toynbee Hall is proud to announce that its Video Advice Kiosks, part of the Debt Free Advice service, have won the Best Service Delivery Innovation award at the Third Sector Awards 2024.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/Third_sector_awards_0.jpg",
+    "src": "/wp-content/uploads/2024/09/Third_sector_awards_0.jpg",
     "alt": "Toynbee Hall/Debt Free Advice team celebrate with their award"
   },
   "template": "article",
@@ -40,7 +40,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/Image-1024x768-640x480.jpg",
+            "src": "/wp-content/uploads/2024/09/Image-1024x768-640x480.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "Image"
           }
@@ -48,7 +48,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/Third_sector_awards_0-1024x677-640x480.jpg",
+            "src": "/wp-content/uploads/2024/09/Third_sector_awards_0-1024x677-640x480.jpg",
             "alt": "Toynbee Hall/Debt Free Advice team celebrate with their award",
             "caption": "Third_sector_awards_0"
           }
@@ -56,7 +56,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/Image-1-1024x768-640x480.jpg",
+            "src": "/wp-content/uploads/2024/09/Image-1-1024x768-640x480.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "Image (1)"
           }
@@ -64,7 +64,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/Image-2-1024x1000-640x480.jpg",
+            "src": "/wp-content/uploads/2024/09/Image-2-1024x1000-640x480.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "Image (2)"
           }
@@ -72,7 +72,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/x-General118-1024x683-640x480.jpg",
+            "src": "/wp-content/uploads/2024/09/x-General118-1024x683-640x480.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "x-General118"
           }
@@ -80,7 +80,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/Winners029-1024x683-640x480.jpg",
+            "src": "/wp-content/uploads/2024/09/Winners029-1024x683-640x480.jpg",
             "alt": "Photograph from Toynbee Hall",
             "caption": "Winners029"
           }

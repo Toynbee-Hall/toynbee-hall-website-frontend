@@ -6,7 +6,7 @@
   "intro": "Our participatory action research into the impact of the cost-of-living crisis on emotional support for young Londoners. Completed research, published February 2025.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-One-young-person-talks-to-another-in-white-room-2-scaled-1.jpg",
+    "src": "/wp-content/uploads/2025/02/cropped-One-young-person-talks-to-another-in-white-room-2-scaled-1.jpg",
     "alt": "Two young women talking at a desk"
   },
   "blocks": [
@@ -16,13 +16,13 @@
       "resources": [
         {
           "title": "“The crisis makes us more alone”: full report",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-Toynbee-Hall-peer-research-report-Feb-2025.pdf",
+          "href": "/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-Toynbee-Hall-peer-research-report-Feb-2025.pdf",
           "format": "PDF",
           "date": "February 2025"
         },
         {
           "title": "Executive summary",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-executive-summary-1.pdf",
+          "href": "/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-executive-summary-1.pdf",
           "format": "PDF",
           "date": "February 2025"
         },
@@ -174,19 +174,19 @@
       "heading": "The project in pictures",
       "images": [
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-cropped-ESYP-big-room-and-speaker.jpeg",
+          "src": "/wp-content/uploads/2025/02/cropped-cropped-ESYP-big-room-and-speaker.jpeg",
           "alt": "A speaker presenting the research findings to a large audience"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-Parents-emotional-support-post-its-scaled-1.jpg",
+          "src": "/wp-content/uploads/2025/02/cropped-Parents-emotional-support-post-its-scaled-1.jpg",
           "alt": "Sticky notes from parents about emotional support"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-19.16.49.jpeg",
+          "src": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-19.16.49.jpeg",
           "alt": "Peer researchers at a workshop"
         },
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-19.16.51.jpeg",
+          "src": "/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-19.16.51.jpeg",
           "alt": "Participants at a project workshop"
         }
       ]

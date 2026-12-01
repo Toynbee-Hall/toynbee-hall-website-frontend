@@ -1,0 +1,2 @@
+# Keep the WordPress media library out of the Next.js image; nginx serves it from the server
+public/wp-content/

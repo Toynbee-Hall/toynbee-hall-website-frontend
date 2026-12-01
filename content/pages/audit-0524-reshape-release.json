@@ -6,7 +6,7 @@
   "intro": "Our work with Switchback and its Experts by Experience board, using participatory action research to shape a better future for prison leavers.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-190701_EBE_162202.jpg",
+    "src": "/wp-content/uploads/2025/02/cropped-190701_EBE_162202.jpg",
     "alt": "Members of Switchback’s Experts by Experience board"
   },
   "blocks": [
@@ -26,7 +26,7 @@
           "format": "PDF",
           "date": "March 2024",
           "cover": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/06/cropped-Screenshot-2025-06-04-002924-2.png",
+            "src": "/wp-content/uploads/2025/06/cropped-Screenshot-2025-06-04-002924-2.png",
             "alt": "Front cover of the Mental Health and Prison Release report"
           }
         }

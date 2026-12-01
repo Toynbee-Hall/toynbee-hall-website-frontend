@@ -4,7 +4,7 @@
   "title": "A Statement from the Renters Reform Coalition on the Renters (Reform) Bill",
   "intro": "At Toynbee Hall, we share the Renters Reform Coalition’s view that the Renter’s (Reform) Bill completely fails to do what it says on the tin.",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/04/iStock-679555844.jpg",
+    "src": "/wp-content/uploads/2024/04/iStock-679555844.jpg",
     "alt": "Council housing blocks contrasted with modern high-rise flats in the background in East London"
   },
   "template": "article",
@@ -86,11 +86,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Read our young renters peer research on the challenges of private renting in London: https://www.toynbeehall.org.uk/wp-content/uploads/2021/12/Young-Private-Renters-Report_v4-_DEC_21.pdf",
+          "text": "Read our young renters peer research on the challenges of private renting in London: /wp-content/uploads/2021/12/Young-Private-Renters-Report_v4-_DEC_21.pdf",
           "links": [
             {
-              "text": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/12/Young-Private-Renters-Report_v4-_DEC_21.pdf",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/12/Young-Private-Renters-Report_v4-_DEC_21.pdf"
+              "text": "/wp-content/uploads/2021/12/Young-Private-Renters-Report_v4-_DEC_21.pdf",
+              "href": "/wp-content/uploads/2021/12/Young-Private-Renters-Report_v4-_DEC_21.pdf"
             }
           ]
         }

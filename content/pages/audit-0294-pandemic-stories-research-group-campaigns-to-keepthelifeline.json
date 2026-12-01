@@ -4,7 +4,7 @@
   "title": "Pandemic Stories research group campaigns to #KeepTheLifeline",
   "intro": "The Pandemic Stories Peer Research Group add their voices to the growing calls to keep the £20 uplift to Universal Credit and extend it to legacy benefits. Since June 2020, Toynbee Hall and Thrive LDN have been supporting Londoners to investigate the impact of the COVID-19 crisis on their financial health and wellbeing. The group… Read more",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/02/Pressure-to-support-others-Agustina21.png",
+    "src": "/wp-content/uploads/2021/02/Pressure-to-support-others-Agustina21.png",
     "alt": "Keep the Lifeline Campaign image"
   },
   "template": "article",
@@ -60,7 +60,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/02/Powerlessness-Anwar_1-1024x576.png",
+            "src": "/wp-content/uploads/2021/02/Powerlessness-Anwar_1-1024x576.png",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -74,7 +74,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/02/Shame-Agustina_21-1024x576.png",
+            "src": "/wp-content/uploads/2021/02/Shame-Agustina_21-1024x576.png",
             "alt": "Photograph from Toynbee Hall"
           }
         },
@@ -88,7 +88,7 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/02/Pressure-to-support-others-Augustina-1-1024x576.png",
+            "src": "/wp-content/uploads/2021/02/Pressure-to-support-others-Augustina-1-1024x576.png",
             "alt": "Photograph from Toynbee Hall"
           }
         },

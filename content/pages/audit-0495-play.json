@@ -6,7 +6,7 @@
   "intro": "Let us Play is a free play programme for children and their families at Toynbee Hall, outdoors in all weathers and indoors too. Everyone is welcome.",
   "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/06/WhatsApp-Image-2023-11-27-at-10.49.26-6.jpeg",
+    "src": "/wp-content/uploads/2024/06/WhatsApp-Image-2023-11-27-at-10.49.26-6.jpeg",
     "alt": "Families taking part in a Let us Play session"
   },
   "blocks": [
@@ -32,7 +32,7 @@
       "type": "imageGallery",
       "images": [
         {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/06/WhatsApp-Image-2023-11-27-at-10.49.26-6.jpeg",
+          "src": "/wp-content/uploads/2024/06/WhatsApp-Image-2023-11-27-at-10.49.26-6.jpeg",
           "alt": "Families taking part in a Let us Play session"
         },
         {
@@ -79,7 +79,7 @@
         "text": "Toynbee Hall needs the contact information you provide to contact you with the latest news, events and updates. You may unsubscribe from these communications at any time. For information on how to unsubscribe, as well as our privacy practices and commitment to protecting your privacy, you can read our",
         "link": {
           "label": "data protection policy here.",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/Data-Protection-Policy-v3.0.pdf"
+          "href": "/wp-content/uploads/2024/09/Data-Protection-Policy-v3.0.pdf"
         }
       },
       "instructions": "Please complete the fields below:",
