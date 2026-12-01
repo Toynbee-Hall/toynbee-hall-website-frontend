@@ -2,13 +2,12 @@
   "slug": "audit-512-kec",
   "route": "/research/kec/",
   "title": "Knowledge Exchange Circle",
-  "intro": "A new forum for knowledge exchange and co-production that aims to address social issues in East London and beyond.The Knowledge Exchange Circle (KEC) is a forum developed by Toynbee Hall as regular co-designed gatherings that enable people impacted by an issue, policymakers, and stakeholders to connect, share knowledge, and build relationships on equal… Read more",
+  "intro": "A new forum for knowledge exchange and co-production that aims to address social issues in East London and beyond.",
   "image": {
     "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/cropped-Pandemic-Stories-cover-image.jpg",
     "alt": "Pandemic Stories Full Findings"
   },
-  "template": "standard",
-  "layout": "full-width",
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

@@ -2,9 +2,13 @@
   "slug": "audit-459-our-commitment-to-our-supporters",
   "route": "/get-involved/support-us/our-commitment-to-our-supporters/",
   "title": "Our commitment to our supporters",
-  "intro": "Our Supporter Charter Toynbee Hall’s supporters are vital to ensure we can work alongside people facing poverty, injustice, and inequality to build a fairer East London. Your donations mean that we can help people, families and communities to improve their wellbeing and financial health, exercise their rights and have access to justice. In the last… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "Toynbee Hall’s supporters are vital to ensure we can work alongside people facing poverty, injustice, and inequality to build a fairer East London.",
+  "image": {
+    "src": "/images/staff/dfa-awards-recognition.jpg",
+    "alt": "Two attendees at the Debt Free Advice awards"
+  },
+  "banner": "text",
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

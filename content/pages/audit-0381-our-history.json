@@ -2,9 +2,12 @@
   "slug": "audit-381-our-history",
   "route": "/about-us/our-history/",
   "title": "Our history",
-  "intro": "Toynbee Hall was created in 1884 by Samuel and Henrietta Barnett. Samuel was a Church of England vicar, and Henrietta was a teacher, philanthropist and social activist. Once married, they established Toynbee Hall in response to a growing realisation that enduring social change would not be achieved through the existing individualised and piecemeal… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "Toynbee Hall was created in 1884 by Samuel and Henrietta Barnett.",
+  "image": {
+    "src": "/images/live-site/history.jpg",
+    "alt": "Archival photograph of Bangladeshi community leaders meeting around a table"
+  },
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

@@ -2,9 +2,13 @@
   "slug": "audit-386-trustees",
   "route": "/about-us/our-team/trustees/",
   "title": "Trustees",
-  "intro": "Our Trustees The trustees at Toynbee Hall have ultimate Governance responsibility for the organisation. They have legal responsibility for the charity’s work, guide strategy, support the Senior Management Team and ensure the objectives of Toynbee Hall are realised. All Toynbee Hall trustees are volunteers. Chair Deputy Chair Trustee Trustee Trustee Trustee Trustee Trustee Trustee Trustee… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "The trustees at Toynbee Hall have ultimate Governance responsibility for the organisation.",
+  "image": {
+    "src": "/images/live-site/team.jpg",
+    "alt": "A group standing outside Toynbee Hall for a team photograph"
+  },
+  "banner": "text",
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

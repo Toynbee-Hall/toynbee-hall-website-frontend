@@ -2,9 +2,12 @@
   "slug": "audit-438-meeting-room-1-2-3",
   "route": "/events/meeting-room-1-2-3/",
   "title": "Meeting Rooms NEW 2025",
-  "intro": "Meeting Room Hire in Central London ﻿ Central London meeting spaces for hire Meeting Rooms at Toynbee Hall are a smart and affordable space for board meetings, training sessions, workshops, interviews and client presentations. Located a short walk from Aldgate East Station in Central London, it offers corporate quality facilities for professional meeting spaces within… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "Meeting Rooms at Toynbee Hall are a smart and affordable space for board meetings, training sessions, workshops, interviews and client presentations.",
+  "image": {
+    "src": "/images/home/venue-ashbee-hall.jpg",
+    "alt": "A long wooden table beneath tall leaded windows in Ashbee Hall"
+  },
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

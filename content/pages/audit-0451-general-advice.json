@@ -2,9 +2,13 @@
   "slug": "audit-451-general-advice",
   "route": "/general-advice/",
   "title": "General Advice",
-  "intro": "These sessions are by appointment only. Please complete the online form below so that we can initially assess your issue. We are currently unable to offer any face-to-face advice appointments until further notice. Wednesdays This session advises in relation to the following topics: General civil litigationCivil liberties Please note: Areas of law dealt… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "These sessions are by appointment only.",
+  "image": {
+    "src": "/images/home/toynbee-hall-courtyard.jpg",
+    "alt": "Toynbee Hall’s brick buildings around the courtyard"
+  },
+  "banner": "text",
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

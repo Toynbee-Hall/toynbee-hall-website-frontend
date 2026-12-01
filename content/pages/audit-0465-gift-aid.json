@@ -2,9 +2,13 @@
   "slug": "audit-465-gift-aid",
   "route": "/gift-aid/",
   "title": "Gift Aid Declaration Form",
-  "intro": "Title:",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "",
+  "image": {
+    "src": "/images/home/toynbee-hall-courtyard.jpg",
+    "alt": "Toynbee Hall’s brick buildings around the courtyard"
+  },
+  "banner": "text",
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

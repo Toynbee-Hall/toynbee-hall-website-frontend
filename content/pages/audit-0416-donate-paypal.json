@@ -2,13 +2,12 @@
   "slug": "audit-416-donate-paypal",
   "route": "/donate-paypal/",
   "title": "Donate – Paypal",
-  "intro": "A donation to Toynbee Hall can make a world of difference to the individuals, families and communities that we work with. Help us to create a fairer future with an end to poverty, injustice and inequality. Families and older people on low incomes are among the hardest hit by huge increases to the cost of… Read more",
+  "intro": "A donation to Toynbee Hall can make a world of difference to the individuals, families and communities that we work with.",
   "image": {
     "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/cropped-toynebee-6-web-1.jpg",
     "alt": "two women helping each other in a Linkage Plus sewing class"
   },
-  "template": "standard",
-  "layout": "full-width",
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

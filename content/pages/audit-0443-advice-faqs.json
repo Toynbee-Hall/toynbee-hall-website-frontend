@@ -2,9 +2,13 @@
   "slug": "audit-443-advice-faqs",
   "route": "/free-advice/advice-faqs/",
   "title": "Advice FAQs",
-  "intro": "FAQs Here are some answers to some of the more common questions we get about our advice services. If you’re still unsure about how we can help, you can send us a message in the form at the bottom of this page. Q. What does Toynbee Hall do? Toynbee Hall is a charity based in… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "Here are some answers to some of the more common questions we get about our advice services.",
+  "image": {
+    "src": "/images/staff/cityhall-community-conversation.jpg",
+    "alt": "Two attendees talking at the Debt Free Advice impact report event"
+  },
+  "banner": "text",
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

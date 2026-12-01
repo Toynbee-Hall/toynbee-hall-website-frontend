@@ -2,13 +2,12 @@
   "slug": "audit-408-community-led-public-art-projections",
   "route": "/community-led-public-art-projections/",
   "title": "Community Led Public Art Projections",
-  "intro": "@ Mallon Gardens PUBLIC ART PROJECT Outdoor projector for community artWe have installed a high-spec projector on our premises for outdoor projection, which will be a community asset – for local people to submit and select creative works that are projected across Mallon Gardens onto the building opposite from us.… Read more",
+  "intro": "We have installed a high-spec projector on our premises for outdoor projection, which will be a community asset – for local people to submit and select creative works that are projected across Mallon Gardens onto the building opposite from us.",
   "image": {
     "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/02/20230210_173252-scaled.jpg",
     "alt": "Your Artwork Here projected onto wall in front of city skyline"
   },
-  "template": "standard",
-  "layout": "full-width",
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

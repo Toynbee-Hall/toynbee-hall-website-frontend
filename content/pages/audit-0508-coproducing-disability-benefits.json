@@ -2,13 +2,12 @@
   "slug": "audit-508-coproducing-disability-benefits",
   "route": "/research/coproducing-disability-benefits/",
   "title": "Coproducing Universal Credit Disability Benefits",
-  "intro": "Co-producing Universal Credit Disability Benefits MP Briefing on Universal Credit MP Briefing on PIP Early Day Motion on PIP Participatory action research (PAR) to protect Disabled people in a changing systemDisabled people struggle with disproportionate costs and increased barriers to education and employment. Recent research commissioned by the DWP in response to the cost of living… Read more",
+  "intro": "Participatory action research (PAR) to protect Disabled people in a changing system.",
   "image": {
     "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/11/Website-thumbnail-scaled-e1755181761492.jpg",
     "alt": "Coproducing Universal Credit Disability Benefits — Toynbee Hall"
   },
-  "template": "standard",
-  "layout": "full-width",
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

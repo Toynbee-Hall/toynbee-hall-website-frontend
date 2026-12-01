@@ -2,8 +2,12 @@
   "slug": "audit-460-our-supporters",
   "route": "/get-involved/support-us/our-supporters/",
   "title": "Our supporters",
-  "intro": "Yvonne to update",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "",
+  "image": {
+    "src": "/images/staff/dfa-awards-recognition.jpg",
+    "alt": "Two attendees at the Debt Free Advice awards"
+  },
+  "banner": "text",
+  "template": "brand",
   "blocks": []
 }

@@ -2,9 +2,12 @@
   "slug": "audit-496-proms-at-st-judes",
   "route": "/proms-at-st-judes/",
   "title": "Proms at St Jude’s",
-  "intro": "Music and Literary FestivalProms at St Jude’s is a world class festival of music and culture taking place each June in Hampstead Garden Suburb, London NW11. Proms at St Jude’s have supported our youth work for more than 30 years Proms at St Jude’s is an annual music and culture festival… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "Proms at St Jude’s is a world class festival of music and culture taking place each June in Hampstead Garden Suburb, London NW11.",
+  "image": {
+    "src": "/images/home/toynbee-hall-courtyard.jpg",
+    "alt": "Toynbee Hall’s brick buildings around the courtyard"
+  },
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",

@@ -2,9 +2,12 @@
   "slug": "audit-379-how-we-work",
   "route": "/about-us/how-we-work/",
   "title": "How we work with local people",
-  "intro": "Toynbee Hall is a community organisation that pioneers ways to reduce structural disadvantage. Based in the East End of London, we work alongside people who live here, to tackle unfairness and make this a place where everyone has an equal chance to thrive. We take an asset based approach to… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "Toynbee Hall is a community organisation that pioneers ways to reduce structural disadvantage.",
+  "image": {
+    "src": "/images/live-site/community-group.jpg",
+    "alt": "People making artwork together around a table"
+  },
+  "template": "brand",
   "blocks": [
     {
       "type": "longForm",
