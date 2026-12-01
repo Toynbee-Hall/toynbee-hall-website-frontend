@@ -1,8 +1,6 @@
-import heritage from '../content/history-and-heritage.json';
 import freeAdvice from '../content/pages/free-advice.json';
 import site from '../content/site.json';
 import { inventoryExamples } from '../content/inventory-examples';
-import type { ContentBlock } from '../content/types';
 import type { ReactNode } from 'react';
 import BrandBlockRenderer, { BrandPageBanner } from './BrandBlockRenderer';
 
@@ -27,25 +25,6 @@ const pairings = [
   { title: 'White text', note: 'On black and navy', swatches: ['black', 'navy'], text: 'white' },
   { title: 'White text at 18pt or larger only', note: 'On orange and jade', swatches: ['orange', 'jade'], text: 'white' },
 ];
-
-/* A six-photo gallery that shows the full bento pattern, using photographs and alt text from the site content */
-const mosaicGallery: ContentBlock = {
-  type: 'imageGallery',
-  heading: 'Life at Toynbee Hall',
-  images: [
-    { src: '/images/live-site/community.jpg', alt: 'Community Centre participants holding up colourful artwork', caption: 'Artwork made together at the Community Centre.' },
-    { src: '/images/live-site/youth.jpg', alt: 'Two young people talking across a table' },
-    { src: '/images/live-site/strategy-workshop.jpg', alt: 'People adding notes to a large illustrated sheet during a workshop' },
-    { src: '/images/live-site/yoga.jpg', alt: 'A group taking part in seated exercise at the Community Centre', caption: 'Seated exercise at the Community Centre.' },
-    { src: '/images/live-site/community-group.jpg', alt: 'People making artwork together around a table' },
-    { src: '/images/live-site/research.jpg', alt: 'Attendees listening to a speaker at a Toynbee Hall research event' },
-  ],
-};
-
-/* History and heritage section, from the heritage prototype, with images from the Explore Toynbee Hall timeline */
-const [heritageIntro, timeline, heritageStories] = heritage.blocks as ContentBlock[];
-
-const extraExamples: Record<string, ContentBlock> = { mosaicGallery, heritageIntro, timeline, heritageStories };
 
 /* Examples that are page furniture rather than content blocks, using the Help and Advice page content */
 const pageExamples: Record<string, ReactNode> = {
@@ -91,6 +70,7 @@ const groups = [
     { title: 'Related content / next steps', use: 'A small set of onward links.', kind: 'related' },
     { title: 'Link list', use: 'Direct routes separated by short orange rules.', kind: 'links' },
     { title: 'Partner and funder logos', use: 'Logos on white within cell lines, each with descriptive alt text.', kind: 'logos' },
+    { title: 'Awards and recognition', use: 'White cards in cell lines, each led by the awarding organisation’s logo on a white plate, with the result and year in orange above the award name. The same block as on the homepage; logos still to come show a dashed placeholder.', kind: 'awards' },
   ]},
   { id: 'action', title: 'Invite people to take action', intro: 'Make supporter and enquiry journeys clear, with labelled fields on pastel backgrounds.', blocks: [
     { title: 'Donation or fundraising appeal', use: 'A navy section with white text and a white action.', kind: 'donate' },
@@ -98,13 +78,13 @@ const groups = [
     { title: 'Enquiry form', use: 'Labelled fields on a light blue tint. This example does not send messages.', kind: 'form' },
   ]},
   { id: 'heritage', title: 'Share our history and heritage', intro: 'Bring Toynbee Hall’s history to life with archive photography, key dates and routes into the collection.', blocks: [
-    { title: 'Heritage introduction', use: 'The split banner in navy, introducing the history section beside an archive photograph.', kind: 'heritageIntro' },
+    { title: 'Heritage introduction', use: 'The split banner in white, with the archive photograph set in the page, introducing the history section. From the homepage.', kind: 'heritageIntro' },
     { title: 'Timeline', use: 'Milestones on a rail people can swipe, scroll or step through by year. The chosen milestone has a light blue tint and an orange top rule; dates are large and orange.', kind: 'timeline' },
-    { title: 'Heritage stories', use: 'The card collection, linking to stories and records in the Explore Toynbee Hall archive.', kind: 'heritageStories' },
+    { title: 'Heritage stories', use: 'The card collection, linking to stories and records in the Explore Toynbee Hall archive. From About us.', kind: 'heritageStories' },
   ]},
 ];
 
-const fullWidth = new Set(['hero', 'pageBanner', 'splitBanner', 'statement', 'pathways', 'homepagePathways', 'values', 'cards', 'image', 'editorialImage', 'captionedImage', 'mosaicGallery', 'stats', 'listing', 'quotes', 'editorialQuote', 'connectedSteps', 'contact', 'schedule', 'logos', 'donate', 'newsletter', 'heritageIntro', 'timeline', 'heritageStories']);
+const fullWidth = new Set(['hero', 'pageBanner', 'splitBanner', 'statement', 'pathways', 'homepagePathways', 'values', 'cards', 'image', 'editorialImage', 'captionedImage', 'mosaicGallery', 'stats', 'listing', 'quotes', 'editorialQuote', 'connectedSteps', 'contact', 'schedule', 'logos', 'awards', 'donate', 'newsletter', 'heritageIntro', 'timeline', 'heritageStories']);
 
 export default function BrandBlockInventory() {
   return <div className="bi">
@@ -153,7 +133,7 @@ export default function BrandBlockInventory() {
       <h2 className="bi-heading" id={`bi-${group.id}-title`}>{group.title}</h2>
       <p className="bi-lead">{group.intro}</p>
       <div className="bi-examples">{group.blocks.map((block, j) => {
-        const example = extraExamples[block.kind] ?? inventoryExamples[block.kind as keyof typeof inventoryExamples];
+        const example = inventoryExamples[block.kind];
         return <article className={`bi-example${fullWidth.has(block.kind) ? ' bi-example-wide' : ''}`} key={block.title} aria-label={block.title}>
           <div className="bi-example-title"><p className="bi-label">Example {j + 1}</p><h3>{block.title}</h3><p>{block.use}</p></div>
           {pageExamples[block.kind] ? <div className="bi-example-preview">{pageExamples[block.kind]}</div> : example && <div className="bi-example-preview"><BrandBlockRenderer block={example}/></div>}

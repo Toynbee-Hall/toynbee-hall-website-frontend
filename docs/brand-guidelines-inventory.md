@@ -8,7 +8,7 @@
 - Live pages built with these blocks use `template: "brand"` (`components/BrandPageTemplate.tsx`). Since the page review, every reviewed page uses it.
 - Styles: `app/brand-inventory.css`, scoped to `.bi` and loaded only on this route
 - Example content: `content/inventory-examples.ts`, shared with the original inventory
-- History and heritage examples (Collection 7): `content/history-and-heritage.json`, from the heritage prototype, with images from the Explore Toynbee Hall timeline in `public/images/heritage/`
+- Examples are read from the live page data in `content/inventory-examples.ts` wherever a page uses the pattern (for example, the heritage introduction is the homepage history section, and the timeline and heritage cards come from About us), so editing a block on its page updates the style guide and both inventories. Only patterns no page uses yet (connected steps, captioned photographs, donation appeal, schedule, the orange split banner) keep sample content in that file.
 
 ## Rules taken from the guidelines
 

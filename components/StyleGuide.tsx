@@ -2,7 +2,7 @@ import tokens from '../content/design-tokens.json';
 import homepage from '../content/homepage.json';
 import aboutUs from '../content/pages/about-us.json';
 import site from '../content/site.json';
-import { editorialExamples, inventoryExamples } from '../content/inventory-examples';
+import { editorialExamples, editorialImage, inventoryExamples } from '../content/inventory-examples';
 import type { ContentBlock, HeroBlock, Media } from '../content/types';
 import type { ReactNode } from 'react';
 import BrandBlockRenderer, { BrandPageBanner } from './BrandBlockRenderer';
@@ -90,7 +90,7 @@ export default function StyleGuide() {
 
     <Section id="editorial" lead="Use deep slate Outfit headings with a short orange rule and highlight a few words in orange on white. A smooth curve on editorial photos echoes the round badge.">
       <div className="bi-examples">
-        <Example title="Editorial photo feature" wide><BrandBlockRenderer block={editorialExamples.editorialImage as ContentBlock}/></Example>
+        <Example title="Editorial photo feature" wide><BrandBlockRenderer block={editorialImage as ContentBlock}/></Example>
         <Example title="Connected steps" wide><BrandBlockRenderer block={editorialExamples.connectedSteps as ContentBlock}/></Example>
         <Example title="Highlighted quote" wide><BrandBlockRenderer block={editorialExamples.editorialQuote as ContentBlock}/></Example>
       </div>

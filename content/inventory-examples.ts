@@ -1,34 +1,39 @@
 import homepage from './homepage.json';
 import advice from './pages/free-advice.json';
 import contact from './pages/contact-us.json';
-import housing from './pages/housing.json';
-import education from './pages/audit-0499-more-than-just-education.json';
+import housing from './pages/audit-0446-housing.json';
+import education from './pages/audit-0513-more-than-just-education.json';
 import support from './pages/support-us.json';
 import about from './pages/about-us.json';
+import impact from './pages/audit-0382-our-impact.json';
+import communityServices from './pages/audit-0409-community-services.json';
+import debtAdvice from './pages/audit-0415-debt-advice.json';
+import ashbeeHall from './pages/audit-0440-the-ashbee-hall.json';
+import gifts from './pages/audit-0456-leave-a-gift-in-your-will.json';
+import play from './pages/audit-0495-play.json';
 import type { ContentBlock } from './types';
 
-const home = homepage.blocks as ContentBlock[];
-const adviceBlocks = advice.blocks as ContentBlock[];
+/*
+ * Inventory examples are read from the live page data wherever a page uses the pattern, so the
+ * style guide and both inventories always show the current wording, images and links. Change the
+ * block on its page and every example updates. Only patterns no page uses yet have sample content here.
+ */
+const blocksOf = (page: { blocks: unknown[] }) => page.blocks as ContentBlock[];
+
+const housingIntro = blocksOf(housing).find(block => block.type === 'longForm');
+const educationResources = blocksOf(education).find(block => block.type === 'resourceList');
+
+const home = blocksOf(homepage);
+const aboutBlocks = blocksOf(about);
+const adviceBlocks = blocksOf(advice);
 const hero = home.find(block => block.type === 'hero');
 const newsletter = home.find(block => block.type === 'newsletterSignup');
 const venue = home.find(block => block.type === 'imageText');
 const clientQuotes = adviceBlocks.find(block => block.type === 'quoteGrid');
 
+const awards = home.find(block => block.type === 'cardGrid' && block.id === 'awards');
+
 export const editorialExamples = {
-  editorialImage: {
-    type: 'imageText',
-    variant: 'editorial',
-    eyebrow: 'Community Centre',
-    heading: 'A place to',
-    headingAccent: 'come together.',
-    paragraphs: ['Meet people, try something new or share a skill at Toynbee Hall’s Community Centre.'],
-    images: [{
-      src: '/images/live-site/community.jpg',
-      alt: 'Community Centre participants holding up colourful artwork',
-    }],
-    imagePosition: 'right',
-    link: { label: 'Explore the Community Centre', href: '/community-services/' },
-  },
   connectedSteps: {
     type: 'steps',
     variant: 'connected',
@@ -47,8 +52,12 @@ export const editorialExamples = {
   },
 } satisfies Record<string, ContentBlock>;
 
+/** The homepage venue feature (editorial photo feature) */
+export const editorialImage = venue;
+
 export const inventoryExamples: Record<string, ContentBlock | undefined> = {
   ...editorialExamples,
+  editorialImage,
   hero: hero && { ...hero, link: { label: 'I am looking for…', href: '/#looking-for' } },
   pathways: adviceBlocks.find(block => block.type === 'cardGrid'),
   homepagePathways: home.find(block => block.type === 'cardGrid' && block.variant === 'pathways'),
@@ -75,8 +84,8 @@ export const inventoryExamples: Record<string, ContentBlock | undefined> = {
       },
     ],
   },
-  cards: (support.blocks as ContentBlock[]).find(block => block.type === 'cardGrid'),
-  values: (about.blocks as ContentBlock[]).find(block => block.type === 'cardGrid' && block.imageStyle === 'icon'),
+  cards: blocksOf(support).find(block => block.type === 'cardGrid'),
+  values: aboutBlocks.find(block => block.type === 'cardGrid' && block.imageStyle === 'icon'),
   statement: home.find(block => block.type === 'statement'),
   splitBanner: venue && venue.type === 'imageText' ? {
     type: 'splitBanner',
@@ -86,35 +95,21 @@ export const inventoryExamples: Record<string, ContentBlock | undefined> = {
     image: venue.images[0],
     link: venue.link,
   } : undefined,
-  stats: {
-    type: 'impactStats',
-    heading: 'Toynbee Hall in numbers',
-    stats: [
-      { value: '1884', label: 'Founded in East London', source: { label: 'Our history', href: '/about-us/our-history/' } },
-      { value: '2024–25', label: 'Impact reporting period', source: { label: 'Our impact', href: '/about-us/our-impact/' } },
-    ],
-  },
+  stats: blocksOf(impact).find(block => block.type === 'impactStats'),
   listing: home.find(block => block.type === 'newsList'),
   quote: clientQuotes?.type === 'quoteGrid' ? { type: 'quote', quote: clientQuotes.items[1].quote, attribution: clientQuotes.items[1].name } : undefined,
   quotes: clientQuotes,
-  rich: (housing.blocks as ContentBlock[]).find(block => block.type === 'richText'),
-  steps: {
-    type: 'steps',
-    heading: 'Find the right advice',
-    steps: editorialExamples.connectedSteps.steps,
-  },
+  /* The housing advice page opens with plain paragraphs, shown here as a rich text section */
+  rich: housingIntro?.type === 'longForm' ? {
+    type: 'richText',
+    heading: 'How housing advice works',
+    paragraphs: housingIntro.sections.flatMap(section => (section.type === 'paragraph' ? [section.text] : [])),
+  } : undefined,
+  steps: blocksOf(debtAdvice).find(block => block.type === 'steps'),
   eligibility: adviceBlocks.find(block => block.type === 'infoPanel'),
-  callout: {
-    type: 'callout',
-    heading: 'Planning an event?',
-    body: 'Explore the halls and meeting rooms at Toynbee Hall.',
-    link: { label: 'Explore venue hire', href: '/events/' },
-  },
-  contact: (contact.blocks as ContentBlock[]).find(block => block.type === 'contactRoutes'),
-  accordion: {
-    type: 'accordion',
-    items: [{ title: 'How do I get to Toynbee Hall?', body: 'Toynbee Hall is on Commercial Street in East London.', links: [{ label: 'Directions and transport', href: '/contact-us/how-to-find-us/' }] }],
-  },
+  callout: blocksOf(communityServices).find(block => block.type === 'callout'),
+  contact: blocksOf(contact).find(block => block.type === 'contactRoutes'),
+  accordion: blocksOf(gifts).find(block => block.type === 'accordion'),
   schedule: {
     type: 'schedule',
     heading: 'Example weekly schedule',
@@ -124,17 +119,12 @@ export const inventoryExamples: Record<string, ContentBlock | undefined> = {
       { day: 'Friday', time: '2pm', activity: 'Film Club', location: 'Community Centre' },
     ],
   },
-  downloads: { type: 'resourceList', heading: 'Research and reports', resources: education.downloads },
-  related: {
-    type: 'relatedContent',
-    heading: 'Explore next',
-    items: [
-      { title: 'Community Centre', href: '/community-services/', summary: 'Find out about the centre and its activities.' },
-      { title: 'What’s on', href: '/whats-on/', summary: 'Find the weekly timetable and local activities.' },
-    ],
-  },
+  downloads: { type: 'resourceList', heading: 'Research and reports', resources: educationResources?.type === 'resourceList' ? educationResources.resources : [] },
+  related: blocksOf(play).find(block => block.type === 'relatedContent'),
   links: adviceBlocks.find(block => block.type === 'linkList'),
   logos: home.find(block => block.type === 'logoGrid'),
+  /* The homepage awards and recognition cards, exactly as on the homepage */
+  awards: awards?.type === 'cardGrid' ? { ...awards, id: undefined } : undefined,
   donate: {
     type: 'donationAppeal',
     heading: 'Support Toynbee Hall',
@@ -143,14 +133,11 @@ export const inventoryExamples: Record<string, ContentBlock | undefined> = {
     secondaryLink: { label: 'Other ways to support us', href: '/support-us/' },
   },
   newsletter: newsletter && { ...newsletter, action: undefined },
-  form: {
-    type: 'enquiryForm',
-    heading: 'Send an enquiry',
-    intro: 'This example does not send messages.',
-    fields: [
-      { name: 'email', label: 'Email address', type: 'email', required: true },
-      { name: 'message', label: 'Your message', type: 'textarea', required: true },
-    ],
-    submitLabel: 'Send enquiry',
-  },
+  form: aboutBlocks.find(block => block.type === 'enquiryForm'),
+  /* Six or more photographs, from the Ashbee Hall gallery */
+  mosaicGallery: blocksOf(ashbeeHall).find(block => block.type === 'imageGallery'),
+  /* History and heritage: the homepage history section, and the timeline and heritage cards on About us */
+  heritageIntro: home.find(block => block.type === 'splitBanner'),
+  timeline: aboutBlocks.find(block => block.type === 'timeline'),
+  heritageStories: aboutBlocks.find(block => block.type === 'cardGrid' && block.heading === 'Explore our heritage'),
 };
