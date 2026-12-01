@@ -6,7 +6,7 @@
   ],
   "title": "Our strategy",
   "eyebrow": "About us",
-  "intro": "Our Strategic Plan 2023–2026 sets out how we work with local people and partners to tackle poverty and injustice. It runs until December 2026, when our new playbook replaces it.",
+  "intro": "Our Playbook sets out Toynbee Hall’s purpose and strategic direction: why we’re here, what guides us, how we create change and how we’ll know we’re making progress.",
   "template": "brand",
   "image": {
     "src": "/images/live-site/about-strategy.jpg",
@@ -14,125 +14,346 @@
   },
   "blocks": [
     {
-      "type": "infoPanel",
-      "theme": "blue",
-      "heading": "A new playbook from January 2027",
+      "type": "imageText",
+      "heading": "Why we’re",
+      "headingAccent": "here",
       "paragraphs": [
-        "This page describes our Strategic Plan 2023–2026, which ends in December 2026. It will be replaced by our new playbook, which we will publish here. The 2023–2026 plan stays available below as a dated record."
+        "Toynbee Hall was founded on a simple idea: get close to the realities of poverty, learn what works, and use that understanding to change society more widely.",
+        "Samuel and Henrietta Barnett created Toynbee Hall in 1884 as a place where people could live and work alongside communities, develop practical responses to poverty and take those ideas into national life.",
+        "For more than 140 years, Toynbee Hall has worked alongside people and communities to understand poverty and inequality, provide practical support and pursue wider social change. That approach, rooted in listening, learning and bringing people together across different experiences and perspectives, has shaped us ever since.",
+        "We combine direct support with a determination to understand the wider forces affecting people’s lives, using what we learn to influence the systems and decisions that contribute to poverty and inequality.",
+        "Today, East London remains our home and an important part of who we are, but our reach and influence extend much further. We work with people and communities in different places, build partnerships across sectors and use evidence from our work to engage those with the power to make change.",
+        "The way we work will continue to evolve. Our commitment remains the same: turning what we hear, see and learn into action that improves people’s lives today and creates lasting social change for the future."
+      ],
+      "images": [
+        {
+          "src": "/images/heritage/timeline/1904-residents-on-the-lecture-hall-steps.jpg",
+          "alt": "Toynbee Hall residents posed on the steps of the ivy-covered Lecture Hall entrance, with Samuel Barnett seated in the middle.",
+          "caption": "Early Toynbee Hall residents and reformers"
+        },
+        {
+          "src": "/images/collection/all-staff-day-team.jpg",
+          "alt": "Toynbee Hall staff gathered in front of the building’s red-brick facade for an all-staff group photograph",
+          "caption": "Team Toynbee today"
+        }
+      ],
+      "imagePosition": "left"
+    },
+    {
+      "type": "splitBanner",
+      "eyebrow": "Our purpose",
+      "heading": "We exist to tackle poverty and inequality, creating lasting social change.",
+      "image": {
+        "src": "/images/collection/staff-day-conversation.jpg",
+        "alt": "Two colleagues smiling as they talk during a Toynbee Hall staff day"
+      }
+    },
+    {
+      "type": "cardGrid",
+      "eyebrow": "What guides us",
+      "heading": "Our",
+      "headingAccent": "beliefs",
+      "columns": 3,
+      "items": [
+        {
+          "title": "People closest to society’s challenges should help shape the solutions.",
+          "description": "We listen to people who experience poverty and inequality every day."
+        },
+        {
+          "title": "We go where people are, not where it’s easiest to deliver services.",
+          "description": "We make support accessible, rather than expecting people to fit around us."
+        },
+        {
+          "title": "Places bring people together, and people create change.",
+          "description": "Our home is where communities connect, collaborate and make change happen."
+        },
+        {
+          "title": "Today’s support should create tomorrow’s change.",
+          "description": "We turn what we learn into better services, stronger policy and lasting change."
+        },
+        {
+          "title": "We never stop learning.",
+          "description": "We stay curious, test new ideas and learn from the people and partners around us."
+        }
       ]
     },
     {
-      "type": "longForm",
-      "sections": [
+      "type": "cardGrid",
+      "heading": "Our",
+      "headingAccent": "values",
+      "align": "center",
+      "columns": 3,
+      "imageStyle": "icon",
+      "items": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Why we need a strategy"
-        },
-        {
-          "type": "paragraph",
-          "text": "When Toynbee Hall first opened its doors in 1884, the need for help and support in the area outside those doors was greater than almost anywhere else in the UK. 140 years later, and the community in which we work remains one of the most unequal in the UK, with 48% of children in Tower Hamlets living in poverty. This is amidst increasing levels of destitution across the UK, with 3.8 million people experiencing destitution in 2022, including around one million children.",
-          "links": [
-            {
-              "text": "48% of children in Tower Hamlets living in poverty",
-              "href": "https://trustforlondon.org.uk/data/boroughs/tower-hamlets-poverty-and-inequality-indicators?tab=living-standards"
-            },
-            {
-              "text": "3.8 million people experiencing destitution in 2022",
-              "href": "https://www.jrf.org.uk/deep-poverty-and-destitution/destitution-in-the-uk-2023"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "Facing these facts can generate a sense of despair and of outrage. But it can also galvanize action and commitment to make change happen. The Toynbee Hall story is one of pioneering new solutions to poverty and injustice, from developing adult education and free legal advice in the 1880s to innovating on debt advice and financial inclusion in the 1990s. Over our history, we have combined research with service development and with campaigning. We know that change is possible."
-        },
-        {
-          "type": "paragraph",
-          "text": "This is the time for new solutions. However, the solutions we seek for today and tomorrow cannot be developed by Toynbee Hall alone. Instead, they must be built in collaboration with other organisations, and with those who have lived experience of the issues. They must also have a recognition of the disproportionate impact of poverty and injustice on minority communities, women, carers and people with disabilities."
-        },
-        {
-          "type": "image",
+          "title": "Courageous",
+          "description": "We act with integrity, speak up when it matters and are willing to challenge ourselves and others.",
           "image": {
-            "src": "/images/live-site/strategy-workshop.jpg",
-            "alt": "People adding notes to a large illustrated sheet during a workshop"
+            "src": "/images/live-site/value-courageous.png",
+            "alt": ""
+          },
+          "theme": "orange"
+        },
+        {
+          "title": "Empowering",
+          "description": "We share knowledge, build confidence and help people have more control over decisions that affect them.",
+          "image": {
+            "src": "/images/live-site/value-empowering.png",
+            "alt": ""
+          },
+          "theme": "orange"
+        },
+        {
+          "title": "Inclusive",
+          "description": "We listen openly, seek different perspectives and make space for people to contribute.",
+          "image": {
+            "src": "/images/live-site/value-inclusive.png",
+            "alt": ""
+          },
+          "theme": "orange"
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "eyebrow": "How we create change",
+      "heading": "Our",
+      "headingAccent": "approach",
+      "intro": "Three ways we act, rooted in listening and learning.",
+      "columns": 3,
+      "numbered": true,
+      "items": [
+        {
+          "title": "Advocate",
+          "description": "Helping people overcome hardship and build brighter futures.",
+          "image": {
+            "src": "/images/collection/debt-free-advice-advisers.jpg",
+            "alt": "A Debt Free Advice adviser talking with a visitor at an information stand"
+          }
+        },
+        {
+          "title": "Bring people together",
+          "description": "Creating spaces where people connect, collaborate and belong.",
+          "image": {
+            "src": "/images/collection/event-small-group.jpg",
+            "alt": "Three people sitting in a circle, talking together at a Toynbee Hall event"
+          }
+        },
+        {
+          "title": "Champion change",
+          "description": "Turning experience and evidence into wider lasting change.",
+          "image": {
+            "src": "/images/collection/event-discussion.jpg",
+            "alt": "A woman speaking during a group discussion at Toynbee Hall"
+          }
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "Our model for change",
+      "intro": "We listen before we advocate, and learn before we champion change. What we discover starts the cycle again, working towards lasting social change.",
+      "steps": [
+        {
+          "title": "Listen",
+          "body": "Understand people’s experiences."
+        },
+        {
+          "title": "Advocate",
+          "body": "Help people overcome hardship and build brighter futures."
+        },
+        {
+          "title": "Bring people together",
+          "body": "Create spaces where people connect, collaborate and belong."
+        },
+        {
+          "title": "Learn",
+          "body": "Turn experience into insight."
+        },
+        {
+          "title": "Champion change",
+          "body": "Turn experience and evidence into wider lasting change."
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "eyebrow": "Where we make a difference",
+      "heading": "The difference we",
+      "headingAccent": "want to see",
+      "intro": "People and communities have greater security, agency and opportunity, and the systems around them work fairly.",
+      "columns": 3,
+      "items": [
+        {
+          "title": "Money",
+          "description": "People have greater financial security and control over their lives.",
+          "image": {
+            "src": "/images/live-site/debt.jpg",
+            "alt": "A telephone beside a sign reading “Free Advice”"
+          }
+        },
+        {
+          "title": "Housing",
+          "description": "People have access to secure, suitable homes and can exercise their housing rights.",
+          "image": {
+            "src": "/images/live-site/housing.jpg",
+            "alt": "A London block of flats with lit windows at dusk"
+          }
+        },
+        {
+          "title": "Health and wellbeing",
+          "description": "Financial and social pressures have less impact on people’s health and wellbeing.",
+          "image": {
+            "src": "/images/live-site/yoga.jpg",
+            "alt": "A group taking part in seated exercise at the Community Centre"
+          }
+        },
+        {
+          "title": "Community",
+          "description": "People have stronger connections and opportunities to shape their communities.",
+          "image": {
+            "src": "/images/live-site/community-group.jpg",
+            "alt": "People making artwork together around a table"
+          }
+        },
+        {
+          "title": "Rights",
+          "description": "People understand and can exercise their rights, with fairer systems that respond to their needs.",
+          "image": {
+            "src": "/images/live-site/advice.jpg",
+            "alt": "Private advice booths at the Toynbee Hall Advice Centre"
           }
         }
       ]
     },
     {
       "type": "cardGrid",
-      "heading": "Our ambitions to the end of",
-      "headingAccent": "2026",
+      "heading": "How we will",
+      "headingAccent": "create impact",
       "columns": 2,
-      "numbered": true,
       "items": [
         {
-          "title": "Improve economic security",
-          "description": "Improve economic security for those affected by poverty, debt, low pay, insecure employment and housing. We will do this through direct support and through work to bring about system change.",
-          "theme": "orange"
+          "title": "Support people directly",
+          "description": "Provide advice, advocacy and practical support that helps people resolve problems and increase choice and control."
         },
         {
-          "title": "Help our local community thrive",
-          "description": "Help our local community thrive – increasing emotional wellbeing, optimism, economic security in key groups. We will also focus on how we come together despite differences and celebrating.",
-          "theme": "orange"
+          "title": "Bring people and organisations together",
+          "description": "Create spaces for communities, partnerships and decision-makers to share experience and develop better solutions."
         },
         {
-          "title": "Collaborate for social change",
-          "description": "Collaborate to drive social change in a way that gives a platform to the ideas and solutions of people with lived experience.",
-          "theme": "orange"
+          "title": "Turn experience into evidence",
+          "description": "Use what we hear through services, communities, research and data to understand what needs to change."
         },
         {
-          "title": "Address systemic inequality",
-          "description": "Ensure that addressing systemic inequality and racial discrimination is a priority across our work and our organisation.",
-          "theme": "orange"
+          "title": "Influence wider change",
+          "description": "Use evidence, partnerships and lived experience to improve services, shape policy and challenge the causes of poverty and inequality."
         }
       ]
     },
     {
       "type": "cardGrid",
-      "heading": "Our priorities to deliver the",
-      "headingAccent": "strategic plan",
-      "columns": 3,
+      "heading": "How we will",
+      "headingAccent": "change",
+      "columns": 2,
       "numbered": true,
-      "intro": "We have identified key organisational priorities which will enable us to implement our strategy and milestones and measures to accompany them. These are underpinning elements of our work that need attention over the next three years.",
       "items": [
         {
-          "title": "Share our vision and values",
-          "description": "Communicate a shared vision and set of values for Toynbee Hall so that everyone knows how their role helps us achieve our vision and we join up our activities and areas of focus.",
-          "theme": "yellow"
+          "title": "Become more focused",
+          "description": "Concentrate our effort and resources where Toynbee Hall can make the greatest difference."
         },
         {
-          "title": "Influence social change",
-          "description": "Set out our priorities for influencing social change and build on our participant research approach to influence change in structures, systems, and policies.",
-          "theme": "yellow"
+          "title": "Work and learn as one organisation",
+          "description": "Share what we know across teams, connect our insight and experience, and turn what we learn into better decisions and greater impact."
         },
         {
-          "title": "Deepen community involvement",
-          "description": "Grow our engagement with the community around us so that there is greater involvement in Toynbee Hall in a way that promotes inclusion and shifts power.",
-          "theme": "yellow"
+          "title": "Reach people differently",
+          "description": "Use partnerships, technology and different places to make support more accessible."
         },
         {
-          "title": "Build partnerships and learn together",
-          "description": "Set out our approach to collaboration, partnership, and learning, so that we can work collaboratively to build a thriving community, understand Toynbee Hall’s contribution to that goal, and recognise and respect the strengths and expertise of others.",
-          "theme": "yellow"
+          "title": "Build a sustainable Toynbee Hall",
+          "description": "Strengthen our finances, partnerships, infrastructure and use of our estate so our impact can endure."
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "eyebrow": "How we work together",
+      "heading": "Team",
+      "headingAccent": "Toynbee",
+      "intro": "Our values guide us. Team Toynbee is how we put them into practice every day.",
+      "columns": 2,
+      "items": [
+        {
+          "meta": "One team",
+          "title": "Together",
+          "description": "We work across boundaries, share information and support one another to achieve more as one team.",
+          "image": {
+            "src": "/images/collection/staff-day-together.jpg",
+            "alt": "A group of colleagues chatting and laughing together over coffee"
+          }
         },
         {
-          "title": "Strengthen our finances",
-          "description": "Develop a financial strategy to cover overheads and generate small annual surplus sufficient to replenish our free reserves, without leaving us unable to deliver to charitable purpose.",
-          "theme": "yellow"
+          "meta": "Believe in people",
+          "title": "Empower",
+          "description": "We trust people, share knowledge and help one another grow with confidence and ownership.",
+          "image": {
+            "src": "/images/collection/staff-day-smile.jpg",
+            "alt": "A smiling colleague listening during a staff day session"
+          }
         },
         {
-          "title": "Advance equity and anti-racism",
-          "description": "Embed our approach to diversity, inclusion, equity; commit to becoming an anti-racist organisation and ensure we are addressing systemic racism and discrimination across our work and our organisation.",
-          "theme": "yellow"
+          "meta": "Aim higher",
+          "title": "Ambitious",
+          "description": "We challenge ourselves to improve because the people and communities we work alongside deserve our best.",
+          "image": {
+            "src": "/images/collection/staff-day-listening.jpg",
+            "alt": "A colleague listening closely during a table discussion"
+          }
+        },
+        {
+          "meta": "Turn ideas into action",
+          "title": "Make it happen",
+          "description": "We take responsibility, turn ideas into action and follow through on what we say we will do.",
+          "image": {
+            "src": "/images/collection/event-writing.jpg",
+            "alt": "A person writing notes on a worksheet during a workshop"
+          }
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "heading": "How we’ll know we’re",
+      "headingAccent": "making progress",
+      "intro": "Our Playbook sets our organisation’s direction. Each year we will set measurable priorities and targets, report progress and publish what we learn: set annually, measured consistently, reported clearly and used to learn and adapt.",
+      "columns": 2,
+      "items": [
+        {
+          "meta": "People",
+          "title": "People are better off",
+          "description": "People experience greater financial security, stronger rights, better access to support and more control over the issues affecting their lives. We will track outcomes reported by people using our services and communities, alongside the practical and financial gains our work helps achieve."
+        },
+        {
+          "meta": "Change",
+          "title": "Our learning leads to change",
+          "description": "Experience and evidence from our services and communities influence decisions beyond the individual people we support. We will track where our evidence contributes to changes in services, practice, policy or wider systems."
+        },
+        {
+          "meta": "Reach",
+          "title": "More people can reach us",
+          "description": "People can access support in ways, places and channels that work for them. We will measure who we reach, where we reach them and whether people who face the greatest barriers are able to access our work."
+        },
+        {
+          "meta": "Strength",
+          "title": "Toynbee Hall is stronger",
+          "description": "A focused, connected and sustainable organisation with the people, partnerships, resources and infrastructure to create lasting impact. We will track our financial resilience, organisational effectiveness, partnerships, use of our estate and progress towards working and learning as one organisation."
         }
       ]
     },
     {
       "type": "resourceList",
-      "heading": "Read our Strategic Plan 2023–2026",
-      "intro": "This strategy is an evolution of our work over the last few years and a recognition of the challenges we and other charities face. It draws from consultation and discussion, as well as the thinking of current and previous colleagues. It also involves the ideas of some of the people who use our services and our peer researchers.",
+      "heading": "Our previous strategy",
+      "intro": "Our Playbook replaces our Strategic Plan 2023–2026, which stays available here as a dated record.",
       "resources": [
         {
           "title": "Strategic Plan 2023–2026",
@@ -142,12 +363,6 @@
             "src": "/images/live-site/strategy-plan-cover.png",
             "alt": "Cover of the Toynbee Hall Strategic Plan 2023–2026"
           }
-        },
-        {
-          "title": "Annual Report and Accounts 2022–23",
-          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/Tonybee-Hall-2022-23-Annual-Report-and-Accounts.pdf",
-          "format": "PDF",
-          "date": "2022–23"
         }
       ]
     },

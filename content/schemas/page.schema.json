@@ -1544,6 +1544,10 @@
         "image": {
           "$ref": "#/$defs/media"
         },
+        "banner": {
+          "enum": ["split", "full-bleed", "text"],
+          "description": "Page banner style. split (default): copy on the orange tint beside a full-height photograph. full-bleed: top-level pages, with the photograph filling the window behind white copy. text: informational pages such as policies, with no photograph."
+        },
         "blocks": {
           "$ref": "#/$defs/contentBlocks"
         },

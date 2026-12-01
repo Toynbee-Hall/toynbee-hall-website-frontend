@@ -5,9 +5,10 @@
   "intro": "Based in the East End of London since 1884, Toynbee Hall is a charity working alongside people facing poverty, injustice, and inequality to build a fairer East London.",
   "template": "brand",
   "image": {
-    "src": "/images/home/toynbee-hall-courtyard.jpg",
-    "alt": "Toynbee Hall’s historic brick building viewed from the courtyard"
+    "src": "/images/collection/staff-day-together.jpg",
+    "alt": "Colleagues chatting and laughing together over coffee at a Toynbee Hall staff day"
   },
+  "banner": "full-bleed",
   "blocks": [
     {
       "type": "statement",
@@ -86,7 +87,7 @@
       "items": [
         {
           "title": "Inclusive",
-          "description": "open-minded, transparent, convening and collaborative; seeking fresh and alternate perspectives",
+          "description": "We listen openly, seek different perspectives and make space for people to contribute.",
           "image": {
             "src": "/images/live-site/value-inclusive.png",
             "alt": ""
@@ -95,7 +96,7 @@
         },
         {
           "title": "Courageous",
-          "description": "principled, ambitious and acting with integrity",
+          "description": "We act with integrity, speak up when it matters and are willing to challenge ourselves and others.",
           "image": {
             "src": "/images/live-site/value-courageous.png",
             "alt": ""
@@ -104,7 +105,7 @@
         },
         {
           "title": "Empowering",
-          "description": "shifting power, sharing our knowledge, enabling people to take action for themselves",
+          "description": "We share knowledge, build confidence and help people have more control over decisions that affect them.",
           "image": {
             "src": "/images/live-site/value-empowering.png",
             "alt": ""

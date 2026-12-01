@@ -141,10 +141,12 @@ export type ListingPageContent = PageMeta & {
   items: Array<{ title: string; href: string; summary?: string; image?: Media; category?: string; date?: string; author?: string; location?: string; format?: string }>;
   blocks?: ContentBlock[];
 };
+/** Page banner styles for brand pages: 'split' (default), 'full-bleed' for top-level pages, 'text' for informational pages without a photograph */
+export type BannerStyle = 'split' | 'full-bleed' | 'text';
 /** A page built only from the brand inventory blocks, with the brand page banner (see /brand-content-block-inventory/) */
 export type BrandPageContent = PageMeta & {
   template: 'brand'; slug: string; route?: string; aliases?: string[]; title: string; intro: string;
-  eyebrow?: string; image: Media; blocks: ContentBlock[];
+  eyebrow?: string; image: Media; banner?: BannerStyle; blocks: ContentBlock[];
 };
 export type PageContent = BrandPageContent | StandardPageContent | ArticlePageContent | EventPageContent | ResourcePageContent | ListingPageContent;
 export type HomePageContent = { blocks: ContentBlock[] };

@@ -127,8 +127,14 @@ export default function StyleGuide() {
         <Example title="Homepage · Full-width photograph" use="White headline lines set in orange bands over a full-width background photograph, with the button underneath." wide>
           {homeHero && <BrandBlockRenderer block={{ ...homeHero, link: { label: 'I am looking for…', href: '/#looking-for' } }}/>}
         </Example>
-        <Example title="Page banner · Framed photograph" use="Every page opens with a white headline in an orange panel, with the text on the left, beside a photograph on an orange tint with a navy block shadow." wide>
-          <BrandPageBanner eyebrow={site.shared.pageEyebrow} title={aboutUs.title} intro={aboutUs.intro} image={aboutUs.image} headingLevel={3}/>
+        <Example title="Page banner · Full-bleed photograph" use="Top-level pages such as About us open with a photograph of people across the window, a navy shade and a large white headline, with the text on the left." wide>
+          <BrandPageBanner eyebrow={site.shared.pageEyebrow} title={aboutUs.title} intro={aboutUs.intro} image={aboutUs.image} variant="full-bleed" headingLevel={3}/>
+        </Example>
+        <Example title="Page banner · Split (default)" use="Other pages open with an orange headline and grey intro on the orange tint, beside a full-height photograph that runs to the window edge." wide>
+          <BrandPageBanner eyebrow={site.shared.pageEyebrow} title={aboutUs.title} intro={aboutUs.intro} image={aboutUs.image} variant="split" headingLevel={3}/>
+        </Example>
+        <Example title="Page banner · Text only" use="Informational pages such as policies, the sitemap and confirmation pages use the orange tint with no photograph." wide>
+          <BrandPageBanner eyebrow={site.shared.pageEyebrow} title={aboutUs.title} intro={aboutUs.intro} variant="text" headingLevel={3}/>
         </Example>
         <Example title="In-page split banner · Orange and photograph" use="Use the half-orange, half-photograph banner further down a page to introduce a section or highlight one action. A navy version is available." wide>
           {inventoryExamples.splitBanner && <BrandBlockRenderer block={inventoryExamples.splitBanner}/>}

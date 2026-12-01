@@ -17,7 +17,7 @@ Use a small number of page templates composed from these blocks:
 - **Venue page:** venue overview, space cards, facilities/access information, image gallery, testimonials, and enquiry CTA/form.
 - **Contact or enquiry page:** contact routes grouped by purpose, location details, and a suitable enquiry form where needed.
 
-The shared header, navigation, footer and standard page banners are part of the template. Standard pages use the framed photograph banner for both full-width and sidebar layouts. The half-orange, half-photograph banner is available further down a page as the `splitBanner` block. Main content aligns to the left gutter; supporting information sits to the right on desktop and stacks below on mobile.
+The shared header, navigation, footer and standard page banners are part of the template. Standard pages use the framed photograph banner for both full-width and sidebar layouts. Brand pages (`"template": "brand"`) choose one of three banner styles with the page-level `banner` field: `split` (default), `full-bleed` for top-level pages and `text` for informational pages without a photograph. The half-orange, half-photograph banner is available further down a page as the `splitBanner` block. Main content aligns to the left gutter; supporting information sits to the right on desktop and stacks below on mobile.
 
 ## Reusable blocks
 

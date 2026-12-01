@@ -6,9 +6,10 @@
   "intro": "Our participatory action research is led by people with lived experience, who choose the focus, gather the evidence and shape the solutions.",
   "template": "brand",
   "image": {
-    "src": "/images/live-site/research.jpg",
-    "alt": "Peer researchers working together at Toynbee Hall"
+    "src": "/images/collection/event-discussion.jpg",
+    "alt": "A woman speaking during a group discussion at Toynbee Hall"
   },
+  "banner": "full-bleed",
   "blocks": [
     {
       "type": "longForm",

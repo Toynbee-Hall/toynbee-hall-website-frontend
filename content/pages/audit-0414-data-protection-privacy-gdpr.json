@@ -9,6 +9,7 @@
     "src": "/images/home/toynbee-hall-courtyard.jpg",
     "alt": "Toynbee Hall’s Victorian red-brick building and courtyard garden"
   },
+  "banner": "text",
   "blocks": [
     {
       "type": "resourceList",

@@ -6,9 +6,10 @@
   "intro": "Free advice and support with debt, benefits, housing, employment, and consumer issues.",
   "template": "brand",
   "image": {
-    "src": "/images/live-site/advice.jpg",
-    "alt": "Private advice booths at the Toynbee Hall Advice Centre"
+    "src": "/images/collection/debt-free-advice-advisers.jpg",
+    "alt": "A Debt Free Advice adviser talking with a visitor at an information stand"
   },
+  "banner": "full-bleed",
   "blocks": [
     {
       "type": "cardGrid",

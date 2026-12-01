@@ -41,8 +41,11 @@
     "contentMaxWidth": "1240px",
     "pageGutterDesktop": "32px",
     "pageGutterMobile": "20px",
-    "sectionSpacingDesktop": "88px",
+    "sectionSpacingDesktop": "128px",
     "sectionSpacingMobile": "64px",
+    "blockGapDesktop": "80px",
+    "blockGapMobile": "40px",
+    "readingMeasure": "66ch",
     "cardGap": "14px"
   },
   "imagery": {

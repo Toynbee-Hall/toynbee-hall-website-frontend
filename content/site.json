@@ -7,7 +7,8 @@
   "strapline": "Working with communities in the East End since 1884",
   "headerLinks": [
     { "label": "Donate", "href": "/donate/", "primary": true },
-    { "label": "Work with us", "href": "/get-involved/corporate-partnerships/" },
+    { "label": "Careers", "href": "/get-involved/work-for-us/" },
+    { "label": "Our impact", "href": "/about-us/our-impact/" },
     { "label": "Contact us", "href": "/contact-us/" }
   ],
   "footer": {

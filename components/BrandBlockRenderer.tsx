@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import type { ContentBlock, Link, Media, TintTheme } from '../content/types';
+import type { BannerStyle, ContentBlock, Link, Media, TintTheme } from '../content/types';
 import Timeline from './Timeline';
 import HeroVideo from './HeroVideo';
 import InlineLinks from './InlineLinks';
@@ -8,8 +8,8 @@ import InlineLinks from './InlineLinks';
  * Renders the shared content blocks using only the Toynbee Hall Brand Guidelines (2024):
  * the six-colour palette plus black and white (solids or tints), Outfit Light headings,
  * navy subheads, grey body copy, short orange rules, tinted panels, highlight bands and
- * linear icons in orange roundels. No text sits over photographs and the logo device is
- * never used as decoration. Styles live in app/brand-inventory.css, scoped to `.bi`.
+ * linear icons in orange roundels. Text sits over a photograph only in the full-bleed page banner
+ * and the hero, always on a navy shade, and the logo device is never used as decoration. Styles live in app/brand-inventory.css, scoped to `.bi`.
  */
 
 const slugify = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -62,20 +62,25 @@ const tintFor = (theme: TintTheme | undefined, index: number, cycle: boolean) =>
   cycle ? (['yellow', 'jade', 'blue'] as const)[index % 3] : theme ?? 'blue';
 
 /**
- * The page banner from standard pages such as /free-advice/: an orange panel with the page title,
- * beside a photograph framed on an orange tint and offset by an orange block shadow.
- * The site version also shows the logo device as a watermark; it is left out here because the
- * guidelines do not use the device as decoration.
+ * The brand page banner, in three styles chosen from /banner-options/. Text is always left aligned.
+ * - 'split' (default): copy on the orange tint, the photograph at full height to the window edge.
+ * - 'full-bleed': for top-level pages; the photograph fills the window with a navy shade behind white copy.
+ * - 'text': for informational pages such as policies; no photograph.
  */
-export function BrandPageBanner({ eyebrow, title, intro, image, headingLevel = 1 }: { eyebrow?: string; title: string; intro?: string; image: Media; headingLevel?: 1 | 3 }) {
+export function BrandPageBanner({ eyebrow, title, intro, image, variant = 'split', headingLevel = 1 }: { eyebrow?: string; title: string; intro?: string; image?: Media; variant?: BannerStyle; headingLevel?: 1 | 3 }) {
   const Title = headingLevel === 3 ? 'h3' : 'h1';
-  return <header className="bi-page-banner">
-    <div className="bi-page-banner-copy">
-      {eyebrow && <Label>{eyebrow}</Label>}
-      <Title>{title}</Title>
-      {intro && <p>{intro}</p>}
-    </div>
-    <Figure image={image} className="bi-page-banner-media"/>
+  const style = variant === 'text' || !image ? 'text' : variant;
+  const copy = <div className="bi-page-banner-copy">
+    {style === 'text' && <span className="bi-rule" aria-hidden="true"/>}
+    {eyebrow && <Label>{eyebrow}</Label>}
+    <Title>{title}</Title>
+    {intro && <p>{intro}</p>}
+  </div>;
+  const media = image && <figure className="bi-figure bi-page-banner-media"><img src={image.src} alt={image.alt}/></figure>;
+  return <header className={`bi-page-banner bi-page-banner-${style}`}>
+    {style === 'split' && <>{copy}{media}</>}
+    {style === 'full-bleed' && <>{media}<div className="bi-page-banner-inner">{copy}</div></>}
+    {style === 'text' && <div className="bi-page-banner-inner">{copy}</div>}
   </header>;
 }
 

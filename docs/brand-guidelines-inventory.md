@@ -19,7 +19,7 @@
 - Grey text on white or on pastel backgrounds, to reduce glare.
 - Black text on orange, light blue, yellow and jade.
 - White text on black and navy.
-- White text on orange and jade only at 18pt (24px) or larger. Exceptions: the orange split banner and the page banner use white for all their copy, including labels and supporting text.
+- White text on orange and jade only at 18pt (24px) or larger. Exceptions: the orange split banner uses white for all its copy, including labels and supporting text, and the full-bleed page banner sets all its copy in white on a navy shade over the photograph.
 
 **Type.**
 
@@ -32,7 +32,10 @@
 
 **Layout motifs.**
 
-- Page banner (Collection 1, from Help and Advice at `/free-advice/`): a white headline, label and summary in an orange panel, beside a photograph on an orange tint, offset by an 8px navy block shadow. It is rendered by `BrandPageBanner` in `components/BrandBlockRenderer.tsx`, because it is page furniture, not a content block. The site version's logo-device watermark and the dash before the label are left out.
+- Page banner: rendered by `BrandPageBanner` in `components/BrandBlockRenderer.tsx`, because it is page furniture, not a content block. Three styles, chosen per page with the brand page `banner` field (see `/banner-options/`), all with left-aligned text:
+  - `split` (default): an orange headline and grey intro on the orange tint, beside a full-height photograph running to the window edge.
+  - `full-bleed`: for top-level pages (About us, Help and Advice, What’s on, Our Community Centre, Our research, Support us, Venue hire). The photograph fills the window; a navy shade keeps the white label, headline and intro readable, with a short orange rule above.
+  - `text`: for informational pages (policies, accessibility, the sitemap, consent and confirmation pages). The orange tint with no photograph.
 - Client quotes (`quoteGrid`): light blue tint cards with a 4px orange top rule, an orange opening quotation mark, grey 18px quote text, and the name in navy SemiBold after a short orange rule. Three across on desktop, one per row below 900px.
 - Section headings in a single colour, orange. A heading accent is joined to the heading, not set in a second colour.
 - Mission statement: a white section, with an orange headline, grey text and a navy button. Solid orange was too bold and bright at this size.
@@ -75,11 +78,11 @@ On the `brand-guidelines-inventory` branch, the homepage (`app/page.tsx`) render
 
 ## Brand page template
 
-Pages with `"template": "brand"` render through `components/BrandPageTemplate.tsx`. Each one opens with the brand page banner (title, intro and a required `image`, with an optional `eyebrow`), followed by the page's blocks rendered by `BrandBlockRenderer`. The banner's tint runs the full window width. Blocks sit in `.bi-section` wrappers, which are shared with the homepage. The newsletter signup also runs full width. Brand pages have no sidebar and no closing page call to action. The page banner always keeps its text on the left, where visitors look first, with the photograph on the right. As on the homepage, the mission statement is centred, blocks with `"align": "center"` centre their headings (About us: values and Explore Toynbee Hall; Help and Advice: the service cards, client quotes and the closing callout), and sections rise into view on scroll.
+Pages with `"template": "brand"` render through `components/BrandPageTemplate.tsx`. Each one opens with the brand page banner (title, intro and a required `image`, with an optional `eyebrow` and an optional `banner` style: `split`, `full-bleed` or `text`), followed by the page's blocks rendered by `BrandBlockRenderer`. The banner's tint runs the full window width. Blocks sit in `.bi-section` wrappers, which are shared with the homepage. The newsletter signup also runs full width. Brand pages have no sidebar and no closing page call to action. The page banner always keeps its text on the left, where visitors look first: in the split style the photograph sits on the right, and in the full-bleed style the copy sits at the lower left of the photograph. As on the homepage, the mission statement is centred, blocks with `"align": "center"` centre their headings (About us: values and Explore Toynbee Hall; Help and Advice: the service cards, client quotes and the closing callout), and sections rise into view on scroll.
 
 `/about-us/` (`content/pages/about-us.json`) uses it, with the same live-site wording and links, in this order:
 
-1. Page banner with the courtyard photograph
+1. Full-bleed page banner with a staff day photograph
 2. Mission statement, introducing "Our vision" and linking to the impact report
 3. Two-photo gallery
 4. Rich text for "Our mission"

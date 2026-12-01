@@ -8,6 +8,7 @@
     "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/07/MicrosoftTeams-image-4-scaled.jpg",
     "alt": "Toynbee Hall and Cleary Gottlieb teams at the London Legal Walk 2024"
   },
+  "banner": "full-bleed",
   "blocks": [
     {
       "type": "cardGrid",

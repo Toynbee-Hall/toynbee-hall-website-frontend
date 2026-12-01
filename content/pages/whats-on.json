@@ -9,6 +9,7 @@
     "src": "/images/live-site/yoga.jpg",
     "alt": "A group taking part in seated exercise at the Community Centre"
   },
+  "banner": "full-bleed",
   "blocks": [
     {
       "type": "resourceList",
