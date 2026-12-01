@@ -2,93 +2,88 @@
   "slug": "audit-511-hospitality-connect",
   "route": "/research/hospitality-connect/",
   "title": "Hospitality Connect",
-  "intro": "The role of local hospitality businesses in connecting lives and building communitiesLoneliness has been identified as a major issue among older adults in the UK, affecting an estimated 1.4 million in the UK. In collaboration with the University of Surrey, as part of the UKRI’s Health Ageing Challenge, Toynbee Hall supported a group of… Read more",
+  "eyebrow": "Research",
+  "intro": "How local cafes and pubs can help connect older people and build communities: a participatory action research project with the University of Surrey.",
+  "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/cropped-Pandemic-Stories-cover-image.jpg",
-    "alt": "Pandemic Stories Full Findings"
+    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/toolkit-for-age-inclusive-hospitality-venues-1-images-0-scaled.jpg",
+    "alt": "Cover of the toolkit for age-inclusive hospitality venues"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
     {
       "type": "longForm",
       "sections": [
         {
-          "type": "heading",
-          "level": 3,
-          "text": "The role of local hospitality businesses in connecting lives and building communities"
+          "type": "paragraph",
+          "text": "Loneliness is a major issue for older adults in the UK, affecting an estimated 1.4 million people."
         },
         {
           "type": "paragraph",
-          "text": "Loneliness has been identified as a major issue among older adults in the UK, affecting an estimated 1.4 million in the UK. In collaboration with the University of Surrey, as part of the UKRI’s Health Ageing Challenge, Toynbee Hall supported a group of peer researchers aged 60+ to conduct PAR to explore how cafes and pubs can play an influential role as third spaces in supporting social connections for older people within communities. Peer researchers worked with community members, hospitality professionals, policy makers, and local business owners to co-design a toolkit for age-inclusive venues. Currently over the course of 2025 our peer researchers will be continuing their work with the University of Surrey on a follow up evaluation of the toolkit.",
+          "text": "With the University of Surrey, as part of UKRI’s Healthy Ageing Challenge, Toynbee Hall supported a group of peer researchers aged 60 and over to explore how cafes and pubs can act as “third spaces” that support older people’s social connections in their communities. The peer researchers worked with community members, hospitality professionals, policymakers and local business owners to co-design a toolkit for age-inclusive venues. The project ran in 2023.",
           "links": [
             {
               "text": "University of Surrey",
               "href": "https://www.surrey.ac.uk/research-projects/hospitality-connect-role-local-hospitality-businesses-connecting-lives-and-building-communities"
-            },
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Follow-up evaluation"
+        },
+        {
+          "type": "paragraph",
+          "text": "From September 2024 to December 2025, our peer researchers worked with the University of Surrey on Age Inclusive Hospitality, an evaluation of the toolkit in practice.",
+          "links": [
             {
-              "text": "UKRI’s Health Ageing Challenge",
-              "href": "https://www.ageing-sbdrp.co.uk"
-            },
-            {
-              "text": "follow up evaluation of the toolkit",
+              "text": "Age Inclusive Hospitality",
               "href": "https://www.surrey.ac.uk/research-projects/age-inclusive-hospitality-aih"
             }
           ]
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/toolkit-for-age-inclusive-hospitality-venues-1-images-0-scaled.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-Pandemic-Stories-003_Page_01.jpg"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Download the Toolkit"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Download the Project Report"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Watch our short film"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Hospitality Connect: A short film"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Find out more about our other research projects"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.uk",
-          "links": [
-            {
-              "text": "research@toynbeehall.org.uk",
-              "href": "mailto:research@toynbeehall.org.uk"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Subscribe to our monthly e-newsletter and keep up to date with our latest research"
-        },
-        {
-          "type": "paragraph",
-          "text": "Please complete the fields below:"
         }
       ]
+    },
+    {
+      "type": "resourceList",
+      "heading": "Project outputs",
+      "resources": [
+        {
+          "title": "Toolkit for age-inclusive hospitality venues",
+          "href": "https://www.surrey.ac.uk/sites/default/files/2023-11/toolkit-for-age-inclusive-hospitality-venues.pdf",
+          "format": "PDF",
+          "date": "November 2023",
+          "summary": "Practical steps venues can take to welcome older customers and support social connection."
+        },
+        {
+          "title": "Hospitality Connect end of project report",
+          "href": "https://www.surrey.ac.uk/sites/default/files/2023-11/end-of-project-report.pdf",
+          "format": "PDF",
+          "date": "November 2023",
+          "summary": "What the research found and how the toolkit was developed."
+        },
+        {
+          "title": "Hospitality Connect: a short film",
+          "href": "https://www.youtube.com/watch?v=kTJfoXQNSsU",
+          "format": "Video",
+          "summary": "Peer researchers and venue owners talk about the project."
+        },
+        {
+          "title": "Reflections from Dr Lorna Wang",
+          "href": "https://ageing-better.org.uk/blogs/thriving-together-how-hospitality-can-support-older-people",
+          "format": "Blog",
+          "summary": "How hospitality can support older people, from the Centre for Ageing Better."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "heading": "Find out more about our research",
+      "body": "To learn more about our work, or to talk about working with us, email research@toynbeehall.org.uk.",
+      "link": {
+        "label": "Browse our research library",
+        "href": "/research/research-library-2/"
+      }
     }
   ]
 }

@@ -2,6 +2,7 @@
   "slug": "audit-442-free-advice",
   "route": "/free-advice/",
   "title": "Help and Advice",
+  "eyebrow": "Advice",
   "intro": "Free advice and support with debt, benefits, housing, employment, and consumer issues.",
   "template": "brand",
   "image": {
@@ -27,7 +28,7 @@
         },
         {
           "title": "Benefits",
-          "description": "We can help you with applications for a range of benefits and help you maximise your income.",
+          "description": "Help with benefit applications for Tower Hamlets residents, so you can maximise your income.",
           "href": "/free-advice/benefits/",
           "linkLabel": "More info",
           "theme": "blue",
@@ -60,7 +61,7 @@
         },
         {
           "title": "Consumer advice",
-          "description": "We can offer consumer advice on goods and services where things have gone wrong.",
+          "description": "Consumer advice on goods and services is available through City Advice, for people who live in the City of London.",
           "href": "/cityadvice/consumer-rights/",
           "linkLabel": "More info",
           "theme": "blue",
@@ -74,9 +75,9 @@
     {
       "type": "infoPanel",
       "theme": "orange",
-      "heading": "Are you a City of London resident?",
+      "heading": "Do you live in the City of London?",
       "paragraphs": [
-        "We have a dedicated City Advice service for residents or tenants of the City of London."
+        "Our City Advice service gives free advice on a wide range of issues to people who live in the City of London Square Mile or on a City of London estate."
       ],
       "link": {
         "label": "Explore City Advice",
@@ -101,23 +102,12 @@
         },
         {
           "title": "Give us a call",
-          "description": "Call 0800 808 5701, Monday to Friday, 10am–4pm.",
+          "description": "Call 0800 808 5701 and our Customer Care Team will direct you to the right service.",
           "href": "tel:08008085701",
           "linkLabel": "Call 0800 808 5701",
           "theme": "blue",
           "image": {
             "src": "/images/advice-icons/phone.svg",
-            "alt": ""
-          }
-        },
-        {
-          "title": "Complete the online form",
-          "description": "Send us a message and a member of our team will get back to you.",
-          "href": "https://www.toynbeehall.org.uk/free-advice/",
-          "linkLabel": "Open the advice form",
-          "theme": "blue",
-          "image": {
-            "src": "/images/advice-icons/online-form.svg",
             "alt": ""
           }
         }
@@ -129,7 +119,7 @@
       "items": [
         {
           "label": "Request a debt advice callback",
-          "href": "https://debtfreeadvice.com/getadvice"
+          "href": "https://debtfreeadvice.com/get-advice"
         },
         {
           "label": "Housing advice",
@@ -171,12 +161,12 @@
     },
     {
       "type": "callout",
-      "heading": "Contact the advice team",
+      "heading": "Not sure where to start?",
       "align": "center",
-      "body": "If you’re unsure where to start, use the advice form and the team can point you in the right direction.",
+      "body": "Email advice@toynbeehall.org.uk with your name, where you live and a short summary of the problem, and the team will point you in the right direction.",
       "link": {
-        "label": "Open the advice form",
-        "href": "https://www.toynbeehall.org.uk/free-advice/"
+        "label": "Email the advice team",
+        "href": "mailto:advice@toynbeehall.org.uk"
       }
     }
   ]

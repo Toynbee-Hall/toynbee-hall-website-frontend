@@ -2,57 +2,128 @@
   "slug": "audit-546-support-us",
   "route": "/support-us/",
   "title": "Support us",
-  "intro": "Help Toynbee Hall support people and communities across East London. Explore ways to give, raise funds or volunteer.",
+  "intro": "Your support makes a world of difference to the individuals, families and communities we work with. There are lots of ways to get involved.",
+  "template": "brand",
   "image": {
-    "src": "/images/live-site/support.jpg",
-    "alt": "Supporters in orange shirts gathered on the steps outside a stone building"
+    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/07/MicrosoftTeams-image-4-scaled.jpg",
+    "alt": "Toynbee Hall and Cleary Gottlieb teams at the London Legal Walk 2024"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
     {
       "type": "cardGrid",
-      "heading": "Ways to get involved",
+      "heading": "Ways to support us",
+      "columns": 3,
       "items": [
         {
-          "title": "Make a donation",
-          "description": "Support our advice services, community programmes and research.",
+          "title": "Donate",
+          "description": "Give online, by post or by bank transfer, as a one-off or regular gift.",
           "href": "/donate/",
-          "theme": "orange"
+          "linkLabel": "Make a donation"
         },
         {
           "title": "Fundraise for us",
-          "description": "Bring people together to raise money for our work.",
-          "href": "/fundraise-for-us/",
-          "theme": "jade"
+          "description": "From coffee mornings to marathons, there are lots of fun ways to raise money for local communities.",
+          "href": "/get-involved/support-us/fundraise-for-us/",
+          "linkLabel": "Start fundraising",
+          "image": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/04/cropped-IMG_20220403_090356-1414x1080-1.jpg",
+            "alt": "Toynbee Hall supporters taking part in a sponsored run"
+          }
         },
         {
           "title": "Volunteer",
-          "description": "Find ways to give your time and skills.",
-          "href": "/volunteer/",
-          "theme": "blue"
+          "description": "Find a volunteering opportunity that suits you and make a difference in your community.",
+          "href": "/get-involved/volunteer/",
+          "linkLabel": "Volunteer with us",
+          "image": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/07/cropped-toynebee-219.jpg",
+            "alt": "A Community Centre volunteer"
+          }
         },
         {
           "title": "Corporate partnerships",
-          "description": "Explore how your organisation can work with Toynbee Hall.",
-          "href": "/corporate-partnerships/",
-          "theme": "yellow"
+          "description": "Work with us through pro bono support, employee fundraising, volunteering or a strategic partnership that meets your corporate responsibility goals.",
+          "href": "/get-involved/corporate-partnerships/",
+          "linkLabel": "Partner with us",
+          "image": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/03/cropped-ToynbeeGottliebGroup02-240305.jpg",
+            "alt": "Toynbee Hall’s advice team with Cleary Gottlieb colleagues celebrating the Free Legal Advice Centre"
+          }
+        },
+        {
+          "title": "Leave a gift in your will",
+          "description": "A gift in your will can give the next generation in the East End a better future.",
+          "href": "/get-involved/support-us/leave-a-gift-in-your-will/",
+          "linkLabel": "About gifts in wills"
         }
       ]
     },
     {
       "type": "linkList",
-      "heading": "For our supporters",
+      "heading": "Our promise to supporters",
       "items": [
         {
           "label": "Our commitment to our supporters",
-          "href": "/our-commitment-to-our-supporters/"
+          "href": "/get-involved/support-us/our-commitment-to-our-supporters/",
+          "description": "How we treat our supporters and handle complaints."
         },
         {
-          "label": "Contact the fundraising team",
-          "href": "mailto:fundraising@toynbeehall.org.uk"
+          "label": "Privacy notice",
+          "href": "/data-protection-privacy-gdpr/",
+          "description": "How we use and protect your personal data."
         }
       ]
+    },
+    {
+      "type": "contactRoutes",
+      "heading": "Contact our fundraising team",
+      "contacts": [
+        {
+          "name": "Fundraising team",
+          "phone": "020 7392 2949",
+          "email": "fundraising@toynbeehall.org.uk",
+          "address": "The Fundraising Team, Toynbee Hall, 28 Commercial Street, London, E1 6LS"
+        }
+      ]
+    },
+    {
+      "type": "newsletterSignup",
+      "heading": "Sign up to our e-newsletter",
+      "paragraphs": [
+        "Subscribe to our quarterly e-newsletter to stay up to date with our work."
+      ],
+      "privacy": {
+        "text": "Toynbee Hall needs the contact information you provide to contact you with the latest news, events and updates. You may unsubscribe from these communications at any time. For information on how to unsubscribe, as well as our privacy practices and commitment to protecting your privacy, you can read our",
+        "link": {
+          "label": "data protection policy here.",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/09/Data-Protection-Policy-v3.0.pdf"
+        }
+      },
+      "instructions": "Please complete the fields below:",
+      "fields": [
+        {
+          "name": "email",
+          "label": "Your email address",
+          "type": "email",
+          "required": true,
+          "autoComplete": "email"
+        },
+        {
+          "name": "firstName",
+          "label": "First name",
+          "type": "text",
+          "required": true,
+          "autoComplete": "given-name"
+        },
+        {
+          "name": "lastName",
+          "label": "Last name",
+          "type": "text",
+          "required": true,
+          "autoComplete": "family-name"
+        }
+      ],
+      "submitLabel": "Subscribe"
     }
   ]
 }

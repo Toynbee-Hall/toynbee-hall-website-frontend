@@ -2,60 +2,110 @@
   "slug": "audit-444-benefits",
   "route": "/free-advice/benefits/",
   "title": "Help with benefit applications",
-  "intro": "We can help Tower Hamlets residents navigate the benefits system and apply for a range of benefits to help you maximise your income and get your full benefit entitlement. You may be eligible for payments such as: • Personal Independence Payments (PIP) • Attendance Allowance (AA) • Disability Living Allowance for disabled children (DLA) •… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "eyebrow": "Advice",
+  "intro": "We help Tower Hamlets residents through the benefits system and apply for the benefits they’re entitled to, so they can maximise their income.",
+  "template": "brand",
+  "image": {
+    "src": "/images/live-site/advice.jpg",
+    "alt": "Private advice booths at the Toynbee Hall Advice Centre"
+  },
   "blocks": [
+    {
+      "type": "infoPanel",
+      "theme": "orange",
+      "heading": "This service is for Tower Hamlets residents only",
+      "paragraphs": [
+        "If you live somewhere else, our other advice services may be able to help."
+      ],
+      "link": {
+        "label": "Find other advice services",
+        "href": "/free-advice/"
+      }
+    },
     {
       "type": "longForm",
       "sections": [
         {
           "type": "heading",
           "level": 2,
-          "text": "We can help Tower Hamlets residents navigate the benefits system and apply for a range of benefits to help you maximise your income and get your full benefit entitlement."
+          "text": "Benefits we can help you apply for"
         },
         {
-          "type": "paragraph",
-          "text": "You may be eligible for payments such as:"
+          "type": "list",
+          "items": [
+            "Personal Independence Payment (PIP)",
+            "Attendance Allowance",
+            "Disability Living Allowance for disabled children",
+            "Pension Credit",
+            "Council Tax Reduction",
+            "Carer’s Allowance",
+            "Universal Credit"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "contactRoutes",
+      "heading": "Get help with a benefit application",
+      "contacts": [
+        {
+          "name": "Tower Hamlets Advice",
+          "phone": "0800 808 5701",
+          "email": "advice@toynbeehall.org.uk"
+        }
+      ]
+    },
+    {
+      "type": "linkList",
+      "heading": "Other benefits advice",
+      "items": [
+        {
+          "label": "Macmillan Benefits Advice",
+          "href": "/macmillan-benefits-advice/",
+          "description": "For people with a diagnosis of cancer in Tower Hamlets, Newham, Hackney and the City of London."
         },
         {
-          "type": "paragraph",
-          "text": "• Personal Independence Payments (PIP) • Attendance Allowance (AA) • Disability Living Allowance for disabled children (DLA) • Pension Credit • Council Tax Reduction • Carers Allowance • Universal Credit."
+          "label": "City Advice benefits advice",
+          "href": "/cityadvice/welfare-benefits-advice/",
+          "description": "For people who live in the City of London."
+        }
+      ]
+    },
+    {
+      "type": "enquiryForm",
+      "heading": "Need help with something else?",
+      "intro": "Send us a message and we’ll find out how we can help.",
+      "submitLabel": "Send message",
+      "privacy": {
+        "label": "How we use your details",
+        "href": "/data-protection-privacy-gdpr/"
+      },
+      "fallbackLink": {
+        "label": "Use the form on the current website",
+        "href": "https://www.toynbeehall.org.uk/free-advice/benefits/"
+      },
+      "fields": [
+        {
+          "name": "name",
+          "label": "Your name",
+          "type": "text",
+          "required": true
         },
         {
-          "type": "heading",
-          "level": 2,
-          "text": "For help with benefit applications, please call 0800 808 5701 or email advice@toynbeehall.org.uk"
+          "name": "email",
+          "label": "Your email",
+          "type": "email",
+          "required": true
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "PLEASE NOTE: This service is for Tower Hamlets residents ONLY."
+          "name": "subject",
+          "label": "Subject",
+          "type": "text"
         },
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Contact us"
-        },
-        {
-          "type": "paragraph",
-          "text": "Do you need help with something else? Please complete our form and find out how we can help."
-        },
-        {
-          "type": "paragraph",
-          "text": "Your Name (required)"
-        },
-        {
-          "type": "paragraph",
-          "text": "Your Email (required)"
-        },
-        {
-          "type": "paragraph",
-          "text": "Subject"
-        },
-        {
-          "type": "paragraph",
-          "text": "Your Message"
+          "name": "message",
+          "label": "Your message",
+          "type": "textarea"
         }
       ]
     }

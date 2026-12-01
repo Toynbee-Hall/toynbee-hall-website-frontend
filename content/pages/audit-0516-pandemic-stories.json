@@ -1,99 +1,109 @@
 {
   "slug": "audit-516-pandemic-stories",
   "route": "/research/pandemic-stories/",
-  "title": "Pandemic Stories – The impact of Covid-19",
-  "intro": "Pandemic StoriesThe impact of Covid-19 A Participatory Action Research project exploring the experiences of Londoners disproportionately affected by the COVID-19 crisis and their policy recommendations for a fairer future for all. Pandemic Stories, supported by Thrive LDN, is about community-led action by people with lived experience of surviving the pandemic in the hardest of circumstances.… Read more",
+  "title": "Pandemic Stories",
+  "eyebrow": "Research",
+  "intro": "Participatory action research into the experiences of Londoners hardest hit by the COVID-19 crisis, and their policy recommendations for a fairer future. Published August 2021.",
+  "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/cropped-Pandemic-Stories-cover-image.jpg",
-    "alt": "Pandemic Stories Full Findings"
+    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/03/cropped-Pandemic-Stories-tall-1.jpg",
+    "alt": "East London skyline at sunrise with the Pandemic Stories heading and a microphone icon"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
+    {
+      "type": "infoPanel",
+      "theme": "blue",
+      "heading": "Completed research",
+      "paragraphs": [
+        "Pandemic Stories finished in 2021. Its findings describe Londoners’ experiences during the COVID-19 pandemic and are not current service guidance."
+      ]
+    },
+    {
+      "type": "resourceList",
+      "heading": "Read and listen",
+      "resources": [
+        {
+          "title": "Pandemic Stories: full report",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/08/Pandemic-Stories-Full-Report-August-2021.pdf",
+          "format": "PDF",
+          "date": "August 2021",
+          "cover": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/08/cropped-Pandemic-Stories-003_Page_01.jpg",
+            "alt": "Cover of the Pandemic Stories report"
+          }
+        },
+        {
+          "title": "Executive summary",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/03/Thrive-ToynbeeHall-Pandemic-Stories-report.pdf",
+          "format": "PDF",
+          "date": "March 2021"
+        },
+        {
+          "title": "The Pandemic Stories podcast",
+          "href": "https://creators.spotify.com/pod/show/pandemicstories",
+          "format": "Podcast, 3 episodes",
+          "date": "March 2021"
+        }
+      ]
+    },
     {
       "type": "longForm",
       "sections": [
         {
           "type": "heading",
           "level": 2,
-          "text": "The impact of Covid-19"
+          "text": "About the project"
         },
         {
           "type": "paragraph",
-          "text": "A Participatory Action Research project exploring the experiences of Londoners disproportionately affected by the COVID-19 crisis and their policy recommendations for a fairer future for all. Pandemic Stories, supported by Thrive LDN, is about community-led action by people with lived experience of surviving the pandemic in the hardest of circumstances."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/08/cropped-Pandemic-Stories-003_Page_01.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-Pandemic-Stories-003_Page_01.jpg"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Download the Report"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Download the Executive Summary"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Listen to the podcast"
-        },
-        {
-          "type": "paragraph",
-          "text": "Pandemic Stories is a new series of podcasts from Toynbee Hall, supported by Thrive LDN, looking at the disproportionate impact coronavirus is having on Londoners hardest hit because of low income, disability, racial background, or housing. Hosted by Halima Begum, CEO of The Runnymede Trust, and Toynbee Hall Trustee, the researchers discuss the findings from their participatory action research project and the impact on their lives of the COVID-19 crisis. You can read the findings from the research in the report above."
-        },
-        {
-          "type": "paragraph",
-          "text": "In the first episode we discuss how the shame families feel when they cannot cope financially is damaging their sense of self-worth. Halima is joined by Peer Researchers Anwar, Agustina and Jennifer."
-        },
-        {
-          "type": "paragraph",
-          "text": "In episode 2, we discuss how many Londoners are under pressure to support friends and family through the crisis, but how this isn’t a sustainable long-term solution. Halima is joined by Peer Researchers: Angela, Ashrafia, Jennifer and Siraj."
-        },
-        {
-          "type": "paragraph",
-          "text": "In this episode, we discuss how the feeling of powerlessness over future finances and employment is driving anxiety in working age people. Halima is joined by Peer Researchers, Kamrul, Laura and Siraj and guests: Professor Mauricio Avendano, Professor of Public Policy and Global Health and Head of the Department of Global Health and Social Medicine Kings College London and Dr Sotiris Vandoros, Reader in Health Economics at King’s Business School, King’s College London."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/03/cropped-Pandemic-Stories-tall-1.jpg",
-            "alt": "East London skyline at sunrise with Pandemic Stories heading and icon of microphone",
-            "caption": "Pandemic Stories tall"
-          }
+          "text": "Pandemic Stories, supported by Thrive LDN, was community-led action by people with lived experience of surviving the pandemic in the hardest circumstances. It explored the experiences of Londoners disproportionately affected by the COVID-19 crisis, and their recommendations for a fairer future for all."
         },
         {
           "type": "heading",
           "level": 2,
-          "text": "Find out more about our other research projects"
+          "text": "The podcast"
         },
         {
           "type": "paragraph",
-          "text": "If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.uk",
-          "links": [
-            {
-              "text": "research@toynbeehall.org.uk",
-              "href": "mailto:research@toynbeehall.org.uk"
-            }
-          ]
+          "text": "In 2021 we made a three-part podcast series, supported by Thrive LDN, about the disproportionate impact the coronavirus pandemic had on Londoners hardest hit because of low income, disability, racial background or housing. It was hosted by Halima Begum, then Chief Executive of the Runnymede Trust and a Toynbee Hall trustee. The peer researchers discussed their findings and the impact of the crisis on their own lives."
         },
         {
           "type": "heading",
-          "level": 2,
-          "text": "Subscribe to our monthly e-newsletter and keep up to date with our latest research"
+          "level": 3,
+          "text": "Episode 1: Shame"
         },
         {
           "type": "paragraph",
-          "text": "Please complete the fields below:"
+          "text": "How the shame families felt when they could not cope financially damaged their sense of self-worth. With peer researchers Anwar, Agustina and Jennifer."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Episode 2: Pressure to support others"
+        },
+        {
+          "type": "paragraph",
+          "text": "How many Londoners were under pressure to support friends and family through the crisis, and why this was not a sustainable long-term solution. With peer researchers Angela, Ashrafia, Jennifer and Siraj."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Episode 3: Powerlessness"
+        },
+        {
+          "type": "paragraph",
+          "text": "How feeling powerless over future finances and employment drove anxiety in working-age people. With peer researchers Kamrul, Laura and Siraj, and guests Professor Mauricio Avendano and Dr Sotiris Vandoros of King’s College London."
         }
       ]
+    },
+    {
+      "type": "callout",
+      "heading": "Find out more about our research",
+      "body": "To learn more about our work, or to talk about working with us, email research@toynbeehall.org.uk.",
+      "link": {
+        "label": "Browse our research library",
+        "href": "/research/research-library-2/"
+      }
     }
   ]
 }

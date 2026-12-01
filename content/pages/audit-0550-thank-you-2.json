@@ -2,47 +2,51 @@
   "slug": "audit-550-thank-you-2",
   "route": "/thank-you-2/",
   "title": "Thank you",
-  "intro": "Your donation today will change lives. With a growing need for our services and support your gift today will open the door of opportunity and knowledge to some of the most vulnerable in our community. Thank you. Tell your friends Why not share your donation with your friends and tell them all… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "eyebrow": "Support us",
+  "intro": "Your donation today will change lives.",
+  "template": "brand",
+  "image": {
+    "src": "/images/live-site/support.jpg",
+    "alt": "Toynbee Hall supporters"
+  },
+  "noindex": true,
   "blocks": [
     {
       "type": "longForm",
       "sections": [
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Your donation today will change lives."
+          "type": "paragraph",
+          "text": "With a growing need for our services, your gift will open the door to opportunity and knowledge for some of the most vulnerable people in our community. Thank you."
         },
         {
           "type": "heading",
-          "level": 3,
-          "text": "With a growing need for our services and support your gift today will open the door of opportunity and knowledge to some of the most vulnerable in our community. Thank you."
-        },
-        {
-          "type": "heading",
-          "level": 3,
+          "level": 2,
           "text": "Tell your friends"
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Why not share your donation with your friends and tell them all about Toynbee Hall’s work?"
+          "type": "paragraph",
+          "text": "Why not tell your friends about your donation and Toynbee Hall’s work? Use one of these messages, or write your own:"
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "You can use the sample tweets below or make it more personal – whatever you like!"
+          "type": "list",
+          "items": [
+            "“I just donated to @ToynbeeHall to help build a future without poverty.”",
+            "“I just donated to @ToynbeeHall because…”"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "linkList",
+      "heading": "Find out more",
+      "items": [
+        {
+          "label": "Our impact",
+          "href": "/about-us/our-impact/"
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "“I just donated to @ToynbeeHall to help build a future without poverty.”"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "“I just donated to @ToynbeeHall because [insert reason here]”"
+          "label": "Other ways to support us",
+          "href": "/support-us/"
         }
       ]
     }

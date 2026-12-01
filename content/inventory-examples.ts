@@ -27,7 +27,7 @@ export const editorialExamples = {
       alt: 'Community Centre participants holding up colourful artwork',
     }],
     imagePosition: 'right',
-    link: { label: 'Explore the Community Centre', href: '/community-centre/' },
+    link: { label: 'Explore the Community Centre', href: '/community-services/' },
   },
   connectedSteps: {
     type: 'steps',
@@ -90,8 +90,8 @@ export const inventoryExamples: Record<string, ContentBlock | undefined> = {
     type: 'impactStats',
     heading: 'Toynbee Hall in numbers',
     stats: [
-      { value: '1884', label: 'Founded in East London', source: { label: 'Our history', href: '/our-history/' } },
-      { value: '2024–25', label: 'Impact reporting period', source: { label: 'Our impact', href: '/our-impact/' } },
+      { value: '1884', label: 'Founded in East London', source: { label: 'Our history', href: '/about-us/our-history/' } },
+      { value: '2024–25', label: 'Impact reporting period', source: { label: 'Our impact', href: '/about-us/our-impact/' } },
     ],
   },
   listing: home.find(block => block.type === 'newsList'),
@@ -113,7 +113,7 @@ export const inventoryExamples: Record<string, ContentBlock | undefined> = {
   contact: (contact.blocks as ContentBlock[]).find(block => block.type === 'contactRoutes'),
   accordion: {
     type: 'accordion',
-    items: [{ title: 'How do I get to Toynbee Hall?', body: 'Toynbee Hall is on Commercial Street in East London.', links: [{ label: 'Directions and transport', href: '/how-to-find-us/' }] }],
+    items: [{ title: 'How do I get to Toynbee Hall?', body: 'Toynbee Hall is on Commercial Street in East London.', links: [{ label: 'Directions and transport', href: '/contact-us/how-to-find-us/' }] }],
   },
   schedule: {
     type: 'schedule',
@@ -129,7 +129,7 @@ export const inventoryExamples: Record<string, ContentBlock | undefined> = {
     type: 'relatedContent',
     heading: 'Explore next',
     items: [
-      { title: 'Community Centre', href: '/community-centre/', summary: 'Find out about the centre and its activities.' },
+      { title: 'Community Centre', href: '/community-services/', summary: 'Find out about the centre and its activities.' },
       { title: 'What’s on', href: '/whats-on/', summary: 'Find the weekly timetable and local activities.' },
     ],
   },

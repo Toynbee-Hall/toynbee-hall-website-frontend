@@ -2,9 +2,8 @@
   "slug": "audit-410-contact-us",
   "route": "/contact-us/",
   "title": "Contact us",
-  "intro": "Find contact details for Toynbee Hall and the teams that can help.",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "Find the right team at Toynbee Hall. If you’re not sure who to contact, email info@toynbeehall.org.uk and we’ll point you in the right direction.",
+  "template": "brand",
   "blocks": [
     {
       "type": "contactRoutes",
@@ -17,11 +16,12 @@
           "email": "info@toynbeehall.org.uk",
           "link": {
             "label": "How to find us",
-            "href": "/how-to-find-us/"
+            "href": "/contact-us/how-to-find-us/"
           }
         },
         {
           "name": "Venue hire and events",
+          "description": "Contact our venue team to discuss your requirements.",
           "phone": "020 7392 2920",
           "email": "events@toynbeehall.org.uk",
           "link": {
@@ -32,44 +32,68 @@
       ]
     },
     {
+      "type": "linkList",
+      "heading": "Find us",
+      "items": [
+        {
+          "label": "View Toynbee Hall on Google Maps",
+          "href": "https://www.google.com/maps/place/Toynbee+Hall/@51.516692,-0.072192,17z",
+          "description": "28 Commercial Street, London, E1 6LS."
+        },
+        {
+          "label": "How to find us",
+          "href": "/contact-us/how-to-find-us/",
+          "description": "Travel and step-free access information."
+        }
+      ]
+    },
+    {
       "type": "contactRoutes",
       "heading": "Advice services",
       "contacts": [
         {
-          "name": "Tower Hamlets benefits advice",
+          "name": "Tower Hamlets Advice (benefit applications)",
+          "description": "For Tower Hamlets residents only.",
           "phone": "0800 808 5701",
           "email": "advice@toynbeehall.org.uk",
           "link": {
-            "label": "Benefits advice",
-            "href": "/benefits/"
+            "label": "Help with benefit applications",
+            "href": "/free-advice/benefits/"
           }
         },
         {
-          "name": "Debt Free Advice",
+          "name": "Debt advice (Debt Free Advice)",
+          "description": "Speak to a debt adviser by phone, or through web chat or video on the Debt Free Advice website.",
           "phone": "0800 808 5700",
           "link": {
-            "label": "Debt and money advice",
-            "href": "/debt-and-money/"
+            "label": "Visit debtfreeadvice.com",
+            "href": "https://debtfreeadvice.com"
           }
         },
         {
           "name": "Free Legal Advice Centre",
+          "phone": "0800 808 5701",
           "email": "flac@toynbeehall.org.uk",
-          "phone": "0800 808 5701"
+          "link": {
+            "label": "Free legal advice",
+            "href": "/free-advice/"
+          }
         },
         {
           "name": "City Advice",
-          "email": "city.advice@toynbeehall.org.uk",
+          "description": "Free advice for people in the City of London.",
           "phone": "0800 808 5853",
+          "email": "city.advice@toynbeehall.org.uk",
           "link": {
             "label": "City Advice",
-            "href": "/city-advice/"
+            "href": "/cityadvice/"
           }
         },
         {
           "name": "Macmillan Benefits Advice",
-          "email": "macmillanad@toynbeehall.org.uk",
+          "description": "Welfare benefits advice for people with a diagnosis of cancer.",
           "phone": "020 7392 2958",
+          "email": "macmillanad@toynbeehall.org.uk",
           "link": {
             "label": "Macmillan Benefits Advice",
             "href": "/macmillan-benefits-advice/"
@@ -79,23 +103,36 @@
     },
     {
       "type": "contactRoutes",
-      "heading": "Other teams",
+      "heading": "Community, research and other teams",
       "contacts": [
         {
           "name": "Community Centre",
           "email": "community@toynbeehall.org.uk",
           "link": {
-            "label": "What’s on",
+            "label": "See what’s on",
             "href": "/whats-on/"
           }
         },
         {
-          "name": "LinkAge Plus",
+          "name": "LinkAge Plus (services in Tower Hamlets for people aged 50 and over)",
+          "phone": "020 3856 9721",
           "email": "linkageplus@toynbeehall.org.uk",
-          "phone": "020 3856 9721"
+          "link": {
+            "label": "LinkAge Plus",
+            "href": "/linkage-plus/"
+          }
         },
         {
-          "name": "Research, policy and data",
+          "name": "Research and policy",
+          "email": "research@toynbeehall.org.uk",
+          "link": {
+            "label": "Our research",
+            "href": "/research/our-approach/"
+          }
+        },
+        {
+          "name": "Data and information services",
+          "description": "Monitoring and evaluation, and information systems.",
           "email": "research@toynbeehall.org.uk"
         },
         {
@@ -104,21 +141,30 @@
         },
         {
           "name": "Press and communications",
+          "description": "For media information and enquiries.",
           "email": "communications@toynbeehall.org.uk"
         },
         {
           "name": "Fundraising",
+          "phone": "020 7392 2949",
           "email": "fundraising@toynbeehall.org.uk",
-          "phone": "020 7392 2949"
+          "link": {
+            "label": "Support us",
+            "href": "/support-us/"
+          }
         },
         {
           "name": "HR and recruitment",
-          "email": "application@toynbeehall.org.uk"
+          "email": "application@toynbeehall.org.uk",
+          "link": {
+            "label": "Work for us",
+            "href": "/get-involved/work-for-us/"
+          }
         },
         {
           "name": "Finance",
-          "email": "finance@toynbeehall.org.uk",
-          "description": "For a payment query, please contact the team you worked with directly."
+          "description": "For a payment query, please contact the team you worked with directly.",
+          "email": "finance@toynbeehall.org.uk"
         }
       ]
     },
@@ -126,13 +172,16 @@
       "type": "infoPanel",
       "heading": "Not sure who to contact?",
       "paragraphs": [
-        "Use the contact form to tell us how we can help."
+        "Email info@toynbeehall.org.uk or call 020 7247 6943, tell us what you need, and we’ll do our best to point you in the right direction."
       ],
       "link": {
-        "label": "Open the contact form",
-        "href": "https://www.toynbeehall.org.uk/contact-us/"
+        "label": "Email info@toynbeehall.org.uk",
+        "href": "mailto:info@toynbeehall.org.uk"
       }
     }
   ],
-  "pageCta": null
+  "image": {
+    "src": "/images/home/toynbee-hall-courtyard.jpg",
+    "alt": "Toynbee Hall’s Victorian red-brick building and courtyard garden"
+  }
 }

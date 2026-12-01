@@ -2,24 +2,26 @@
   "slug": "audit-595-whats-on",
   "route": "/whats-on/",
   "title": "What’s on",
-  "intro": "Find regular activities at Toynbee Hall’s Community Centre and across the LinkAge Plus network in Tower Hamlets.",
+  "eyebrow": "Community Centre",
+  "intro": "Free and low-cost activities at Toynbee Hall’s Community Centre and across the LinkAge Plus hubs in Tower Hamlets.",
+  "template": "brand",
   "image": {
     "src": "/images/live-site/yoga.jpg",
     "alt": "A group taking part in seated exercise at the Community Centre"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
     {
-      "type": "infoPanel",
-      "heading": "Weekly timetable",
-      "paragraphs": [
-        "The Community Centre is generally open from 10am to 4pm."
-      ],
-      "link": {
-        "label": "View the weekly timetable (PDF)",
-        "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/08/TBH-Community-Centre-Timetable-April-26-6-1.pdf"
-      }
+      "type": "resourceList",
+      "heading": "Community Centre timetable",
+      "intro": "Our weekly timetable for autumn 2026. Most sessions are drop-in: check the timetable and come along. The Community Centre is generally open from 10am to 4pm.",
+      "resources": [
+        {
+          "title": "Community Centre timetable: autumn 2026",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/Autumn-Timetable-for-Community-Centre-1.pdf",
+          "format": "PDF",
+          "date": "Autumn 2026"
+        }
+      ]
     },
     {
       "type": "longForm",
@@ -27,67 +29,98 @@
         {
           "type": "heading",
           "level": 2,
-          "text": "Find out what’s on at our other LinkAge Plus partners"
+          "text": "Who our sessions are for"
         },
         {
           "type": "paragraph",
-          "text": "LinkAge Plus has five hubs across Tower Hamlets. Find out what’s on at our other partner hubs."
+          "text": "Some sessions are for people aged 50 and over, through LinkAge Plus. Others are open to all adults aged 18 and over. The timetable shows which is which, and whether you need to book. If you’re not sure, call 020 3856 9721 or email community@toynbeehall.org.uk."
         },
         {
           "type": "paragraph",
-          "text": "1 Merchant Street, Bow, London, E3 4LY"
-        },
-        {
-          "type": "paragraph",
-          "text": "Call 0203 981 7124 (extension 3, option 1) or visit their website",
+          "text": "We also run free play sessions for children and their families.",
           "links": [
             {
-              "text": "visit their website",
-              "href": "https://merchantsthub.co.uk"
+              "text": "free play sessions for children and their families",
+              "href": "/play/"
             }
           ]
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "heading": "Find your activity",
+      "columns": 3,
+      "items": [
+        {
+          "title": "Over 50s activities",
+          "description": "Classes, workshops and practical support for people aged 50 and over in Tower Hamlets.",
+          "href": "/linkage-plus/",
+          "linkLabel": "About LinkAge Plus"
         },
         {
-          "type": "paragraph",
-          "text": "St Matthias Community Centre, 113 Poplar High Street, E14 0AE"
+          "title": "Children and families",
+          "description": "Free play sessions for children and their families, indoors and out.",
+          "href": "/play/",
+          "linkLabel": "About Let us Play"
         },
         {
-          "type": "paragraph",
-          "text": "Call 0207 531 0190 or visit their website.",
-          "links": [
-            {
-              "text": "visit their website",
-              "href": "https://www.neighboursinpoplar.com"
-            }
-          ]
+          "title": "About the Community Centre",
+          "description": "Who the centre is for, where it is and how to join in.",
+          "href": "/community-services/",
+          "linkLabel": "About the Community Centre"
+        }
+      ]
+    },
+    {
+      "type": "contactRoutes",
+      "heading": "LinkAge Plus hubs across Tower Hamlets",
+      "contacts": [
+        {
+          "name": "Toynbee Hall Community Centre",
+          "address": "28 Commercial Street, London, E1 6LS",
+          "phone": "020 3856 9721",
+          "email": "linkageplus@toynbeehall.org.uk"
         },
         {
-          "type": "paragraph",
-          "text": "Sundial Centre, 11 Shipton Street, E2 7RU"
+          "name": "Age UK East London",
+          "address": "1 Merchant Street, Bow, London, E3 4LY",
+          "phone": "020 3981 7124 (extension 3, option 1)",
+          "email": "merchantshub@ageukeastlondon.org.uk",
+          "link": {
+            "label": "Visit the Merchant Street hub website",
+            "href": "https://merchantsthub.co.uk"
+          }
         },
         {
-          "type": "paragraph",
-          "text": "Call 0203 828 3928 or visit their website",
-          "links": [
-            {
-              "text": "visit their website",
-              "href": "https://www.peabody.org.uk/your-community/community-centres/sundial-centre"
-            }
-          ]
+          "name": "Neighbours in Poplar",
+          "address": "St Matthias Community Centre, 113 Poplar High Street, London, E14 0AE",
+          "phone": "020 7531 0190",
+          "email": "enquiries@neighboursinpoplar.com",
+          "link": {
+            "label": "Visit the Neighbours in Poplar website",
+            "href": "https://www.neighboursinpoplar.com"
+          }
         },
         {
-          "type": "paragraph",
-          "text": "Sonali Gardens, 79 Tarling Street, E1 0AT"
+          "name": "Peabody at Sundial",
+          "address": "Sundial Centre, 11 Shipton Street, London, E2 7RU",
+          "phone": "020 3828 3928",
+          "email": "sundial@peabody.org.uk",
+          "link": {
+            "label": "Visit the Sundial Centre website",
+            "href": "https://www.peabody.org.uk/your-community/community-centres/sundial-centre"
+          }
         },
         {
-          "type": "paragraph",
-          "text": "Call 0207 265 9292 or visit their website",
-          "links": [
-            {
-              "text": "visit their website",
-              "href": "http://www.sthildas.org.uk"
-            }
-          ]
+          "name": "St Hilda’s at Sonali Gardens",
+          "address": "Sonali Gardens, 79 Tarling Street, London, E1 0AT",
+          "phone": "020 7265 9292",
+          "email": "linkage@sthildas.org.uk",
+          "link": {
+            "label": "Visit the St Hilda’s website",
+            "href": "https://sthildas.org.uk/linkage-plus-tower-hamlets"
+          }
         }
       ]
     }

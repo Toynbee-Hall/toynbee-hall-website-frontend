@@ -1,73 +1,91 @@
 {
   "slug": "audit-510-esyp-game",
   "route": "/research/esyp-game/",
-  "title": "ESYP Game",
-  "intro": "Emotional Support for Young People PAR Project: The Game Co-designed with our young peer researchers, this game explores the emotional challenges of a 17 year old from a low-income family Download the Full Report Download the Executive Summary Read our Journal of Public Mental Health article Read a reflection from… Read more",
+  "title": "Support Quest: the Emotional Support for Young People game",
+  "eyebrow": "Research",
+  "intro": "An interactive story game, co-designed with our young peer researchers, about the emotional challenges facing a 17-year-old from a low-income family.",
+  "template": "brand",
   "image": {
-    "src": "/images/live-site/youth.jpg",
-    "alt": "Two young people talking across a table"
+    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-One-young-person-talks-to-another-in-white-room-2-scaled-1.jpg",
+    "alt": "Two young women talking at a desk"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
+    {
+      "type": "callout",
+      "heading": "Play Support Quest",
+      "body": "The game opens full screen in a new tab. You make choices for the main character by selecting an option, using a mouse, touch or the keyboard.",
+      "link": {
+        "label": "Play the game",
+        "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/Support-Quest.html"
+      }
+    },
     {
       "type": "longForm",
       "sections": [
         {
           "type": "heading",
           "level": 2,
-          "text": "Emotional Support for Young People PAR Project: The Game"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Co-designed with our young peer researchers, this game explores the emotional challenges of a 17 year old from a low-income family"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Download the Full Report"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Download the Executive Summary"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Read our Journal of Public Mental Health article"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Read a reflection from one of our Peer Researchers"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "See our other research. Take a look through our research library"
+          "text": "About the game"
         },
         {
           "type": "paragraph",
-          "text": "If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.uk",
-          "links": [
-            {
-              "text": "research@toynbeehall.org.uk",
-              "href": "mailto:research@toynbeehall.org.uk"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "To stay up to date with this project and more, sign up to our e-newsletter"
+          "text": "Support Quest is a choose-your-own-adventure through a young person’s day. You play a 17-year-old living in a small flat with a large family, where bills are piling up, school is intense and finding a moment of peace feels impossible. A stress meter rises and falls with your choices."
         },
         {
           "type": "paragraph",
-          "text": "Please complete the fields below:"
+          "text": "You come home to an exhausted parent and a younger sibling who needs help with homework. Over the following days you decide whether to talk to your parent, confide in a friend, look for help online or at a youth club, cope with panic attacks while therapy waiting lists are long, go to a support group where you don’t know anyone, and respond to an overdue electricity bill by picking up extra shifts, focusing on exams or applying to a hardship fund. Your stress level decides the ending."
+        },
+        {
+          "type": "paragraph",
+          "text": "Along the way, the game shares findings and recommendations from the research, such as how financial strain limits the time families have together, and how shared activities can lay the groundwork for conversations about emotional wellbeing."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you can’t play the game, the research report and executive summary cover the same findings."
         }
       ]
+    },
+    {
+      "type": "resourceList",
+      "heading": "The research behind the game",
+      "resources": [
+        {
+          "title": "“The crisis makes us more alone”: full report",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-Toynbee-Hall-peer-research-report-Feb-2025.pdf",
+          "format": "PDF",
+          "date": "February 2025"
+        },
+        {
+          "title": "Executive summary",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-executive-summary-1.pdf",
+          "format": "PDF",
+          "date": "February 2025"
+        },
+        {
+          "title": "Emotional Support for Young People project",
+          "href": "/research/emotional-support-for-young-people/",
+          "format": "Project page"
+        },
+        {
+          "title": "Journal of Public Mental Health article",
+          "href": "https://www.emerald.com/insight/content/doi/10.1108/jpmh-06-2024-0080/full/html",
+          "format": "Journal article"
+        },
+        {
+          "title": "A reflection from peer researcher Mehjabin",
+          "href": "/07/03/2025/mehjabin-from-tower-hamlets-tells-us-about-her-experience-of-being-a-peer-researcher/",
+          "format": "Blog"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "heading": "Find out more about our research",
+      "body": "To learn more about our work, or to talk about working with us, email research@toynbeehall.org.uk.",
+      "link": {
+        "label": "Browse our research library",
+        "href": "/research/research-library-2/"
+      }
     }
   ]
 }

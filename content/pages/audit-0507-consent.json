@@ -1,43 +1,47 @@
 {
   "slug": "audit-507-consent",
   "route": "/research/consent/",
-  "title": "Consent Forms",
-  "intro": "Thank you for taking part in one of our projects. You can complete our consent form below. Find out more about our other research projects If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.ukOur Research Library Subscribe to our monthly e-newsletter and keep up… Read more",
+  "title": "Research consent form",
+  "eyebrow": "Research",
+  "intro": "Thank you for taking part in our research. If the research team has asked you to give your consent, you can complete the form here.",
+  "template": "brand",
   "image": {
     "src": "/images/live-site/research.jpg",
-    "alt": "Attendees listening to a speaker at a Toynbee Hall research event"
+    "alt": "Peer researchers working together at Toynbee Hall"
   },
-  "template": "standard",
-  "layout": "full-width",
+  "noindex": true,
   "blocks": [
     {
       "type": "longForm",
       "sections": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Find out more about our other research projects"
-        },
-        {
           "type": "paragraph",
-          "text": "If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.uk",
+          "text": "This form is for people taking part in our Co-producing Universal Credit Disability Benefits interviews. Please read the information sheet before you complete it. It explains how we will use and store what you tell us, and how you can withdraw.",
           "links": [
             {
-              "text": "research@toynbeehall.org.uk",
-              "href": "mailto:research@toynbeehall.org.uk"
+              "text": "Co-producing Universal Credit Disability Benefits",
+              "href": "/research/coproducing-disability-benefits/"
+            },
+            {
+              "text": "information sheet",
+              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/07/Universal-Credit-Interview-Information-Sheet.docx"
             }
           ]
         },
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Subscribe to our monthly e-newsletter and keep up to date with our latest research"
-        },
-        {
           "type": "paragraph",
-          "text": "Please complete the fields below:"
+          "text": "If you have any questions, or want to withdraw, email research@toynbeehall.org.uk."
         }
       ]
+    },
+    {
+      "type": "callout",
+      "heading": "Complete the consent form",
+      "body": "The form opens on Jotform in a new tab.",
+      "link": {
+        "label": "Open the consent form",
+        "href": "https://form.jotform.com/262114795827364"
+      }
     }
   ]
 }

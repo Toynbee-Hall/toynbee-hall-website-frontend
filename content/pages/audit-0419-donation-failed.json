@@ -1,9 +1,50 @@
 {
   "slug": "audit-419-donation-failed",
   "route": "/donation-failed/",
-  "title": "Donation Failed",
-  "intro": "We're sorry, your donation failed to process. Please try again or contact site support.",
-  "template": "standard",
-  "layout": "full-width",
-  "blocks": []
+  "title": "Your donation didn’t go through",
+  "eyebrow": "Support us",
+  "intro": "Sorry, we couldn’t process your donation. Your payment may not have been taken.",
+  "template": "brand",
+  "image": {
+    "src": "/images/live-site/support.jpg",
+    "alt": "Toynbee Hall supporters"
+  },
+  "noindex": true,
+  "blocks": [
+    {
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "paragraph",
+          "text": "Before you try again, please check your bank or card statement to see whether the payment was taken, so you aren’t charged twice."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you’re not sure, or if you’d like help, contact our fundraising team and we’ll check for you."
+        }
+      ]
+    },
+    {
+      "type": "contactRoutes",
+      "heading": "Contact our fundraising team",
+      "contacts": [
+        {
+          "name": "Fundraising team",
+          "phone": "020 7392 2949",
+          "email": "fundraising@toynbeehall.org.uk",
+          "address": "The Fundraising Team, Toynbee Hall, 28 Commercial Street, London, E1 6LS"
+        }
+      ]
+    },
+    {
+      "type": "linkList",
+      "heading": "Other ways to give",
+      "items": [
+        {
+          "label": "Ways to donate",
+          "href": "/donate/"
+        }
+      ]
+    }
+  ]
 }

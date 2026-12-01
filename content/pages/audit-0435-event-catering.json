@@ -1,247 +1,224 @@
 {
   "slug": "audit-435-event-catering",
   "route": "/events/event-catering/",
-  "title": "Event Catering NEW 2025",
-  "intro": "Catering Options – Venue Hire at Toynbee Hall;﻿ Enjoy bespoke catering from our trusted partners when you hire our event spaces When you hire a space at Toynbee Hall, we offer a selection of catering options to suit every event. From corporate lunches, board meetings, and networking events to private celebrations, birthdays, and community gatherings,… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "title": "Event catering",
+  "eyebrow": "Venue hire",
+  "intro": "When you hire a space at Toynbee Hall, our trusted catering partners can provide high-quality, locally sourced menus for every kind of event.",
+  "template": "brand",
+  "image": {
+    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-Event-catering-2.jpg",
+    "alt": "Catering laid out for an event at Toynbee Hall"
+  },
   "blocks": [
     {
       "type": "longForm",
       "sections": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Catering Options – Venue Hire at Toynbee Hall;﻿"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Enjoy bespoke catering from our trusted partners when you hire our event spaces"
-        },
-        {
           "type": "paragraph",
-          "text": "When you hire a space at Toynbee Hall, we offer a selection of catering options to suit every event. From corporate lunches, board meetings, and networking events to private celebrations, birthdays, and community gatherings, our catering partners provide high-quality, locally sourced menus that will delight your guests."
-        },
+          "text": "From corporate lunches, board meetings and networking events to private celebrations, birthdays and community gatherings, we offer catering to suit your event. Tell us about any dietary requirements when you enquire."
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "heading": "Our catering partners",
+      "columns": 2,
+      "items": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Explore our catering partners:"
-        },
-        {
-          "type": "image",
+          "title": "Trade",
+          "description": "Modern British catering with a gourmet twist: think truffle-cheese puffs, pastrami sandwiches, seasonal salads and chocolate brownies. Perfect for corporate lunches, networking events or private celebrations.",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/Screenshot-2025-11-24-093107.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "Screenshot 2025-11-24 093107"
+            "alt": "Food from Trade"
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "TRADE"
-        },
-        {
-          "type": "paragraph",
-          "text": "Trade offers modern British catering with a gourmet twist. Think truffle‑cheese puffs, pastrami sandwiches, seasonal salads, and indulgent chocolate brownies – perfect for corporate lunches, networking events, or private celebrations."
-        },
-        {
-          "type": "image",
+          "title": "Karma Cans",
+          "description": "Fresh, seasonal and sustainable meals. Tiffin-style dishes such as chickpea curry bowls, roasted vegetable sandwiches and carrot cake suit board meetings, conferences and casual gatherings.",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/Screenshot-2025-11-24-093341.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "Screenshot 2025-11-24 093341"
+            "alt": "Food from Karma Cans"
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "KARMA CANS"
-        },
-        {
-          "type": "paragraph",
-          "text": "Karma Cans delivers fresh, seasonal, and sustainable meals. Their tiffin-style offerings include chickpea curry bowls, roasted vegetable sandwiches, and carrot cake, ideal for board meetings, conferences, and casual gatherings."
-        },
-        {
-          "type": "image",
+          "title": "OiTij Jo Kitchen",
+          "description": "Authentic Bangladeshi flavours, from lamb kebabs and vegetable samosas to jeera pilau and traditional halwa. A great choice for receptions, community events or full dinner menus.",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/Screenshot-2025-11-24-093643.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "Screenshot 2025-11-24 093643"
+            "alt": "Food from OiTij Jo Kitchen"
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "OITIJ JO KICTHEN"
-        },
-        {
-          "type": "paragraph",
-          "text": "OiTij Jo Kitchen brings authentic Bangladeshi flavours to your event. Guests can enjoy lamb kebabs, vegetable samosas, jeera pilau, and traditional halwa, making it a great choice for receptions, community events, or full dinner menus."
-        },
-        {
-          "type": "image",
+          "title": "Shoots & Leaves",
+          "description": "Vibrant, modern catering with fresh, sustainable ingredients: sharing platters, seasonal salads and canapés for creative workshops, networking events and intimate celebrations.",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/11/Screenshot-2025-11-24-093906.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "Screenshot 2025-11-24 093906"
+            "alt": "Food from Shoots & Leaves"
           }
-        },
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "heading": "Request the full menu",
+      "body": "Email events@toynbeehall.org.uk with your event date and number of guests, and we’ll send you the full menus and a quote.",
+      "link": {
+        "label": "Email the events team",
+        "href": "mailto:events@toynbeehall.org.uk"
+      }
+    },
+    {
+      "type": "cardGrid",
+      "heading": "Our spaces",
+      "columns": 3,
+      "items": [
         {
-          "type": "heading",
-          "level": 3,
-          "text": "SHOOTS & LEAVES"
-        },
-        {
-          "type": "paragraph",
-          "text": "Shoots & Leaves provides vibrant, modern catering with fresh, sustainable ingredients. Their menu features sharing platters, seasonal salads, and gourmet canapés, suited to creative workshops, networking events, and intimate celebrations"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Join hundreds that have hosted their event with us"
-        },
-        {
-          "type": "paragraph",
-          "text": "As a trusted venue for London businesses and non-profit organsiations, the Ashbee Hall has hosted corporate strategy days, creative workshops, charity galas and networking events for organisations across London and beyond."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/Core-Local-Trust-trusting-local-people-transparent-green-1.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "Core Local Trust trusting local people (transparent, green) (1)"
-          }
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/CBD-RGB-Primary-Green.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "CBD RGB Primary Green"
-          }
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/QM_logo_Blue_RGB.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "QM_logo_Blue_RGB"
-          }
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/caf-master-logo_orange.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "caf-master-logo_orange"
-          }
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/YIF_Logo_Light_RGB_1200px.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "YIF_Logo_Light_RGB_1200px"
-          }
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/Koreo-Logo@2x-2.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "Koreo Logo@2x (2)"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Get a quote for venue hire at Toynbee Hall"
-        },
-        {
-          "type": "paragraph",
-          "text": "Complete our quick form to check availability and receive a personalised quote for your event. We’ll get back to you as soon as we can!"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Call 020 7392 2920"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Contact Us"
-        },
-        {
-          "type": "paragraph",
-          "text": "28 Commercial Street, London, E1 6LS"
-        },
-        {
-          "type": "paragraph",
-          "text": "020 7392 2920",
-          "links": [
-            {
-              "text": "020 7392 2920",
-              "href": "tel:02073922920"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Take a closer look at each space"
-        },
-        {
-          "type": "paragraph",
-          "text": "We have 6 spaces available to hire on both a one off and contract basis"
-        },
-        {
-          "type": "image",
+          "title": "The Lecture Hall",
+          "description": "Our largest hall: 111 square metres for 40 to 100 people, with full AV and step-free access.",
+          "href": "/events/the-lecture-hall/",
+          "linkLabel": "About the Lecture Hall",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-ToynbeeHall-LectureHall2-1.jpeg",
-            "alt": "Photograph from Toynbee Hall"
+            "alt": "The wood-panelled Lecture Hall set up for an event"
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "The Lecture Hall"
-        },
-        {
-          "type": "image",
+          "title": "The Ashbee Hall",
+          "description": "A bright, flexible 97 square metre hall for 40 to 60 people, for workshops, receptions and private dinners.",
+          "href": "/events/the-ashbee-hall/",
+          "linkLabel": "About the Ashbee Hall",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
-            "alt": "Photograph from Toynbee Hall"
+            "alt": "The Ashbee Hall with tall leaded windows"
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "The Ashbee Hall"
-        },
-        {
-          "type": "image",
+          "title": "Meeting rooms",
+          "description": "Modern, light-filled rooms for training, interviews and board meetings. Available seven days a week.",
+          "href": "/events/meeting-room-1-2-3/",
+          "linkLabel": "About the meeting rooms",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-Meeting-Room-1-Ground-Floor-1-scaled-1.jpg",
-            "alt": "Photograph from Toynbee Hall"
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-cropped-Meeting-Room-1-Ground-Floor-1-scaled-1.jpg",
+            "alt": "A ground-floor meeting room at Toynbee Hall"
           }
+        }
+      ]
+    },
+    {
+      "type": "logoGrid",
+      "label": "Trusted by organisations in every sector",
+      "logos": [
+        {
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/Core-Local-Trust-trusting-local-people-transparent-green-1.png",
+          "alt": "Local Trust"
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Meeting Rooms"
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/CBD-RGB-Primary-Green.png",
+          "alt": "Connected by Data"
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/IMG_7263-Edited-scaled.jpg",
-            "alt": "Photograph from Toynbee Hall"
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/caf-master-logo_orange.png",
+          "alt": "Charities Aid Foundation"
+        },
+        {
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/10/QM_logo_Blue_RGB.png",
+          "alt": "Queen Mary University of London"
+        },
+        {
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/YIF_Logo_Light_RGB_1200px.png",
+          "alt": "Youth Investment Fund"
+        },
+        {
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/Koreo-Logo@2x-2.png",
+          "alt": "Koreo"
+        }
+      ]
+    },
+    {
+      "type": "contactRoutes",
+      "heading": "Get a quote",
+      "contacts": [
+        {
+          "name": "Venue hire team",
+          "description": "Tell us your date, the number of guests and what you need, and we’ll check availability and send you a quote.",
+          "address": "28 Commercial Street, London, E1 6LS",
+          "phone": "020 7392 2920",
+          "email": "events@toynbeehall.org.uk",
+          "link": {
+            "label": "How we use your details",
+            "href": "/data-protection-privacy-gdpr/"
           }
+        }
+      ]
+    },
+    {
+      "type": "enquiryForm",
+      "heading": "Get a quote for venue hire",
+      "intro": "Tell us about your event to check availability and get a tailored quote. We’ll get back to you as soon as we can, or call us on 020 7392 2920.",
+      "submitLabel": "Request a quote",
+      "privacy": {
+        "label": "How we use your details",
+        "href": "/data-protection-privacy-gdpr/"
+      },
+      "fallbackLink": {
+        "label": "Use the quote form on the current website",
+        "href": "https://www.toynbeehall.org.uk/events/event-catering/#contact-1"
+      },
+      "fields": [
+        {
+          "name": "firstname",
+          "label": "First name",
+          "type": "text",
+          "required": true
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "The Atrium"
+          "name": "lastname",
+          "label": "Last name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "company",
+          "label": "Organisation name",
+          "type": "text"
+        },
+        {
+          "name": "event-date",
+          "label": "Event date",
+          "type": "text",
+          "hint": "If you’re flexible, tell us a range of dates."
+        },
+        {
+          "name": "attendees",
+          "label": "How many people will attend?",
+          "type": "text"
+        },
+        {
+          "name": "details",
+          "label": "Tell us about your event and anything you need",
+          "type": "textarea"
+        },
+        {
+          "name": "heard",
+          "label": "How did you hear about us?",
+          "type": "select",
+          "options": [
+            "Google search",
+            "Recommendation or referral",
+            "Word of mouth",
+            "Our website",
+            "A venue directory, such as Tag Venue or Space Hire",
+            "Social media",
+            "Email",
+            "Attending an event here",
+            "Other"
+          ]
         }
       ]
     }

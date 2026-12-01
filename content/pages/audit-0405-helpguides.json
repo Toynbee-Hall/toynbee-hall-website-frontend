@@ -2,153 +2,138 @@
   "slug": "audit-405-helpguides",
   "route": "/cityadvice/helpguides/",
   "title": "City Advice help guides",
-  "intro": "Help guides Here are some handy guides that could help you get extra supportWe’ve created a series of easy-read education packs to help you understand what support is available and how you can get it. There may be extra forms of support that you might not be aware of. Please note: Regulations and guidance can… Read more",
+  "eyebrow": "City Advice",
+  "intro": "Easy-read guides from City Advice to help you understand what support is available and how to get it.",
+  "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/05/City-Advice-Helpguides.png",
-    "alt": "City Advice Help guides"
+    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
+    "alt": "A City Advice session taking place, with an adviser and client sitting at a desk"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
+    {
+      "type": "infoPanel",
+      "theme": "orange",
+      "heading": "Check before you rely on a guide",
+      "paragraphs": [
+        "These guides were written in 2022 and 2023. Benefit rates, tax rules and the support available have changed since, so some figures and contact details in them may be out of date. Contact City Advice for advice on your own situation."
+      ]
+    },
+    {
+      "type": "resourceList",
+      "heading": "Guides",
+      "resources": [
+        {
+          "title": "How to cope with the Cost of Living Crisis, part 1",
+          "summary": "Ways you can maximise your income.",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/05/How-to-cope-with-the-Cost-of-Living-Crisis-P1.pdf",
+          "format": "PDF",
+          "date": "May 2023",
+          "cover": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/05/How-to-cope-with-the-Cost-of-Living-Crisis-Part-1.jpg",
+            "alt": "Cover of the How to cope with the Cost of Living Crisis, part 1 guide"
+          }
+        },
+        {
+          "title": "How to cope with the Cost of Living Crisis, part 2",
+          "summary": "More ways you can maximise your income.",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/09/How-to-cope-with-the-Cost-of-Living-Crisis-P2.pdf",
+          "format": "PDF",
+          "date": "September 2023",
+          "cover": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/09/How-to-cope-with-the-Cost-of-Living-Crisis-Part-2.jpg",
+            "alt": "Cover of the How to cope with the Cost of Living Crisis, part 2 guide"
+          }
+        },
+        {
+          "title": "A guide to care assessments",
+          "summary": "Explains care and care needs assessments, for people who appear to need a carer or have caring responsibilities.",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/01/A-Guide-to-Care-Assessments.pdf",
+          "format": "PDF",
+          "date": "January 2023",
+          "cover": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/07/A-Guide-to-Care-Assessments-Cover-image.png",
+            "alt": "Cover of the A guide to care assessments guide"
+          }
+        },
+        {
+          "title": "Understanding debt",
+          "summary": "Debt is complex, but it is important to understand the difference between types of debt. This guide explains them.",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/01/Understanding-Debt-Education-Pack.pdf",
+          "format": "PDF",
+          "date": "January 2023",
+          "cover": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/05/Understanding-Debt-cover-image.png",
+            "alt": "Cover of the Understanding debt guide"
+          }
+        },
+        {
+          "title": "Top tips on tax",
+          "summary": "Helpful tips on tax, produced by TaxAid.",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/01/Top-tips-on-tax-TA.pdf",
+          "format": "PDF",
+          "date": "January 2023"
+        },
+        {
+          "title": "Benefits for older people",
+          "summary": "Explains Attendance Allowance and Pension Credit, and how to claim them.",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/01/Benefits-for-older-people-Education-Pack-with-cover.pdf",
+          "format": "PDF",
+          "date": "January 2023"
+        }
+      ]
+    },
     {
       "type": "longForm",
       "sections": [
         {
           "type": "heading",
           "level": 2,
-          "text": "Here are some handy guides that could help you get extra support"
+          "text": "Who can use City Advice"
         },
         {
           "type": "paragraph",
-          "text": "We’ve created a series of easy-read education packs to help you understand what support is available and how you can get it. There may be extra forms of support that you might not be aware of. Please note: Regulations and guidance can change over time, and these materials may not always reflect the very latest updates. For the most current, accurate, and tailored advice for your situation, we recommend contacting our service directly."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/09/How-to-cope-with-the-Cost-of-Living-Crisis-Part-2.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-A-guide-to-benefits-for-older-people-Cover-image.png"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "How to cope with the Cost of Living Crisis Part 2"
+          "text": "City Advice is a free advice service for people who live in the City of London Square Mile or on a City of London Corporation estate. Check this map to see whether you live inside the City boundary, or see the list of City of London estates.",
+          "links": [
+            {
+              "text": "Check this map",
+              "href": "https://www.google.co.uk/maps/place/City+of+London,+London/@51.5150435,-0.0932851,15z"
+            },
+            {
+              "text": "list of City of London estates",
+              "href": "https://www.cityoflondon.gov.uk/services/housing-and-homelessness/housing-estates"
+            }
+          ]
         },
         {
           "type": "paragraph",
-          "text": "In part 2 of our cost of living help guide, we list some of the ways you can maximise your income."
+          "text": "If you live elsewhere, our other free advice services may be able to help.",
+          "links": [
+            {
+              "text": "other free advice services",
+              "href": "/free-advice/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "contactRoutes",
+      "heading": "How to get advice",
+      "contacts": [
+        {
+          "name": "By phone",
+          "phone": "0800 808 5853",
+          "hours": "8am to 8pm, 7 days a week"
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/05/How-to-cope-with-the-Cost-of-Living-Crisis-Part-1.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-A-guide-to-benefits-for-older-people-Cover-image.png"
-          }
+          "name": "By email",
+          "email": "city.advice@toynbeehall.org.uk"
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "How to cope with the Cost of Living Crisis Part 1"
-        },
-        {
-          "type": "paragraph",
-          "text": "In part 1 of our cost of living help guide, we list some of the ways you can maximise your income."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/03/Travel-concessions-in-the-City-of-London-V3_Page_01.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-A-guide-to-benefits-for-older-people-Cover-image.png"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Travel concessions in the City of London"
-        },
-        {
-          "type": "paragraph",
-          "text": "Various travel concessions are available for people living in the City of London"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/07/A-Guide-to-Care-Assessments-Cover-image.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-A-guide-to-benefits-for-older-people-Cover-image.png"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "A Guide to Care Assessments"
-        },
-        {
-          "type": "paragraph",
-          "text": "This guide explains Care and Care needs assessments where a person appears to need a carer or has caring responsibilities﻿"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/05/Understanding-Debt-cover-image.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-A-guide-to-benefits-for-older-people-Cover-image.png"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Understanding Debt"
-        },
-        {
-          "type": "paragraph",
-          "text": "Debt is a complex area, but it is really important to understand the difference between different types of debt. This is a guide to understanding debt. ﻿"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/03/cropped-Top-tips-on-tax-Cover-image-e1646137487554.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-A-guide-to-benefits-for-older-people-Cover-image.png"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Top tips on tax"
-        },
-        {
-          "type": "paragraph",
-          "text": "This guide, produced by TaxAid, has some helpful tips on tax. ﻿"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/02/cropped-A-guide-to-benefits-for-older-people-Cover-image.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-A-guide-to-benefits-for-older-people-Cover-image.png"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Benefits for older people"
-        },
-        {
-          "type": "paragraph",
-          "text": "This guide explains Attendance Allowance and Pension Credit and how you can claim it.﻿"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Are you a resident of the City of London?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Our City Advice service can support you on a wide range of issues. Click the button below to find out how you can access the service."
+          "name": "In person",
+          "description": "Drop in to the Advice Hub at Toynbee Hall on Thursdays between 10am and 12pm, or ask for a face-to-face appointment.",
+          "address": "Advice Hub at Toynbee Hall, 28 Commercial Street, London, E1 6LS",
+          "hours": "Thursdays, 10am to 12pm"
         }
       ]
     }

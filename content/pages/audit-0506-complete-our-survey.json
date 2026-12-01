@@ -1,10 +1,14 @@
 {
   "slug": "audit-506-complete-our-survey",
   "route": "/research/complete-our-survey/",
-  "title": "Complete our survey",
-  "intro": "",
-  "template": "standard",
-  "layout": "full-width",
+  "title": "Register for the Universal Credit interviews",
+  "eyebrow": "Research",
+  "intro": "Register to take part in a paid online interview about changes to Universal Credit, for our Co-producing Universal Credit Disability Benefits research.",
+  "template": "brand",
+  "image": {
+    "src": "/images/live-site/research.jpg",
+    "alt": "Peer researchers working together at Toynbee Hall"
+  },
   "blocks": [
     {
       "type": "longForm",
@@ -12,7 +16,57 @@
         {
           "type": "heading",
           "level": 2,
-          "text": "Complete our survey"
+          "text": "Who can take part"
+        },
+        {
+          "type": "list",
+          "items": [
+            "You are aged 18 or over and live in England or Wales.",
+            "You have a disability or long-term health condition that limits the work you can do.",
+            "You get Universal Credit, or are eligible for it."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "What’s involved"
+        },
+        {
+          "type": "paragraph",
+          "text": "A one-to-one online interview of about an hour with one of our community researchers. As a thank you, you’ll receive a £20 payment. The information sheet explains how we use and store your answers, and how to withdraw.",
+          "links": [
+            {
+              "text": "information sheet",
+              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/07/Universal-Credit-Interview-Information-Sheet.docx"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "The registration form is a Microsoft form with several pages. It starts by checking whether you can take part."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "heading": "Register to take part",
+      "body": "Open the registration form in a new tab. If you have any questions, email research@toynbeehall.org.uk.",
+      "link": {
+        "label": "Open the registration form",
+        "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=n7WTeSOPeE6Rd-ZLHBrvQubCNBXBIaZIstvyVjO5RehUM1BDR1JOUURMR05XN0NaTVROQ1kzU0tNSS4u"
+      }
+    },
+    {
+      "type": "linkList",
+      "heading": "About the research",
+      "items": [
+        {
+          "label": "Co-producing Universal Credit Disability Benefits",
+          "href": "/research/coproducing-disability-benefits/"
+        },
+        {
+          "label": "All current opportunities",
+          "href": "/research/take-part/"
         }
       ]
     }

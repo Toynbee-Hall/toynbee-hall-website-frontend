@@ -2,13 +2,13 @@
   "slug": "audit-470-linkage-plus",
   "route": "/linkage-plus/",
   "title": "LinkAge Plus",
-  "intro": "Community activities for over 50’s We are delighted to be celebrating 20 years of LinkAge Plus CLICK HERE TO FIND OUT MORE If you’re over 50 and live in Tower Hamlets, then LinkAge Plus is for you LinkAge Plus is a programme of classes, activities and workshops for people aged 50 and over… Read more",
+  "eyebrow": "Community Centre",
+  "intro": "If you’re aged 50 or over and live in Tower Hamlets, LinkAge Plus is for you: friendly, accessible classes, activities and practical support across five community hubs.",
+  "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/06/IMG_2431-e1545050350639.jpg",
-    "alt": "Two ladies smiling at older people's day event"
+    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/cropped-cropped-toynebee-6-web-1.jpg",
+    "alt": "Two women helping each other in a LinkAge Plus sewing class"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
     {
       "type": "longForm",
@@ -16,337 +16,194 @@
         {
           "type": "heading",
           "level": 2,
-          "text": "LinkAge Plus: Community activities for over 50’s"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "We are delighted to be celebrating 20 years of LinkAge Plus"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "If you’re over 50 and live in Tower Hamlets, then LinkAge Plus is for you"
+          "text": "Who can join"
         },
         {
           "type": "paragraph",
-          "text": "LinkAge Plus is a programme of classes, activities and workshops for people aged 50 and over in Tower Hamlets. It offers friendly, accessible sessions including gentle exercise, social activities, wellbeing workshops and practical support, helping older people stay active, connected and independent. LinkAge Plus sessions take place across five community hubs in the London Borough of Tower Hamlets and is co-funded by Tower Hamlets Council and the North East London Integrated Care Board."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/cropped-cropped-toynebee-6-web-1.jpg",
-            "alt": "two women helping each other in a Linkage Plus sewing class",
-            "caption": "cropped-cropped-toynebee-6-web-1.jpg"
-          }
+          "text": "LinkAge Plus is for people aged 50 and over who live in Tower Hamlets. It is co-funded by Tower Hamlets Council and the North East London Integrated Care Board."
         },
         {
           "type": "heading",
           "level": 2,
-          "text": "We run weekly classes and activities"
+          "text": "How to join"
         },
         {
           "type": "paragraph",
-          "text": "Whether you want to stay active, try something new, or meet new friends, LinkAge Plus is here to support you. Our sessions help you build skills, boost confidence, keep moving, stay connected, and add structure to your week. Most activities are free or low-cost, including:"
-        },
+          "text": "Most of our sessions are drop-in. Check the timetable and come along to the session you’d like to join. You can also refer yourself, or a family member, friend, carer or professional can refer you. The referral guide explains how.",
+          "links": [
+            {
+              "text": "referral guide",
+              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/08/LinkAge-Plus-Information-Referral-Process-2025.pdf"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "resourceList",
+      "heading": "Community Centre timetable",
+      "intro": "Our weekly timetable for autumn 2026. Most sessions are drop-in: check the timetable and come along. The Community Centre is generally open from 10am to 4pm.",
+      "resources": [
         {
-          "type": "image",
+          "title": "Community Centre timetable: autumn 2026",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/Autumn-Timetable-for-Community-Centre-1.pdf",
+          "format": "PDF",
+          "date": "Autumn 2026"
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "heading": "What we offer",
+      "intro": "Our sessions help you build skills and confidence, keep moving, stay connected and add structure to your week. Most activities are free or low cost.",
+      "columns": 3,
+      "items": [
+        {
+          "title": "Fitness and physical activity",
+          "description": "Including yoga, line dancing, seated exercise, tai chi and English National Ballet classes.",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/47-e1765816955936.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "47"
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "FITNESS & PHYSICAL ACTIVITY CLASSES"
-        },
-        {
-          "type": "paragraph",
-          "text": "Including yoga, line dancing, seated exercise, tai chi, english national ballet"
-        },
-        {
-          "type": "image",
+          "title": "Social and learning activities",
+          "description": "Including bingo, singing, darts, pool, and arts and crafts.",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/48-e1765816995120.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "48"
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "SOCIAL & LEARNING ACTIVITIES"
-        },
-        {
-          "type": "paragraph",
-          "text": "Including Bingo, Singing, Darts, Pool, Arts & Crafts"
-        },
-        {
-          "type": "image",
+          "title": "Healthy living workshops",
+          "description": "On topics such as diabetes, diet and nutrition, and preventing falls.",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/49-e1765817038288.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "49"
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "HEALTHY LIVING WORKSHOPS"
-        },
-        {
-          "type": "paragraph",
-          "text": "on topics like diabetes, diet & nutrition, falls prevention"
-        },
-        {
-          "type": "image",
+          "title": "IT and digital support",
+          "description": "Help with using a computer, filling in forms and more.",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/50-e1765817086150.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "50"
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "IT & DIGITAL SUPPORT SESSIONS"
-        },
-        {
-          "type": "paragraph",
-          "text": "For help with computer use, form completion and more"
-        },
-        {
-          "type": "image",
+          "title": "Celebrations and gatherings",
+          "description": "Including Christmas, Eid and other events throughout the year.",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/51-e1765817159313.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "51"
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "CELEBRATIONS & COMMUNITY GATHERINGS"
-        },
-        {
-          "type": "paragraph",
-          "text": "Including Christmas, Eid gatherings, and other events throughout the year"
-        },
-        {
-          "type": "image",
+          "title": "Help to access support",
+          "description": "On a wide range of topics, including Blue Badges and benefit applications.",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/53-e1765817198481.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "53"
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "type": "imageGallery",
+      "images": [
+        {
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/04/LinkAge-Plus-actitivity-session-at-Toynbee-Hall-Community-Centre-scaled-e1744019097251.jpg",
+          "alt": "Two older women stretching and dancing in a hall, with a man playing the drums"
+        },
+        {
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/cropped-cropped-toynebee-6-web-1.jpg",
+          "alt": "Two women helping each other in a LinkAge Plus sewing class"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "heading": "Refer someone to LinkAge Plus",
+      "body": "Whether you’re 50, 70 or 90, LinkAge Plus has something for everyone. Read the referral guide, then complete the referral form to refer yourself or someone aged 50 or over.",
+      "link": {
+        "label": "Open the referral form",
+        "href": "https://forms.office.com/Pages/ResponsePage.aspx?id=n7WTeSOPeE6Rd-ZLHBrvQi1ULyCCaKFFrAHi4jt34eNURDJNR05QMTlUVFRJRTM5NDUwMFdSSFE1Ty4u"
+      }
+    },
+    {
+      "type": "infoPanel",
+      "theme": "blue",
+      "heading": "LinkAge Plus support and advice casework",
+      "paragraphs": [
+        "LinkAge Plus staff can help you find information and the right services, and may visit you at home in some circumstances. For detailed advice on benefits, debt, housing or legal problems, they will refer you to an advice service."
+      ],
+      "link": {
+        "label": "Our advice services",
+        "href": "/free-advice/"
+      }
+    },
+    {
+      "type": "contactRoutes",
+      "heading": "LinkAge Plus hubs across Tower Hamlets",
+      "contacts": [
+        {
+          "name": "Toynbee Hall Community Centre",
+          "address": "28 Commercial Street, London, E1 6LS",
+          "phone": "020 3856 9721",
+          "email": "linkageplus@toynbeehall.org.uk"
+        },
+        {
+          "name": "Age UK East London",
+          "address": "1 Merchant Street, Bow, London, E3 4LY",
+          "phone": "020 3981 7124 (extension 3, option 1)",
+          "email": "merchantshub@ageukeastlondon.org.uk",
+          "link": {
+            "label": "Visit the Merchant Street hub website",
+            "href": "https://merchantsthub.co.uk"
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "HELP TO ACCESS SUPPORT SERVICES"
-        },
-        {
-          "type": "paragraph",
-          "text": "on a wide range of topics including Blue Badges and Benefits Applications"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Join in at one of our five community hubs"
-        },
-        {
-          "type": "paragraph",
-          "text": "We have five locations across the city of London that run LinkAge Plus Activities. Find details of these hubs below along with their respective timetables."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/Bow-West-scaled.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "Bow West"
+          "name": "Neighbours in Poplar",
+          "address": "St Matthias Community Centre, 113 Poplar High Street, London, E14 0AE",
+          "phone": "020 7531 0190",
+          "email": "enquiries@neighboursinpoplar.com",
+          "link": {
+            "label": "Visit the Neighbours in Poplar website",
+            "href": "https://www.neighboursinpoplar.com"
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Project Name"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Linkage Plus Hubs"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-7M4A8357-scaled-1.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "7M4A8357"
+          "name": "Peabody at Sundial",
+          "address": "Sundial Centre, 11 Shipton Street, London, E2 7RU",
+          "phone": "020 3828 3928",
+          "email": "sundial@peabody.org.uk",
+          "link": {
+            "label": "Visit the Sundial Centre website",
+            "href": "https://www.peabody.org.uk/your-community/community-centres/sundial-centre"
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Toynbee Hall Community Centre"
-        },
-        {
-          "type": "paragraph",
-          "text": "Community Centre,"
-        },
-        {
-          "type": "paragraph",
-          "text": "Learn more",
-          "links": [
-            {
-              "text": "Learn more",
-              "href": ""
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/cropped-Sundial.png",
-            "alt": "Photograph from Toynbee Hall"
+          "name": "St Hilda’s at Sonali Gardens",
+          "address": "Sonali Gardens, 79 Tarling Street, London, E1 0AT",
+          "phone": "020 7265 9292",
+          "email": "linkage@sthildas.org.uk",
+          "link": {
+            "label": "Visit the St Hilda’s website",
+            "href": "https://sthildas.org.uk/linkage-plus-tower-hamlets"
           }
-        },
+        }
+      ]
+    },
+    {
+      "type": "resourceList",
+      "heading": "20 years of LinkAge Plus",
+      "intro": "In 2026 we celebrated 20 years of LinkAge Plus. Read the report to find out more.",
+      "resources": [
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Sundial Centre"
-        },
-        {
-          "type": "paragraph",
-          "text": "Sundial Centre,"
-        },
-        {
-          "type": "paragraph",
-          "text": "Learn more",
-          "links": [
-            {
-              "text": "Learn more",
-              "href": "https://www.peabody.org.uk/your-community/community-centres/sundial-centre"
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/ageuk.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "ageuk"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Age UK East London"
-        },
-        {
-          "type": "paragraph",
-          "text": "1 Merchant Street,"
-        },
-        {
-          "type": "paragraph",
-          "text": "Learn more",
-          "links": [
-            {
-              "text": "Learn more",
-              "href": "https://merchantsthub.co.uk"
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/cropped-87490.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-87490.jpg"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Sonali Gardens"
-        },
-        {
-          "type": "paragraph",
-          "text": "Sonali Gardens,"
-        },
-        {
-          "type": "paragraph",
-          "text": "Learn more",
-          "links": [
-            {
-              "text": "Learn more",
-              "href": "https://sthildas.org.uk/linkage-plus-tower-hamlets"
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/12/variant.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "variant"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Neighbours in Poplar"
-        },
-        {
-          "type": "paragraph",
-          "text": "St Matthias Community Centre,"
-        },
-        {
-          "type": "paragraph",
-          "text": "Learn more",
-          "links": [
-            {
-              "text": "Learn more",
-              "href": "https://www.neighboursinpoplar.com"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Whether you’re 50, 70, or 90 – LinkAge Plus has something for everyone!"
-        },
-        {
-          "type": "paragraph",
-          "text": "Most of our sessions are drop-in. Simply check the timetable below and come along to our Community Centre for the activity you’d like to join."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Toynbee Hall Community Centre, 28 Commercial Street, London, E1 6LS"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/04/LinkAge-Plus-actitivity-session-at-Toynbee-Hall-Community-Centre-scaled-e1744019097251.jpg",
-            "alt": "Two older women stretching and dancing in a hall with one man playing the drums.",
-            "caption": "LinkAge Plus actitivity session at Toynbee Hall Community Centre"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Looking to refer someone?"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you are a working professional, you can refer someone who is over 50 to LinkAge Plus to access the activities we offer. Please use the below document for guidance, and click the button below to complete the form"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Linkage Plus Referrals Guidance Document"
+          "title": "20 Years of LinkAge Plus",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/06/20-Years-of-LinkAge-Plus-Report_FINAL_June-2026.pdf.pdf",
+          "format": "PDF",
+          "date": "June 2026"
         }
       ]
     }

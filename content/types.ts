@@ -112,26 +112,29 @@ export type ContentBlock =
   | ContactRoutesBlock | ScheduleBlock | ResourceListBlock | AccordionBlock
   | DonationAppealBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock;
 
-export type StandardPageContent = {
+/** Fields shared by every page record. `noindex` keeps a page (such as a form completion step) out of search results and the sitemaps. */
+export type PageMeta = { noindex?: boolean };
+
+export type StandardPageContent = PageMeta & {
   template?: 'standard'; slug: string; route?: string; aliases?: string[]; title: string; intro: string;
   image?: Media; layout?: 'default' | 'full-width'; pageCta?: Link | null; blocks: ContentBlock[];
 };
-export type ArticlePageContent = {
+export type ArticlePageContent = PageMeta & {
   template: 'article'; slug: string; route?: string; aliases?: string[]; title: string; intro?: string;
   category?: string; publishedAt?: string; updatedAt?: string; author?: string; image?: Media;
   blocks: ContentBlock[]; related?: RelatedContentBlock['items'];
 };
-export type EventPageContent = {
+export type EventPageContent = PageMeta & {
   template: 'event'; slug: string; route?: string; aliases?: string[]; title: string; intro?: string; image?: Media;
   startsAt?: string; endsAt?: string; dateLabel?: string; timeLabel?: string; venue?: string;
   bookingStatus?: string; bookingLink?: Link; blocks: ContentBlock[];
 };
-export type ResourcePageContent = {
+export type ResourcePageContent = PageMeta & {
   template: 'resource'; slug: string; route?: string; aliases?: string[]; title: string; intro?: string;
   category?: string; publishedAt?: string; author?: string; image?: Media;
   downloads: Resource[]; blocks: ContentBlock[]; related?: RelatedContentBlock['items'];
 };
-export type ListingPageContent = {
+export type ListingPageContent = PageMeta & {
   template: 'listing'; slug: string; route?: string; aliases?: string[]; title: string; intro?: string;
   listingType: 'news' | 'blogs' | 'events' | 'resources' | 'category';
   categories?: string[]; pageSize?: number;
@@ -139,7 +142,7 @@ export type ListingPageContent = {
   blocks?: ContentBlock[];
 };
 /** A page built only from the brand inventory blocks, with the brand page banner (see /brand-content-block-inventory/) */
-export type BrandPageContent = {
+export type BrandPageContent = PageMeta & {
   template: 'brand'; slug: string; route?: string; aliases?: string[]; title: string; intro: string;
   eyebrow?: string; image: Media; blocks: ContentBlock[];
 };

@@ -7,7 +7,7 @@
   "strapline": "Working with communities in the East End since 1884",
   "headerLinks": [
     { "label": "Donate", "href": "/donate/", "primary": true },
-    { "label": "Work with us", "href": "/corporate-partnerships/" },
+    { "label": "Work with us", "href": "/get-involved/corporate-partnerships/" },
     { "label": "Contact us", "href": "/contact-us/" }
   ],
   "footer": {
@@ -24,7 +24,7 @@
       },
       {
         "label": "Community Centre",
-        "href": "/community-centre/"
+        "href": "/community-services/"
       },
       {
         "label": "What’s on",
@@ -32,7 +32,7 @@
       },
       {
         "label": "Research",
-        "href": "/research/"
+        "href": "/research/our-approach/"
       },
       {
         "label": "Hall / Venue Hire",
@@ -51,7 +51,7 @@
       },
       {
         "label": "Fundraise for us",
-        "href": "/fundraise-for-us/"
+        "href": "/get-involved/support-us/fundraise-for-us/"
       },
       {
         "label": "News",
@@ -59,11 +59,11 @@
       },
       {
         "label": "Blogs",
-        "href": "/blogs/"
+        "href": "/category/blogs/"
       },
       {
         "label": "Join our team",
-        "href": "/join-our-team/"
+        "href": "/get-involved/work-for-us/"
       }
     ],
     "calloutHeading": "Let’s make change happen.",
@@ -76,7 +76,7 @@
     "legalLinks": [
       {
         "label": "Privacy",
-        "href": "/privacy/"
+        "href": "/data-protection-privacy-gdpr/"
       },
       {
         "label": "Accessibility",
@@ -119,7 +119,7 @@
       },
       {
         "label": "Research and policy",
-        "href": "/research/"
+        "href": "/research/our-approach/"
       },
       {
         "label": "Venue hire",

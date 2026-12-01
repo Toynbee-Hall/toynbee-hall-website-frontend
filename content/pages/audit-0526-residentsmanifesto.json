@@ -2,99 +2,105 @@
   "slug": "audit-526-residentsmanifesto",
   "route": "/residentsmanifesto/",
   "title": "A Tower Hamlets Residents’ Manifesto",
-  "intro": "10 ideas for a brighter, poverty-free future that we shape together April 2022In the lead up to the 2022 local mayoral elections, Toynbee Hall worked with Tower Hamlets residents to co-design a manifesto to improve the borough. Read the full Residents’ Manifesto Download the full manifesto Watch our residents supporter video… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "eyebrow": "Research",
+  "intro": "Ten ideas for a brighter, poverty-free future that we shape together, co-designed with Tower Hamlets residents before the 2022 mayoral election. Published April 2022.",
+  "template": "brand",
+  "image": {
+    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/04/1.png",
+    "alt": "Aerial view of Tower Hamlets"
+  },
   "blocks": [
+    {
+      "type": "infoPanel",
+      "theme": "blue",
+      "heading": "Completed research",
+      "paragraphs": [
+        "This manifesto was written for the May 2022 local elections in Tower Hamlets. It is kept here as a record of residents’ research and campaigning at that time."
+      ]
+    },
+    {
+      "type": "resourceList",
+      "heading": "Read and watch",
+      "resources": [
+        {
+          "title": "A Tower Hamlets Residents’ Manifesto",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/04/ResidentsManifesto2022_Policy-Document-PDF.pdf",
+          "format": "PDF",
+          "date": "April 2022"
+        },
+        {
+          "title": "Residents’ supporter video",
+          "href": "https://youtu.be/0hgM7k0HUz4",
+          "format": "Video",
+          "date": "April 2022"
+        }
+      ]
+    },
     {
       "type": "longForm",
       "sections": [
         {
           "type": "heading",
-          "level": 3,
-          "text": "April 2022"
+          "level": 2,
+          "text": "About the manifesto"
         },
         {
           "type": "paragraph",
-          "text": "In the lead up to the 2022 local mayoral elections, Toynbee Hall worked with Tower Hamlets residents to co-design a manifesto to improve the borough."
+          "text": "The manifesto was written by a group of 30 Tower Hamlets residents working with Toynbee Hall’s research and policy team. Many of them were community researchers in the borough, investigating issues important to them such as poverty, safety and housing. Over five years they shaped, carried out and analysed much of the research behind the manifesto."
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/04/1.png",
-            "alt": "Residents Manifesto Drone image for Tower Hamlets",
-            "caption": "A Tower Hamlets Residents' Manifesto"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Download the full manifesto"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Watch our residents supporter video"
+          "type": "paragraph",
+          "text": "Before the May 2022 elections, they tested support for their proposals through a two-week survey of more than 180 local residents, and this shaped their 10 ideas for the next Mayor of Tower Hamlets."
         },
         {
           "type": "heading",
           "level": 2,
-          "text": "Our Main Asks"
+          "text": "The 10 ideas"
         },
         {
-          "type": "paragraph",
-          "text": "We are a group of 30 Tower Hamlets residents, working together with the research and policy team at Toynbee Hall. Many of us are community researchers in our borough, investigating the issues that are important to us, like poverty, safety and housing. Over the last five years, we have shaped, conducted and analysed much of the research in this manifesto, and developed proposals that addresses the main priorities and the issues that people are facing in the borough. This manifesto highlights 10 ideas for the next Mayor of Tower Hamlets, to create a brighter, poverty-free future that we shape together. Ahead of the local elections in May 2022, we need the next Mayor of Tower Hamlets to have big ambitions for the residents of this borough. We believe this can be achieved by supporting and taking action on our proposal priorities developed by the people who know best what they need – our residents. We have tested out the support for these proposals through a survey conducted over two weeks with over 180 local residents, and this input has shaped our manifesto priorities. This is our manifesto."
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Supporters Video"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Why local residents support the manifesto:"
-        },
-        {
-          "type": "paragraph",
-          "text": "One of my favourite manifesto proposals is that large employers should employ Tower Hamlets residents, mainly from low income families, as that would really help to improve the lives of people in Tower Hamlets.”"
-        },
-        {
-          "type": "paragraph",
-          "text": "There’s too many kids that don’t have enough of anything, or a community to go to, or somewhere to go to if they don’t have their family that they can lean on.”"
-        },
-        {
-          "type": "paragraph",
-          "text": "We need to be able to breathe safely outside and go to work and not feel scared… sometimes I go out at like 6 or 7 o’clock I’m looking over my shoulder to see if anyone is following me… so that’s my favourite Manifesto proposal, the one on women’s safety.”"
-        },
-        {
-          "type": "paragraph",
-          "text": "I support the Residents’ Manifesto because there’s a really concerning rent affordability crisis that needs to be tackled by increased rent control powers.”"
-        },
-        {
-          "type": "paragraph",
-          "text": "I believe that it’s important to have accountability in the Council and to make sure there’s actually someone to be held accountable so that residents actually have someone to talk to about their problems and then they can have their issues solved.”"
-        },
-        {
-          "type": "paragraph",
-          "text": "It affects children as they grow up in overcrowded housing. I’ve got a 16-year-old who’s doing GCSEs, who shares a room with his 12-year-old sister, and his 8-year-old brother.”"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Find out more about our other research projects"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.uk",
-          "links": [
-            {
-              "text": "research@toynbeehall.org.uk",
-              "href": "mailto:research@toynbeehall.org.uk"
-            }
+          "type": "list",
+          "ordered": true,
+          "items": [
+            "Make sure large employers in Tower Hamlets hire and offer training to local people, especially people on low incomes.",
+            "Give every state school child in the borough vouchers for activity clubs or classes.",
+            "Make sure every area has a community centre where residents can socialise, get help from services and speak to decision-makers.",
+            "Make sure every resident can use a free or cheap local space to run community activities.",
+            "Invest in youth clubs and youth programmes that are youth-led and designed with young people.",
+            "Work with residents, particularly women, on a strategy so people feel safe travelling through the borough at night.",
+            "Build more genuinely affordable four- and five-bedroom homes to tackle overcrowding.",
+            "Call for London to be given powers to tackle its affordability crisis, for example through rent controls.",
+            "Agree with residents what success looks like, and how to measure it, in areas such as poverty, housing and community safety, to improve accountability.",
+            "Create inclusive ways for residents to be heard in council decision-making."
           ]
         }
       ]
+    },
+    {
+      "type": "quoteGrid",
+      "heading": "Why residents supported the manifesto",
+      "items": [
+        {
+          "quote": "There’s too many kids that don’t have enough of anything, or a community to go to, or somewhere to go to if they don’t have their family that they can lean on.",
+          "name": "Tower Hamlets resident"
+        },
+        {
+          "quote": "I support the Residents’ Manifesto because there’s a really concerning rent affordability crisis that needs to be tackled by increased rent control powers.",
+          "name": "Tower Hamlets resident"
+        },
+        {
+          "quote": "It affects children as they grow up in overcrowded housing. I’ve got a 16-year-old who’s doing GCSEs, who shares a room with his 12-year-old sister, and his 8-year-old brother.",
+          "name": "Tower Hamlets resident"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "heading": "Find out more about our research",
+      "body": "To learn more about our work, or to talk about working with us, email research@toynbeehall.org.uk.",
+      "link": {
+        "label": "Browse our research library",
+        "href": "/research/research-library-2/"
+      }
     }
   ]
 }

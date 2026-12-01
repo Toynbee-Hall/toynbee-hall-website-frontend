@@ -1,0 +1,334 @@
+[
+  {
+    "source": "/our-services/",
+    "destination": "/",
+    "reason": "merge"
+  },
+  {
+    "source": "/about-us/our-ambition/",
+    "destination": "/about-us/our-strategy/",
+    "reason": "merge"
+  },
+  {
+    "source": "/about-us/senior-management-team/",
+    "destination": "/about-us/our-team/",
+    "reason": "merge"
+  },
+  {
+    "source": "/employment-rights/",
+    "destination": "/free-advice/employment/",
+    "reason": "merge"
+  },
+  {
+    "source": "/how-our-debt-advice-works/",
+    "destination": "/debt-advice/",
+    "reason": "merge"
+  },
+  {
+    "source": "/18-24-workshops/",
+    "destination": "/research/betterta/",
+    "reason": "merge"
+  },
+  {
+    "source": "/research/",
+    "destination": "/research/our-approach/",
+    "reason": "merge"
+  },
+  {
+    "source": "/get-involved/support-us/",
+    "destination": "/support-us/",
+    "reason": "merge"
+  },
+  {
+    "source": "/get-involved/support-us/leave-a-gift-in-your-will/frequently-asked-questions-about-leaving-a-gift-in-your-will-2/",
+    "destination": "/get-involved/support-us/leave-a-gift-in-your-will/",
+    "reason": "merge"
+  },
+  {
+    "source": "/ways-to-give/",
+    "destination": "/donate/",
+    "reason": "merge"
+  },
+  {
+    "source": "/jobs/",
+    "destination": "/get-involved/work-for-us/",
+    "reason": "merge"
+  },
+  {
+    "source": "/blog/",
+    "destination": "/category/blogs/",
+    "reason": "merge"
+  },
+  {
+    "source": "/downloads/",
+    "destination": "/research/research-library-2/",
+    "reason": "merge"
+  },
+  {
+    "source": "/news-page/",
+    "destination": "/category/news/",
+    "reason": "merge"
+  },
+  {
+    "source": "/toynbee-hall-extranet/",
+    "destination": "/about-us/our-impact/",
+    "reason": "merge"
+  },
+  {
+    "source": "/research/research-library/",
+    "destination": "/research/research-library-2/",
+    "reason": "retained"
+  },
+  {
+    "source": "/about-us/our-people/",
+    "destination": "/about-us/our-team/",
+    "reason": "remove"
+  },
+  {
+    "source": "/events/hot-desks/",
+    "destination": "/events/",
+    "reason": "remove"
+  },
+  {
+    "source": "/campaigns/",
+    "destination": "/support-us/",
+    "reason": "remove"
+  },
+  {
+    "source": "/other-projects/campaigns/",
+    "destination": "/support-us/",
+    "reason": "remove"
+  },
+  {
+    "source": "/donation-confirmation/",
+    "destination": "/donate/",
+    "reason": "remove"
+  },
+  {
+    "source": "/donation-history/",
+    "destination": "/donate/",
+    "reason": "remove"
+  },
+  {
+    "source": "/advice-hub/",
+    "destination": "/free-advice/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/benefits/",
+    "destination": "/free-advice/benefits/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/blogs/",
+    "destination": "/category/blogs/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/childrens-activities/",
+    "destination": "/play/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/city-advice/",
+    "destination": "/cityadvice/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/community-centre/",
+    "destination": "/community-services/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/coproducing-universal-credit-disability-benefits/",
+    "destination": "/research/coproducing-disability-benefits/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/corporate-partnerships/",
+    "destination": "/get-involved/corporate-partnerships/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/debt-and-money/",
+    "destination": "/debt-advice/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/emotional-support-for-young-people/",
+    "destination": "/research/emotional-support-for-young-people/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/employment/",
+    "destination": "/free-advice/employment/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/event-catering/",
+    "destination": "/events/event-catering/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/events-blogs/",
+    "destination": "/category/eventsblogs/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/fundraise-for-us/",
+    "destination": "/get-involved/support-us/fundraise-for-us/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/housing/",
+    "destination": "/free-advice/housing/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/how-to-find-us/",
+    "destination": "/contact-us/how-to-find-us/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/how-we-work-with-local-people/",
+    "destination": "/about-us/how-we-work/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/join-our-team/",
+    "destination": "/get-involved/work-for-us/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/our-approach/",
+    "destination": "/research/our-approach/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/our-commitment-to-our-supporters/",
+    "destination": "/get-involved/support-us/our-commitment-to-our-supporters/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/our-history/",
+    "destination": "/about-us/our-history/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/our-impact/",
+    "destination": "/about-us/our-impact/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/our-team/",
+    "destination": "/about-us/our-team/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/over-50s-activities/",
+    "destination": "/linkage-plus/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/public-art-projections/",
+    "destination": "/community-led-public-art-projections/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/research-library/",
+    "destination": "/research/research-library-2/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/reshaping-temporary-accommodation/",
+    "destination": "/research/betterta/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/senior-management-team/",
+    "destination": "/about-us/our-team/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/take-part/",
+    "destination": "/research/take-part/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/the-ashbee-hall/",
+    "destination": "/events/the-ashbee-hall/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/the-lecture-hall/",
+    "destination": "/events/the-lecture-hall/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/the-meeting-rooms/",
+    "destination": "/events/meeting-room-1-2-3/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/trustees/",
+    "destination": "/about-us/our-team/trustees/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/volunteer/",
+    "destination": "/get-involved/volunteer/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/young-people-activities/",
+    "destination": "/research/codesign-wellbeing/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder page; the canonical page holds the live content"
+  },
+  {
+    "source": "/privacy/",
+    "destination": "/data-protection-privacy-gdpr/",
+    "reason": "duplicate",
+    "note": "Earlier local placeholder route"
+  },
+  {
+    "source": "/research-library/more-than-just-education/",
+    "destination": "/research/more-than-just-education/",
+    "reason": "merge",
+    "note": "Duplicate download page for the same report"
+  }
+]

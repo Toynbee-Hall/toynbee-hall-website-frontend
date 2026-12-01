@@ -2,71 +2,73 @@
   "slug": "audit-525-take-part",
   "route": "/research/take-part/",
   "title": "Take part in our research",
-  "intro": "Help us make change by participating in our projects We use Participatory Action Research (PAR), working with people with lived experience to shape and carry out our research. As part of this our peer researchers often run workshops and conduct interviews with members of the community. All our opportunities are… Read more",
+  "eyebrow": "Research",
+  "intro": "Help us make change by taking part in our projects. All our opportunities are paid, because people should be recognised for their time and expertise.",
+  "template": "brand",
   "image": {
     "src": "/images/live-site/research.jpg",
-    "alt": "Attendees listening to a speaker at a Toynbee Hall research event"
+    "alt": "Peer researchers working together at Toynbee Hall"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
     {
       "type": "longForm",
       "sections": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Help us make change by participating in our projects"
+          "type": "paragraph",
+          "text": "We use participatory action research, working with people with lived experience to shape and carry out our research. Our peer researchers often run workshops and interviews with members of the community. Below are our current opportunities. We add new ones regularly and take each one down when it closes."
         },
         {
           "type": "paragraph",
-          "text": "We use Participatory Action Research (PAR), working with people with lived experience to shape and carry out our research. As part of this our peer researchers often run workshops and conduct interviews with members of the community. All our opportunities are paid, as we believe people should be recognised for their time and expertise in contributing to our work. Below are our current opportunities to get involved with the work we do. New opportunities are added regularly."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "﻿Universal Credit Disability Benefit Interviews"
-        },
-        {
-          "type": "paragraph",
-          "text": "We are looking for Disabled people and those with long-term health conditions aged 18+ in England and Wales to take part in one-to-one online interviews with our community researchers about changes to Universal Credit. Interviews will be approximately one hour long, and as a thank you interviewees will each receive a £20 payment. More details can be found on our information sheet.",
-          "links": [
-            {
-              "text": "information sheet",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/07/Universal-Credit-Interview-Information-Sheet.docx"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Co-Producing Universal Credit Disability Benefits: Register your interest"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Find out more about our other research projects"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.uk",
-          "links": [
-            {
-              "text": "research@toynbeehall.org.uk",
-              "href": "mailto:research@toynbeehall.org.uk"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Subscribe to our monthly e-newsletter and keep up to date with our latest research"
-        },
-        {
-          "type": "paragraph",
-          "text": "Please complete the fields below:"
+          "text": "Last checked: 30 November 2026."
         }
       ]
+    },
+    {
+      "type": "cardGrid",
+      "heading": "Current opportunities",
+      "columns": 2,
+      "items": [
+        {
+          "meta": "Open · £20 payment",
+          "title": "Universal Credit disability benefit interviews",
+          "description": "One-to-one online interviews of about an hour with our community researchers about changes to Universal Credit. You can take part if you are aged 18 or over, live in England or Wales, have a disability or long-term health condition that limits the work you can do, and get Universal Credit or are eligible for it.",
+          "href": "/research/complete-our-survey/",
+          "linkLabel": "Register to take part"
+        },
+        {
+          "meta": "Survey closes 9 December 2026 · £20 an hour",
+          "title": "Temporary accommodation for young Disabled Londoners",
+          "description": "A survey for Disabled people aged 18 to 34 (including neurodivergence, chronic illness and any long-term physical or mental health condition) who are in temporary accommodation placed by a London council, or were between 2022 and 2026. It takes about eight minutes. At the end you can register interest in paid interviews and workshops of one to two hours.",
+          "href": "https://survey.alchemer.eu/s3/91148044/Temporary-Accommodation-Survey",
+          "linkLabel": "Complete the survey"
+        }
+      ]
+    },
+    {
+      "type": "resourceList",
+      "heading": "More information",
+      "resources": [
+        {
+          "title": "Universal Credit interview information sheet",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/07/Universal-Credit-Interview-Information-Sheet.docx",
+          "format": "Word document",
+          "date": "July 2026"
+        },
+        {
+          "title": "Temporary accommodation project information from Disability Rights UK",
+          "href": "https://www.disabilityrightsuk.org/temporary-accommodation-project",
+          "format": "Web page"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "heading": "Find out more about our research",
+      "body": "To learn more about our work, or to talk about working with us, email research@toynbeehall.org.uk.",
+      "link": {
+        "label": "Browse our research library",
+        "href": "/research/research-library-2/"
+      }
     }
   ]
 }

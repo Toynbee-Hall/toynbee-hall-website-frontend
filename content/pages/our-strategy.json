@@ -1,11 +1,26 @@
 {
   "slug": "our-strategy",
   "route": "/about-us/our-strategy/",
+  "aliases": [
+    "/our-strategy/"
+  ],
   "title": "Our strategy",
-  "intro": "Our 2023–2026 strategy sets out how we work with local people and partners to tackle poverty and injustice.",
-  "template": "standard",
-  "layout": "full-width",
+  "eyebrow": "About us",
+  "intro": "Our Strategic Plan 2023–2026 sets out how we work with local people and partners to tackle poverty and injustice. It runs until December 2026, when our new playbook replaces it.",
+  "template": "brand",
+  "image": {
+    "src": "/images/live-site/about-strategy.jpg",
+    "alt": "Two people working together on a colourful craft project"
+  },
   "blocks": [
+    {
+      "type": "infoPanel",
+      "theme": "blue",
+      "heading": "A new playbook from January 2027",
+      "paragraphs": [
+        "This page describes our Strategic Plan 2023–2026, which ends in December 2026. It will be replaced by our new playbook, which we will publish here. The 2023–2026 plan stays available below as a dated record."
+      ]
+    },
     {
       "type": "longForm",
       "sections": [
@@ -116,7 +131,7 @@
     },
     {
       "type": "resourceList",
-      "heading": "Read our Strategic Plan",
+      "heading": "Read our Strategic Plan 2023–2026",
       "intro": "This strategy is an evolution of our work over the last few years and a recognition of the challenges we and other charities face. It draws from consultation and discussion, as well as the thinking of current and previous colleagues. It also involves the ideas of some of the people who use our services and our peer researchers.",
       "resources": [
         {
@@ -127,6 +142,12 @@
             "src": "/images/live-site/strategy-plan-cover.png",
             "alt": "Cover of the Toynbee Hall Strategic Plan 2023–2026"
           }
+        },
+        {
+          "title": "Annual Report and Accounts 2022–23",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/Tonybee-Hall-2022-23-Annual-Report-and-Accounts.pdf",
+          "format": "PDF",
+          "date": "2022–23"
         }
       ]
     },
@@ -167,19 +188,7 @@
           "autoComplete": "family-name"
         }
       ],
-      "submitLabel": "Subscribe",
-      "fallbackLink": {
-        "label": "Subscribe on the live site",
-        "href": "https://www.toynbeehall.org.uk/about-us/our-strategy/"
-      }
+      "submitLabel": "Subscribe"
     }
-  ],
-  "aliases": [
-    "/our-strategy/"
-  ],
-  "image": {
-    "src": "/images/live-site/about-strategy.jpg",
-    "alt": "Two people working together on a colourful craft project"
-  },
-  "pageCta": null
+  ]
 }

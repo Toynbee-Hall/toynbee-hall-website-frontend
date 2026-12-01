@@ -2,125 +2,93 @@
   "slug": "audit-385-our-team",
   "route": "/about-us/our-team/",
   "title": "Our team",
-  "intro": "Our People report 2026 Read our latest diversity report to highlight where we are as an organisation, and our EDI strategy, about what more needs to be done to offer fairer and more inclusive opportunities. Read the report Senior Management Team Matt Dronfield Interim Chief Executive Elizabeth Stevenson Head of Fundraising and Communications David French… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "intro": "Meet the senior management team who lead Toynbee Hall, and read our People report on where we are as an organisation.",
+  "template": "brand",
+  "eyebrow": "About us",
+  "image": {
+    "src": "/images/live-site/team.jpg",
+    "alt": "Toynbee Hall staff"
+  },
   "blocks": [
     {
-      "type": "longForm",
-      "sections": [
+      "type": "resourceList",
+      "heading": "Our People report 2026",
+      "intro": "Our latest diversity report shows where we are as an organisation. Our EDI strategy sets out what more we need to do to offer fairer and more inclusive opportunities.",
+      "resources": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Our People report 2026"
-        },
-        {
-          "type": "paragraph",
-          "text": "Read our latest diversity report to highlight where we are as an organisation, and our EDI strategy, about what more needs to be done to offer fairer and more inclusive opportunities.",
-          "links": [
-            {
-              "text": "EDI strategy",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/01/EDI-Strategy-2025-27.pdf"
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "image": {
+          "title": "Our People report 2026",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/09/People-Report-2026.pdf",
+          "format": "PDF",
+          "date": "September 2026",
+          "cover": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/09/cropped-Screenshot-2026-09-23-142505.png",
-            "alt": "Our People Report front cover",
-            "caption": "Our People Report V4 1"
+            "alt": "Front cover of the Our People report"
           }
         },
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Senior Management Team"
-        },
+          "title": "Equality, diversity and inclusion strategy 2025–27",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/01/EDI-Strategy-2025-27.pdf",
+          "format": "PDF",
+          "date": "January 2025"
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "heading": "Senior management team",
+      "columns": 3,
+      "items": [
         {
-          "type": "image",
+          "title": "Matt Dronfield",
+          "meta": "Interim Chief Executive",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2022/11/cropped-Matt-D.jpg",
-            "alt": "Matt Dronfield, DFL",
-            "caption": "cropped-Matt-D.jpg"
+            "alt": "Matt Dronfield"
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Matt Dronfield"
-        },
-        {
-          "type": "paragraph",
-          "text": "Interim Chief Executive"
-        },
-        {
-          "type": "image",
+          "title": "Elizabeth Stevenson",
+          "meta": "Head of Fundraising and Communications",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/03/cropped-Lizzie-headshot26-scaled-1.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "Lizzie-headshot26"
+            "alt": "Elizabeth Stevenson"
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Elizabeth Stevenson"
+          "title": "David French",
+          "meta": "Director of Finance and Operations"
         },
         {
-          "type": "paragraph",
-          "text": "Head of Fundraising and Communications"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/cropped-3-1-e1758716453602.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "3"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "David French"
-        },
-        {
-          "type": "paragraph",
-          "text": "Director of Finance & Operations"
-        },
-        {
-          "type": "image",
+          "title": "Stephanie Ebohon",
+          "meta": "Head of People and Culture",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/08/cropped-Stephanie-Headshot.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-Stephanie-Headshot.jpg"
+            "alt": "Stephanie Ebohon"
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Stephanie Ebohon"
-        },
-        {
-          "type": "paragraph",
-          "text": "Head of People & Culture"
-        },
-        {
-          "type": "image",
+          "title": "Katie Taylor",
+          "meta": "Director of Policy, Research and Communities",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/03/cropped-Katie-headshot26-scaled-1.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "Katie-headshot26"
+            "alt": "Katie Taylor"
           }
+        }
+      ]
+    },
+    {
+      "type": "linkList",
+      "heading": "More about our people",
+      "items": [
+        {
+          "label": "Our trustees",
+          "href": "/about-us/our-team/trustees/",
+          "description": "The Board of Trustees who govern Toynbee Hall."
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Katie Taylor"
-        },
-        {
-          "type": "paragraph",
-          "text": "Director of Policy, Research and Communities"
+          "label": "Join our team",
+          "href": "/get-involved/work-for-us/",
+          "description": "Current vacancies and staff benefits."
         }
       ]
     }

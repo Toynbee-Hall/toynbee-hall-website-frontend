@@ -2,6 +2,7 @@ import type { ReactNode } from 'react';
 import type { ContentBlock, Link, Media, TintTheme } from '../content/types';
 import Timeline from './Timeline';
 import HeroVideo from './HeroVideo';
+import InlineLinks from './InlineLinks';
 
 /*
  * Renders the shared content blocks using only the Toynbee Hall Brand Guidelines (2024):
@@ -53,7 +54,9 @@ function Roundel({ src, label }: { src: string; label?: string }) {
 
 /** Icons from the live site that are already supplied as orange roundels. */
 const isRoundelIcon = (src: string) =>
-  (src.startsWith('/images/advice-icons/') && !src.includes('-outline')) || /135(?:-?x-?)135|in-person|by-phone|video-and-webchat|icons-for-website/i.test(src);
+  (src.startsWith('/images/advice-icons/') && !src.includes('-outline')) || /135(?:-?x-?)135|in-person|by-phone|video-and-webchat|icons-for-website/i.test(src)
+  /* Numbered roundel icons uploaded in 2025 for the clinic, venue and LinkAge Plus pages, such as 2025/09/18-1.png */
+  || /\/wp-content\/uploads\/20(?:25|26)\/(?:09|10|12)\/\d{1,2}(?:-\d)?(?:-e\d+)?\.png$/.test(src);
 
 const tintFor = (theme: TintTheme | undefined, index: number, cycle: boolean) =>
   cycle ? (['yellow', 'jade', 'blue'] as const)[index % 3] : theme ?? 'blue';
@@ -199,7 +202,7 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
     case 'longForm':
       return <section className="bi-block bi-prose">{block.sections.map((section, i) => {
         if (section.type === 'heading') return section.level === 3 ? <h3 key={i}>{section.text}</h3> : <Heading key={i} heading={section.text}/>;
-        if (section.type === 'paragraph') return <p key={i}>{section.text}</p>;
+        if (section.type === 'paragraph') return <p key={i}><InlineLinks text={section.text} links={section.links}/></p>;
         if (section.type === 'list') { const List = section.ordered ? 'ol' : 'ul'; return <List key={i}>{section.items.map((item, j) => <li key={j}>{item}</li>)}</List>; }
         if (section.type === 'image') return <Figure key={i} image={section.image}/>;
         return <figure className="bi-quote" key={i}><span className="bi-rule" aria-hidden="true"/><blockquote>{section.quote}</blockquote>{section.attribution && <figcaption>{section.attribution}</figcaption>}</figure>;

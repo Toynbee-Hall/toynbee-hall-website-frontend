@@ -2,55 +2,50 @@
   "slug": "audit-509-emotional-support-for-young-people",
   "route": "/research/emotional-support-for-young-people/",
   "title": "Emotional Support for Young People",
-  "intro": "PAR Project: The impact of the cost of living crisis on emotional support for young Londoners Download the Executive Summary Download the Full Report Read our Journal of Public Mental Health article Read a reflection from one of our Peer Researchers Play our interactive co-designed game Overview Toynbee Hall has been… Read more",
+  "eyebrow": "Research",
+  "intro": "Our participatory action research into the impact of the cost-of-living crisis on emotional support for young Londoners. Completed research, published February 2025.",
+  "template": "brand",
   "image": {
-    "src": "/images/live-site/youth.jpg",
-    "alt": "Two young people talking across a table"
+    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-One-young-person-talks-to-another-in-white-room-2-scaled-1.jpg",
+    "alt": "Two young women talking at a desk"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
+    {
+      "type": "resourceList",
+      "heading": "Read the research",
+      "resources": [
+        {
+          "title": "“The crisis makes us more alone”: full report",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-Toynbee-Hall-peer-research-report-Feb-2025.pdf",
+          "format": "PDF",
+          "date": "February 2025"
+        },
+        {
+          "title": "Executive summary",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/The-crisis-makes-us-more-alone-executive-summary-1.pdf",
+          "format": "PDF",
+          "date": "February 2025"
+        },
+        {
+          "title": "Journal of Public Mental Health article",
+          "href": "https://www.emerald.com/insight/content/doi/10.1108/jpmh-06-2024-0080/full/html",
+          "format": "Journal article"
+        },
+        {
+          "title": "Support Quest: our co-designed game",
+          "href": "/research/esyp-game/",
+          "format": "Interactive game"
+        },
+        {
+          "title": "A reflection from peer researcher Mehjabin",
+          "href": "/07/03/2025/mehjabin-from-tower-hamlets-tells-us-about-her-experience-of-being-a-peer-researcher/",
+          "format": "Blog"
+        }
+      ]
+    },
     {
       "type": "longForm",
       "sections": [
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Emotional Support for Young People PAR Project: The impact of the cost of living crisis on emotional support for young Londoners"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-One-young-person-talks-to-another-in-white-room-2-scaled-1.jpg",
-            "alt": "Two young women talking at a desk",
-            "caption": "Two peer researchers talking at a desk"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Download the Executive Summary"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Download the Full Report"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Read our Journal of Public Mental Health article"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Read a reflection from one of our Peer Researchers"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Play our interactive co-designed game"
-        },
         {
           "type": "heading",
           "level": 2,
@@ -58,83 +53,68 @@
         },
         {
           "type": "paragraph",
-          "text": "Toynbee Hall has been working for two years with a group of 12 young peer researchers, all Tower Hamlets residents, on a participatory action research investigation into the emotional support available to young people amid the cost-of-living crisis."
+          "text": "For two years, Toynbee Hall worked with 12 young peer researchers, all Tower Hamlets residents, on a participatory action research investigation into the emotional support available to young people during the cost-of-living crisis."
         },
         {
           "type": "paragraph",
-          "text": "This study highlights the mounting pressures on young people as they strive to support their families emotionally and financially, all while grappling with their own mental wellbeing. The research finds:"
+          "text": "The study shows the mounting pressure on young people as they try to support their families emotionally and financially while managing their own mental wellbeing. More than half of the young people had experienced increased stress within their immediate family. Financial insecurity, overcrowded housing and too few mental health services add to these pressures."
         },
         {
           "type": "paragraph",
-          "text": "• over half of young people have experienced increased stress within their immediate family"
-        },
-        {
-          "type": "paragraph",
-          "text": "These issues are compounded by financial insecurity, overcrowded housing, and insufficient mental health services, creating a web of challenges that many struggle to navigate."
-        },
-        {
-          "type": "paragraph",
-          "text": "This project has received guidance from Tower Hamlets Council, the Greater London Authority (GLA) and the NHS, in partnership with Thrive London and the Health Foundation. This project (reference no: FR-0003002) is part of the Health Foundation’ Emotional Support for Young People programme.",
+          "text": "The project was guided by Tower Hamlets Council, the Greater London Authority and the NHS, in partnership with Thrive LDN and the Health Foundation. It is part of the Health Foundation’s Emotional Support for Young People programme (reference FR-0003002).",
           "links": [
             {
-              "text": "Emotional Support for Young People programme.",
+              "text": "Emotional Support for Young People programme",
               "href": "https://www.health.org.uk/funding-and-partnerships/programmes/emotional-support-for-young-people"
             }
           ]
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-cropped-ESYP-big-room-and-speaker.jpeg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-cropped-ESYP-big-room-and-speaker.jpeg"
-          }
+          "type": "heading",
+          "level": 2,
+          "text": "Context, at the time of the research"
+        },
+        {
+          "type": "paragraph",
+          "text": "In 2024, the number of UK households facing severe financial difficulty had risen sharply, after years in which social security support for people on low incomes had been eroded. More than a third of young people said money worries had made their mental health worse, and fewer than half of the estimated 1.4 million children with a probable mental health disorder had any contact with NHS-funded mental health services. Tower Hamlets had the second-highest rate of child poverty in the UK, and anxiety and depression were more common there than in London or nationally."
         },
         {
           "type": "heading",
           "level": 2,
-          "text": "Context"
+          "text": "Findings"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Emotional support from family: needs and barriers"
         },
         {
           "type": "paragraph",
-          "text": "There has been a significant surge in UK households facing severe financial challenges (University of Bristol Personal Finance Research Centre and abrdn Financial Fairness Trust, 2024)."
+          "text": "73% of young people had experienced two or more points of pressure in the past year, such as increased pressure to provide for their immediate family or to support others’ emotional wellbeing. 54% experienced more stress within their immediate family."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "The impact of household financial strain"
         },
         {
           "type": "paragraph",
-          "text": "The current cost of living crisis comes in the context of an erosion of social security support for those on low incomes (Child Poverty Action Group, 2023)."
+          "text": "The cost-of-living crisis was straining family relationships. It meant much less quality time with family and friends, fewer or no family outings, parents too exhausted for meaningful time together, more stress and fatigue across whole support networks, and fewer chances for self-care."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "The transition to adulthood"
         },
         {
           "type": "paragraph",
-          "text": "Over a third of young people report that money worries have worsened their mental health, (The Prince’s Trust, 2024) and few than half of the estimated 1.4 million children with a probable mental health disorder receive at least one contact from NHS-funded mental health services (Children’s Commissioner, 2023)."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-Parents-emotional-support-post-its-scaled-1.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "Parents emotional support post its"
-          }
-        },
-        {
-          "type": "paragraph",
-          "text": "73% of young people experienced two or more points of pressure in the past year (such as increased pressure to provide for the immediate family or support others with their emotional wellbeing), with 54% experiencing more stress within their immediate family."
-        },
-        {
-          "type": "paragraph",
-          "text": "The cost-of-living crisis is straining family relationships. The crisis has led to: significantly less quality time for young people to spend with family and friends, fewer or no family outings, increased parental exhaustion that limits meaningful interactions, heightened stress and fatigue across entire social support networks, and fewer opportunities for self-care."
-        },
-        {
-          "type": "paragraph",
-          "text": "Transition is a key driver of poor mental health creating anxiety about: future work and studies, covering essential household costs, resource and service availability, and increased challenges to seeking help."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-19.16.49.jpeg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "WhatsApp Image 2025-02-24 at 19.16.49"
-          }
-        },
+          "text": "The move into adulthood was a key driver of poor mental health, creating anxiety about future work and study, covering essential household costs, the services available, and asking for help."
+        }
+      ]
+    },
+    {
+      "type": "longForm",
+      "sections": [
         {
           "type": "heading",
           "level": 2,
@@ -142,94 +122,128 @@
         },
         {
           "type": "paragraph",
-          "text": "The peer researchers held workshops to analyse the data and come up with recommendations.",
+          "text": "The peer researchers held workshops to analyse the data and develop recommendations at national, local and community level. Read about their experience.",
           "links": [
             {
-              "text": "peer researchers",
-              "href": "/03/03/2025/an-opportunity-to-learn-grow-and-contribute-to-meaningful-change-2"
-            }
-          ]
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-ESYP-recommendations-image-Feb-25-1-scaled-1.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "ESYP recommendations image - Feb 25 1"
-          }
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-19.16.51.jpeg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "WhatsApp Image 2025-02-24 at 19.16.51"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Reflections from participants of the project"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Parents and carers"
-        },
-        {
-          "type": "paragraph",
-          "text": "Before there is lots of programmes going on in the community, lots of events, lots of workshops, lots of fun fairs or something, in that time we used to go with the family member’s, meet with other family members, neighbours, to have a good time, but now because of the cost of living, funding is cut, less programmes so we can’t go anywhere and we stay home and we are just detached from the community… this is the way that cost of living [crisis] makes us more alone, and this is one sense; community wise; and in family wise cost of living also makes us cut some budgets.”"
-        },
-        {
-          "type": "paragraph",
-          "text": "Sometimes a lack of certain skills and knowledge [around emotional support/wellbeing] also holds me back, because I get a bit nervous about whether I’m saying the right things to them or doing the right thing.”"
-        },
-        {
-          "type": "paragraph",
-          "text": "I want to be there for them but like I said I have to be outside working longer hours. By the time I come home I’m really tired, I just want to calm down after a hard day’s work. It’s a lot of pressure on my mind [and I need to] try and release that pressure (…) so I can’t really be there for them as I’d like to be there for them”"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Young people"
-        },
-        {
-          "type": "paragraph",
-          "text": "And everyone is just so busy. Yeah. Like my friends are… they’re kind of struggling with finances as well. financially struggling, all of them. So everyone is kind of really busy. And we don’t really have the time to listen to other people’s problems because we’re trying to look after our own mental health, our own struggles.”"
-        },
-        {
-          "type": "paragraph",
-          "text": "The way it’s kind of affected my relationships is because I’m like in a low mood or a bad mood, or kind of angry outbursts… it’s like my relationships are less strong with like, my siblings, my grandma, it’s because I’m in a bad mood. Angry as well, like if my little siblings do something naughty, I’m quick to get angry, I’ll start shouting quite quickly.”"
-        },
-        {
-          "type": "paragraph",
-          "text": "I feel like I find I just find it awkward to talk about my feelings in general. So I feel like I wouldn’t really go to anyone unless it’s really serious.”"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "See our other research. Take a look through our research library"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.uk",
-          "links": [
-            {
-              "text": "research@toynbeehall.org.uk",
-              "href": "mailto:research@toynbeehall.org.uk"
+              "text": "Read about their experience",
+              "href": "/07/03/2025/mehjabin-from-tower-hamlets-tells-us-about-her-experience-of-being-a-peer-researcher/"
             }
           ]
         },
         {
           "type": "heading",
-          "level": 2,
-          "text": "To stay up to date with this project and more, sign up to our e-newsletter"
+          "level": 3,
+          "text": "National"
         },
         {
-          "type": "paragraph",
-          "text": "Please complete the fields below:"
+          "type": "list",
+          "items": [
+            "Increase family incomes: tackle financial insecurity by strengthening social security and addressing low wages, to reduce the pressure on families and improve young people’s wellbeing.",
+            "Improve mental health support for young people: address the lack of services and make sure they are appropriate for people aged 16 and over and culturally appropriate, moving from a crisis-focused to a proactive approach, including better pastoral care in schools."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Local"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Support emotional support services and networks: provide spaces for free or low-cost social gatherings and make sure people are signposted properly.",
+            "Remove conditions that put strain on families: address overcrowded housing that limits space for family activities at home.",
+            "Increase family incomes: improve employment services and adult education, and make sure they are well promoted."
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Community"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Foster connections: provide activities such as skills, knowledge and hobby exchanges that lay the groundwork for conversations about emotional wellbeing, with comfortable, well-equipped spaces in new settings, vouchers and training, intergenerational understanding, face-to-face contact, long-term access, and spaces for people with similar lived experience.",
+            "Promote a safe approach: make sure safeguarding and healthy boundaries policies are in place before addressing complex emotional wellbeing issues."
+          ]
         }
       ]
+    },
+    {
+      "type": "imageGallery",
+      "heading": "The project in pictures",
+      "images": [
+        {
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-cropped-ESYP-big-room-and-speaker.jpeg",
+          "alt": "A speaker presenting the research findings to a large audience"
+        },
+        {
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/cropped-Parents-emotional-support-post-its-scaled-1.jpg",
+          "alt": "Sticky notes from parents about emotional support"
+        },
+        {
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-19.16.49.jpeg",
+          "alt": "Peer researchers at a workshop"
+        },
+        {
+          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/02/WhatsApp-Image-2025-02-24-at-19.16.51.jpeg",
+          "alt": "Participants at a project workshop"
+        }
+      ]
+    },
+    {
+      "type": "quoteGrid",
+      "heading": "Reflections from parents and carers",
+      "items": [
+        {
+          "quote": "Now because of the cost of living, funding is cut, less programmes so we can’t go anywhere and we stay home and we are just detached from the community… this is the way that cost of living [crisis] makes us more alone.",
+          "name": "Parent"
+        },
+        {
+          "quote": "Sometimes a lack of certain skills and knowledge [around emotional support/wellbeing] also holds me back, because I get a bit nervous about whether I’m saying the right things to them or doing the right thing.",
+          "name": "Parent"
+        },
+        {
+          "quote": "I want to be there for them but like I said I have to be outside working longer hours. By the time I come home I’m really tired.",
+          "name": "Parent"
+        }
+      ]
+    },
+    {
+      "type": "quoteGrid",
+      "heading": "Reflections from young people",
+      "items": [
+        {
+          "quote": "Everyone is kind of really busy. And we don’t really have the time to listen to other people’s problems because we’re trying to look after our own mental health, our own struggles.",
+          "name": "Young person"
+        },
+        {
+          "quote": "My relationships are less strong with like, my siblings, my grandma, it’s because I’m in a bad mood.",
+          "name": "Young person"
+        },
+        {
+          "quote": "I just find it awkward to talk about my feelings in general. So I feel like I wouldn’t really go to anyone unless it’s really serious.",
+          "name": "Young person"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "heading": "What’s happening now",
+      "body": "We are building on this research with Thriving Together, co-designed wellbeing activities for young people and their families.",
+      "link": {
+        "label": "About Thriving Together",
+        "href": "/research/codesign-wellbeing/"
+      }
+    },
+    {
+      "type": "callout",
+      "heading": "Find out more about our research",
+      "body": "To learn more about our work, or to talk about working with us, email research@toynbeehall.org.uk.",
+      "link": {
+        "label": "Browse our research library",
+        "href": "/research/research-library-2/"
+      }
     }
   ]
 }

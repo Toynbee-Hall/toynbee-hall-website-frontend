@@ -2,145 +2,200 @@
   "slug": "audit-404-help-with-debt-problems",
   "route": "/cityadvice/help-with-debt-problems/",
   "title": "Help with debt problems",
-  "intro": "If your debts are mounting up and you’re struggling with money, get help from the City of London debt advice service, City Advice, before it gets worse.City Advice can provide you with free, impartial, confidential, debt advice on all kinds of debt problems. From advice on credit or store cards to council… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "eyebrow": "City Advice",
+  "intro": "If your debts are mounting up and you’re struggling with money, get free, impartial and confidential debt advice from City Advice before it gets worse.",
+  "template": "brand",
+  "image": {
+    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
+    "alt": "A City Advice session taking place, with an adviser and client sitting at a desk"
+  },
   "blocks": [
     {
       "type": "longForm",
       "sections": [
         {
-          "type": "heading",
-          "level": 3,
-          "text": "If your debts are mounting up and you’re struggling with money, get help from the City of London debt advice service, City Advice, before it gets worse."
+          "type": "paragraph",
+          "text": "City Advice can advise on all kinds of debt problems, from credit or store cards to council tax arrears, mortgage problems, court fines or bankruptcy. We can help you sort out your debts, go through your options for dealing with your debts and your creditors, and help you understand:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Bankruptcy",
+            "Debt relief orders",
+            "Individual voluntary arrangements",
+            "Administration orders"
+          ]
         },
         {
           "type": "paragraph",
-          "text": "City Advice can provide you with free, impartial, confidential, debt advice on all kinds of debt problems. From advice on credit or store cards to council tax arrears, mortgage problems, court fines or bankruptcy."
-        },
-        {
-          "type": "paragraph",
-          "text": "We can assist you in sorting out your debts, go through the options for dealing with your debts and your creditors as well as helping you understand and deal with:"
-        },
-        {
-          "type": "paragraph",
-          "text": "• Bankruptcy • Debt relief orders • Individual voluntary arrangements • Administration orders"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you are in debt it is vital that you take action fast to sort the situation out. The sooner you act the sooner you can start resolving the problem. Understanding the differences in your debts and prioritising them so you deal with urgent debts first will help the situation. Don’t panic but do take immediate action to deal with the situation."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Call the Advice Line: 020 7392 2919 (Mon-Fri, 10am – 4pm), or email city.advice@toynbeehall.org.uk."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Or you can complete the online form below and someone will get back to you."
+          "text": "If you are in debt, it is vital to act quickly. The sooner you act, the sooner you can start resolving the problem. Understanding the differences between your debts, and dealing with urgent debts first, will help. Don’t panic, but do take action now."
         },
         {
           "type": "heading",
           "level": 2,
-          "text": "Find out more about"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/06/cropped-cropped-City-Advice-online-logo-15.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "cropped-cropped-City-Advice-online-logo-15.jpg"
-          }
+          "text": "If you don’t live in the City of London"
         },
         {
           "type": "paragraph",
-          "text": "City Advice is a free advice service exclusively for people who live work or study in the City of London* or live in a City of London Estate and can help with a range of issues."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
-            "alt": "A City Advice session taking place with advisor and client say by a desk",
-            "caption": "toynebee-6"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Complete the online form"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Fill out this form and one of our advisors will get back to you."
-        },
-        {
-          "type": "paragraph",
-          "text": "Name (required)"
-        },
-        {
-          "type": "paragraph",
-          "text": "Phone Number (required)"
-        },
-        {
-          "type": "paragraph",
-          "text": "Email (required)"
-        },
-        {
-          "type": "paragraph",
-          "text": "This service is only available to people who live, work or study in the City of London Square Mile* or are tenants of the Corporation of London. Please tick the boxes that apply: (required)"
-        },
-        {
-          "type": "paragraph",
-          "text": "I live in the City of LondonI work in the City of LondonI study in the City of LondonI am a tenant of the Corporation of London"
-        },
-        {
-          "type": "paragraph",
-          "text": "What is your home postcode?"
-        },
-        {
-          "type": "paragraph",
-          "text": "If working, what is the postcode of your workplace?"
-        },
-        {
-          "type": "paragraph",
-          "text": "If studying, what is the postcode of your college/university?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Summary of query/concern"
-        },
-        {
-          "type": "paragraph",
-          "text": "*The City of London Square Mile refers to the small specific area traditionally known as the ‘Square Mile’ or ‘The City’. See the map below to see if you live, work or study in the City of London."
-        },
-        {
-          "type": "paragraph",
-          "text": "Check this map to see if you’re eligible for this service.",
+          "text": "Our Debt Free Advice service gives free debt advice to people across London by phone, WhatsApp, video and in person.",
           "links": [
             {
-              "text": "Check this map to see if you’re eligible for this service.",
-              "href": "https://www.google.co.uk/maps/place/City+of+London,+London/@51.5150422,-0.1107947,14z/data=!3m1!4b1!4m5!3m4!1s0x487603554edf855f:0xa1185c8d19184c0!8m2!3d51.5123443!4d-0.0909852"
+              "text": "Debt Free Advice service",
+              "href": "/debt-advice/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Who can use City Advice"
+        },
+        {
+          "type": "paragraph",
+          "text": "City Advice is a free advice service for people who live in the City of London Square Mile or on a City of London Corporation estate. Check this map to see whether you live inside the City boundary, or see the list of City of London estates.",
+          "links": [
+            {
+              "text": "Check this map",
+              "href": "https://www.google.co.uk/maps/place/City+of+London,+London/@51.5150435,-0.0932851,15z"
+            },
+            {
+              "text": "list of City of London estates",
+              "href": "https://www.cityoflondon.gov.uk/services/housing-and-homelessness/housing-estates"
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "Toynbee Hall will hold your details in accordance with the Data Protection Act. From time to time we may contact you with news about Toynbee Hall. If you would prefer not to be contacted in this way, please tick this box."
-        },
+          "text": "If you live elsewhere, our other free advice services may be able to help.",
+          "links": [
+            {
+              "text": "other free advice services",
+              "href": "/free-advice/"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "longForm",
+      "sections": [
         {
           "type": "heading",
           "level": 2,
-          "text": "How we’ve helped others with their debts"
+          "text": "How we’ve helped others"
         },
         {
-          "type": "paragraph",
+          "type": "heading",
+          "level": 3,
           "text": "Shamiya’s story"
         },
         {
           "type": "paragraph",
-          "text": "Shamiya contacted us when she received a County Court action for utility arrears of over £2,000. Shamiya’s debt had escalated as the utility meter hadn’t been read for some time resulting in an unexpected bill that she couldn’t afford to pay. She contacted the utility company to try and resolve the issue but the dispute rumbled on without a resolution until she received the summons to appear in court. Shamiya contacted our advice line and met with one of our advisers. After a brief assessment we were able to challenge the action of the utility company and as a result we secured a reduction in the original charge from £2,000 to £800. We also came to an agreement to pay back the rest of the debt in an affordable monthly sum which enabled Shamiya to clear her debt over a fixed period of time."
+          "text": "Shamiya contacted us when she received a County Court action for utility arrears of over £2,000. Her debt had built up because the utility meter hadn’t been read for some time, resulting in an unexpected bill she couldn’t afford. She tried to resolve it with the utility company, but the dispute went on until she received a summons to appear in court."
+        },
+        {
+          "type": "paragraph",
+          "text": "Shamiya met one of our advisers. After a short assessment, we challenged the utility company’s action and secured a reduction in the charge from £2,000 to £800. We also agreed an affordable monthly repayment, so Shamiya could clear the rest of the debt over a fixed period."
+        }
+      ]
+    },
+    {
+      "type": "contactRoutes",
+      "heading": "How to get advice",
+      "contacts": [
+        {
+          "name": "By phone",
+          "phone": "0800 808 5853",
+          "hours": "8am to 8pm, 7 days a week"
+        },
+        {
+          "name": "By email",
+          "email": "city.advice@toynbeehall.org.uk"
+        },
+        {
+          "name": "In person",
+          "description": "Drop in to the Advice Hub at Toynbee Hall on Thursdays between 10am and 12pm, or ask for a face-to-face appointment.",
+          "address": "Advice Hub at Toynbee Hall, 28 Commercial Street, London, E1 6LS",
+          "hours": "Thursdays, 10am to 12pm"
+        }
+      ]
+    },
+    {
+      "type": "enquiryForm",
+      "heading": "Ask City Advice for help",
+      "intro": "Fill in this form and one of our advisers will get back to you. Please answer the eligibility questions first.",
+      "submitLabel": "Send",
+      "privacy": {
+        "label": "How we use your details",
+        "href": "/data-protection-privacy-gdpr/"
+      },
+      "fallbackLink": {
+        "label": "Use the form on the current website",
+        "href": "https://www.toynbeehall.org.uk/cityadvice/help-with-debt-problems/"
+      },
+      "fields": [
+        {
+          "name": "eligible",
+          "label": "I live in the City of London Square Mile or on a City of London Corporation estate",
+          "type": "checkbox",
+          "required": true
+        },
+        {
+          "name": "home-postcode",
+          "label": "Your home postcode",
+          "type": "text",
+          "required": true,
+          "hint": "We use this to check you can use City Advice."
+        },
+        {
+          "name": "name",
+          "label": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "phone",
+          "label": "Phone number",
+          "type": "tel",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "query",
+          "label": "Tell us briefly what you need help with",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "name": "no-news",
+          "label": "Please don’t contact me with news about Toynbee Hall",
+          "type": "checkbox"
+        }
+      ]
+    },
+    {
+      "type": "linkList",
+      "heading": "More from City Advice",
+      "items": [
+        {
+          "label": "City Advice",
+          "href": "/cityadvice/",
+          "description": "All the ways City Advice can help."
+        },
+        {
+          "label": "Help guides",
+          "href": "/cityadvice/helpguides/",
+          "description": "Easy-read guides to the support available."
         }
       ]
     }

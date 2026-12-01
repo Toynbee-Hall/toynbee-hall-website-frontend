@@ -2,100 +2,87 @@
   "slug": "audit-504-betterta",
   "route": "/research/betterta/",
   "title": "Reshaping Temporary Accommodation with Young Disabled Londoners",
-  "intro": "Reshaping Temporary Accommodation for Young Disabled People Peer-led research for housing justice in East and North-East London Too often young disabled people in London are placed in poor quality, unsafe temporary accommodation (TA) with no say, no stability, and no accountability from the system. We’re working to change that. We’re partnering with Disability Rights UK… Read more",
+  "eyebrow": "Research",
+  "intro": "Peer-led research for housing justice: young disabled people leading research to transform temporary accommodation in London.",
+  "template": "brand",
   "image": {
     "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/06/cropped-pexels-shtefutsa-17938493-scaled-1.jpg",
-    "alt": "Reshaping Temporary Accommodation with Young Disabled Londoners — Toynbee Hall"
+    "alt": "A residential street of terraced houses in London"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
+    {
+      "type": "infoPanel",
+      "theme": "orange",
+      "heading": "Survey open until 9 December 2026",
+      "paragraphs": [
+        "Are you a Disabled person aged 18 to 34 who was placed in temporary accommodation by any London council, now or between 2022 and 2026? Our survey takes about eight minutes, and at the end you can register interest in paid interviews and workshops."
+      ],
+      "link": {
+        "label": "Complete the survey",
+        "href": "https://survey.alchemer.eu/s3/91148044/Temporary-Accommodation-Survey"
+      }
+    },
     {
       "type": "longForm",
       "sections": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Reshaping Temporary Accommodation for Young Disabled People"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Peer-led research for housing justice in East and North-East London"
+          "type": "paragraph",
+          "text": "Too often young disabled people in London are placed in poor-quality, unsafe temporary accommodation, with no say, no stability and no accountability from the system. We’re working to change that."
         },
         {
           "type": "paragraph",
-          "text": "Too often young disabled people in London are placed in poor quality, unsafe temporary accommodation (TA) with no say, no stability, and no accountability from the system. We’re working to change that."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/06/cropped-pexels-shtefutsa-17938493-scaled-1.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "pexels-shtefutsa-17938493"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "What’s different about this research?"
-        },
-        {
-          "type": "paragraph",
-          "text": "Peer researchers will from the very start help set the agenda, design the research, analyse the findings, and lead our campaigning efforts, speaking directly to councils, MPs, media and the wider public."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Led by Lived Experience"
-        },
-        {
-          "type": "paragraph",
-          "text": "We’re working with paid peer researchers, young disabled people with direct experience of temporary accommodation, as equal partners throughout the project."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Rooted in Community"
-        },
-        {
-          "type": "paragraph",
-          "text": "Our work focuses on the eight East London boroughs (Barking & Dagenham, City of London, Hackney, Havering, Newham, Redbridge, Tower Hamlets, and Waltham Forest) where the need is urgent and the potential for change is high."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Action-Oriented"
-        },
-        {
-          "type": "paragraph",
-          "text": "This research will lead to campaigning, advocacy, and policy engagement at local, regional, and national levels."
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Find out more about our other research projects"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.uk",
+          "text": "We’re partnering with Disability Rights UK on a multi-year participatory action research project, funded by Trust for London, to understand how temporary accommodation affects young disabled people. Working with young disabled people, we will build understanding of how to improve the safety, quality and accountability of temporary accommodation, and ultimately prevent disabled people being placed in it in the first place.",
           "links": [
             {
-              "text": "research@toynbeehall.org.uk",
-              "href": "mailto:research@toynbeehall.org.uk"
+              "text": "Disability Rights UK",
+              "href": "https://www.disabilityrightsuk.org/temporary-accommodation-project"
+            },
+            {
+              "text": "Trust for London",
+              "href": "https://trustforlondon.org.uk/what-we-do/our-networks-and-other-projects/temporary-accommodation"
             }
           ]
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Subscribe to our monthly e-newsletter and keep up to date with our latest research"
-        },
-        {
-          "type": "paragraph",
-          "text": "Please complete the fields below:"
         }
       ]
+    },
+    {
+      "type": "cardGrid",
+      "heading": "What’s different about this research?",
+      "intro": "From the very start, peer researchers help set the agenda, design the research, analyse the findings and lead our campaigning, speaking directly to councils, MPs, the media and the public.",
+      "columns": 3,
+      "items": [
+        {
+          "title": "Led by lived experience",
+          "description": "We work with paid peer researchers, young disabled people with direct experience of temporary accommodation, as equal partners throughout."
+        },
+        {
+          "title": "Rooted in community",
+          "description": "Our research focuses on East London, where the need is urgent and the potential for change is high, and we welcome survey responses from people placed by any London council."
+        },
+        {
+          "title": "Action-oriented",
+          "description": "The research will lead to campaigning, advocacy and policy engagement at local, regional and national levels."
+        }
+      ]
+    },
+    {
+      "type": "linkList",
+      "heading": "Take part",
+      "items": [
+        {
+          "label": "All current research opportunities",
+          "href": "/research/take-part/"
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "heading": "Find out more about our research",
+      "body": "To learn more about our work, or to talk about working with us, email research@toynbeehall.org.uk.",
+      "link": {
+        "label": "Browse our research library",
+        "href": "/research/research-library-2/"
+      }
     }
   ]
 }

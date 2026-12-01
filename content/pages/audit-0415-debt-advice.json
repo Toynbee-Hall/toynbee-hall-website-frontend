@@ -1,212 +1,209 @@
 {
   "slug": "audit-415-debt-advice",
   "route": "/debt-advice/",
-  "title": "Debt Advice",
-  "intro": "Debt and money advice you can trust Our advisors are available in person or via phone, WhatsApp and video chat. Call 0800 808 5700 or go to www.debtfreeadvice.com We can help you with… Rent arrears Council tax Utility bills Credit cards Loans How to access our advice In person We have advice hubs across London.… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "title": "Debt advice",
+  "eyebrow": "Advice",
+  "intro": "Free, confidential debt and money advice you can trust, from the Debt Free Advice partnership led by Toynbee Hall. Speak to an adviser in person, by phone, on WhatsApp or by video.",
+  "template": "brand",
+  "image": {
+    "src": "/images/live-site/debt.jpg",
+    "alt": "A debt adviser talking with a client at Toynbee Hall"
+  },
   "blocks": [
     {
-      "type": "longForm",
-      "sections": [
+      "type": "cardGrid",
+      "heading": "We can help you with",
+      "columns": 3,
+      "items": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Debt and money advice you can trust"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Our advisors are available in person or via phone, WhatsApp and video chat. Call 0800 808 5700 or go to www.debtfreeadvice.com"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "We can help you with…"
-        },
-        {
-          "type": "image",
+          "title": "Rent arrears",
+          "href": "https://debtfreeadvice.com/understanding-debt/rent-difficulties",
+          "linkLabel": "About rent arrears",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Rent-arrears-135-x-135.png",
-            "alt": "Rent arrears icon on orange circle",
-            "caption": "Rent arrears 135 x 135"
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Rent arrears"
-        },
-        {
-          "type": "image",
+          "title": "Council tax",
+          "href": "https://debtfreeadvice.com/understanding-debt/council-tax-difficulties",
+          "linkLabel": "About council tax debt",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Council-tax-135-x-135.png",
-            "alt": "Tax bill icon on orange circle",
-            "caption": "Council tax 135 x 135"
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Council tax"
-        },
-        {
-          "type": "image",
+          "title": "Utility bills",
+          "href": "https://debtfreeadvice.com/understanding-debt/utility-bills",
+          "linkLabel": "About utility bill debt",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Utilities-135-x-135.png",
-            "alt": "electric and water icon on orange circle",
-            "caption": "Utilities 135 x 135"
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Utility bills"
-        },
-        {
-          "type": "image",
+          "title": "Credit cards",
+          "href": "https://debtfreeadvice.com/understanding-debt/credit-cards",
+          "linkLabel": "About credit card debt",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Credit-card-135-x-135.png",
-            "alt": "Credit cards icon on orange circle",
-            "caption": "Credit card 135 x 135"
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Credit cards"
-        },
-        {
-          "type": "image",
+          "title": "Loans",
+          "href": "https://debtfreeadvice.com/understanding-debt/loans",
+          "linkLabel": "About loan debt",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/loan-135-x-135.png",
-            "alt": "hand and percentage icon on orange background",
-            "caption": "loan 135 x 135"
+            "alt": ""
           }
-        },
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "heading": "How to get advice",
+      "columns": 2,
+      "items": [
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Loans"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "How to access our advice"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/In-person-135-x-135.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "In person 135 x 135"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "In person"
-        },
-        {
-          "type": "paragraph",
-          "text": "We have advice hubs across London. Find your nearest Debt Free Advice Centre here.",
-          "links": [
-            {
-              "text": "here",
-              "href": "https://debtfreeadvice.com/find-advice"
-            }
-          ]
-        },
-        {
-          "type": "image",
+          "title": "Request a callback",
+          "description": "Fill in the Debt Free Advice form and an adviser will call you back.",
+          "href": "https://debtfreeadvice.com/get-advice",
+          "linkLabel": "Request a callback",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/by-phone-135-x-135.png",
-            "alt": "mobile phone icon on blue circle",
-            "caption": "by phone 135 x 135"
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "By phone"
-        },
-        {
-          "type": "paragraph",
-          "text": "Give us a call on freephone 0800 808 5700, or use our form to request a callback."
-        },
-        {
-          "type": "image",
+          "title": "By phone",
+          "description": "Call our freephone number, 0800 808 5700, to speak to an adviser.",
+          "href": "tel:08008085700",
+          "linkLabel": "Call 0800 808 5700",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Video-and-webchat-135-x-135.png",
-            "alt": "web chat icon on blue circle",
-            "caption": "Video and webchat 135 x 135"
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/by-phone-135-x-135.png",
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "via video or webchat"
-        },
-        {
-          "type": "paragraph",
-          "text": "Need to speak to an Advisor face-to-face but can’t make it to one of our centres? Use our new Video Advice service.",
-          "links": [
-            {
-              "text": "Use our new Video Advice service",
-              "href": "https://debtfreeadvice.com/video"
-            }
-          ]
-        },
-        {
-          "type": "image",
+          "title": "On WhatsApp",
+          "description": "Can’t talk? Send us a WhatsApp message on 0800 808 5700.",
           "image": {
             "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/WhatsApp-135-x-135.png",
-            "alt": "whatsapp icon on blue circle",
-            "caption": "WhatsApp 135 x 135"
+            "alt": ""
           }
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "on WhatsApp"
+          "title": "By video",
+          "description": "Speak to an adviser face to face by video if you can’t get to one of our centres.",
+          "href": "https://debtfreeadvice.com/video",
+          "linkLabel": "Use video advice",
+          "image": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/Video-and-webchat-135-x-135.png",
+            "alt": ""
+          }
         },
         {
-          "type": "paragraph",
-          "text": "Can’t talk? No problem! Use WhatsApp to drop us a message us on 0800 808 5700."
+          "title": "In person",
+          "description": "We have advice centres across London, including at Toynbee Hall.",
+          "href": "https://debtfreeadvice.com/find-advice",
+          "linkLabel": "Find your nearest centre",
+          "image": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/01/In-person-135-x-135.png",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "type": "steps",
+      "heading": "What happens when you contact us",
+      "intro": "Debt comes in all shapes and sizes, and everyone’s situation is different. That’s why our free debt advice takes a personal approach to each case.",
+      "steps": [
+        {
+          "title": "A first conversation",
+          "body": "A trained support worker will do a short assessment with you to understand the kind of debt you have and how urgent it is."
         },
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Our advice is always free and confidential"
+          "title": "An advice appointment",
+          "body": "If you need more help, we’ll book you an appointment so we can look at your situation in detail. Bring or send us the documents about your debt, such as bills and letters from creditors or bailiffs, proof of your income and ID, and a list of your everyday living costs. If you don’t have a list, we can help you make one."
         },
         {
-          "type": "paragraph",
-          "text": "We regularly ask those that have received our advice to rate us publicly on Feefo, one of the world’s biggest review websites, and we’re delighted to be rated as excellent!"
+          "title": "Your options",
+          "body": "We’ll talk you through the options that suit your circumstances, and the pros and cons of each."
         },
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Contact us"
+          "title": "Resolving your debt",
+          "body": "Once you’ve chosen the right solution, we can negotiate with your creditors for you, explore options such as a Debt Relief Order or Breathing Space, help with letters, guide you to trusted self-help resources, and connect you with organisations that can help with wider issues."
+        }
+      ]
+    },
+    {
+      "type": "infoPanel",
+      "theme": "blue",
+      "heading": "Our advice is always free and confidential",
+      "paragraphs": [
+        "We ask people who have used our advice to rate us publicly on Feefo, one of the world’s biggest review websites, and we’re rated excellent.",
+        "Toynbee Hall is authorised and regulated by the Financial Conduct Authority."
+      ],
+      "link": {
+        "label": "Visit debtfreeadvice.com",
+        "href": "https://debtfreeadvice.com"
+      }
+    },
+    {
+      "type": "linkList",
+      "heading": "Other help",
+      "items": [
+        {
+          "label": "Advice Hub",
+          "href": "/free-advice/",
+          "description": "Free advice on benefits, housing, employment and more."
         },
         {
-          "type": "paragraph",
-          "text": "Do you need help with something else? Please complete our form and find out how we can help."
+          "label": "City Advice",
+          "href": "/cityadvice/help-with-debt-problems/",
+          "description": "Debt advice for people who live in the City of London."
+        }
+      ]
+    },
+    {
+      "type": "enquiryForm",
+      "heading": "Need help with something else?",
+      "intro": "Send us a message and we’ll find out how we can help.",
+      "submitLabel": "Send message",
+      "privacy": {
+        "label": "How we use your details",
+        "href": "/data-protection-privacy-gdpr/"
+      },
+      "fallbackLink": {
+        "label": "Use the form on the current website",
+        "href": "https://www.toynbeehall.org.uk/debt-advice/"
+      },
+      "fields": [
+        {
+          "name": "name",
+          "label": "Your name",
+          "type": "text",
+          "required": true
         },
         {
-          "type": "paragraph",
-          "text": "Your Name (required)"
+          "name": "email",
+          "label": "Your email",
+          "type": "email",
+          "required": true
         },
         {
-          "type": "paragraph",
-          "text": "Your Email (required)"
+          "name": "subject",
+          "label": "Subject",
+          "type": "text"
         },
         {
-          "type": "paragraph",
-          "text": "Subject"
-        },
-        {
-          "type": "paragraph",
-          "text": "Your Message"
+          "name": "message",
+          "label": "Your message",
+          "type": "textarea"
         }
       ]
     }

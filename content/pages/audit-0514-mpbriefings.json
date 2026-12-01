@@ -1,80 +1,73 @@
 {
   "slug": "audit-514-mpbriefings",
   "route": "/research/mpbriefings/",
-  "title": "Parliamentary Briefings",
-  "intro": "MP Briefings 2026 Read More Briefing on Universal Credit Health Element September 2026 Read More Briefing on Personal Independence Payment and the Activity Trap September 2026 Find out more about our other research projects If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.ukOur Research Library Subscribe to… Read more",
+  "title": "MP briefings",
+  "eyebrow": "Research",
+  "intro": "Concise, evidence-based briefings that help Members of Parliament understand key issues and hear directly from people with lived experience.",
+  "template": "brand",
   "image": {
-    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/Untitled-design.png",
-    "alt": "Parliamentary Briefings — Toynbee Hall"
+    "src": "/images/live-site/research.jpg",
+    "alt": "Peer researchers working together at Toynbee Hall"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
     {
-      "type": "longForm",
-      "sections": [
+      "type": "resourceList",
+      "heading": "Briefings in 2026",
+      "intro": "Each briefing reflects the policy position at the date it was published.",
+      "resources": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "MP Briefings 2026"
+          "title": "Joint briefing with Disability Rights UK on disability-related benefits",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/11/Final-Advanced-MP-Briefing-on-Disability-Benefits-Joint-DRUK-Toynbee-Hall.pdf",
+          "format": "PDF",
+          "date": "November 2026",
+          "summary": "Published with Disability Rights UK."
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/cropped-Untitled-design.png",
-            "alt": "Photograph from Toynbee Hall"
-          }
+          "title": "Young people not in education, employment or training: briefing ahead of the Milburn review",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/11/Advanced-Briefing-on-Milburn-Review-MP-Briefing.pdf",
+          "format": "PDF",
+          "date": "November 2026",
+          "summary": "Published before the Milburn review."
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Briefing on Universal Credit Health Element"
+          "title": "Universal Credit health element",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/Universal-Credit-Health-Element-MP-Briefing.pdf",
+          "format": "PDF",
+          "date": "September 2026",
+          "summary": "Drawing on our Co-producing Universal Credit Disability Benefits research."
         },
         {
-          "type": "paragraph",
-          "text": "September 2026"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/cropped-Untitled-design-2.png",
-            "alt": "Photograph from Toynbee Hall"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Briefing on Personal Independence Payment and the Activity Trap"
-        },
-        {
-          "type": "paragraph",
-          "text": "September 2026"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Find out more about our other research projects"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.uk",
-          "links": [
-            {
-              "text": "research@toynbeehall.org.uk",
-              "href": "mailto:research@toynbeehall.org.uk"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Subscribe to our monthly e-newsletter and keep up to date with our latest research"
-        },
-        {
-          "type": "paragraph",
-          "text": "Please complete the fields below:"
+          "title": "Personal Independence Payment and the activity trap",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/Ensuring-a-Fairer-PIP-MP-Briefing-on-PIP-and-the-Activity-Trap.pdf",
+          "format": "PDF",
+          "date": "September 2026",
+          "summary": "Published with Disability Rights UK and the Commission on Social Security."
         }
       ]
+    },
+    {
+      "type": "linkList",
+      "heading": "Related research",
+      "items": [
+        {
+          "label": "Co-producing Universal Credit Disability Benefits",
+          "href": "/research/coproducing-disability-benefits/"
+        },
+        {
+          "label": "Co-designed PIP survey findings (PDF)",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2026/10/PIP-Survey-Findings-DRUK-Toynbee-Hall-Commission-on-Social-Security.pdf",
+          "description": "September 2026."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "heading": "Find out more about our research",
+      "body": "To learn more about our work, or to talk about working with us, email research@toynbeehall.org.uk.",
+      "link": {
+        "label": "Browse our research library",
+        "href": "/research/research-library-2/"
+      }
     }
   ]
 }

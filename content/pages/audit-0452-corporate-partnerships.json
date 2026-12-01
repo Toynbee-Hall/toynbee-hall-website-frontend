@@ -2,86 +2,61 @@
   "slug": "audit-452-corporate-partnerships",
   "route": "/get-involved/corporate-partnerships/",
   "title": "Corporate partnerships",
-  "intro": "Corporate partnerships will benefit your company, your employees, and people living in poverty in East London. Our unique position bordering the City and the East End presents us with multiple views of London: we see positive change and we see inequality. We want everyone to have the support they need to play an… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "eyebrow": "Support us",
+  "intro": "A corporate partnership with Toynbee Hall benefits your company, your employees and people living in poverty in East London.",
+  "template": "brand",
+  "image": {
+    "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/03/cropped-ToynbeeGottliebGroup02-240305.jpg",
+    "alt": "Toynbee Hall’s advice team with Cleary Gottlieb colleagues celebrating the Free Legal Advice Centre"
+  },
   "blocks": [
     {
       "type": "longForm",
       "sections": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Corporate Partnerships"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Corporate partnerships will benefit your company, your employees, and people living in poverty in East London."
+          "type": "paragraph",
+          "text": "Our position on the border of the City and the East End gives us many views of London: we see positive change, and we see inequality. We want everyone to have the support they need to play an active role in our community, and your company can help."
         },
         {
           "type": "paragraph",
-          "text": "Our unique position bordering the City and the East End presents us with multiple views of London: we see positive change and we see inequality. We want everyone to have the support they need to play an active role in our community. You can help us do this."
+          "text": "From strategic partnerships across our flagship services to volunteering in our Community Centre, working with us is fulfilling and engaging, and meets your corporate social responsibility goals."
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "heading": "How your company can get involved",
+      "columns": 2,
+      "items": [
+        {
+          "title": "Pro bono",
+          "description": "Use your employees’ skills and experience to help us provide better services, for example by supporting our Free Legal Advice Centre.",
+          "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/03/Toynbee-Hall-Free-Legal-Advice-Centre-Prospectus-spring-2025.pdf",
+          "linkLabel": "Read the Free Legal Advice Centre prospectus (PDF)"
         },
         {
-          "type": "paragraph",
-          "text": "To find our more or discuss opportunities to work together please contact the Fundraising team by email: fundraising@toynbeehall.org.uk or call 020 7392 2949"
+          "title": "Employee fundraising",
+          "description": "Bring your team together and showcase their hidden talents. We’ll share plenty of ideas to engage your employees and keep you updated on the difference your support makes."
         },
         {
-          "type": "heading",
-          "level": 2,
-          "text": "How can your company get involved?"
+          "title": "Volunteering",
+          "description": "The skills and expertise of the organisations we work with make a real difference to people in our community, and there are many ways for corporate volunteers to get involved."
         },
         {
-          "type": "paragraph",
-          "text": "From strategic partnerships across our flagship services to volunteering in our Community Centre, working with us promises to be a fulfilling and engaging experience that also meets your CSR objectives."
-        },
+          "title": "Strategic partnerships",
+          "description": "We’ll work with you to build a successful, sustainable partnership that meets your corporate responsibility aims and harnesses your employees’ skills and goodwill."
+        }
+      ]
+    },
+    {
+      "type": "contactRoutes",
+      "heading": "Talk to us about working together",
+      "contacts": [
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Pro Bono"
-        },
-        {
-          "type": "paragraph",
-          "text": "Match your expertise with our needs. Pro bono support is a fantastic way to use your employees’ skills and experience whilst supporting Toynbee Hall to provide better services for people in need – for example, by supporting our Free Legal Advice Centre﻿",
-          "links": [
-            {
-              "text": "Free Legal Advice Centre﻿",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/03/Toynbee-Hall-Free-Legal-Advice-Centre-Prospectus-spring-2025.pdf"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Employee fundraising"
-        },
-        {
-          "type": "paragraph",
-          "text": "Bring your team together and showcase their hidden talents. We are here to support you with plenty of ideas to get your employees engaged and keep you updated about the difference your support makes."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Volunteering"
-        },
-        {
-          "type": "paragraph",
-          "text": "The skills and expertise of the organisations we work with have made a real difference to the lives of the people in our community. We have a wide range of ways for corporate volunteers to get involved."
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Strategic partnerships"
-        },
-        {
-          "type": "paragraph",
-          "text": "We will work with you to build a successful and sustainable partnership that meets your corporate responsibility aims, whilst harnessing the skills and goodwill of employee engagement to support disadvantaged people."
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Contact us to find out more"
+          "name": "Fundraising team",
+          "phone": "020 7392 2949",
+          "email": "fundraising@toynbeehall.org.uk",
+          "address": "The Fundraising Team, Toynbee Hall, 28 Commercial Street, London, E1 6LS"
         }
       ]
     }

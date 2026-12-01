@@ -9,11 +9,11 @@
       },
       {
         "label": "How we work with local people",
-        "href": "/how-we-work-with-local-people/"
+        "href": "/about-us/how-we-work/"
       },
       {
         "label": "Our Community Centre",
-        "href": "/community-centre/"
+        "href": "/community-services/"
       },
       {
         "label": "News and Blogs",
@@ -21,15 +21,15 @@
       },
       {
         "label": "Our impact",
-        "href": "/our-impact/"
+        "href": "/about-us/our-impact/"
       },
       {
         "label": "Our team",
-        "href": "/our-team/"
+        "href": "/about-us/our-team/"
       },
       {
         "label": "Join our team",
-        "href": "/join-our-team/"
+        "href": "/get-involved/work-for-us/"
       },
       {
         "label": "Contact us",
@@ -43,19 +43,19 @@
     "links": [
       {
         "label": "Benefits",
-        "href": "/benefits/"
+        "href": "/free-advice/benefits/"
       },
       {
         "label": "Debt and Money",
-        "href": "/debt-and-money/"
+        "href": "/debt-advice/"
       },
       {
         "label": "Housing",
-        "href": "/housing/"
+        "href": "/free-advice/housing/"
       },
       {
         "label": "Employment",
-        "href": "/employment/"
+        "href": "/free-advice/employment/"
       },
       {
         "label": "Macmillan Benefits Advice",
@@ -63,7 +63,7 @@
       },
       {
         "label": "City Advice",
-        "href": "/city-advice/"
+        "href": "/cityadvice/"
       }
     ]
   },
@@ -73,49 +73,49 @@
     "links": [
       {
         "label": "Over 50s activities",
-        "href": "/over-50s-activities/"
+        "href": "/linkage-plus/"
       },
       {
         "label": "Children’s activities",
-        "href": "/childrens-activities/"
+        "href": "/play/"
       },
       {
         "label": "Young people activities",
-        "href": "/young-people-activities/"
+        "href": "/research/codesign-wellbeing/"
       },
       {
         "label": "Public Art Projections",
-        "href": "/public-art-projections/"
+        "href": "/community-led-public-art-projections/"
       }
     ]
   },
   {
     "title": "Research",
-    "href": "/research/",
+    "href": "/research/our-approach/",
     "links": [
       {
         "label": "Our Approach",
-        "href": "/our-approach/"
+        "href": "/research/our-approach/"
       },
       {
         "label": "Universal Credit disability benefits",
-        "href": "/coproducing-universal-credit-disability-benefits/"
+        "href": "/research/coproducing-disability-benefits/"
       },
       {
         "label": "Temporary accommodation",
-        "href": "/reshaping-temporary-accommodation/"
+        "href": "/research/betterta/"
       },
       {
         "label": "Emotional Support for Young People",
-        "href": "/emotional-support-for-young-people/"
+        "href": "/research/emotional-support-for-young-people/"
       },
       {
         "label": "Take Part",
-        "href": "/take-part/"
+        "href": "/research/take-part/"
       },
       {
         "label": "Research Library",
-        "href": "/research-library/"
+        "href": "/research/research-library-2/"
       }
     ]
   },
@@ -129,15 +129,19 @@
       },
       {
         "label": "Corporate partnerships",
-        "href": "/corporate-partnerships/"
+        "href": "/get-involved/corporate-partnerships/"
       },
       {
         "label": "Fundraise for us",
-        "href": "/fundraise-for-us/"
+        "href": "/get-involved/support-us/fundraise-for-us/"
+      },
+      {
+        "label": "Leave a gift in your will",
+        "href": "/get-involved/support-us/leave-a-gift-in-your-will/"
       },
       {
         "label": "Volunteer",
-        "href": "/volunteer/"
+        "href": "/get-involved/volunteer/"
       }
     ]
   },
@@ -147,23 +151,23 @@
     "links": [
       {
         "label": "The Lecture Hall",
-        "href": "/the-lecture-hall/"
+        "href": "/events/the-lecture-hall/"
       },
       {
         "label": "The Ashbee Hall",
-        "href": "/the-ashbee-hall/"
+        "href": "/events/the-ashbee-hall/"
       },
       {
         "label": "The Meeting Rooms",
-        "href": "/the-meeting-rooms/"
+        "href": "/events/meeting-room-1-2-3/"
       },
       {
         "label": "Event Catering",
-        "href": "/event-catering/"
+        "href": "/events/event-catering/"
       },
       {
         "label": "Events Blogs",
-        "href": "/events-blogs/"
+        "href": "/category/eventsblogs/"
       }
     ]
   }

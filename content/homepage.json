@@ -30,18 +30,18 @@
         },
         {
           "title": "Community activities",
-          "description": "Free, inclusive community activities and events",
+          "description": "Free activities and events in our Community Centre, including play sessions for children and families",
           "href": "/whats-on/",
           "image": { "src": "/images/pathway-icons/community.svg", "alt": "" }
         },
         {
           "title": "Research and policy",
           "description": "Community-led research and campaigns for change",
-          "href": "/research/",
+          "href": "/research/our-approach/",
           "image": { "src": "/images/pathway-icons/research.svg", "alt": "" }
         },
         {
-          "title": "Venue hire and office space",
+          "title": "Venue hire",
           "description": "Use our historic buildings for your events",
           "href": "/events/",
           "image": { "src": "/images/pathway-icons/venue.svg", "alt": "" }
@@ -135,7 +135,7 @@
       "imagePosition": "right",
       "paragraphs": [
         "Our Grade II listed building in East London is now available to hire for a range of private and corporate events including conferences, seminars, receptions or training sessions, weddings and celebrations. Our historic building has been a hub for social action since 1884 and could be the perfect venue for your event.",
-        "Depending on the size and scope of your event, we offer five halls for hire. We can also provide additional services such as event production and catering, so you can rest assured we’ll take care of everything. Book our halls for your next event."
+        "Depending on the size and scope of your event, you can choose from our halls and meeting rooms. We can also provide additional services such as event production and catering, so you can rest assured we’ll take care of everything."
       ],
       "images": [
         {

@@ -1,166 +1,167 @@
 {
   "slug": "audit-445-employment",
   "route": "/free-advice/employment/",
-  "title": "Employment New",
-  "intro": "Free Legal Advice Centre: Employment Toynbee Hall’s Free Legal Advice Centre provides advice to the public on employment matters. We partner with City law firms to offer a service delivered by volunteer trainee solicitors, whose work is supervised by Toynbee Hall staff with subject-specific expertise. We only offer appointments for cases suitable for delivery by… Read more",
+  "title": "Free Legal Advice Centre: employment",
+  "eyebrow": "Advice",
+  "intro": "Free, one-off legal advice on non-urgent employment problems from our Free Legal Advice Centre, given in writing by supervised volunteer trainee solicitors.",
+  "template": "brand",
   "image": {
     "src": "/images/live-site/advice.jpg",
     "alt": "Private advice booths at the Toynbee Hall Advice Centre"
   },
-  "template": "standard",
-  "layout": "full-width",
   "blocks": [
+    {
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "paragraph",
+          "text": "Toynbee Hall’s Free Legal Advice Centre gives the public one-off advice on employment matters. We partner with City law firms, whose volunteer trainee solicitors interview clients, research the issue and write follow-up advice letters. Toynbee Hall staff with expertise in employment law supervise their work and check every letter before it is sent."
+        },
+        {
+          "type": "paragraph",
+          "text": "We only offer appointments for cases that our volunteer trainee solicitors can take on, and we prioritise cases accordingly. Each session gives one-off advice: we cannot provide ongoing support or urgent responses."
+        },
+        {
+          "type": "paragraph",
+          "text": "Advice sessions are by appointment only."
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "heading": "We can help with non-urgent employment matters such as",
+      "columns": 3,
+      "items": [
+        {
+          "title": "Unfair dismissal",
+          "image": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/18-1.png",
+            "alt": ""
+          }
+        },
+        {
+          "title": "Redundancy pay",
+          "image": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/19-1.png",
+            "alt": ""
+          }
+        },
+        {
+          "title": "Procedures at work",
+          "image": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/20-1.png",
+            "alt": ""
+          }
+        },
+        {
+          "title": "Discrimination at work",
+          "image": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/22-1.png",
+            "alt": ""
+          }
+        },
+        {
+          "title": "Trade union rights",
+          "image": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/24-1.png",
+            "alt": ""
+          }
+        },
+        {
+          "title": "Whistleblowing",
+          "image": {
+            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/25-1.png",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "paragraph",
+          "text": "We cannot advise employers or Toynbee Hall employees, and we do not provide advocacy or representation."
+        }
+      ]
+    },
+    {
+      "type": "infoPanel",
+      "theme": "orange",
+      "heading": "Employment tribunal time limits",
+      "paragraphs": [
+        "Claims to an employment tribunal have strict time limits, and you usually need to contact Acas for early conciliation before you claim. For most problems that happened before 1 October 2026, the limit is three months less one day. For most problems on or after 1 October 2026, it is six months less one day. Some claims have different limits.",
+        "Tell us any key dates when you contact us. If a deadline is close, contact Acas straight away."
+      ],
+      "link": {
+        "label": "Read the Acas guidance on time limits",
+        "href": "https://www.acas.org.uk/employment-tribunal-time-limits"
+      }
+    },
+    {
+      "type": "steps",
+      "heading": "How to get help",
+      "intro": "How the process works for getting advice on a employment issue.",
+      "steps": [
+        {
+          "title": "Contact our helpline",
+          "body": "Email flac@toynbeehall.org.uk or call our Customer Care Team on 0800 808 5701. They will direct you to the Free Legal Advice Centre for the next steps."
+        },
+        {
+          "title": "We’ll call you back",
+          "body": "We’ll call you back to offer an appointment, or to ask for more information about your enquiry. Employment appointments are usually in person at our monthly Monday evening clinic, but can also be online or by phone."
+        },
+        {
+          "title": "Attend your appointment",
+          "body": "Volunteer trainee solicitors will interview you and then give you advice in writing within one week, checked by Toynbee Hall staff. The advice focuses on the next steps you need to take. We do not offer ongoing casework. If your issue is beyond our expertise or particularly complex, we’ll tell you about trusted organisations that can help."
+        }
+      ]
+    },
     {
       "type": "longForm",
       "sections": [
         {
           "type": "heading",
           "level": 2,
-          "text": "Free Legal Advice Centre: Employment"
+          "text": "What to bring to your appointment"
         },
         {
-          "type": "paragraph",
-          "text": "Toynbee Hall’s Free Legal Advice Centre provides advice to the public on employment matters. We partner with City law firms to offer a service delivered by volunteer trainee solicitors, whose work is supervised by Toynbee Hall staff with subject-specific expertise. We only offer appointments for cases suitable for delivery by our volunteer trainee solicitors, and these cases are prioritised accordingly. Our volunteers interview clients, carry out research, and prepare follow-up advice letters, which are reviewed and confirmed by the appropriate supervisor before being sent to clients. Please note that we cannot provide ongoing support or urgent responses. Each session is intended to provide one-off advice rather than continuous advice. If, during an advice session, we identify that an issue is beyond our expertise or particularly complex, we will provide information about trusted organisations that can help with wider or more complex needs."
+          "type": "list",
+          "items": [
+            "Your employment contract",
+            "Details of any disciplinary, grievance or dismissal issues",
+            "Any recent letters from your employer",
+            "Your staff handbook",
+            "Copies of any employment tribunal applications you have made",
+            "Proof of your income, such as payslips or benefit letters"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "contactRoutes",
+      "heading": "Contact the Free Legal Advice Centre",
+      "contacts": [
+        {
+          "name": "Free Legal Advice Centre",
+          "phone": "0800 808 5701",
+          "email": "flac@toynbeehall.org.uk"
+        }
+      ]
+    },
+    {
+      "type": "linkList",
+      "heading": "Other employment advice",
+      "items": [
+        {
+          "label": "City Advice employment rights advice",
+          "href": "/cityadvice/employment-rights/",
+          "description": "Ongoing advice for people who live in the City of London."
         },
         {
-          "type": "heading",
-          "level": 2,
-          "text": "We can help with a range of with non-urgent employment matters such as:"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/18-1.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "18"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Unfair Dismissial"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/19-1.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "19"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Redundancy Pay"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/20-1.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "20"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Procedures at Work"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/22-1.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "22"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Discrimination at Work"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/24-1.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "24"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Trade Union Rights"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2025/09/25-1.png",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "25"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Whistle Blowing"
-        },
-        {
-          "type": "paragraph",
-          "text": "We cannot assist with urgent matters. Please note that deadlines for application to the Employment Tribunal tend to be within 3 months of the problem happening or your employment coming to end. You should mention any key dates when you contact us. We are unable to advise employers or Toynbee Hall employees. We do not provide advocacy or representation."
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "How to get help"
-        },
-        {
-          "type": "paragraph",
-          "text": "Here is how the process works for getting advice on your Employment Issue"
-        },
-        {
-          "type": "paragraph",
-          "text": "1"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "CALL OUR HELPLINE"
-        },
-        {
-          "type": "paragraph",
-          "text": "In the first instance, email us at flac@toynbeehall.org.uk or call our Customer Care Team on 0800 808 5701 (8am-8pm, 7 days a week), who will be able to direct you to the Free Legal Advice Clinic for next steps."
-        },
-        {
-          "type": "paragraph",
-          "text": "2"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "WE’LL CALL YOU BACK"
-        },
-        {
-          "type": "paragraph",
-          "text": "You will then receive a call back either offering an appointment or asking for more information to assess more fully your enquiry. Employment appointments are generally offered in person at our at our monthly Monday evening clinic, but can be offered online or by phone too.."
-        },
-        {
-          "type": "paragraph",
-          "text": "3"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "ATTEND YOUR APPOINTMENT"
-        },
-        {
-          "type": "paragraph",
-          "text": "At the appointment you will be interviewed by volunteer trainee solicitors who will then provide you with advice in writing, which is supervised and confirmed by Toynbee Hall staff with subject-specific expertise. This written advice is provided within one week of the appointment and will focus on the next steps you need to take to resolve the issue. We do not offer an ongoing casework service. If, during an advice session, we identify that your issue is beyond our expertise or particularly complex, we will provide information about trusted organisations that can help you with their wider or more complex needs"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Email us at flac@toynbeehall.org.uk or call us on 0800 808 5701"
+          "label": "Acas",
+          "href": "https://www.acas.org.uk",
+          "description": "Free, impartial advice on workplace rights and disputes."
         }
       ]
     }

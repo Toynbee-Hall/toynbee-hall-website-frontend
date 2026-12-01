@@ -1,6 +1,7 @@
 import type { ReactNode } from 'react';
 import type { ContentBlock, Link, LongFormBlock, Media } from '../content/types';
 import Timeline from './Timeline';
+import InlineLinks from './InlineLinks';
 
 const slugify = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 const arrowFor = (href: string) => href.startsWith('#') ? '↓' : '↗';
@@ -15,20 +16,6 @@ function SectionHeading({ heading, headingAccent, id }: { heading: string; headi
 
 function MediaFigure({ image, className = '' }: { image: Media; className?: string }) {
   return <figure className={className}><img src={image.src} alt={image.alt} loading="lazy" />{(image.caption || image.credit) && <figcaption>{image.caption}{image.credit && <span>{image.caption ? ' · ' : ''}{image.credit}</span>}</figcaption>}</figure>;
-}
-
-function InlineLinks({ text, links = [] }: { text: string; links?: { text: string; href: string }[] }) {
-  if (!links.length) return <>{text}</>;
-  const matches = links.map(link => ({ ...link, start: text.indexOf(link.text) })).filter(x => x.start >= 0).sort((a, b) => a.start - b.start);
-  const output: ReactNode[] = [];
-  let cursor = 0;
-  for (const [index, link] of matches.entries()) {
-    if (link.start < cursor) continue;
-    output.push(text.slice(cursor, link.start), <a href={link.href} key={`${link.href}-${index}`}>{link.text}</a>);
-    cursor = link.start + link.text.length;
-  }
-  output.push(text.slice(cursor));
-  return <>{output}</>;
 }
 
 type LongFormSection = LongFormBlock['sections'][number];

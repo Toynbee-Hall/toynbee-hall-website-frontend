@@ -69,7 +69,7 @@ export default function ContentBlockInventory() {
         <li><a href="/">Homepage</a><span>Full-width photograph, visitor pathways and an editorial venue feature.</span></li>
         <li><a href="/free-advice/">Full-width standard page</a><span>Orange watermark banner and full-width card groups.</span></li>
         <li><a href="/about-us/our-strategy/">Strategy subpage</a><span>Full-width template with numbered ambition and priority cards, a report download and a newsletter block.</span></li>
-        <li><a href="/housing/">Standard page with a sidebar</a><span>Framed photograph and a left-aligned reading column.</span></li>
+        <li><a href="/free-advice/housing/">Standard page with a sidebar</a><span>Framed photograph and a left-aligned reading column.</span></li>
         <li><a href="/category/news/">News listing</a><span>Orange heading, search, cards and pagination.</span></li>
         <li><a href="/05/08/2026/toynbee-hall-shortlisted-for-national-technology-award-for-video-advice-kiosks/">Article</a><span>Headline, metadata, lead image and body copy.</span></li>
         <li><a href="/whats-on/film-club/">Event</a><span>Orange banner with event information and a separate details panel.</span></li>

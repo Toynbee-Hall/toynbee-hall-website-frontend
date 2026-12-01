@@ -4,7 +4,8 @@
 
 - Page route: `app/brand-content-block-inventory/page.tsx`
 - Page layout: `components/BrandBlockInventory.tsx`
-- Block renderer: `components/BrandBlockRenderer.tsx` (supports every `ContentBlock` type)
+- Block renderer: `components/BrandBlockRenderer.tsx` (supports every `ContentBlock` type; long-form paragraph links use `components/InlineLinks.tsx`)
+- Live pages built with these blocks use `template: "brand"` (`components/BrandPageTemplate.tsx`). Since the page review, every reviewed page uses it.
 - Styles: `app/brand-inventory.css`, scoped to `.bi` and loaded only on this route
 - Example content: `content/inventory-examples.ts`, shared with the original inventory
 - History and heritage examples (Collection 7): `content/history-and-heritage.json`, from the heritage prototype, with images from the Explore Toynbee Hall timeline in `public/images/heritage/`

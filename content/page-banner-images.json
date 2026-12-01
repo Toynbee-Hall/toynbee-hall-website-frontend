@@ -6,7 +6,6 @@
   "sections": [
     {
       "paths": [
-        "/the-lecture-hall",
         "/events/the-lecture-hall"
       ],
       "image": {
@@ -17,10 +16,10 @@
     {
       "paths": [
         "/events",
-        "/the-ashbee-hall",
-        "/the-meeting-rooms",
-        "/event-catering",
-        "/events-blogs"
+        "/events/the-ashbee-hall",
+        "/events/meeting-room-1-2-3",
+        "/events/event-catering",
+        "/category/eventsblogs"
       ],
       "image": {
         "src": "/images/home/venue-ashbee-hall.jpg",
@@ -30,9 +29,9 @@
     {
       "paths": [
         "/our-people",
-        "/research-library",
-        "/coproducing-universal-credit-disability-benefits",
-        "/reshaping-temporary-accommodation"
+        "/research/research-library-2",
+        "/research/coproducing-disability-benefits",
+        "/research/betterta"
       ],
       "image": {
         "src": "/images/rushanara-ali-visit.webp",
@@ -43,7 +42,6 @@
       "paths": [
         "/free-advice",
         "/macmillan-benefits-advice",
-        "/city-advice",
         "/cityadvice"
       ],
       "image": {
@@ -53,9 +51,9 @@
     },
     {
       "paths": [
-        "/childrens-activities",
-        "/young-people-activities",
-        "/public-art-projections"
+        "/play",
+        "/research/codesign-wellbeing",
+        "/community-led-public-art-projections"
       ],
       "image": {
         "src": "/images/staff/dfa-awards-community-dinner.jpg",
@@ -67,7 +65,7 @@
         "/get-involved",
         "/donate",
         "/donate-paypal",
-        "/corporate-partnerships"
+        "/get-involved/corporate-partnerships"
       ],
       "image": {
         "src": "/images/staff/dfa-awards-recognition.jpg",
@@ -76,11 +74,8 @@
     },
     {
       "paths": [
-        "/advice-hub",
-        "/benefits",
         "/free-advice/benefits",
-        "/free-advice/employment",
-        "/employment"
+        "/free-advice/employment"
       ],
       "image": {
         "src": "/images/live-site/advice.jpg",
@@ -89,9 +84,7 @@
     },
     {
       "paths": [
-        "/debt-advice",
-        "/debt-and-money",
-        "/how-our-debt-advice-works"
+        "/debt-advice"
       ],
       "image": {
         "src": "/images/live-site/debt.jpg",
@@ -100,7 +93,6 @@
     },
     {
       "paths": [
-        "/housing",
         "/free-advice/housing"
       ],
       "image": {
@@ -110,7 +102,7 @@
     },
     {
       "paths": [
-        "/community-centre"
+        "/community-services"
       ],
       "image": {
         "src": "/images/live-site/community.jpg",
@@ -119,7 +111,7 @@
     },
     {
       "paths": [
-        "/how-we-work-with-local-people"
+        "/about-us/how-we-work"
       ],
       "image": {
         "src": "/images/live-site/community-group.jpg",
@@ -129,7 +121,6 @@
     {
       "paths": [
         "/whats-on",
-        "/over-50s-activities",
         "/linkage-plus"
       ],
       "image": {
@@ -140,8 +131,8 @@
     {
       "paths": [
         "/support-us",
-        "/volunteer",
-        "/fundraise-for-us"
+        "/get-involved/volunteer",
+        "/get-involved/support-us/fundraise-for-us"
       ],
       "image": {
         "src": "/images/live-site/support.jpg",
@@ -150,7 +141,6 @@
     },
     {
       "paths": [
-        "/our-history",
         "/about-us/our-history"
       ],
       "image": {
@@ -161,8 +151,8 @@
     {
       "paths": [
         "/research",
-        "/our-approach",
-        "/take-part"
+        "/research/our-approach",
+        "/research/take-part"
       ],
       "image": {
         "src": "/images/live-site/research.jpg",
@@ -171,7 +161,6 @@
     },
     {
       "paths": [
-        "/emotional-support-for-young-people",
         "/research/emotional-support-for-young-people"
       ],
       "image": {
@@ -181,10 +170,8 @@
     },
     {
       "paths": [
-        "/our-team",
-        "/about-us/our-people",
-        "/senior-management-team",
-        "/trustees"
+        "/about-us/our-team",
+        "/about-us/our-team/trustees"
       ],
       "image": {
         "src": "/images/live-site/team.jpg",

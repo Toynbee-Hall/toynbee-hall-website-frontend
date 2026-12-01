@@ -2,9 +2,13 @@
   "slug": "audit-389-accessibility",
   "route": "/accessibility/",
   "title": "Accessibility",
-  "intro": "Making our website easier to access Toynbee Hall has installed a new tool to help anyone who may be struggling to access the website. The accessibility tool Recite Me, provides: • Translation into 103 languages • Provision of ‘text to speech’ – voices content for people with sight-impairments • Adjustable colour schemes and text… Read more",
-  "template": "standard",
-  "layout": "full-width",
+  "eyebrow": "Website policies",
+  "intro": "We want everyone to be able to use our website. This page explains how we have built it, the parts we know are not yet fully accessible, and how to tell us about a problem or ask for another format.",
+  "template": "brand",
+  "image": {
+    "src": "/images/home/toynbee-hall-courtyard.jpg",
+    "alt": "Toynbee Hall’s Victorian red-brick building and courtyard garden"
+  },
   "blocks": [
     {
       "type": "longForm",
@@ -12,47 +16,90 @@
         {
           "type": "heading",
           "level": 2,
-          "text": "Making our website easier to access"
+          "text": "How we build this website"
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Toynbee Hall has installed a new tool to help anyone who may be struggling to access the website. The accessibility tool Recite Me, provides:"
+          "type": "paragraph",
+          "text": "We aim to meet the Web Content Accessibility Guidelines (WCAG) 2.2 at level AA. This means you should be able to:"
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "• Translation into 103 languages"
+          "type": "list",
+          "items": [
+            "use the website with a keyboard alone, with a visible focus outline showing where you are",
+            "zoom in without text spilling off the screen",
+            "use a screen reader, with headings, links and buttons that describe where they go and what they do",
+            "read text with good colour contrast",
+            "turn off moving content: the homepage video does not play if your device asks for reduced motion, and has a pause button"
+          ]
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "• Provision of ‘text to speech’ – voices content for people with sight-impairments"
-        },
+          "type": "paragraph",
+          "text": "You can also use your browser or device settings to change colours, text size and fonts, or to have pages read aloud. AbilityNet’s My Computer My Way explains how.",
+          "links": [
+            {
+              "text": "AbilityNet’s My Computer My Way",
+              "href": "https://mcmw.abilitynet.org.uk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "longForm",
+      "sections": [
         {
           "type": "heading",
-          "level": 3,
-          "text": "• Adjustable colour schemes and text sizes – for people with dyslexia and sight impairments"
+          "level": 2,
+          "text": "Known problems"
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "• Text-only view and reading ruler – for people with dyslexia and sight impairments"
+          "type": "paragraph",
+          "text": "We know some parts of the website are not yet fully accessible:"
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "To get started, all you’ll need to do is just click on the ‘Accessibility” button at the top of any page."
+          "type": "list",
+          "items": [
+            "Many reports and guides are PDF or Word documents that may not work well with screen readers.",
+            "Some older news stories, and images carried over from our previous website, have missing or general descriptions.",
+            "Some podcasts and videos do not yet have transcripts or captions.",
+            "Some forms, surveys and games are provided by other organisations, such as Microsoft Forms, Jotform and Alchemer, and we cannot fully control how accessible they are."
+          ]
         },
         {
-          "type": "heading",
-          "level": 3,
-          "text": "Download the Recite Me User Guide"
-        },
+          "type": "paragraph",
+          "text": "We are working to fix these problems. If you need something in another format now, please ask us."
+        }
+      ]
+    },
+    {
+      "type": "contactRoutes",
+      "heading": "Report a problem or ask for another format",
+      "contacts": [
+        {
+          "name": "Toynbee Hall",
+          "description": "Tell us the web address of the page, what the problem is, and the format you need, such as large print, easy read, audio or accessible PDF.",
+          "phone": "020 7247 6943",
+          "email": "info@toynbeehall.org.uk"
+        }
+      ]
+    },
+    {
+      "type": "longForm",
+      "sections": [
         {
           "type": "heading",
-          "level": 3,
-          "text": "Download the Recite Me Language Guide﻿"
+          "level": 2,
+          "text": "Visiting Toynbee Hall"
+        },
+        {
+          "type": "paragraph",
+          "text": "For information about getting here and step-free access, see how to find us.",
+          "links": [
+            {
+              "text": "how to find us",
+              "href": "/contact-us/how-to-find-us/"
+            }
+          ]
         }
       ]
     }
