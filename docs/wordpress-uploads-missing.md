@@ -46,5 +46,3 @@ The site backup from 10 November 2026 (`wp-content/uploads`) held 742 of the 784
 | `2024/06/cropped-cropped-IMG-20231127-WA0040-e1719500382763.jpg` | /play/ |
 | `2026/11/Advanced-Briefing-on-Milburn-Review-MP-Briefing.pdf` | /research/mpbriefings/ |
 | `2026/11/Final-Advanced-MP-Briefing-on-Disability-Benefits-Joint-DRUK-Toynbee-Hall.pdf` | /research/mpbriefings/ |
-
-Four pages also show leftover icons from the old document viewer plugin (`wp-content/plugins/embed-any-document/images/…`). These aren't content and can be removed during the page review: /research-library/rent-move-repeat/, /research-library/inclusive-design-in-action/, /25/05/2022/a-peoples-history-of-petticoat-lane/ and /25/05/2022/invitation-to-tender-transfer-of-power-in-practice/.
