@@ -78,7 +78,7 @@ Use the supplied orange Toynbee Hall badge at `public/brand/toynbee-hall-orange-
 - **Long-form content** uses a white background, deep slate section headings, navy subheadings and grey body copy.
 - **Information feature:** navy background with white text for high-contrast calls to action or key facts.
 - **Mission statement** uses logo orange with white copy and an optional white action.
-- **Footer:** white background, orange badge, grouped links and clear charity/legal details. The support callout sits on the light blue tint (`--blue-tint`).
+- **Footer:** deep slate (`--deep-slate`) background. It opens with a large white sign-off (weight 300, short orange rule) and the orange support button with deep slate text. Below that: the orange badge on its own white tile (the badge is approved on white only), three link columns with light blue uppercase headings, pill-shaped social links, and the charity number, legal links and copyright. Footer text uses white tinted to 82% (links) or 70% (supporting text), both above 7:1 contrast; the focus outline is white. All wording and links live in `content/site.json`.
 
 Use a content width up to 1240px, with 32px desktop and 20px mobile gutters. Align headings, prose and grids to the same left edge. Keep supporting panels on the right of the reading column on desktop and stack them below the content on mobile. Give callouts and cards their own inner padding. The service card grid uses an 18px desktop gap and adapts on narrow screens.
 

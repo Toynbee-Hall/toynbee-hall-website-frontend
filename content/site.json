@@ -17,62 +17,114 @@
       "28 Commercial Street",
       "London, E1 6LS"
     ],
-    "helpHeading": "How can we help you?",
-    "helpLinks": [
-      {
-        "label": "Advice",
-        "href": "/free-advice/"
-      },
-      {
-        "label": "Community Centre",
-        "href": "/community-services/"
-      },
-      {
-        "label": "What’s on",
-        "href": "/whats-on/"
-      },
-      {
-        "label": "Research",
-        "href": "/research/our-approach/"
-      },
-      {
-        "label": "Hall / Venue Hire",
-        "href": "/events/"
-      }
-    ],
-    "connectHeading": "Connect with us",
-    "connectLinks": [
-      {
-        "label": "Contact us",
-        "href": "/contact-us/"
-      },
-      {
-        "label": "Donate to us",
+    "signoff": {
+      "heading": "Let’s make change happen.",
+      "body": "With your support, we can build a fairer future for everyone.",
+      "primaryLink": {
+        "label": "Support our work",
         "href": "/donate/"
       },
+      "secondaryLink": {
+        "label": "Get in touch",
+        "href": "/contact-us/"
+      }
+    },
+    "columns": [
       {
-        "label": "Fundraise for us",
-        "href": "/get-involved/support-us/fundraise-for-us/"
+        "heading": "How we can help",
+        "links": [
+          {
+            "label": "Free advice",
+            "href": "/free-advice/"
+          },
+          {
+            "label": "Community Centre",
+            "href": "/community-services/"
+          },
+          {
+            "label": "What’s on",
+            "href": "/whats-on/"
+          },
+          {
+            "label": "Research",
+            "href": "/research/our-approach/"
+          },
+          {
+            "label": "Venue hire",
+            "href": "/events/"
+          }
+        ]
       },
       {
-        "label": "News",
-        "href": "/news/"
+        "heading": "Get involved",
+        "links": [
+          {
+            "label": "Donate",
+            "href": "/donate/"
+          },
+          {
+            "label": "Fundraise for us",
+            "href": "/get-involved/support-us/fundraise-for-us/"
+          },
+          {
+            "label": "Volunteer",
+            "href": "/get-involved/volunteer/"
+          },
+          {
+            "label": "Leave a gift in your will",
+            "href": "/get-involved/support-us/leave-a-gift-in-your-will/"
+          },
+          {
+            "label": "Careers",
+            "href": "/get-involved/work-for-us/"
+          }
+        ]
       },
       {
-        "label": "Blogs",
-        "href": "/category/blogs/"
-      },
-      {
-        "label": "Join our team",
-        "href": "/get-involved/work-for-us/"
+        "heading": "About us",
+        "links": [
+          {
+            "label": "About Toynbee Hall",
+            "href": "/about-us/"
+          },
+          {
+            "label": "Our strategy",
+            "href": "/about-us/our-strategy/"
+          },
+          {
+            "label": "Our impact",
+            "href": "/about-us/our-impact/"
+          },
+          {
+            "label": "Our history",
+            "href": "/about-us/our-history/"
+          },
+          {
+            "label": "News and blogs",
+            "href": "/news-and-blogs/"
+          },
+          {
+            "label": "Contact us",
+            "href": "/contact-us/"
+          }
+        ]
       }
     ],
-    "calloutHeading": "Let’s make change happen.",
-    "calloutBody": "With your support, we can build a fairer future for everyone.",
-    "calloutLink": {
-      "label": "Support our work",
-      "href": "/donate/"
-    },
+    "socialHeading": "Follow us",
+    "socialLinks": [
+      {
+        "label": "Instagram",
+        "href": "https://www.instagram.com/toynbeehall/"
+      },
+      {
+        "label": "Facebook",
+        "href": "https://www.facebook.com/ToynbeeHall1884"
+      },
+      {
+        "label": "X (Twitter)",
+        "href": "https://x.com/ToynbeeHall"
+      }
+    ],
     "charityNumber": "Registered charity number 211850",
     "legalLinks": [
       {
@@ -90,6 +142,14 @@
       {
         "label": "Sitemap",
         "href": "/sitemap/"
+      },
+      {
+        "label": "Website style guide",
+        "href": "/style-guide/"
+      },
+      {
+        "label": "Content block inventory",
+        "href": "/brand-content-block-inventory/"
       }
     ],
     "copyright": "© Toynbee Hall 2026"
