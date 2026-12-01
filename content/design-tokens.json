@@ -60,6 +60,8 @@
     "height": 937,
     "background": "White only",
     "preserveLockup": true,
-    "minimumClearSpace": "Keep clear space around the whole badge"
+    "minimumClearSpace": "Keep clear space around the whole badge",
+    "compactAsset": "/brand/toynbee-hall-tree-mark.png",
+    "compactUse": "The badge's inner tree roundel, cut from the approved badge, for the compact sticky header where the full badge is too small to read"
   }
 }

@@ -16,10 +16,14 @@ const slugify = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-')
  * fade from deep slate to transparent, so the video runs up behind it. Once the hero has
  * scrolled under the header, or the menu panel is open, it fades to a white header that compacts
  * into a single row (no quick links, Donate and search beside the navigation) with a smaller badge.
+ *
+ * Every other page: the header sticks to the top of the window on white from the start, and
+ * compacts into the same single row once the page has scrolled past its full height.
  */
 export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
   const [menuOpen, setMenuOpen] = useState(false);
   const [solid, setSolid] = useState(false);
+  const [compact, setCompact] = useState(false);
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const primaryLinks = site.headerLinks.filter(link => link.primary);
   const secondaryLinks = site.headerLinks.filter(link => !link.primary);
@@ -49,9 +53,20 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
     return () => { window.removeEventListener('scroll', update); window.removeEventListener('resize', update); };
   }, [overlay]);
 
+  /* Sticky header: compact once scrolled. The gap between the two thresholds stops it flipping back
+     when the shorter header pulls the page up */
+  useEffect(() => {
+    if (overlay) return;
+    const update = () => setCompact(was => (was ? window.scrollY > 40 : window.scrollY > 160));
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+    return () => window.removeEventListener('scroll', update);
+  }, [overlay]);
+
   const header = <header className="header wrap">
       <a className="brand" href="/" aria-label={`${site.name} home`}>
         <img className="brand-logo" src={logo.approvedAsset} width={logo.width} height={logo.height} alt=""/>
+        <img className="brand-mark" src={logo.compactAsset} width={466} height={466} alt=""/>
       </a>
       <div className="header-links">
         <div className="header-controls">
@@ -92,6 +107,8 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
 
   return <>
     <a className="skip-link" href="#main">{site.shared.skipLink}</a>
-    {overlay ? <div className={`header-bar header-bar-overlay${solid || menuOpen ? ' header-bar-solid' : ''}`}>{header}</div> : header}
+    {overlay
+      ? <div className={`header-bar header-bar-overlay${solid || menuOpen ? ' header-bar-solid header-bar-compact' : ''}`}>{header}</div>
+      : <div className={`header-bar header-bar-sticky header-bar-solid${compact ? ' header-bar-compact' : ''}`}>{header}</div>}
   </>;
 }

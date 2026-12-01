@@ -107,23 +107,31 @@ html:has(.header-bar-overlay) { scroll-padding-top: 136px; }
 .header-bar-overlay .dropdown { color: var(--navy); }
 .header-bar-solid { background: var(--white); box-shadow: 0 1px 0 var(--border), 0 8px 24px color-mix(in srgb, var(--navy) 8%, transparent); }
 .header-bar-solid::before { opacity: 0; }
-/* Once solid, the header compacts into one row: the quick links drop out, Donate and search join the end of
+/* Sticky header (every page but the homepage): white from the start, held at the top of the window */
+.header-bar-sticky { position: sticky; z-index: 15; top: 0; }
+.header-bar-sticky:not(.header-bar-compact) { box-shadow: 0 1px 0 var(--border); }
+html:has(.header-bar-sticky) { --header-offset: 72px; scroll-padding-top: 96px; }
+/* Once compact, the header shrinks to one row: the quick links drop out, Donate and search join the end of
    the main navigation, and the badge shrinks to the shorter bar */
-.header-bar-overlay .header { transition: min-height .3s ease; }
-.header-bar-overlay .brand-logo { transition: width .3s ease; }
-.header-bar-solid .header { min-height: 72px; }
-.header-bar-solid .header .brand-logo { width: 56px; }
+.header-bar .header { transition: min-height .3s ease; }
+.header-bar .brand-logo { transition: width .3s ease; }
+.header-bar-compact .header { min-height: 72px; }
+.brand-mark { display: none; width: 48px; height: auto; }
+/* The full badge is unreadable at the compact size, so the compact header shows its inner tree roundel */
+.header-bar-compact .header .brand-logo { display: none; }
+.header-bar-compact .header .brand-mark { display: block; }
 @media (min-width: 901px) {
-  .header-bar-solid .header-links { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 30px); padding-block: 0; }
-  .header-bar-solid .header-controls { order: 2; }
-  .header-bar-solid .header-shortcut { display: none; }
-  .header-bar-solid .navigation { padding-top: 0; border-top: 0; }
+  .header-bar-compact .header-links { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 30px); padding-block: 0; }
+  .header-bar-compact .header-controls { order: 2; }
+  .header-bar-compact .header-shortcut { display: none; }
+  .header-bar-compact .navigation { padding-top: 0; border-top: 0; }
 }
 @media (max-width: 900px) {
-  .header-bar-solid .header { min-height: 64px; padding-block: 4px; }
-  .header-bar-solid .header .brand-logo { width: 48px; }
+  html:has(.header-bar-sticky) { --header-offset: 64px; scroll-padding-top: 80px; }
+  .header-bar-compact .header { min-height: 64px; padding-block: 4px; }
+  .header-bar-compact .header .brand-mark { width: 42px; }
 }
-@media (prefers-reduced-motion: reduce) { .header-bar-overlay .header, .header-bar-overlay .brand-logo, .header-bar-overlay, .header-bar-overlay::before, .header-bar-overlay :is(.header-shortcuts, .navigation, .search, .mobile-menu) { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .header-bar .header, .header-bar .brand-logo, .header-bar-overlay, .header-bar-overlay::before, .header-bar-overlay :is(.header-shortcuts, .navigation, .search, .mobile-menu) { transition: none; } }
 
 .hero { min-height: 565px; position: relative; overflow: hidden; background: var(--white); }
 .hero-image { position: absolute; inset: 0 0 0 40%; }
@@ -515,7 +523,7 @@ footer { border-top: 1px solid var(--border); background: var(--white); color: v
 .inventory-intro { padding-top: 84px; padding-bottom: 78px; }
 .inventory-intro h2 { max-width: 760px; margin: 0 0 18px; color: var(--navy); font-size: clamp(36px, 4vw, 48px); font-weight: 500; line-height: 1.12; }
 .inventory-intro > p:not(.eyebrow) { max-width: 680px; margin-bottom: 22px; font-size: 18px; }
-.inventory-index { position: sticky; top: 0; z-index: 5; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: var(--white); }
+.inventory-index { position: sticky; top: var(--header-offset, 0); z-index: 5; border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: var(--white); }
 .inventory-index .wrap { display: flex; flex-wrap: wrap; gap: 0 24px; }
 .inventory-index a { min-height: 52px; display: inline-flex; align-items: center; gap: 8px; color: var(--navy); font-size: 14px; font-weight: 500; }
 .inventory-index a span { color: var(--orange); font-size: 12px; font-weight: 500; }
