@@ -21,6 +21,7 @@
 - Use CSS variables from `app/styles.css`; do not introduce unrelated colors, typefaces, or spacing values.
 - Follow the contrast, visible keyboard focus, image alt-text, and minimum 44px touch-target guidance in the style guide.
 - Use the approved orange badge at `public/brand/toynbee-hall-orange-badge.png` without editing its proportions or colors.
+- Choose photographs from `content/image-catalogue.json` (descriptions, tags and banner suitability) instead of opening image files. Add an entry when you add a banner-sized photo. See `docs/image-catalogue.md`.
 
 ## When adding a component
 - First check whether an existing component can support the pattern.

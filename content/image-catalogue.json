@@ -1,0 +1,1987 @@
+{
+  "$comment": "Catalogue of banner-sized photographs (1200px+ wide, landscape) in public/. Read this to choose images instead of opening the files. alt is a ready-to-use description; banner: false marks graphics with text, logos, empty or awkward shots. variants are other crops of the same photo. See docs/image-catalogue.md.",
+  "images": [
+    {
+      "src": "/images/collection/debt-free-advice-advisers.jpg",
+      "alt": "A Debt Free Advice adviser talking with a visitor at an information stand",
+      "tags": [
+        "people",
+        "advice",
+        "debt",
+        "event",
+        "conversation"
+      ],
+      "banner": true,
+      "width": 1600,
+      "height": 1064
+    },
+    {
+      "src": "/images/collection/event-discussion.jpg",
+      "alt": "A woman speaking during a group discussion at Toynbee Hall",
+      "tags": [
+        "people",
+        "event",
+        "discussion",
+        "research"
+      ],
+      "banner": true,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "src": "/images/collection/event-small-group.jpg",
+      "alt": "Three people sitting in a circle, talking together at a Toynbee Hall event",
+      "tags": [
+        "people",
+        "event",
+        "discussion",
+        "research",
+        "young-people"
+      ],
+      "banner": true,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "src": "/images/collection/event-writing.jpg",
+      "alt": "Close-up of hands writing notes at a workshop table",
+      "tags": [
+        "detail",
+        "workshop",
+        "writing",
+        "research"
+      ],
+      "banner": true,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "src": "/images/collection/staff-day-conversation.jpg",
+      "alt": "Two colleagues smiling as they talk during a Toynbee Hall staff day",
+      "tags": [
+        "people",
+        "team",
+        "staff",
+        "conversation"
+      ],
+      "banner": true,
+      "width": 1600,
+      "height": 1052
+    },
+    {
+      "src": "/images/collection/staff-day-listening.jpg",
+      "alt": "A colleague listening closely during a staff day session",
+      "tags": [
+        "people",
+        "team",
+        "staff"
+      ],
+      "banner": true,
+      "width": 1600,
+      "height": 1015
+    },
+    {
+      "src": "/images/collection/staff-day-smile.jpg",
+      "alt": "A smiling colleague listening during a staff day session",
+      "tags": [
+        "people",
+        "team",
+        "staff",
+        "portrait"
+      ],
+      "banner": true,
+      "width": 1600,
+      "height": 1067
+    },
+    {
+      "src": "/images/collection/staff-day-together.jpg",
+      "alt": "Colleagues chatting and laughing together over coffee at a Toynbee Hall staff day",
+      "tags": [
+        "people",
+        "team",
+        "staff",
+        "conversation",
+        "social"
+      ],
+      "banner": true,
+      "width": 1600,
+      "height": 909
+    },
+    {
+      "src": "/images/heritage/travellers-club-1889.jpg",
+      "alt": "Members of the Toynbee Hall Travellers’ Club sitting on the grass in 1889",
+      "tags": [
+        "heritage",
+        "archive",
+        "black-and-white"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 873
+    },
+    {
+      "src": "/images/home/news-budget-social-safety-net.jpg",
+      "alt": "Low-rise council flats with new towers rising behind them in East London",
+      "tags": [
+        "place",
+        "housing",
+        "east-london"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 764,
+      "variants": [
+        "/wp-content/uploads/2024/04/iStock-679555844.jpg"
+      ]
+    },
+    {
+      "src": "/images/live-site/about-impact.jpg",
+      "alt": "People taking part in a movement session in the Community Centre",
+      "tags": [
+        "people",
+        "community-centre",
+        "activity",
+        "older-people"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 783
+    },
+    {
+      "src": "/images/live-site/about-local-people.jpg",
+      "alt": "Local people working in small groups around tables at a participatory workshop",
+      "tags": [
+        "people",
+        "workshop",
+        "community",
+        "research",
+        "participation"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 771
+    },
+    {
+      "src": "/images/live-site/advice.jpg",
+      "alt": "Empty glass-fronted meeting rooms 3 and 4",
+      "tags": [
+        "venue",
+        "venue-empty",
+        "meeting-rooms"
+      ],
+      "banner": false,
+      "width": 1440,
+      "height": 1146
+    },
+    {
+      "src": "/images/live-site/history.jpg",
+      "alt": "Bangladeshi community leaders meeting at Toynbee Hall in the 1980s (black and white)",
+      "tags": [
+        "heritage",
+        "archive",
+        "black-and-white",
+        "community"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 779
+    },
+    {
+      "src": "/images/live-site/housing.jpg",
+      "alt": "A tower block at dusk, its windows lit",
+      "tags": [
+        "place",
+        "housing",
+        "east-london",
+        "night"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/images/live-site/team.jpg",
+      "alt": "Toynbee Hall staff gathered for a group photograph outside the Victorian red-brick building",
+      "tags": [
+        "building",
+        "team",
+        "staff",
+        "group-photo"
+      ],
+      "banner": true,
+      "width": 1440,
+      "height": 960
+    },
+    {
+      "src": "/wp-content/uploads/2018/05/Capitalise-Conf-2018.jpg",
+      "alt": "Four women working through papers together at a table",
+      "tags": [
+        "people",
+        "workshop",
+        "advice",
+        "research"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2018/06/Emily-Abel-and-Eleanor-10042018.jpg",
+      "alt": "Two women talking at a round table with notes",
+      "tags": [
+        "people",
+        "conversation",
+        "advice"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "src": "/wp-content/uploads/2018/06/IMG_0850.jpg",
+      "alt": "A facilitator at a flip chart leading a session with older women",
+      "tags": [
+        "people",
+        "workshop",
+        "community",
+        "older-people"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334,
+      "variants": [
+        "/wp-content/uploads/2018/06/cropped-IMG_0850.jpg"
+      ]
+    },
+    {
+      "src": "/wp-content/uploads/2018/06/Redesigning-financial-services-conference.jpg",
+      "alt": "Speakers on a panel at a financial services conference",
+      "tags": [
+        "people",
+        "event",
+        "panel",
+        "policy"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2018/08/1-Toynbee-Hall-November-December-2017-08657.jpg",
+      "alt": "A man in a hard hat and hi-vis on the Toynbee Hall redevelopment site",
+      "tags": [
+        "building",
+        "redevelopment",
+        "heritage"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2018/08/Attlee_and_boys_1930s.jpg",
+      "alt": "Clement Attlee talking with a group of boys in the 1930s (black and white)",
+      "tags": [
+        "heritage",
+        "archive",
+        "black-and-white",
+        "young-people"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1268
+    },
+    {
+      "src": "/wp-content/uploads/2018/08/Locality17.jpg",
+      "alt": "The stage at the Locality Convention 2017",
+      "tags": [
+        "event",
+        "conference",
+        "external"
+      ],
+      "banner": false,
+      "width": 1200,
+      "height": 900
+    },
+    {
+      "src": "/wp-content/uploads/2018/08/Speak_it_-_Nicole_Barrios_Kingsford_winner.jpg",
+      "alt": "A school student reading aloud to an audience in a classroom",
+      "tags": [
+        "young-people",
+        "education",
+        "event"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2018/11/20180923_114029.jpg",
+      "alt": "Guests arriving for an event in the Ashbee Hall, with a long table laid",
+      "tags": [
+        "venue",
+        "venue-in-use",
+        "ashbee-hall",
+        "event"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 972
+    },
+    {
+      "src": "/wp-content/uploads/2018/11/All-in-a-line.jpg",
+      "alt": "A group of young people outdoors",
+      "tags": [
+        "young-people",
+        "outdoors"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2018/12/Residential-voluntary-workers-and-CEO-19062018-2.jpg",
+      "alt": "Toynbee Hall staff standing in front of the Gothic arched doorway",
+      "tags": [
+        "team",
+        "staff",
+        "building",
+        "group-photo"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2019/01/c60e6c81-ce7d-41ed-9b12-8c7eb071a907.jpg",
+      "alt": "Participants holding certificates at a community money skills stall",
+      "tags": [
+        "community",
+        "money",
+        "people",
+        "celebration"
+      ],
+      "banner": true,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "src": "/wp-content/uploads/2019/02/Debt-Awareness-Week-image-1.jpg",
+      "alt": "Debt Awareness Week graphic with a quote over a photograph",
+      "tags": [
+        "graphic",
+        "text",
+        "debt"
+      ],
+      "banner": false,
+      "width": 1696,
+      "height": 1131
+    },
+    {
+      "src": "/wp-content/uploads/2019/02/IMG_3128-web-story.jpg",
+      "alt": "Mark Carney in conversation with Toynbee Hall staff and clients around a table",
+      "tags": [
+        "policy",
+        "visit",
+        "people"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1118
+    },
+    {
+      "src": "/wp-content/uploads/2019/03/IMG_2033-1.jpg",
+      "alt": "A full audience in the wood-panelled Lecture Hall during a talk",
+      "tags": [
+        "venue",
+        "venue-in-use",
+        "lecture-hall",
+        "event",
+        "audience"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2019/03/iStock_000040964390_Medium.jpg",
+      "alt": "Hands sorting household bills beside a calculator and laptop",
+      "tags": [
+        "money",
+        "debt",
+        "detail",
+        "stock"
+      ],
+      "banner": true,
+      "width": 1697,
+      "height": 1131
+    },
+    {
+      "src": "/wp-content/uploads/2019/05/IMG_3323.jpg",
+      "alt": "A speaker at a lectern beside a projected drawing",
+      "tags": [
+        "event",
+        "talk"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2019/05/IMG_3397.jpg",
+      "alt": "People looking at a colourful community mural in the street",
+      "tags": [
+        "art",
+        "community",
+        "east-london"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "src": "/wp-content/uploads/2019/06/IMG_2543.jpg",
+      "alt": "A speaker addressing a seated audience in the wood-panelled Lecture Hall",
+      "tags": [
+        "venue",
+        "venue-in-use",
+        "lecture-hall",
+        "event",
+        "talk"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2019/06/IMG_3548.jpg",
+      "alt": "Volunteers in white T-shirts jumping for joy outside Toynbee Hall",
+      "tags": [
+        "volunteering",
+        "people",
+        "celebration"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2019/07/20190626_201248.jpg",
+      "alt": "A small group with an award outside a brick doorway",
+      "tags": [
+        "team",
+        "awards",
+        "group-photo"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2019/07/IMG_3560.jpg",
+      "alt": "Community members drawing together at a table",
+      "tags": [
+        "community",
+        "workshop",
+        "art",
+        "people"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2019/08/DSC_0025.jpg",
+      "alt": "Older people reading and singing together in a library",
+      "tags": [
+        "community",
+        "older-people",
+        "activity"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2019/08/OPEN-HOUSE-at-Toynbee-Hall-by-Jeremy-Freedman-2013_68.jpg",
+      "alt": "Archive photographs hung in a leaded window for an exhibition",
+      "tags": [
+        "heritage",
+        "exhibition",
+        "detail"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2019/09/IMG_4220.jpg",
+      "alt": "A painting on an easel in a pink-walled room beneath a portrait",
+      "tags": [
+        "venue",
+        "art",
+        "exhibition"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2019/10/DSC_0051-e1571646882323.jpg",
+      "alt": "People reading and discussing papers around a long table",
+      "tags": [
+        "people",
+        "workshop",
+        "research"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1493
+    },
+    {
+      "src": "/wp-content/uploads/2019/10/iStock_000070766317_Medium.jpg",
+      "alt": "A jar of coins with a seedling growing from it",
+      "tags": [
+        "money",
+        "stock"
+      ],
+      "banner": false,
+      "width": 1698,
+      "height": 1131
+    },
+    {
+      "src": "/wp-content/uploads/2019/10/iStock_000087314921_Full.jpg",
+      "alt": "Close-up of British banknotes",
+      "tags": [
+        "money",
+        "stock",
+        "detail"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2019/10/raji.jpg",
+      "alt": "A woman looking thoughtfully out of a window",
+      "tags": [
+        "portrait",
+        "people"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "src": "/wp-content/uploads/2019/11/Canon-Barnett-project-9-e1760360294636.jpg",
+      "alt": "A presenter talking to a room of school students",
+      "tags": [
+        "young-people",
+        "education",
+        "event"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1109
+    },
+    {
+      "src": "/wp-content/uploads/2019/11/IMG_3095.jpg",
+      "alt": "A community group meeting around a table in a wood-panelled room",
+      "tags": [
+        "community",
+        "workshop",
+        "people"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1496
+    },
+    {
+      "src": "/wp-content/uploads/2019/12/20191205_154321-scaled.jpg",
+      "alt": "Children’s cardboard artworks displayed in a play space",
+      "tags": [
+        "children",
+        "play",
+        "art"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2019/12/cropped-cropped-IMG_4504.jpg",
+      "alt": "Local people working in small groups around tables at a participatory workshop (wider crop)",
+      "tags": [
+        "people",
+        "workshop",
+        "community",
+        "research",
+        "participation"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 916
+    },
+    {
+      "src": "/wp-content/uploads/2019/12/Sabrina-2-1.jpg",
+      "alt": "A smiling woman holding a sign reading ‘With Toynbee Hall I want to change…’",
+      "tags": [
+        "community",
+        "young-people",
+        "people",
+        "voice"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2020/01/IMG_0822.jpg",
+      "alt": "A women’s group talking around a table in the Community Centre",
+      "tags": [
+        "community-centre",
+        "community",
+        "people"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2020/01/iStock_000077798837_Large-scaled.jpg",
+      "alt": "Stethoscope, calculator and bar chart",
+      "tags": [
+        "stock",
+        "health"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "src": "/wp-content/uploads/2020/02/1.jpg",
+      "alt": "The Toynbee Hall building and courtyard in sunshine",
+      "tags": [
+        "building",
+        "courtyard"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2020/02/IMG_4850.jpg",
+      "alt": "The front of the Toynbee Hall building across the courtyard lawn",
+      "tags": [
+        "building",
+        "courtyard"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2020/03/iStock_43526598_MEDIUM.jpg",
+      "alt": "A busy high street with shoppers in motion blur",
+      "tags": [
+        "place",
+        "east-london"
+      ],
+      "banner": true,
+      "width": 1877,
+      "height": 1022
+    },
+    {
+      "src": "/wp-content/uploads/2020/06/2019-PAR-Launch-Ashbee.jpg",
+      "alt": "A workshop in the Ashbee Hall with a speaker by a screen",
+      "tags": [
+        "venue",
+        "venue-in-use",
+        "ashbee-hall",
+        "event",
+        "workshop"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2020/06/Covid-19-and-the-case-for-the-Green-New-Deal.jpg",
+      "alt": "Green New Deal event graphic",
+      "tags": [
+        "graphic",
+        "text"
+      ],
+      "banner": false,
+      "width": 1366,
+      "height": 768
+    },
+    {
+      "src": "/wp-content/uploads/2020/06/stencil.default.jpg",
+      "alt": "A young woman shouting into a megaphone",
+      "tags": [
+        "campaign",
+        "stock"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/wp-content/uploads/2020/06/ToynbeeC2-66.jpg",
+      "alt": "Small groups sitting in circles across the Ashbee Hall",
+      "tags": [
+        "venue",
+        "venue-in-use",
+        "ashbee-hall",
+        "event",
+        "workshop"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2020/06/Zareen-1.jpeg",
+      "alt": "Two young women presenting the Hajra Foundation",
+      "tags": [
+        "event",
+        "talk",
+        "young-people",
+        "community"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "src": "/wp-content/uploads/2020/08/Angela-Dietrich.jpg",
+      "alt": "A woman sitting on an ornate bench in a decorated room",
+      "tags": [
+        "portrait",
+        "people"
+      ],
+      "banner": false,
+      "width": 1600,
+      "height": 1200
+    },
+    {
+      "src": "/wp-content/uploads/2020/08/BR4B9625.jpg",
+      "alt": "Guests with drinks at an evening reception beside flowers",
+      "tags": [
+        "event",
+        "reception",
+        "venue-in-use"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/wp-content/uploads/2020/10/stencil.default2.jpg",
+      "alt": "A cash machine showing ‘ATM out of use due to social distancing’",
+      "tags": [
+        "money",
+        "cash",
+        "detail"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/wp-content/uploads/2020/11/Halls-at-night-Credit-Kristjan-Byfield-scaled.jpg",
+      "alt": "Toynbee Hall lit up at night, seen from the courtyard",
+      "tags": [
+        "building",
+        "courtyard",
+        "night"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500,
+      "variants": [
+        "/wp-content/uploads/2021/10/Halls-at-night-Credit-Kristjan-Byfield.jpg"
+      ]
+    },
+    {
+      "src": "/wp-content/uploads/2020/11/Screenshot-2020-11-21-at-11.27.40.jpg",
+      "alt": "The ‘Tackling debt in a time of crisis’ report standing among leaves",
+      "tags": [
+        "document",
+        "report",
+        "debt"
+      ],
+      "banner": false,
+      "width": 1808,
+      "height": 1010
+    },
+    {
+      "src": "/wp-content/uploads/2020/12/NLA-Award.jpg",
+      "alt": "Mixed-use charity estate regeneration graphic",
+      "tags": [
+        "graphic",
+        "text",
+        "building"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "src": "/wp-content/uploads/2021/02/APPG.jpg",
+      "alt": "A grid of people on a video call",
+      "tags": [
+        "online",
+        "meeting"
+      ],
+      "banner": false,
+      "width": 1361,
+      "height": 790
+    },
+    {
+      "src": "/wp-content/uploads/2021/02/Meeting-of-Bangladeshi-community-leaders-1980s.jpg",
+      "alt": "Bangladeshi community leaders meeting in the 1980s (alternative scan)",
+      "tags": [
+        "heritage",
+        "archive",
+        "black-and-white",
+        "community"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1488
+    },
+    {
+      "src": "/wp-content/uploads/2021/04/Bengali-Health-Advisory-Service-draft-1.jpg",
+      "alt": "Community advisers meeting in the 1980s (colour archive photo)",
+      "tags": [
+        "heritage",
+        "archive",
+        "community"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "src": "/wp-content/uploads/2021/04/Runnymede-race-report-letter.jpg",
+      "alt": "Open letter graphic with a Black Lives Matter placard",
+      "tags": [
+        "graphic",
+        "text",
+        "campaign"
+      ],
+      "banner": false,
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/wp-content/uploads/2021/05/Community-safety-group-e1661941990599.jpg",
+      "alt": "A community group meeting around a table in a meeting room",
+      "tags": [
+        "community",
+        "workshop",
+        "people"
+      ],
+      "banner": true,
+      "width": 1400,
+      "height": 773
+    },
+    {
+      "src": "/wp-content/uploads/2021/08/cropped-Pandemic-Stories-cover-image.jpg",
+      "alt": "A cyclist riding down an East London street towards City towers",
+      "tags": [
+        "place",
+        "east-london",
+        "street"
+      ],
+      "banner": true,
+      "width": 1245,
+      "height": 701
+    },
+    {
+      "src": "/wp-content/uploads/2021/08/Pandemic-Stories-cover-image.jpg",
+      "alt": "A cyclist riding down an East London street (alternative crop)",
+      "tags": [
+        "place",
+        "east-london",
+        "street"
+      ],
+      "banner": true,
+      "width": 1245,
+      "height": 1015
+    },
+    {
+      "src": "/wp-content/uploads/2021/10/IMG_20211018_174858357.jpg",
+      "alt": "A group in orange T-shirts outside a church",
+      "tags": [
+        "volunteering",
+        "team",
+        "group-photo"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2021/11/IMG_8791.jpg",
+      "alt": "Close-up of a collage being made with coloured paper",
+      "tags": [
+        "art",
+        "workshop",
+        "detail"
+      ],
+      "banner": true,
+      "width": 1500,
+      "height": 843
+    },
+    {
+      "src": "/wp-content/uploads/2022/02/More-than-just-education-feature-image.png",
+      "alt": "An audience seen from above in a lecture theatre",
+      "tags": [
+        "event",
+        "audience"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 628,
+      "variants": [
+        "/wp-content/uploads/2022/02/cropped-More-than-just-education-feature-image.png"
+      ]
+    },
+    {
+      "src": "/wp-content/uploads/2022/03/NY-University-Settlement-1-1200-x-628.jpg",
+      "alt": "The University Settlement banner in New York",
+      "tags": [
+        "heritage",
+        "settlement-movement"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 628
+    },
+    {
+      "src": "/wp-content/uploads/2022/03/Playgroup-Toynbee-1994.jpg",
+      "alt": "A playgroup worker reading to children at Toynbee Hall in 1994",
+      "tags": [
+        "heritage",
+        "children",
+        "play"
+      ],
+      "banner": true,
+      "width": 1389,
+      "height": 1013
+    },
+    {
+      "src": "/wp-content/uploads/2022/03/Whitechapel-Children-Henrietta-Barnet.jpg",
+      "alt": "Whitechapel children in the Victorian era (black and white)",
+      "tags": [
+        "heritage",
+        "archive",
+        "black-and-white",
+        "children"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 628
+    },
+    {
+      "src": "/wp-content/uploads/2022/04/1.jpg",
+      "alt": "Tower Hamlets Residents’ Manifesto title graphic",
+      "tags": [
+        "graphic",
+        "text"
+      ],
+      "banner": false,
+      "width": 1600,
+      "height": 900
+    },
+    {
+      "src": "/wp-content/uploads/2022/04/IMG_20220403_090356-1414x1080-1.jpg",
+      "alt": "Runners in orange Toynbee Hall T-shirts at a race",
+      "tags": [
+        "fundraising",
+        "people",
+        "celebration"
+      ],
+      "banner": true,
+      "width": 1414,
+      "height": 1080
+    },
+    {
+      "src": "/wp-content/uploads/2022/09/IMG_3232.jpg",
+      "alt": "A community group meeting in a meeting room",
+      "tags": [
+        "community",
+        "workshop",
+        "people"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2022/09/IMG_5739.jpg",
+      "alt": "Women speaking to a group in the wood-panelled Lecture Hall",
+      "tags": [
+        "community",
+        "event",
+        "talk",
+        "venue-in-use",
+        "lecture-hall"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/wp-content/uploads/2022/10/WhatsApp-Image-2022-10-18-at-15.46.59.jpeg",
+      "alt": "An artwork projected onto a wall at night",
+      "tags": [
+        "art",
+        "projection",
+        "night"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2022/11/cropped-cropped-Website-thumbnail-scaled-e1755181761492-1.jpg",
+      "alt": "Local people, including a wheelchair user, at a participatory workshop",
+      "tags": [
+        "people",
+        "workshop",
+        "community",
+        "research",
+        "participation",
+        "disability"
+      ],
+      "banner": true,
+      "width": 1695,
+      "height": 1132
+    },
+    {
+      "src": "/wp-content/uploads/2022/11/SCP08005-1.jpg",
+      "alt": "A Debt Free London ‘Money worries?’ sign on a pavement",
+      "tags": [
+        "advice",
+        "debt",
+        "campaign"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 628
+    },
+    {
+      "src": "/wp-content/uploads/2023/01/20230111_095654-scaled.jpg",
+      "alt": "An audience watching a presentation in the Lecture Hall in the evening",
+      "tags": [
+        "venue",
+        "venue-in-use",
+        "lecture-hall",
+        "event",
+        "audience"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2023/01/cropped-cropped-WhatsApp-Image-2022-05-19-at-1.00.02-PM-3-1.jpeg",
+      "alt": "Police officers talking with local women at a community safety meeting",
+      "tags": [
+        "community",
+        "safety",
+        "people"
+      ],
+      "banner": true,
+      "width": 1533,
+      "height": 1023
+    },
+    {
+      "src": "/wp-content/uploads/2023/02/20230210_173252-scaled.jpg",
+      "alt": "A ‘Your artwork here’ projection on a building at night",
+      "tags": [
+        "art",
+        "projection",
+        "night"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2023/02/iStock-538487058.jpg",
+      "alt": "Young people serving food in a kitchen",
+      "tags": [
+        "young-people",
+        "catering",
+        "work-experience"
+      ],
+      "banner": true,
+      "width": 1256,
+      "height": 834
+    },
+    {
+      "src": "/wp-content/uploads/2023/03/Copy-of-RS-Announcment-Wordpress-feature-image-size-1200-x-628.png",
+      "alt": "Children’s letter blocks spelling ‘childcare’",
+      "tags": [
+        "stock",
+        "children"
+      ],
+      "banner": false,
+      "width": 1200,
+      "height": 628
+    },
+    {
+      "src": "/wp-content/uploads/2023/04/Toynbee-Hall-volunteer-at-Proms-2022.jpg",
+      "alt": "Two women talking among exhibition stands at a Toynbee Hall event",
+      "tags": [
+        "event",
+        "conversation",
+        "research"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1331
+    },
+    {
+      "src": "/wp-content/uploads/2023/05/h0dXEoCg-scaled.jpeg",
+      "alt": "Renters Reform Coalition logo",
+      "tags": [
+        "graphic",
+        "logo",
+        "housing"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2023/05/Michael-and-Nasrat-2025-BINGO-e1737981941503.jpg",
+      "alt": "An older man and a woman laughing over a game of bingo in the Community Centre",
+      "tags": [
+        "community-centre",
+        "older-people",
+        "activity"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1394
+    },
+    {
+      "src": "/wp-content/uploads/2023/05/mmexport1682629757883_edit_27369854873947.jpg",
+      "alt": "Corporate visitors posing for a group photograph",
+      "tags": [
+        "partners",
+        "group-photo"
+      ],
+      "banner": true,
+      "width": 1598,
+      "height": 1175
+    },
+    {
+      "src": "/wp-content/uploads/2023/06/FHE-Thumbnail-image.jpg",
+      "alt": "Financial Health Exchange event graphic",
+      "tags": [
+        "graphic",
+        "text"
+      ],
+      "banner": false,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "src": "/wp-content/uploads/2023/06/MicrosoftTeams-image-17-scaled.jpg",
+      "alt": "A presentation to an audience with a large screen",
+      "tags": [
+        "event",
+        "talk",
+        "conference"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1171
+    },
+    {
+      "src": "/wp-content/uploads/2023/06/Rainbow-reflections.jpg",
+      "alt": "Rainbow Reflections event graphic",
+      "tags": [
+        "graphic",
+        "text"
+      ],
+      "banner": false,
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "src": "/wp-content/uploads/2023/06/shutterstock-couple-in-kitchen.jpg",
+      "alt": "A couple looking at bills at a kitchen table (stock)",
+      "tags": [
+        "money",
+        "stock"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 628
+    },
+    {
+      "src": "/wp-content/uploads/2023/08/iStock-872166732.jpg",
+      "alt": "Hands working a loom with pink thread",
+      "tags": [
+        "art",
+        "craft",
+        "detail"
+      ],
+      "banner": true,
+      "width": 1254,
+      "height": 836
+    },
+    {
+      "src": "/wp-content/uploads/2023/08/Screenshot-2023-08-08-at-17.50.43.png",
+      "alt": "Workers protesting with a banner about Uber pay",
+      "tags": [
+        "campaign",
+        "employment",
+        "text"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1124
+    },
+    {
+      "src": "/wp-content/uploads/2023/09/BHM-Saluting-our-sisters-blog-cover-image.jpg",
+      "alt": "Black History Month collage",
+      "tags": [
+        "graphic",
+        "text"
+      ],
+      "banner": false,
+      "width": 1200,
+      "height": 628
+    },
+    {
+      "src": "/wp-content/uploads/2023/09/Petticoat-Lane-Comedy-Poster.jpg",
+      "alt": "Petticoat Lane Comedy Club poster",
+      "tags": [
+        "graphic",
+        "text"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1410
+    },
+    {
+      "src": "/wp-content/uploads/2023/11/DSC08329-1-119-scaled.jpg",
+      "alt": "Visitors in conversation at an Open House exhibition",
+      "tags": [
+        "heritage",
+        "event",
+        "conversation"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1336
+    },
+    {
+      "src": "/wp-content/uploads/2023/12/cropped-toynebee-117-scaled-2.jpg",
+      "alt": "People taking part in a movement session in the Community Centre (wider crop)",
+      "tags": [
+        "people",
+        "community-centre",
+        "activity",
+        "older-people"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "src": "/wp-content/uploads/2023/12/DSC06957-scaled.jpg",
+      "alt": "Two women presenting on stage in the Lecture Hall",
+      "tags": [
+        "event",
+        "talk",
+        "venue-in-use",
+        "lecture-hall",
+        "celebration"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1259
+    },
+    {
+      "src": "/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
+      "alt": "An adviser helping an older client at a desk",
+      "tags": [
+        "advice",
+        "people",
+        "conversation"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2023/12/toynebee-8-scaled.jpg",
+      "alt": "A young woman thinking while working at a laptop",
+      "tags": [
+        "advice",
+        "people",
+        "young-people"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334,
+      "variants": [
+        "/images/live-site/about-advice.jpg"
+      ]
+    },
+    {
+      "src": "/wp-content/uploads/2024/01/MD-and-HSF-announcment-group-photo-scaled.jpg",
+      "alt": "A large corporate volunteering group in a meeting room",
+      "tags": [
+        "partners",
+        "group-photo"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1275
+    },
+    {
+      "src": "/wp-content/uploads/2024/01/P1044080-scaled.jpg",
+      "alt": "Toynbee Hall staff gathered outside the building (alternative)",
+      "tags": [
+        "building",
+        "team",
+        "staff",
+        "group-photo"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2024/02/Shutterstock-hand-pen-paper-scaled.jpg",
+      "alt": "A hand signing a form beside a calculator and bank card (stock)",
+      "tags": [
+        "money",
+        "stock",
+        "detail"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2024/04/7M4A7959-scaled.jpg",
+      "alt": "Guests at a breakfast event around tables in the Ashbee Hall",
+      "tags": [
+        "venue",
+        "venue-in-use",
+        "ashbee-hall",
+        "event"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2024/04/Halls-Mead-work-experience-scaled.jpg",
+      "alt": "Young people on work experience with their mentors",
+      "tags": [
+        "young-people",
+        "work-experience",
+        "group-photo"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1444
+    },
+    {
+      "src": "/wp-content/uploads/2024/04/IMG_5876.jpg",
+      "alt": "Two young women talking in a quiet room",
+      "tags": [
+        "young-people",
+        "conversation",
+        "support"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "src": "/wp-content/uploads/2024/06/Updated-2CL-infographic-e1717757705105.jpg",
+      "alt": "Two-child limit infographic",
+      "tags": [
+        "graphic",
+        "text"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1423
+    },
+    {
+      "src": "/wp-content/uploads/2024/07/iStock-1710973546.jpg",
+      "alt": "The Houses of Parliament at sunset (stock)",
+      "tags": [
+        "policy",
+        "place",
+        "stock"
+      ],
+      "banner": true,
+      "width": 1254,
+      "height": 836
+    },
+    {
+      "src": "/wp-content/uploads/2024/07/KD_2-2.jpg",
+      "alt": "Corporate visitors holding gifts",
+      "tags": [
+        "partners",
+        "group-photo"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1164
+    },
+    {
+      "src": "/wp-content/uploads/2024/08/140-Years-and-beyond-Open-House-1200-x-628-px.png",
+      "alt": "140 years of Toynbee Hall graphic",
+      "tags": [
+        "graphic",
+        "text"
+      ],
+      "banner": false,
+      "width": 1200,
+      "height": 628
+    },
+    {
+      "src": "/wp-content/uploads/2024/08/Teeny-Proms-1200-x-628-px-.png",
+      "alt": "Two young children playing",
+      "tags": [
+        "children",
+        "play"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 628
+    },
+    {
+      "src": "/wp-content/uploads/2024/09/DFAJuly24-10.jpg",
+      "alt": "Guests at a reception buffet in the Ashbee Hall",
+      "tags": [
+        "venue",
+        "venue-in-use",
+        "ashbee-hall",
+        "event",
+        "reception"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1335
+    },
+    {
+      "src": "/wp-content/uploads/2024/09/SCP-DFA-NHS-Prev-49-of-55-scaled.jpg",
+      "alt": "A Debt Free Advice team talking with people at a community stall",
+      "tags": [
+        "advice",
+        "outreach",
+        "people",
+        "event"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "src": "/wp-content/uploads/2024/10/Finfluencers-scaled.jpg",
+      "alt": "A young woman filming herself on a phone",
+      "tags": [
+        "young-people",
+        "digital"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2024/12/63-1Y7A9165-2.jpg",
+      "alt": "A large crowd celebrating Toynbee Hall’s 140th anniversary beside giant ‘140’ letters",
+      "tags": [
+        "celebration",
+        "event",
+        "venue-in-use",
+        "heritage",
+        "people"
+      ],
+      "banner": true,
+      "width": 1920,
+      "height": 929
+    },
+    {
+      "src": "/wp-content/uploads/2025/02/cropped-cropped-cropped-Parents-emotional-support-wall-scaled-1.jpg",
+      "alt": "A young woman reading sticky notes on an emotional support wall",
+      "tags": [
+        "research",
+        "workshop",
+        "young-people"
+      ],
+      "banner": true,
+      "width": 1201,
+      "height": 802
+    },
+    {
+      "src": "/wp-content/uploads/2025/02/cropped-cropped-One-young-person-talks-to-another-in-white-room-2-scaled-2.jpg",
+      "alt": "One young person talking to another in a white room",
+      "tags": [
+        "young-people",
+        "conversation",
+        "support",
+        "research"
+      ],
+      "banner": true,
+      "width": 1938,
+      "height": 1294
+    },
+    {
+      "src": "/wp-content/uploads/2025/02/cropped-One-young-person-talks-to-another-in-white-room-2-scaled-1.jpg",
+      "alt": "One young person talking to another in a white room (wider crop)",
+      "tags": [
+        "young-people",
+        "conversation",
+        "support",
+        "research"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 947,
+      "variants": [
+        "/images/live-site/youth.jpg"
+      ]
+    },
+    {
+      "src": "/wp-content/uploads/2025/02/Jan-Week-4-pic-2-scaled-e1739266741651.jpg",
+      "alt": "Two women talking at a laptop beside a Debt Free Advice Innovation sign",
+      "tags": [
+        "advice",
+        "people",
+        "conversation"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 990
+    },
+    {
+      "src": "/wp-content/uploads/2025/03/cropped-Parents-emotional-support-wall-3-scaled-1.jpg",
+      "alt": "A sticky-note map titled ‘Parents emotional support’",
+      "tags": [
+        "research",
+        "workshop"
+      ],
+      "banner": true,
+      "width": 1922,
+      "height": 1277
+    },
+    {
+      "src": "/wp-content/uploads/2025/03/Parents-emotional-support-wall-post-its-2-1-scaled.jpg",
+      "alt": "A young woman adding notes to a research wall",
+      "tags": [
+        "research",
+        "workshop",
+        "young-people"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1000
+    },
+    {
+      "src": "/wp-content/uploads/2025/04/Delegates-4-scaled.jpg",
+      "alt": "Visitors looking at a historic map of the area",
+      "tags": [
+        "heritage",
+        "visit",
+        "partners"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1235
+    },
+    {
+      "src": "/wp-content/uploads/2025/04/LBCWebsiteTile.png",
+      "alt": "Two radio presenters in a studio",
+      "tags": [
+        "media"
+      ],
+      "banner": false,
+      "width": 1304,
+      "height": 756
+    },
+    {
+      "src": "/wp-content/uploads/2025/04/LinkAge-Plus-actitivity-session-at-Toynbee-Hall-Community-Centre-scaled-e1744019097251.jpg",
+      "alt": "An older woman dancing at a LinkAge Plus activity session in the Community Centre",
+      "tags": [
+        "community-centre",
+        "older-people",
+        "activity",
+        "celebration"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 992
+    },
+    {
+      "src": "/wp-content/uploads/2025/05/BBC-FCA-1.png",
+      "alt": "Advisers wearing headsets at their desks",
+      "tags": [
+        "advice",
+        "people",
+        "phone"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "src": "/wp-content/uploads/2025/06/finance-7-scaled.jpg",
+      "alt": "People at a workshop with a slide presentation in a modern meeting room (location not confirmed as Toynbee Hall)",
+      "tags": [
+        "venue",
+        "venue-in-use",
+        "event",
+        "workshop"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2025/06/Housing-1-scaled.jpg",
+      "alt": "A tower block seen from below against a blue sky",
+      "tags": [
+        "place",
+        "housing"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1329
+    },
+    {
+      "src": "/wp-content/uploads/2025/07/Image-scaled.jpg",
+      "alt": "A group in evening dress at an awards ceremony",
+      "tags": [
+        "awards",
+        "celebration"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1125
+    },
+    {
+      "src": "/wp-content/uploads/2025/09/cropped-7M4A8357-scaled-1.jpg",
+      "alt": "The Toynbee Hall building behind the courtyard garden",
+      "tags": [
+        "building",
+        "courtyard"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 991
+    },
+    {
+      "src": "/wp-content/uploads/2025/09/cropped-cropped-Meeting-Room-1-Ground-Floor-1-scaled-1.jpg",
+      "alt": "An empty meeting room with a long table",
+      "tags": [
+        "venue",
+        "meeting-rooms",
+        "venue-empty"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1321
+    },
+    {
+      "src": "/wp-content/uploads/2025/09/IMG_4784-scaled.jpg",
+      "alt": "Long tables dressed with greenery for a dinner in the Lecture Hall",
+      "tags": [
+        "venue",
+        "lecture-hall",
+        "dinner",
+        "christmas"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2025/09/Lecture-Hall-Ground-Floor.jpg",
+      "alt": "The empty wood-panelled Lecture Hall",
+      "tags": [
+        "venue",
+        "venue-empty",
+        "lecture-hall"
+      ],
+      "banner": true,
+      "width": 1200,
+      "height": 800
+    },
+    {
+      "src": "/wp-content/uploads/2025/09/P1043656-scaled.jpg",
+      "alt": "A speaker addressing guests seated at tables in the Lecture Hall",
+      "tags": [
+        "venue",
+        "venue-in-use",
+        "lecture-hall",
+        "event",
+        "talk"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2025/09/P1043727-scaled.jpg",
+      "alt": "A full room of guests at tables during an event in the Lecture Hall",
+      "tags": [
+        "venue",
+        "venue-in-use",
+        "lecture-hall",
+        "event"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2025/09/ToynbeeC2-77-scaled-e1760359616687.jpg",
+      "alt": "An empty meeting room with a long table",
+      "tags": [
+        "venue",
+        "venue-empty",
+        "meeting-rooms"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1330,
+      "variants": [
+        "/wp-content/uploads/2025/09/cropped-Meeting-Room-1-Ground-Floor-1-scaled-2.jpg"
+      ]
+    },
+    {
+      "src": "/wp-content/uploads/2025/10/IMG_7263-Edited-scaled.jpg",
+      "alt": "One of the new meeting rooms, with a long white table, white chairs and a wall screen",
+      "tags": [
+        "venue",
+        "meeting-rooms",
+        "venue-empty"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2025/10/IMG_7315-scaled.jpg",
+      "alt": "Older people drawing together at an art session",
+      "tags": [
+        "community-centre",
+        "older-people",
+        "art",
+        "activity"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2025/10/Keepsake-of-a-killer-image.jpg",
+      "alt": "Keepsake of a Killer mystery play poster",
+      "tags": [
+        "graphic",
+        "text"
+      ],
+      "banner": false,
+      "width": 1920,
+      "height": 1440
+    },
+    {
+      "src": "/wp-content/uploads/2025/10/Toynbee-Hall-Marek-Sikora-Photography-Large-3-scaled.jpg",
+      "alt": "The empty Ashbee Hall with a long table",
+      "tags": [
+        "venue",
+        "venue-empty",
+        "ashbee-hall"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334,
+      "variants": [
+        "/images/home/venue-ashbee-hall.jpg"
+      ]
+    },
+    {
+      "src": "/wp-content/uploads/2025/11/pexels-manualman32-726484.jpg",
+      "alt": "Tower Bridge on a cloudy day (stock)",
+      "tags": [
+        "place",
+        "london",
+        "stock"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1501
+    },
+    {
+      "src": "/wp-content/uploads/2025/11/Sergeant-Tom-and-Lantern-9-scaled.jpg",
+      "alt": "An actor dressed as a Victorian police sergeant holding a lantern",
+      "tags": [
+        "heritage",
+        "event",
+        "theatre"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1532
+    },
+    {
+      "src": "/wp-content/uploads/2025/11/THPanel58of89.jpg",
+      "alt": "A panel of speakers in conversation on stage in the Lecture Hall",
+      "tags": [
+        "event",
+        "panel",
+        "venue-in-use",
+        "lecture-hall"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "src": "/wp-content/uploads/2025/11/THPanel88of89.jpg",
+      "alt": "A man with a microphone asking a question from the audience",
+      "tags": [
+        "event",
+        "talk",
+        "audience",
+        "venue-in-use",
+        "lecture-hall"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "src": "/wp-content/uploads/2025/12/THPanel50of89.jpg",
+      "alt": "A panel event with a speaker at the lectern and an audience",
+      "tags": [
+        "event",
+        "panel",
+        "venue-in-use",
+        "lecture-hall"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1333
+    },
+    {
+      "src": "/wp-content/uploads/2025/12/WhatsApp-Image-2024-09-18-at-12.15.49-1-2-scaled.jpeg",
+      "alt": "Young children dancing to live music in the Community Centre",
+      "tags": [
+        "children",
+        "play",
+        "community-centre",
+        "music"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500,
+      "variants": [
+        "/wp-content/uploads/2025/02/decapo-music.jpg"
+      ]
+    },
+    {
+      "src": "/wp-content/uploads/2026/04/Council-Tax-Reform.jpg",
+      "alt": "A pile of council tax bills (stock)",
+      "tags": [
+        "money",
+        "stock"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2026/05/toa-heftiba-nrSzRUWqmoI-unsplash-scaled.jpg",
+      "alt": "A row of colourful terraced houses (stock)",
+      "tags": [
+        "housing",
+        "stock"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1334
+    },
+    {
+      "src": "/wp-content/uploads/2026/07/1.jpg",
+      "alt": "An audience at the 20 Years of Debt Advice in London event",
+      "tags": [
+        "advice",
+        "event",
+        "celebration"
+      ],
+      "banner": true,
+      "width": 1536,
+      "height": 1024
+    },
+    {
+      "src": "/wp-content/uploads/2026/07/DFA-awards-WP.jpg",
+      "alt": "Debt Free Advice receiving an Innovation and Impact Award",
+      "tags": [
+        "awards",
+        "advice"
+      ],
+      "banner": true,
+      "width": 1672,
+      "height": 941
+    },
+    {
+      "src": "/wp-content/uploads/2026/07/IMG_9101-scaled.jpeg",
+      "alt": "Visitors posing in the Toynbee Hall courtyard",
+      "tags": [
+        "partners",
+        "visit",
+        "courtyard",
+        "group-photo"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1500
+    },
+    {
+      "src": "/wp-content/uploads/2026/07/SCP02819-1-1-scaled.jpg",
+      "alt": "The whole Toynbee Hall team gathered for a group photograph",
+      "tags": [
+        "team",
+        "staff",
+        "group-photo"
+      ],
+      "banner": true,
+      "width": 2000,
+      "height": 1123,
+      "variants": [
+        "/images/collection/all-staff-day-team.jpg"
+      ]
+    },
+    {
+      "src": "/wp-content/uploads/2026/10/cropped-Untitled-design.png",
+      "alt": "The Houses of Parliament in sunshine",
+      "tags": [
+        "policy",
+        "place"
+      ],
+      "banner": true,
+      "width": 1350,
+      "height": 900
+    }
+  ]
+}
