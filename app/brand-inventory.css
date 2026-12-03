@@ -279,10 +279,12 @@
 .bi-page-banner-split .bi-page-banner-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(40px, 6vw, 80px) clamp(32px, 5vw, 72px) clamp(40px, 6vw, 80px) var(--banner-inset); }
 
 /* Full bleed: top-level pages. The photograph fills the window; a navy shade keeps the white copy readable */
-.bi-page-banner-full-bleed { position: relative; display: flex; align-items: flex-end; min-height: clamp(440px, 68vh, 720px); overflow: hidden; background: var(--bi-navy); }
+/* Tall enough that most of the photograph shows above the shade */
+.bi-page-banner-full-bleed { position: relative; display: flex; align-items: flex-end; min-height: clamp(560px, 88svh, 900px); overflow: hidden; background: var(--bi-navy); }
 .bi-page-banner-full-bleed .bi-page-banner-media { position: absolute; inset: 0; }
 .bi-page-banner-full-bleed .bi-page-banner-media img { object-position: center 40%; }
-.bi-page-banner-full-bleed::after { position: absolute; inset: 0; background: linear-gradient(to top, color-mix(in srgb, var(--bi-navy) 90%, transparent) 0%, color-mix(in srgb, var(--bi-navy) 60%, transparent) 40%, transparent 75%); content: ''; }
+/* The shade sits behind the copy only: it fades out a fixed distance up from the bottom, so taller banners show more photograph */
+.bi-page-banner-full-bleed::after { position: absolute; inset: 0; background: linear-gradient(to top, color-mix(in srgb, var(--bi-navy) 90%, transparent) 0%, color-mix(in srgb, var(--bi-navy) 60%, transparent) min(40%, 220px), transparent min(75%, 480px)); content: ''; }
 .bi-page-banner-full-bleed .bi-page-banner-inner { position: relative; z-index: 1; padding-block: clamp(40px, 6vw, 80px); }
 .bi-page-banner-full-bleed .bi-page-banner-copy { max-width: 760px; }
 .bi-page-banner-full-bleed .bi-page-banner-copy::before { display: block; width: 64px; height: 3px; margin-bottom: 20px; background: var(--bi-orange); content: ''; }
@@ -474,7 +476,7 @@
   .bi-page-banner-split { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .bi-page-banner-split .bi-page-banner-copy { padding: 40px var(--bi-gutter); }
   .bi-page-banner-split .bi-page-banner-media { order: -1; aspect-ratio: 16 / 10; }
-  .bi-page-banner-full-bleed { min-height: clamp(460px, 80vh, 620px); }
+  .bi-page-banner-full-bleed { min-height: clamp(520px, 85svh, 720px); }
   .bi-steps-connected { grid-template-columns: minmax(0, 1fr); }
   .bi-gallery { grid-auto-rows: clamp(120px, 24vw, 200px); }
   .bi-news-lead { grid-template-columns: minmax(0, 1fr); }
