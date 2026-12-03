@@ -262,7 +262,11 @@
 
 /* Page banner: three styles, chosen per brand page with `banner` (see /banner-options/). Text is always left aligned.
    --bi-inset lines the copy up with the page width when the banner runs the full window width. */
-.bi-page-banner { --banner-inset: max(var(--bi-inset, 0px), clamp(24px, 4vw, 40px)); }
+/* The banner's parent (its page section, or a preview on the style guide and inventories) is a size container,
+   so 100cqw is the banner's full width wherever the inset is used. A percentage would resolve against the copy
+   column instead and pull the copy off the page's left edge */
+:where(*):has(> .bi-page-banner) { container-type: inline-size; }
+.bi-page-banner { --banner-inset: max(var(--bi-gutter), calc((100cqw - var(--bi-width)) / 2)); }
 .bi-page-banner-inner { width: min(var(--bi-width), calc(100% - 2 * var(--bi-gutter))); margin-inline: auto; }
 .bi-page-banner-copy :is(h1, h3) { margin-bottom: 18px; color: var(--bi-orange); font-size: clamp(40px, 5.6vw, 76px); font-weight: var(--bi-heading-weight); line-height: 1.02; letter-spacing: -.02em; overflow-wrap: anywhere; text-wrap: balance; }
 .bi-page-banner-copy > p:not(.bi-label) { max-width: 46ch; color: var(--bi-grey); font-size: clamp(18px, 1.6vw, 21px); }
@@ -270,7 +274,8 @@
 .bi-page-banner-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
 /* Split (default): copy on the orange tint, the photograph at full height to the window edge */
-.bi-page-banner-split { display: grid; grid-template-columns: calc(var(--bi-inset, 0px) + (100% - 2 * var(--bi-inset, 0px)) * .5) minmax(0, 1fr); min-height: clamp(380px, 40vw, 560px); background: var(--bi-orange-tint); }
+/* The copy column takes 58% of the page width, so the photograph gets a little under half */
+.bi-page-banner-split { display: grid; grid-template-columns: calc(var(--banner-inset) + (100cqw - 2 * var(--banner-inset)) * .58) minmax(0, 1fr); min-height: clamp(380px, 40vw, 560px); background: var(--bi-orange-tint); }
 .bi-page-banner-split .bi-page-banner-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(40px, 6vw, 80px) clamp(32px, 5vw, 72px) clamp(40px, 6vw, 80px) var(--banner-inset); }
 
 /* Full bleed: top-level pages. The photograph fills the window; a navy shade keeps the white copy readable */

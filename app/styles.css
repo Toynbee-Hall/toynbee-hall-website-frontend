@@ -124,7 +124,8 @@ html:has(.header-bar-sticky) { --header-offset: 72px; scroll-padding-top: 96px; 
 /* The full badge is unreadable at the compact size, so the compact header shows its inner tree roundel */
 .header-bar-compact .header .brand-logo { display: none; }
 .header-bar-compact .header .brand-mark { display: block; }
-@media (min-width: 901px) {
+/* Below 1001px the single row has no room for all seven sections plus Donate and search, so it keeps two rows */
+@media (min-width: 1001px) {
   .header-bar-compact .header-links { display: flex; align-items: center; gap: clamp(16px, 2.2vw, 30px); padding-block: 0; }
   .header-bar-compact .header-controls { order: 2; }
   .header-bar-compact .header-shortcut { display: none; }
@@ -996,6 +997,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .footer-bottom ul { order: 3; flex-basis: 100%; }
   .inventory-index .wrap { gap: 0 14px; }
   .inventory-index a { font-size: 13px; }
+}
+
+/* Narrow desktops: tighten the main navigation so all seven sections fit on one line above the mobile menu breakpoint */
+@media (min-width: 901px) and (max-width: 1180px) {
+  .navigation, .header-bar-compact .header-links { gap: 14px; }
+  .navigation { font-size: 16px; }
+  .navgroup-head > a { gap: 8px; }
 }
 
 @media (max-width: 900px) {

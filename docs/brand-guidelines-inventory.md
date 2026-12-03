@@ -33,7 +33,7 @@
 **Layout motifs.**
 
 - Page banner: rendered by `BrandPageBanner` in `components/BrandBlockRenderer.tsx`, because it is page furniture, not a content block. Three styles, chosen per page with the brand page `banner` field (see `/banner-options/`), all with left-aligned text:
-  - `split` (default): an orange headline and grey intro on the orange tint, beside a full-height photograph running to the window edge.
+  - `split` (default): an orange headline and grey intro on the orange tint, beside a full-height photograph running to the window edge. The copy lines up with the left edge of the page content, and its column takes 58% of the page width, leaving a little under half for the photograph.
   - `full-bleed`: for top-level pages (About us, Help and Advice, What’s on, Our Community Centre, Our research, Support us, Venue hire). The photograph fills the window; a navy shade keeps the white label, headline and intro readable, with a short orange rule above.
   - `text`: for informational pages (policies, accessibility, the sitemap, consent and confirmation pages). The orange tint with no photograph.
 - Client quotes (`quoteGrid`): light blue tint cards with a 4px orange top rule, an orange opening quotation mark, grey 18px quote text, and the name in navy SemiBold after a short orange rule. Three across on desktop, one per row below 900px.

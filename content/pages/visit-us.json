@@ -1,0 +1,131 @@
+{
+  "slug": "visit-us",
+  "route": "/visit-us/",
+  "title": "Visit Toynbee Hall",
+  "eyebrow": "Visit us",
+  "intro": "Explore our history and discover the stories behind Toynbee Hall, a historic building with a rich heritage in the heart of London’s East End.",
+  "template": "brand",
+  "banner": "full-bleed",
+  "image": {
+    "src": "/images/home/toynbee-hall-courtyard.jpg",
+    "alt": "Toynbee Hall’s brick buildings around the courtyard"
+  },
+  "blocks": [
+    {
+      "type": "cardGrid",
+      "columns": 2,
+      "items": [
+        {
+          "title": "Guided tours",
+          "description": "Discover our buildings, heritage and history, and learn about our work and social impact today.",
+          "href": "mailto:events@toynbeehall.org.uk?subject=Guided%20tour%20enquiry",
+          "linkLabel": "Book a tour",
+          "image": {
+            "src": "/images/home/venue-lecture-hall.jpg",
+            "alt": "The wood-panelled Lecture Hall, with leaded windows either side of a fireplace"
+          }
+        },
+        {
+          "title": "Our archive",
+          "description": "Explore photographs, records and stories from our collection on Explore Toynbee Hall.",
+          "href": "https://explore.toynbeehall.org.uk/explore/",
+          "linkLabel": "Explore our archive",
+          "image": {
+            "src": "/images/heritage/toynbee-hall-buildings-archive.jpg",
+            "alt": "Archive photograph of Toynbee Hall’s ivy-covered Victorian buildings, with tall chimneys and gables, around the courtyard."
+          }
+        }
+      ]
+    },
+    {
+      "type": "imageText",
+      "heading": "What to expect on your tour",
+      "paragraphs": [
+        "Visitors are welcome to explore our history and learn more about our work and social impact through a guided tour and presentation.",
+        "Each guided tour of Toynbee Hall includes a presentation and a question and answer session. Lunch can be included.",
+        "Tours are for groups of up to 20 people. Each additional participant is charged extra."
+      ],
+      "images": [
+        {
+          "src": "/images/live-site/research.jpg",
+          "alt": "Attendees listening to a speaker at a Toynbee Hall event"
+        }
+      ],
+      "link": {
+        "label": "Ask about availability",
+        "href": "mailto:events@toynbeehall.org.uk?subject=Guided%20tour%20enquiry"
+      }
+    },
+    {
+      "type": "cardGrid",
+      "heading": "Planning your visit",
+      "columns": 2,
+      "items": [
+        {
+          "title": "Location",
+          "description": "28 Commercial Street, London, E1 6LS: a two-minute walk from Aldgate East station.",
+          "href": "/contact-us/how-to-find-us/",
+          "linkLabel": "How to find us"
+        },
+        {
+          "title": "Opening hours",
+          "description": "Monday to Friday, 9am to 5pm. Extended access from 7am to 11pm, and at weekends, is available subject to a confirmed booking."
+        },
+        {
+          "title": "Accessibility",
+          "description": "All venue and tour facilities are fully accessible to visitors with disabilities, ensuring an inclusive and welcoming experience for everyone."
+        },
+        {
+          "title": "When you arrive",
+          "description": "All visitors should report to reception on arrival."
+        }
+      ]
+    },
+    {
+      "type": "accordion",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "title": "How do I book a tour?",
+          "body": "Please contact our Events Team at events@toynbeehall.org.uk to check availability and arrange your tour.",
+          "links": [
+            {
+              "label": "Email the Events Team",
+              "href": "mailto:events@toynbeehall.org.uk?subject=Guided%20tour%20enquiry"
+            }
+          ]
+        },
+        {
+          "title": "How much does a tour cost?",
+          "body": "Please contact our Events Team at events@toynbeehall.org.uk for information on pricing."
+        },
+        {
+          "title": "How many people can come on a tour?",
+          "body": "Tours are for groups of up to 20 people. Each additional participant is charged extra."
+        },
+        {
+          "title": "Can lunch be included?",
+          "body": "Yes. Lunch can be included with your tour. Let our Events Team know when you book."
+        },
+        {
+          "title": "Are tours accessible?",
+          "body": "Yes. All venue and tour facilities are fully accessible to visitors with disabilities, ensuring an inclusive and welcoming experience for everyone."
+        },
+        {
+          "title": "Can I visit outside office hours?",
+          "body": "Our standard opening hours are Monday to Friday, 9am to 5pm. Extended access from 7am to 11pm, and at weekends, is available subject to a confirmed booking."
+        }
+      ]
+    },
+    {
+      "type": "callout",
+      "align": "center",
+      "heading": "Arrange your visit",
+      "body": "Contact our Events Team for availability and pricing, or to plan a tour for your group.",
+      "link": {
+        "label": "Email the Events Team",
+        "href": "mailto:events@toynbeehall.org.uk?subject=Guided%20tour%20enquiry"
+      }
+    }
+  ]
+}
