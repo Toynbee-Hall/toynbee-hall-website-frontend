@@ -731,3 +731,158 @@
   .bi-bo-bento-a { grid-column: span 2; aspect-ratio: 16 / 9; }
   .bi-bo-bento-b, .bi-bo-bento-c { aspect-ratio: 1; }
 }
+
+/* Report blocks: an interactive, scrolling report such as the impact report (/about-us/our-impact/).
+   A sticky contents bar links to full-window pillar bands and numbered chapters. Chapters sit on white,
+   a pale tint or navy; statistics count up, highlights fill with colour and photographs open out as they
+   scroll into view. Without scroll-driven animation support, or when visitors prefer reduced motion, the
+   blocks show in their finished state. */
+.bi-visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.bi-section:is(.bi-section-reportContents, .bi-section-reportPillar, .bi-section-reportChapter) { padding-top: 0; }
+.bi-section-reportContents + .bi-section { margin-top: 0; }
+.bi-report-wrap { position: relative; width: min(var(--bi-width), calc(100% - 2 * var(--bi-gutter))); margin-inline: auto; }
+
+/* Contents: sticks under the site header; the current chapter is a navy pill; an orange line shows reading progress */
+.bi-section-reportContents { position: sticky; z-index: 10; top: var(--header-offset, 72px); }
+html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72px) + 64px); }
+.bi-report-contents { position: relative; border-bottom: 1px solid var(--bi-cell-line); background: var(--bi-white); }
+.bi-report-contents-inner { display: flex; align-items: center; gap: 20px; width: min(var(--bi-width), calc(100% - 2 * var(--bi-gutter))); margin-inline: auto; }
+.bi-report-contents-label { flex: none; color: var(--bi-navy); font-size: 14px; font-weight: 600; }
+.bi-report-contents ol { display: flex; gap: 4px; min-width: 0; padding-block: 6px; overflow-x: auto; list-style: none; scrollbar-width: none; }
+.bi-report-contents ol::-webkit-scrollbar { display: none; }
+.bi-report-contents li { flex: none; }
+.bi-report-contents a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 14px; border-radius: 999px; color: var(--bi-navy); font-size: 15px; font-weight: 500; text-decoration: none; white-space: nowrap; transition: background-color .2s ease, color .2s ease; }
+.bi-report-contents a:hover { background: var(--bi-blue-tint); color: var(--bi-navy); }
+.bi-report-contents a[aria-current] { background: var(--bi-navy); color: var(--bi-white); }
+.bi .bi-report-contents a:focus-visible { outline-offset: -3px; }
+.bi .bi-report-contents a[aria-current]:focus-visible { outline-color: var(--bi-orange); }
+.bi-report-progress { position: absolute; bottom: -1px; left: 0; display: none; width: 100%; height: 3px; background: var(--bi-orange); transform: scaleX(0); transform-origin: left; }
+@keyframes bi-report-progress { to { transform: scaleX(1); } }
+@supports (animation-timeline: scroll()) {
+  .bi-report-progress { display: block; animation: bi-report-progress linear both; animation-timeline: scroll(root); }
+}
+
+/* Pillar: a full-window band in orange, jade or navy with a very large white headline */
+.bi-report-pillar { overflow: clip; padding-block: clamp(96px, 14vw, 200px); background: var(--bi-orange); color: var(--bi-black); }
+.bi-report-pillar-jade { background: var(--bi-jade); }
+.bi-report-pillar-navy { background: var(--bi-navy); color: var(--bi-white); }
+.bi-report-pillar .bi-label { color: inherit; }
+.bi-report-pillar h2 { color: var(--bi-white); font-size: clamp(64px, 13vw, 200px); font-weight: var(--bi-heading-weight); line-height: .95; letter-spacing: -.035em; overflow-wrap: anywhere; }
+.bi-report-pillar-body { max-width: 34ch; margin-top: 28px; font-size: clamp(20px, 2.2vw, 28px); line-height: 1.35; }
+.bi-report-pillar-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 36px; list-style: none; }
+.bi-report-pillar-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 2px solid currentColor; border-radius: 999px; color: inherit; font-size: 17px; font-weight: 500; text-decoration: none; transition: background-color .2s ease, color .2s ease; }
+.bi-report-pillar-links a:hover { background: var(--bi-black); color: var(--bi-white); border-color: var(--bi-black); }
+.bi-report-pillar-navy .bi-report-pillar-links a:hover { background: var(--bi-white); color: var(--bi-navy); border-color: var(--bi-white); }
+.bi .bi-report-pillar-navy a:focus-visible { outline-color: var(--bi-white); }
+.bi .bi-report-pillar:not(.bi-report-pillar-navy) a:focus-visible { outline-color: var(--bi-black); }
+
+/* Chapter */
+.bi-report-chapter { --report-bg: var(--bi-white); --report-panel: var(--bi-blue-tint); --report-heading: var(--bi-orange); --report-strong: var(--bi-navy); --report-text: var(--bi-grey); --report-line: var(--bi-cell-line);
+  position: relative; overflow: clip; padding-block: clamp(80px, 11vw, 160px); background: var(--report-bg); color: var(--report-text); }
+.bi-report-orange-tint { --report-bg: var(--bi-orange-tint); --report-panel: var(--bi-white); --report-heading: var(--bi-navy); }
+.bi-report-blue-tint { --report-bg: var(--bi-blue-tint); --report-panel: var(--bi-white); --report-heading: var(--bi-navy); }
+.bi-report-yellow-tint { --report-bg: var(--bi-yellow-tint); --report-panel: var(--bi-white); --report-heading: var(--bi-navy); }
+.bi-report-jade-tint { --report-bg: var(--bi-jade-tint); --report-panel: var(--bi-white); --report-heading: var(--bi-navy); }
+.bi-report-navy { --report-bg: var(--bi-navy); --report-panel: color-mix(in srgb, var(--bi-white) 9%, var(--bi-navy)); --report-heading: var(--bi-white); --report-strong: var(--bi-white); --report-text: color-mix(in srgb, var(--bi-white) 88%, var(--bi-navy)); --report-line: color-mix(in srgb, var(--bi-white) 28%, var(--bi-navy)); }
+.bi .bi-report-navy :is(a, button):focus-visible { outline-color: var(--bi-white); }
+.bi-report-navy a:not(.bi-button) { color: var(--bi-white); }
+.bi-report-number { position: absolute; z-index: 0; top: -.12em; right: 0; color: transparent; font-size: clamp(120px, 22vw, 320px); font-weight: var(--bi-heading-weight); line-height: 1; letter-spacing: -.04em; -webkit-text-stroke: 2px var(--bi-rule-colour); pointer-events: none; user-select: none; }
+.bi-report-navy .bi-report-number { -webkit-text-stroke-color: color-mix(in srgb, var(--bi-light-blue) 55%, var(--bi-navy)); }
+.bi-report-head { position: relative; z-index: 1; }
+.bi-report-head .bi-label { color: var(--report-strong); }
+.bi-report-area { font-weight: 400; }
+.bi-report-head h2 { margin-top: 12px; color: var(--report-heading); font-size: clamp(40px, 6vw, 88px); font-weight: var(--bi-heading-weight); line-height: 1.02; letter-spacing: -.025em; text-wrap: balance; }
+/* Measured in the headline's own size, so long headings wrap before the chapter number */
+.bi-report-head h2 { max-width: 15ch; }
+.bi-report-body { position: relative; z-index: 1; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: clamp(32px, 6vw, 96px); align-items: start; margin-top: clamp(32px, 4vw, 56px); }
+.bi-report-image-left .bi-report-media { order: -1; }
+.bi-report-no-image .bi-report-body { grid-template-columns: minmax(0, 1fr); }
+.bi-report-copy > p { max-width: var(--bi-measure); font-size: clamp(18px, 1.5vw, 20px); }
+.bi-report-copy > p:first-child { color: var(--report-strong); font-size: clamp(21px, 2vw, 26px); line-height: 1.4; }
+.bi-report-story { margin-top: 32px; padding: clamp(24px, 3vw, 32px); border-top: 4px solid var(--bi-orange); background: var(--report-panel); }
+.bi-report-story h3 { margin-bottom: 10px; color: var(--report-strong); font-size: clamp(22px, 2vw, 26px); font-weight: var(--bi-heading-weight); line-height: 1.2; }
+.bi-report-story p { font-size: 18px; }
+.bi-report-copy .bi-actions { margin-top: 32px; }
+.bi-report-media { position: sticky; top: calc(var(--header-offset, 72px) + 88px); margin: 0; overflow: clip; }
+.bi-report-media img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+.bi-report-highlight { --hl: var(--report-strong); position: relative; z-index: 1; max-width: 22ch; margin-top: clamp(56px, 8vw, 120px); color: var(--hl); font-size: clamp(32px, 5vw, 72px); font-weight: var(--bi-heading-weight); line-height: 1.08; letter-spacing: -.02em; text-wrap: balance; }
+.bi-report-stats { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 24px; margin-top: clamp(48px, 6vw, 88px); list-style: none; }
+.bi-report-stats > li { padding: 28px 28px 32px; border-top: 4px solid var(--bi-orange); background: var(--report-panel); }
+.bi-report-stat-value { color: var(--report-heading); font-size: clamp(56px, 8vw, 112px); font-weight: var(--bi-heading-weight); line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; }
+.bi-report-white .bi-report-stat-value { color: var(--bi-orange); }
+.bi-report-stat-label { max-width: 28ch; margin-top: 14px; color: var(--report-strong); font-size: 18px; font-weight: 400; }
+.bi-count { display: inline-grid; }
+.bi-count > :not(.bi-visually-hidden) { grid-area: 1 / 1; }
+.bi-count-size { visibility: hidden; }
+.bi-report-flow { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 32px 24px; margin-top: clamp(48px, 6vw, 88px); list-style: none; }
+.bi-report-flow > li { position: relative; padding-top: 80px; }
+.bi-report-flow-number { position: absolute; top: 0; left: 0; display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--bi-orange); color: var(--bi-white); font-size: 24px; font-weight: var(--bi-heading-weight); }
+.bi-report-flow > li:not(:last-child)::before { position: absolute; top: 27px; left: 68px; right: -12px; height: 2px; background: var(--bi-orange); transform-origin: left; content: ''; }
+.bi-report-flow h3 { margin-bottom: 8px; color: var(--report-strong); font-size: 22px; font-weight: var(--bi-heading-weight); line-height: 1.2; }
+.bi-report-flow p { font-size: 17px; }
+.bi-report-list { position: relative; z-index: 1; margin-top: clamp(48px, 6vw, 88px); border-top: 1px solid var(--report-line); list-style: none; }
+.bi-report-list > li { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 6px 32px; align-items: baseline; padding-block: 22px; border-bottom: 1px solid var(--report-line); }
+.bi-report-list-title { color: var(--report-strong); font-size: clamp(21px, 2.2vw, 30px); font-weight: var(--bi-heading-weight); line-height: 1.2; }
+.bi-report-list-title a { text-decoration: none; }
+.bi-report-list-title a::after { margin-left: 10px; color: var(--bi-orange); content: '↓'; }
+.bi-report-list-detail { font-size: 18px; }
+.bi-report-quote { position: relative; z-index: 1; max-width: 34ch; margin: clamp(56px, 7vw, 96px) 0 0; }
+.bi-report-quote blockquote { margin: 0; }
+.bi-report-quote blockquote p { color: var(--report-strong); font-size: clamp(26px, 3.2vw, 42px); line-height: 1.25; }
+.bi-report-quote blockquote p::before { display: block; height: .55em; color: var(--bi-orange); font-size: 2.6em; line-height: 1; content: '“'; }
+.bi-report-quote figcaption { display: flex; align-items: center; gap: 14px; margin-top: 20px; color: var(--report-strong); font-size: 16px; font-weight: 600; }
+.bi-report-quote figcaption::before { width: 40px; height: 2px; background: var(--bi-orange); content: ''; }
+
+@media (max-width: 900px) {
+  .bi-report-body { grid-template-columns: minmax(0, 1fr); }
+  .bi-report-image-left .bi-report-media { order: 0; }
+  .bi-report-media { position: static; }
+  /* On narrow screens the number sits above the heading rather than behind it */
+  .bi-report-number { position: relative; top: auto; right: auto; display: block; margin-bottom: 12px; font-size: clamp(80px, 26vw, 128px); }
+  .bi-report-flow > li { padding: 0 0 0 76px; }
+  .bi-report-flow > li:not(:last-child)::before { top: 64px; bottom: -24px; left: 27px; right: auto; width: 2px; height: auto; transform-origin: top; }
+  .bi-report-list > li { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .bi-report-contents-label { display: none; }
+  .bi-report-contents-inner { width: 100%; }
+  .bi-report-contents ol { padding-inline: var(--bi-gutter); scroll-padding-inline: var(--bi-gutter); }
+}
+
+/* Report animations, driven by scrolling */
+@keyframes bi-report-drift { from { translate: 0 30%; } to { translate: 0 -30%; } }
+@keyframes bi-report-open { from { clip-path: inset(12% 10% 12% 10%); } }
+@keyframes bi-report-zoom { from { scale: 1.18; } }
+@keyframes bi-report-fill { to { background-position: 0 0; } }
+@keyframes bi-report-slide { from { opacity: 0; translate: 30vw 0; } }
+@keyframes bi-report-draw { from { transform: scale(0, 1); } }
+@keyframes bi-report-draw-down { from { transform: scale(1, 0); } }
+@media (prefers-reduced-motion: no-preference) {
+  @supports (animation-timeline: view()) {
+    /* Report sections animate their own parts instead of rising as a whole */
+    :is(.bi-home, .bi-brand-page) .bi-section:not(:first-child):is(.bi-section-reportContents, .bi-section-reportPillar, .bi-section-reportChapter) > * { animation: none; }
+    .bi-report-number { animation: bi-report-drift linear both; animation-timeline: view(); animation-range: cover; }
+    :is(.bi-report-head, .bi-report-copy, .bi-report-quote, .bi-report-pillar .bi-label, .bi-report-pillar-body, .bi-report-pillar-links, .bi-report-stats > li, .bi-report-flow > li, .bi-report-list > li) {
+      animation: bi-rise-item linear both; animation-timeline: view(); animation-range: entry 0% entry 220px;
+    }
+    /* The photo is sticky, so its reveal follows the (non-sticky) chapter body rather than the photo itself */
+    .bi-report-body { view-timeline: --bi-report-body block; }
+    .bi-report-media { animation: bi-report-open linear both; animation-timeline: --bi-report-body; animation-range: entry 0% entry 70%; }
+    .bi-report-media img { animation: bi-report-zoom linear both; animation-timeline: --bi-report-body; animation-range: entry 0% entry 100%; }
+    .bi-report-pillar h2 { animation: bi-report-slide linear both; animation-timeline: view(); animation-range: entry 0% cover 40%; }
+    .bi-report-highlight span { color: transparent; background-image: linear-gradient(90deg, var(--hl) 50%, color-mix(in srgb, var(--hl) 22%, transparent) 50%); background-position: 100% 0; background-size: 200% 100%; -webkit-background-clip: text; background-clip: text; -webkit-box-decoration-break: clone; box-decoration-break: clone;
+      animation: bi-report-fill linear both; animation-timeline: view(); animation-range: entry 40% cover 50%; }
+    .bi-report-flow > li:not(:last-child)::before { animation: bi-report-draw linear both; animation-timeline: view(); animation-range: entry 60% cover 45%; }
+    @media (min-width: 901px) {
+      :is(.bi-report-stats, .bi-report-flow) > li:nth-child(2) { animation-range: entry 60px entry 280px; }
+      :is(.bi-report-stats, .bi-report-flow) > li:nth-child(3) { animation-range: entry 120px entry 340px; }
+      :is(.bi-report-stats, .bi-report-flow) > li:nth-child(4) { animation-range: entry 180px entry 400px; }
+    }
+    @media (max-width: 900px) {
+      .bi-report-flow > li:not(:last-child)::before { animation-name: bi-report-draw-down; }
+      /* Not sticky on narrow screens, so the photo follows its own position */
+      .bi-report-media { view-timeline: --bi-report-media block; animation-timeline: --bi-report-media; animation-range: entry 0% cover 40%; }
+      .bi-report-media img { animation-timeline: --bi-report-media; animation-range: entry 0% cover 60%; }
+    }
+  }
+}

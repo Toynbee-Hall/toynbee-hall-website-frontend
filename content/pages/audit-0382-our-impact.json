@@ -2,18 +2,542 @@
   "slug": "audit-382-our-impact",
   "route": "/about-us/our-impact/",
   "title": "Our impact",
-  "eyebrow": "About us",
-  "intro": "Read our latest impact report, Building a fairer future, and see what we achieved with people in East London and across the capital in 2024–25.",
+  "eyebrow": "Impact report preview",
+  "intro": "Rooted in East London. Creating change far beyond. Our full impact report is coming soon: here’s a first look at what we’ve achieved together this year.",
   "template": "brand",
+  "banner": "full-bleed",
   "image": {
-    "src": "/wp-content/uploads/2023/12/toynebee-8-scaled.jpg",
-    "alt": "Advice client receives advice in the Toynbee Hall advice centre"
+    "src": "/wp-content/uploads/2026/07/SCP02819-1-1-scaled.jpg",
+    "alt": "The Toynbee Hall team gathered for a group photograph in front of the Hall’s brick buildings"
   },
   "blocks": [
     {
+      "type": "reportContents",
+      "label": "In this report",
+      "items": [
+        {
+          "label": "Our purpose",
+          "href": "#purpose"
+        },
+        {
+          "label": "Money",
+          "href": "#money"
+        },
+        {
+          "label": "Housing",
+          "href": "#housing"
+        },
+        {
+          "label": "Health",
+          "href": "#health"
+        },
+        {
+          "label": "Rights",
+          "href": "#rights"
+        },
+        {
+          "label": "Older people",
+          "href": "#older-people"
+        },
+        {
+          "label": "Children and families",
+          "href": "#children"
+        },
+        {
+          "label": "Disability rights",
+          "href": "#disability-rights"
+        },
+        {
+          "label": "Young people",
+          "href": "#young-people"
+        },
+        {
+          "label": "Together",
+          "href": "#together"
+        },
+        {
+          "label": "Recognition",
+          "href": "#recognition"
+        }
+      ]
+    },
+    {
+      "type": "reportChapter",
+      "id": "purpose",
+      "number": "01",
+      "eyebrow": "Our purpose",
+      "heading": "Rooted in East London. Creating change far beyond.",
+      "theme": "white",
+      "paragraphs": [
+        "Since 1884, Toynbee Hall has worked alongside communities to tackle poverty and inequality.",
+        "Today, we help people facing financial hardship, housing insecurity and injustice. We bring communities together and work alongside people with lived experience to influence the decisions that affect their lives."
+      ],
+      "image": {
+        "src": "/images/heritage/toynbee-hall-opens-1884.jpg",
+        "alt": "Archive image of Toynbee Hall when it opened in 1884"
+      },
+      "list": [
+        {
+          "title": "Advocate",
+          "detail": "Helping people access the support they need and exercise their rights.",
+          "href": "#advocate"
+        },
+        {
+          "title": "Bring people together",
+          "detail": "Creating opportunities for connection, participation and collective action.",
+          "href": "#bring-people-together"
+        },
+        {
+          "title": "Champion change",
+          "detail": "Working alongside communities to build fairer systems.",
+          "href": "#champion-change"
+        }
+      ],
+      "highlight": "Together, we are working towards a fairer future with an end to poverty, injustice and inequality."
+    },
+    {
+      "type": "reportPillar",
+      "id": "advocate",
+      "eyebrow": "Our approach",
+      "heading": "Advocate",
+      "theme": "orange",
+      "body": "Helping people navigate life’s challenges, exercise their rights and build greater financial security.",
+      "links": [
+        {
+          "label": "Money",
+          "href": "#money"
+        },
+        {
+          "label": "Housing",
+          "href": "#housing"
+        },
+        {
+          "label": "Health",
+          "href": "#health"
+        },
+        {
+          "label": "Rights",
+          "href": "#rights"
+        }
+      ]
+    },
+    {
+      "type": "reportChapter",
+      "id": "money",
+      "number": "02",
+      "eyebrow": "Advocate",
+      "area": "Area of impact: Money",
+      "heading": "Financial security changes lives.",
+      "theme": "blue-tint",
+      "paragraphs": [
+        "When you’re struggling to pay your bills, worried about losing your home or unsure how to access the benefits you’re entitled to, it can be difficult to know where to turn.",
+        "Our free, independent advice helps people understand their options, exercise their rights and regain control of their finances.",
+        "This year marks 20 years of Debt Free Advice, a partnership led by Toynbee Hall that has supported more than half a million people since 2006."
+      ],
+      "image": {
+        "src": "/wp-content/uploads/2026/07/1.jpg",
+        "alt": "A speaker on stage beside a large screen reading “20 years of debt advice in London”, with guests seated at tables in a grand hall"
+      },
+      "stats": [
+        {
+          "value": "14,000",
+          "label": "People supported through our advice services"
+        },
+        {
+          "value": "£26m+",
+          "label": "In financial gains, such as debts written off and access to welfare payments"
+        }
+      ],
+      "highlight": "20 years of debt advice. Half a million people supported."
+    },
+    {
+      "type": "reportChapter",
+      "id": "housing",
+      "number": "03",
+      "eyebrow": "Advocate",
+      "area": "Area of impact: Housing",
+      "heading": "A home to return to.",
+      "theme": "white",
+      "imagePosition": "left",
+      "paragraphs": [
+        "A prison sentence doesn’t stop rent, bills or debt from accumulating. Without the right support, people can leave prison facing homelessness.",
+        "Working with the Ministry of Justice, we are bringing free debt advice directly into prisons, helping people address financial problems before they are released.",
+        "We know when someone is due to be released. By intervening early, we can help reduce the risk of homelessness and return to prison, giving people the best chance to get back on their feet."
+      ],
+      "stories": [
+        {
+          "heading": "Preventing homelessness before release",
+          "paragraphs": [
+            "When someone in Brixton prison was at risk of losing their home because of rent arrears, our adviser worked with the council, helped secure backdated benefits and arranged a repayment plan.",
+            "Their tenancy was saved, meaning they had a home to return to."
+          ]
+        }
+      ],
+      "image": {
+        "src": "/wp-content/uploads/2026/07/3.jpg",
+        "alt": "A smiling man standing beside a booth with a video debt advice kiosk"
+      },
+      "stats": [
+        {
+          "value": "13",
+          "label": "Prisons providing access to debt advice through the pilot"
+        },
+        {
+          "value": "£82,500",
+          "label": "In financial gains for prison debt advice clients"
+        }
+      ]
+    },
+    {
+      "type": "reportChapter",
+      "id": "health",
+      "number": "04",
+      "eyebrow": "Advocate",
+      "area": "Area of impact: Health and wellbeing",
+      "heading": "Cancer shouldn’t mean financial hardship.",
+      "theme": "yellow-tint",
+      "paragraphs": [
+        "A cancer diagnosis can turn someone’s life upside down. Alongside the emotional and physical impact, people can face a sudden loss of income, increased living costs and uncertainty about their financial future.",
+        "Through our partnership with Macmillan Cancer Support, we are helping people access the financial support they are entitled to, so they can focus on their health.",
+        "In June 2026, we launched the new Macmillan Money & More partnership, providing advice to cancer patients in hospitals across London."
+      ],
+      "stories": [
+        {
+          "heading": "When health and housing insecurity collide",
+          "paragraphs": [
+            "Following a cancer diagnosis, a 68-year-old came to us for support. Their income had fallen and their landlord was selling the property they lived in.",
+            "Our adviser helped them understand their housing rights and access the financial support available to them."
+          ]
+        }
+      ],
+      "image": {
+        "src": "/wp-content/uploads/2024/09/SCP-DFA-NHS-Prev-49-of-55-scaled.jpg",
+        "alt": "An adviser talking with visitors at an advice information stand"
+      },
+      "stats": [
+        {
+          "value": "1,900",
+          "label": "Clients supported across our Macmillan advice services"
+        },
+        {
+          "value": "£4.5m",
+          "label": "In financial gains across our Macmillan advice services"
+        }
+      ],
+      "quote": {
+        "quote": "Your help has made such a difference, and I’m incredibly grateful to you both. Thank you!",
+        "name": "Macmillan Money & More client"
+      }
+    },
+    {
+      "type": "reportChapter",
+      "id": "rights",
+      "number": "05",
+      "eyebrow": "Advocate",
+      "area": "Area of impact: Rights",
+      "heading": "Knowing your rights. Finding a way forward.",
+      "theme": "navy",
+      "imagePosition": "left",
+      "paragraphs": [
+        "Justice shouldn’t depend on your ability to pay for it.",
+        "Since 1898, Toynbee Hall’s Free Legal Advice Centre has helped people access legal advice they might otherwise be unable to afford.",
+        "Today, working alongside volunteer lawyers and our legal partners, we continue to help people understand their rights and navigate challenges including housing, employment and family matters."
+      ],
+      "image": {
+        "src": "/wp-content/uploads/2024/01/MD-and-HSF-announcment-group-photo-scaled.jpg",
+        "alt": "A large group of people in business dress gathered for a photograph in an office"
+      },
+      "stats": [
+        {
+          "value": "Since 1898",
+          "label": "Providing free legal advice",
+          "countFrom": 2026
+        },
+        {
+          "value": "524",
+          "label": "People supported between April and October 2026"
+        }
+      ]
+    },
+    {
+      "type": "reportPillar",
+      "id": "bring-people-together",
+      "eyebrow": "Our approach",
+      "heading": "Bring people together",
+      "theme": "jade",
+      "body": "Creating opportunities for people to connect, participate, develop their confidence and support one another.",
+      "links": [
+        {
+          "label": "Older people",
+          "href": "#older-people"
+        },
+        {
+          "label": "Children and families",
+          "href": "#children"
+        }
+      ]
+    },
+    {
+      "type": "reportChapter",
+      "id": "older-people",
+      "number": "06",
+      "eyebrow": "Bring people together",
+      "area": "Area of impact: Community, and health and wellbeing",
+      "heading": "20 years of connection.",
+      "theme": "orange-tint",
+      "paragraphs": [
+        "Friendship, independence and a sense of belonging matter at every age.",
+        "For 20 years, LinkAge Plus has brought older people across Tower Hamlets together, creating opportunities to make friends, stay active, learn new skills and support one another.",
+        "From dancing and exercise to coffee mornings and creative activities, our community spaces are places where friendships grow."
+      ],
+      "image": {
+        "src": "/wp-content/uploads/2025/04/LinkAge-Plus-actitivity-session-at-Toynbee-Hall-Community-Centre-scaled-e1744019097251.jpg",
+        "alt": "Older people dancing at a LinkAge Plus session in the Toynbee Hall Community Centre, one with her arms raised in the air"
+      },
+      "stats": [
+        {
+          "value": "20 years",
+          "label": "Of bringing older people together"
+        },
+        {
+          "value": "1,500+",
+          "label": "Older people supported each year"
+        }
+      ]
+    },
+    {
+      "type": "reportChapter",
+      "id": "children",
+      "number": "07",
+      "eyebrow": "Bring people together",
+      "area": "Area of impact: Community, and health and wellbeing",
+      "heading": "Children deserve the freedom to play.",
+      "theme": "blue-tint",
+      "imagePosition": "left",
+      "paragraphs": [
+        "Play is an essential part of childhood. It helps children build friendships, develop confidence, explore their creativity and learn about the world around them.",
+        "Yet not every child has access to safe spaces or opportunities to play.",
+        "Through our Play Programme, children in East London have opportunities to play freely, try new things, build relationships and develop skills that will stay with them as they grow."
+      ],
+      "image": {
+        "src": "/wp-content/uploads/2025/02/decapo-music.jpg",
+        "alt": "Children raising their hands during a lively music session with a harpist and a violinist"
+      },
+      "stats": [
+        {
+          "value": "300+",
+          "label": "Children taking part in outdoor play sessions and art clubs over the past year"
+        },
+        {
+          "value": "£27,000+",
+          "label": "Raised through last year’s Big Give Christmas Challenge"
+        }
+      ],
+      "highlight": "We couldn’t deliver our play programme without the generosity of our supporters. Thank you for everything you’ve made possible for local children and their families."
+    },
+    {
+      "type": "reportPillar",
+      "id": "champion-change",
+      "eyebrow": "Our approach",
+      "heading": "Champion change",
+      "theme": "navy",
+      "body": "Working alongside people with lived experience to challenge inequality and influence the decisions that affect their lives.",
+      "links": [
+        {
+          "label": "Disability rights",
+          "href": "#disability-rights"
+        },
+        {
+          "label": "Young people’s voices",
+          "href": "#young-people"
+        }
+      ]
+    },
+    {
+      "type": "reportChapter",
+      "id": "disability-rights",
+      "number": "08",
+      "eyebrow": "Champion change",
+      "area": "Area of impact: Rights and money",
+      "heading": "The people who know the system best should help shape it.",
+      "theme": "white",
+      "paragraphs": [
+        "Too often, decisions about the support Disabled people need are made without meaningfully involving them.",
+        "Working with Disability Rights UK and the Commission on Social Security, we have supported Disabled people to research the social security system and bring their experiences, evidence and recommendations directly to decision-makers."
+      ],
+      "image": {
+        "src": "/wp-content/uploads/2025/11/House-of-Parliament-scaled.jpg",
+        "alt": "The Houses of Parliament and Big Ben seen through an arch on the Thames riverside"
+      },
+      "flow": [
+        {
+          "title": "Lived experience",
+          "body": "Disabled people involved in researching the issues that affect their lives."
+        },
+        {
+          "title": "Building evidence",
+          "body": "2,000 Disabled people surveyed about their experiences of the social security system."
+        },
+        {
+          "title": "Reaching decision-makers",
+          "body": "Peer researchers taking their evidence to Parliament and the Labour Party Conference."
+        },
+        {
+          "title": "Challenging policy",
+          "body": "Using lived experience and research evidence to challenge proposals affecting Disabled people’s financial security."
+        }
+      ]
+    },
+    {
+      "type": "reportChapter",
+      "id": "young-people",
+      "number": "09",
+      "eyebrow": "Champion change",
+      "area": "Area of impact: Community, and health and wellbeing",
+      "heading": "Young people should have a say in their futures.",
+      "theme": "yellow-tint",
+      "imagePosition": "left",
+      "paragraphs": [
+        "Young people have so much to offer, yet their experiences and ideas are often overlooked.",
+        "In East London, young people grow up surrounded by extraordinary wealth, while many face significant barriers to education, employment and emotional wellbeing.",
+        "Too often, decisions about the support they need are made without asking them what would actually help.",
+        "Through our research, we are working alongside young people to better understand these challenges and develop solutions informed by their experiences."
+      ],
+      "stories": [
+        {
+          "heading": "What we’ve learnt",
+          "paragraphs": [
+            "Our research into emotional support for young people has explored the impact of stigma, trust and generational differences on their ability to access support."
+          ]
+        },
+        {
+          "heading": "Looking ahead",
+          "paragraphs": [
+            "We want to support more young people to become researchers, explore the barriers they and their peers face and bring their ideas directly to the people making decisions about their futures."
+          ]
+        }
+      ],
+      "image": {
+        "src": "/wp-content/uploads/2024/04/IMG_5876.jpg",
+        "alt": "Two young women talking across a table in a meeting room"
+      },
+      "stats": [
+        {
+          "value": "34",
+          "label": "Young women involved in peer research"
+        },
+        {
+          "value": "1,500+",
+          "label": "Survey responses informing our research"
+        }
+      ]
+    },
+    {
+      "type": "reportChapter",
+      "id": "together",
+      "number": "10",
+      "eyebrow": "Celebration and looking ahead",
+      "area": "Our people, awards and supporters",
+      "heading": "Together, we make change possible.",
+      "theme": "orange-tint",
+      "paragraphs": [
+        "Everything we achieve at Toynbee Hall is made possible by people working together.",
+        "Our colleagues, volunteers, communities, partners and supporters all play a part in helping us tackle poverty, injustice and inequality."
+      ],
+      "image": {
+        "src": "/wp-content/uploads/2024/12/63-1Y7A9165-2.jpg",
+        "alt": "Guests holding orange balloons around large illuminated 140 numbers at Toynbee Hall’s 140th anniversary celebration"
+      },
+      "link": {
+        "label": "Support our work",
+        "href": "/donate/"
+      }
+    },
+    {
+      "type": "reportChapter",
+      "id": "recognition",
+      "number": "11",
+      "eyebrow": "Celebration and looking ahead",
+      "heading": "National recognition",
+      "theme": "navy",
+      "paragraphs": [
+        "This year, our work has received national recognition, celebrating the dedication of our teams, the strength of our partnerships and our commitment to finding new ways to support people."
+      ],
+      "list": [
+        {
+          "title": "Innovation and Impact",
+          "detail": "IMA Money Advice Awards"
+        },
+        {
+          "title": "Vulnerable Customer Strategy of the Year",
+          "detail": "Credit Awards"
+        },
+        {
+          "title": "Debt Advice Provider of the Year",
+          "detail": "Collections & Vulnerability Awards"
+        },
+        {
+          "title": "Best Vulnerable Customer Support Team",
+          "detail": "Collections & Vulnerability Awards"
+        },
+        {
+          "title": "Best Use of Technology – Gold",
+          "detail": "UKCCF National Contact Centre Awards"
+        },
+        {
+          "title": "Going the Extra Mile – Gold",
+          "detail": "UKCCF National Contact Centre Awards"
+        },
+        {
+          "title": "Highly Commended – UK Charity of the Year and Technology for Good",
+          "detail": "National Charity Today Awards"
+        },
+        {
+          "title": "Team Leader of the Year",
+          "detail": "Women & Diversity in Credit Awards"
+        }
+      ]
+    },
+    {
+      "type": "imageGallery",
+      "images": [
+        {
+          "src": "/images/awards/ima-innovation-impact.jpg",
+          "alt": "A Debt Free Advice team member holding the Innovation and Impact Award trophy and certificate on stage at the Institute of Money Advisers conference."
+        },
+        {
+          "src": "/images/awards/credit-strategy-double-win.jpg",
+          "alt": "Two Debt Free Advice colleagues in black tie holding their Collections & Vulnerability Awards winner plaques."
+        },
+        {
+          "src": "/images/awards/ukccf-gold.jpg",
+          "alt": "Kay Nkumbula and a Debt Free Advice colleague holding UKCCF Awards 2026 Gold Winner trophies and certificates."
+        },
+        {
+          "src": "/images/awards/national-charity-awards.jpg",
+          "alt": "Two Toynbee Hall colleagues holding National Charity Today Awards plaques."
+        },
+        {
+          "src": "/wp-content/uploads/2025/07/Image-scaled.jpg",
+          "alt": "The Debt Free Advice team in evening dress on stage at an awards ceremony"
+        }
+      ]
+    },
+    {
+      "type": "statement",
+      "heading": "Thank you for being part of Toynbee Hall.",
+      "paragraphs": [
+        "Together, we can continue to challenge inequality, create opportunities and build a fairer future."
+      ],
+      "link": {
+        "label": "Support our work",
+        "href": "/donate/"
+      }
+    },
+    {
       "type": "resourceList",
-      "heading": "Our latest impact report",
-      "intro": "Building a fairer future: our Impact Report for 2024–25.",
+      "heading": "Past reports",
+      "intro": "Download past impact reports to find out more about the scale and impact of our work in the East End and beyond.",
       "resources": [
         {
           "title": "Building a fairer future: Impact Report 2024–25",
@@ -24,119 +548,7 @@
             "src": "/wp-content/uploads/2026/02/A-Impact-Website.png",
             "alt": "Cover of the Toynbee Hall Impact Report 2024–25"
           }
-        }
-      ]
-    },
-    {
-      "type": "impactStats",
-      "eyebrow": "Advice in 2024–25",
-      "heading": "Advice",
-      "intro": "In 2024–25, Toynbee Hall made a substantial difference to the lives of tens of thousands of people in our local community and across London.",
-      "stats": [
-        {
-          "value": "5,000",
-          "label": "people supported by the Advice Hub at Toynbee Hall"
         },
-        {
-          "value": "16,000",
-          "label": "people across London helped with their debt and money problems"
-        },
-        {
-          "value": "£27 million",
-          "label": "better off for our debt clients",
-          "detail": "Based on annual income for ongoing payments and any one-off payments."
-        },
-        {
-          "value": "1,075",
-          "label": "people with cancer helped to access benefits"
-        },
-        {
-          "value": "£5,160,459",
-          "label": "in financial outcomes for people with a diagnosis of cancer"
-        },
-        {
-          "value": "296",
-          "label": "people received free legal advice and assistance"
-        }
-      ]
-    },
-    {
-      "type": "impactStats",
-      "eyebrow": "Debt advice in 2024–25",
-      "heading": "Most common debt types",
-      "stats": [
-        {
-          "value": "38%",
-          "label": "council tax"
-        },
-        {
-          "value": "34%",
-          "label": "rent arrears"
-        },
-        {
-          "value": "26.7%",
-          "label": "water bills"
-        }
-      ]
-    },
-    {
-      "type": "quoteGrid",
-      "heading": "What our clients say",
-      "items": [
-        {
-          "quote": "I was so surprised by how quick the process was. I couldn’t believe how much she [debt adviser] and Debt Free Advice have helped me. I still can’t believe it.",
-          "name": "Peter",
-          "detail": "Debt Free Advice client"
-        },
-        {
-          "quote": "The help we received was truly outstanding, and we are incredibly grateful for the brilliant services provided. Thank you again!",
-          "name": "Mrs H",
-          "detail": "City Advice client"
-        }
-      ]
-    },
-    {
-      "type": "imageGallery",
-      "images": [
-        {
-          "src": "/wp-content/uploads/2023/12/toynebee-8-scaled.jpg",
-          "alt": "An advice client receives advice in the Toynbee Hall advice centre"
-        },
-        {
-          "src": "/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
-          "alt": "An adviser and client talking at a desk in the advice centre"
-        },
-        {
-          "src": "/wp-content/uploads/2025/12/cropped-cropped-cropped-WhatsApp-Image-2024-09-18-at-12.15.49-1-2-scaled-1.jpeg",
-          "alt": "A community event at Toynbee Hall"
-        }
-      ]
-    },
-    {
-      "type": "impactStats",
-      "eyebrow": "Community in 2024–25",
-      "heading": "Community",
-      "stats": [
-        {
-          "value": "272",
-          "label": "children and young people reached"
-        },
-        {
-          "value": "200",
-          "label": "older people reached through our activity and outreach programmes"
-        },
-        {
-          "value": "1,000",
-          "label": "people attended community-led cultural events",
-          "detail": "And 100 local residents took part in the commissioning process."
-        }
-      ]
-    },
-    {
-      "type": "resourceList",
-      "heading": "Past reports",
-      "intro": "Download past impact reports to find out more about the scale and impact of our work in the East End and beyond.",
-      "resources": [
         {
           "title": "Impact Report 2023–24",
           "href": "/wp-content/uploads/2024/11/4538_ToynbeeHall_ImpactReport_AW-FINAL-DIGITAL-VERSION-11-11-24.pdf",

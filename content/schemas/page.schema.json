@@ -1403,6 +1403,230 @@
             }
           },
           "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "label",
+            "items"
+          ],
+          "properties": {
+            "type": {
+              "const": "reportContents"
+            },
+            "label": {
+              "type": "string"
+            },
+            "items": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/link"
+              },
+              "minItems": 1
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "id",
+            "heading"
+          ],
+          "properties": {
+            "type": {
+              "const": "reportPillar"
+            },
+            "id": {
+              "type": "string"
+            },
+            "eyebrow": {
+              "type": "string"
+            },
+            "heading": {
+              "type": "string"
+            },
+            "body": {
+              "type": "string"
+            },
+            "theme": {
+              "enum": [
+                "orange",
+                "jade",
+                "navy"
+              ]
+            },
+            "links": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/link"
+              }
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "id",
+            "heading"
+          ],
+          "properties": {
+            "type": {
+              "const": "reportChapter"
+            },
+            "id": {
+              "type": "string"
+            },
+            "number": {
+              "type": "string"
+            },
+            "eyebrow": {
+              "type": "string"
+            },
+            "area": {
+              "type": "string"
+            },
+            "heading": {
+              "type": "string"
+            },
+            "theme": {
+              "enum": [
+                "white",
+                "orange-tint",
+                "blue-tint",
+                "yellow-tint",
+                "jade-tint",
+                "navy"
+              ]
+            },
+            "paragraphs": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "image": {
+              "$ref": "#/$defs/media"
+            },
+            "imagePosition": {
+              "enum": [
+                "left",
+                "right"
+              ]
+            },
+            "highlight": {
+              "type": "string"
+            },
+            "stats": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "value",
+                  "label"
+                ],
+                "properties": {
+                  "value": {
+                    "type": "string"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "countFrom": {
+                    "type": "number"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "stories": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "heading",
+                  "paragraphs"
+                ],
+                "properties": {
+                  "heading": {
+                    "type": "string"
+                  },
+                  "paragraphs": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    },
+                    "minItems": 1
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "quote": {
+              "type": "object",
+              "required": [
+                "quote",
+                "name"
+              ],
+              "properties": {
+                "quote": {
+                  "type": "string"
+                },
+                "name": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "flow": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "body"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "body": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "list": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "title"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "detail": {
+                    "type": "string"
+                  },
+                  "href": {
+                    "type": "string"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "link": {
+              "$ref": "#/$defs/link"
+            }
+          },
+          "additionalProperties": false
         }
       ]
     },
@@ -1545,7 +1769,11 @@
           "$ref": "#/$defs/media"
         },
         "banner": {
-          "enum": ["split", "full-bleed", "text"],
+          "enum": [
+            "split",
+            "full-bleed",
+            "text"
+          ],
           "description": "Page banner style. split (default): copy on the orange tint beside a full-height photograph. full-bleed: top-level pages, with the photograph filling the window behind white copy. text: informational pages such as policies, with no photograph."
         },
         "blocks": {

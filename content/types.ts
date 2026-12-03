@@ -105,7 +105,38 @@ export type RelatedContentBlock = {
   items: { title: string; href: string; summary?: string; image?: Media; type?: string }[];
 };
 
+/*
+ * Report blocks (brand pages only): an interactive, scrolling report such as an impact report.
+ * A sticky contents bar links to pillar dividers and numbered chapters, which animate as they scroll into view.
+ */
+/** Sticky chapter navigation with a reading progress line. Each `href` is a `#id` of a pillar or chapter on the page */
+export type ReportContentsBlock = { type: 'reportContents'; label: string; items: Link[] };
+/** A full-window colour band introducing a group of chapters, with a very large headline */
+export type ReportPillarBlock = {
+  type: 'reportPillar'; id: string; eyebrow?: string; heading: string; body?: string;
+  theme?: 'orange' | 'jade' | 'navy'; links?: Link[];
+};
+export type ReportTheme = 'white' | 'orange-tint' | 'blue-tint' | 'yellow-tint' | 'jade-tint' | 'navy';
+/** One chapter of a report: numbered, on a full-window colour, with animated statistics */
+export type ReportChapterBlock = {
+  type: 'reportChapter'; id: string; number?: string; eyebrow?: string; area?: string; heading: string;
+  theme?: ReportTheme; paragraphs?: string[]; image?: Media; imagePosition?: 'left' | 'right';
+  /** A short line that fills with colour as it scrolls into view */
+  highlight?: string;
+  /** `countFrom` sets where a count starts (default 0), for example to count back to a year */
+  stats?: { value: string; label: string; countFrom?: number }[];
+  /** Short case studies or sub-sections in their own panels */
+  stories?: { heading: string; paragraphs: string[] }[];
+  quote?: { quote: string; name: string };
+  /** A process shown as connected steps, such as how research reaches decision-makers */
+  flow?: { title: string; body: string }[];
+  /** A ruled list, such as awards (title) and who gave them (detail), or the parts of an approach */
+  list?: { title: string; detail?: string; href?: string }[];
+  link?: Link;
+};
+
 export type ContentBlock =
+  | ReportContentsBlock | ReportPillarBlock | ReportChapterBlock
   | RichTextBlock | LongFormBlock | LinkListBlock | QuoteBlock | QuoteGridBlock | CalloutBlock | HeroBlock
   | CardGridBlock | StatementBlock | NewsListBlock | ImageTextBlock | NewsletterSignupBlock
   | LogoGridBlock | EnquiryFormBlock | GalleryBlock | ImpactStatsBlock | StepsBlock | InfoPanelBlock

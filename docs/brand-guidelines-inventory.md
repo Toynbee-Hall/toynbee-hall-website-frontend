@@ -108,3 +108,15 @@ The values block also feeds the inventory's values example.
 Its first card grid, info panel, link list and client quotes feed the inventory examples, so keep them in that order. The plain quote example uses the second client quote.
 
 Rich text paragraphs and list items are 18px.
+
+## Interactive report
+
+`/about-us/our-impact/` (`content/pages/audit-0382-our-impact.json`) previews the forthcoming impact report as a scrolling, animated report, built from three brand-only blocks (`reportContents`, `reportPillar` and `reportChapter`; see `docs/content-block-inventory.md`):
+
+1. Full-bleed page banner with the whole team in front of the Hall
+2. Sticky contents bar with a reading progress line
+3. Numbered chapters (01–11) under three orange, jade and navy pillar bands: Advocate (money, housing, health, rights), Bring people together (older people, children and families) and Champion change (disability rights, young people), then Together and National recognition
+4. A gallery of award photographs, a closing thank you, past reports, annual reports and the newsletter signup
+
+The animations are scroll-driven CSS (`animation-timeline: view()`), except the count-ups and the current-chapter marker, which use a small amount of script. Every animation is skipped when visitors prefer reduced motion or the browser lacks support, leaving the finished layout. Text colours follow the brand rules: white headlines and black copy on the orange and jade bands, white on navy, and navy or grey on the pale tints.
+

@@ -3,6 +3,8 @@ import type { BannerStyle, ContentBlock, Link, Media, TintTheme } from '../conte
 import Timeline from './Timeline';
 import HeroVideo from './HeroVideo';
 import InlineLinks from './InlineLinks';
+import CountUp from './CountUp';
+import ReportContents from './ReportContents';
 
 /*
  * Renders the shared content blocks using only the Toynbee Hall Brand Guidelines (2024):
@@ -87,6 +89,61 @@ export function BrandPageBanner({ eyebrow, title, intro, image, variant = 'split
 /** `pageTitle` renders a hero heading as the page's h1, for use outside the inventory. */
 export default function BrandBlockRenderer({ block, pageTitle = false }: { block: ContentBlock; pageTitle?: boolean }) {
   switch (block.type) {
+    case 'reportContents':
+      return <ReportContents label={block.label} items={block.items}/>;
+
+    case 'reportPillar':
+      return <section className={`bi-report-pillar bi-report-pillar-${block.theme ?? 'orange'}`} id={block.id} aria-labelledby={`${block.id}-heading`}>
+        <div className="bi-report-wrap">
+          {block.eyebrow && <Label>{block.eyebrow}</Label>}
+          <h2 id={`${block.id}-heading`}>{block.heading}</h2>
+          {block.body && <p className="bi-report-pillar-body">{block.body}</p>}
+          {block.links && <ul className="bi-report-pillar-links">{block.links.map(link => <li key={link.href}><a href={link.href}>{link.label}</a></li>)}</ul>}
+        </div>
+      </section>;
+
+    case 'reportChapter': {
+      const headingId = `${block.id}-heading`;
+      return <section className={`bi-report-chapter bi-report-${block.theme ?? 'white'}${block.imagePosition === 'left' ? ' bi-report-image-left' : ''}${block.image ? '' : ' bi-report-no-image'}`} id={block.id} aria-labelledby={headingId}>
+        <div className="bi-report-wrap">
+          {block.number && <span className="bi-report-number" aria-hidden="true">{block.number}</span>}
+          <header className="bi-report-head">
+            {(block.eyebrow || block.area) && <p className="bi-label">{block.eyebrow}{block.eyebrow && block.area && <span aria-hidden="true"> · </span>}{block.area && <span className="bi-report-area">{block.area}</span>}</p>}
+            <h2 id={headingId}>{block.heading}</h2>
+          </header>
+          <div className="bi-report-body">
+            <div className="bi-report-copy">
+              {block.paragraphs?.map((p, i) => <p key={i}>{p}</p>)}
+              {block.stories?.map(story => <div className="bi-report-story" key={story.heading}>
+                <h3>{story.heading}</h3>
+                {story.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+              </div>)}
+              {block.link && <div className="bi-actions"><Button link={block.link} variant={block.theme === 'navy' ? 'white' : 'navy'}/></div>}
+            </div>
+            {block.image && <Figure image={block.image} className="bi-report-media"/>}
+          </div>
+          {block.highlight && <p className="bi-report-highlight"><span>{block.highlight}</span></p>}
+          {block.stats && <ul className="bi-report-stats">{block.stats.map(stat => <li key={stat.label}>
+            <p className="bi-report-stat-value"><CountUp value={stat.value} from={stat.countFrom}/></p>
+            <p className="bi-report-stat-label">{stat.label}</p>
+          </li>)}</ul>}
+          {block.flow && <ol className="bi-report-flow">{block.flow.map((step, i) => <li key={step.title}>
+            <span className="bi-report-flow-number" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>
+            <h3>{step.title}</h3>
+            <p>{step.body}</p>
+          </li>)}</ol>}
+          {block.list && <ul className="bi-report-list">{block.list.map(item => <li key={item.title + (item.detail ?? '')}>
+            <p className="bi-report-list-title">{item.href ? <a href={item.href}>{item.title}</a> : item.title}</p>
+            {item.detail && <p className="bi-report-list-detail">{item.detail}</p>}
+          </li>)}</ul>}
+          {block.quote && <figure className="bi-report-quote">
+            <blockquote><p>{block.quote.quote}</p></blockquote>
+            <figcaption>{block.quote.name}</figcaption>
+          </figure>}
+        </div>
+      </section>;
+    }
+
     case 'hero': {
       const Title = pageTitle ? 'h1' : 'h3';
       return <section className="bi-cover">
