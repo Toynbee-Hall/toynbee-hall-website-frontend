@@ -15,29 +15,48 @@
   "blocks": [
     {
       "type": "imageText",
+      "eyebrow": "Since 1884",
       "heading": "Why we’re",
       "headingAccent": "here",
       "paragraphs": [
         "Toynbee Hall was founded on a simple idea: get close to the realities of poverty, learn what works, and use that understanding to change society more widely.",
-        "Samuel and Henrietta Barnett created Toynbee Hall in 1884 as a place where people could live and work alongside communities, develop practical responses to poverty and take those ideas into national life.",
-        "For more than 140 years, Toynbee Hall has worked alongside people and communities to understand poverty and inequality, provide practical support and pursue wider social change. That approach, rooted in listening, learning and bringing people together across different experiences and perspectives, has shaped us ever since.",
-        "We combine direct support with a determination to understand the wider forces affecting people’s lives, using what we learn to influence the systems and decisions that contribute to poverty and inequality.",
-        "Today, East London remains our home and an important part of who we are, but our reach and influence extend much further. We work with people and communities in different places, build partnerships across sectors and use evidence from our work to engage those with the power to make change.",
-        "The way we work will continue to evolve. Our commitment remains the same: turning what we hear, see and learn into action that improves people’s lives today and creates lasting social change for the future."
+        "Samuel and Henrietta Barnett created Toynbee Hall in 1884 as a place where people could live and work alongside communities, develop practical responses to poverty and take those ideas into national life."
       ],
       "images": [
         {
           "src": "/images/heritage/timeline/1904-residents-on-the-lecture-hall-steps.jpg",
           "alt": "Toynbee Hall residents posed on the steps of the ivy-covered Lecture Hall entrance, with Samuel Barnett seated in the middle.",
           "caption": "Early Toynbee Hall residents and reformers"
-        },
+        }
+      ],
+      "imagePosition": "left"
+    },
+    {
+      "type": "statement",
+      "eyebrow": "What has shaped us",
+      "heading": "Listening, learning and bringing people together.",
+      "paragraphs": [
+        "For more than 140 years, Toynbee Hall has worked alongside people and communities to understand poverty and inequality, provide practical support and pursue wider social change. That approach, rooted in listening, learning and bringing people together across different experiences and perspectives, has shaped us ever since.",
+        "We combine direct support with a determination to understand the wider forces affecting people’s lives, using what we learn to influence the systems and decisions that contribute to poverty and inequality."
+      ]
+    },
+    {
+      "type": "imageText",
+      "eyebrow": "Today",
+      "heading": "East London is our",
+      "headingAccent": "home",
+      "paragraphs": [
+        "Today, East London remains our home and an important part of who we are, but our reach and influence extend much further. We work with people and communities in different places, build partnerships across sectors and use evidence from our work to engage those with the power to make change.",
+        "The way we work will continue to evolve. Our commitment remains the same: turning what we hear, see and learn into action that improves people’s lives today and creates lasting social change for the future."
+      ],
+      "images": [
         {
           "src": "/images/collection/all-staff-day-team.jpg",
           "alt": "Toynbee Hall staff gathered in front of the building’s red-brick facade for an all-staff group photograph",
           "caption": "Team Toynbee today"
         }
       ],
-      "imagePosition": "left"
+      "imagePosition": "right"
     },
     {
       "type": "splitBanner",
