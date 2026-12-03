@@ -6,6 +6,15 @@
   "sections": [
     {
       "paths": [
+        "/news-and-blogs"
+      ],
+      "image": {
+        "src": "/wp-content/uploads/2025/11/THPanel58of89.jpg",
+        "alt": "A panel discussion on stage in the Lecture Hall"
+      }
+    },
+    {
+      "paths": [
         "/events/the-lecture-hall"
       ],
       "image": {

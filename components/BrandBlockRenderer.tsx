@@ -4,6 +4,7 @@ import Timeline from './Timeline';
 import HeroVideo from './HeroVideo';
 import InlineLinks from './InlineLinks';
 import CountUp from './CountUp';
+import HorizontalScroller from './HorizontalScroller';
 import ReportContents from './ReportContents';
 
 /*
@@ -69,7 +70,8 @@ const tintFor = (theme: TintTheme | undefined, index: number, cycle: boolean) =>
  * - 'full-bleed': for top-level pages; the photograph fills the window with a navy shade behind white copy.
  * - 'text': for informational pages such as policies; no photograph.
  */
-export function BrandPageBanner({ eyebrow, title, intro, image, variant = 'split', headingLevel = 1 }: { eyebrow?: string; title: string; intro?: string; image?: Media; variant?: BannerStyle; headingLevel?: 1 | 3 }) {
+/** `children` adds page details under the intro, such as a post's date and share links */
+export function BrandPageBanner({ eyebrow, title, intro, image, variant = 'split', headingLevel = 1, children }: { eyebrow?: string; title: string; intro?: string; image?: Media; variant?: BannerStyle; headingLevel?: 1 | 3; children?: ReactNode }) {
   const Title = headingLevel === 3 ? 'h3' : 'h1';
   const style = variant === 'text' || !image ? 'text' : variant;
   const copy = <div className="bi-page-banner-copy">
@@ -77,6 +79,7 @@ export function BrandPageBanner({ eyebrow, title, intro, image, variant = 'split
     {eyebrow && <Label>{eyebrow}</Label>}
     <Title>{title}</Title>
     {intro && <p>{intro}</p>}
+    {children}
   </div>;
   const media = image && <figure className="bi-figure bi-page-banner-media"><img src={image.src} alt={image.alt}/></figure>;
   return <header className={`bi-page-banner bi-page-banner-${style}`}>
@@ -217,7 +220,7 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
           <div>{block.eyebrow && <Label>{block.eyebrow}</Label>}<Heading heading={block.heading} accent={block.headingAccent}/></div>
           {block.allLink && <TextLink link={block.allLink}/>}
         </div>
-        {/* The lead story runs full width in landscape; the other stories sit in a row underneath */}
+        {/* The lead story runs full width in landscape; the other stories sit in a scrolling row underneath */}
         <div className="bi-news">
           {block.items.slice(0, 1).map(item => <article className={`bi-news-lead ${item.theme === 'orange' ? 'bi-solid-orange' : item.theme === 'blue' ? 'bi-news-lead-tint' : 'bi-solid-navy'}`} key={item.href}>
             <Figure image={item.image} className="bi-news-media"/>
@@ -229,7 +232,8 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
               <Button link={{ href: item.href, label: block.readLabel }} variant={item.theme === 'blue' ? 'navy' : 'white'} ariaLabel={`${block.readLabel}: ${item.title}`}/>
             </div>
           </article>)}
-          {block.items.length > 1 && <div className="bi-news-side">{block.items.slice(1).map(item => <article className="bi-news-card" key={item.href}>
+          {/* The other stories scroll sideways, about three in view at a time on desktop */}
+          {block.items.length > 1 && <HorizontalScroller label="More stories" className="bi-news-side">{block.items.slice(1).map(item => <article className="bi-news-card" key={item.href}>
             <Figure image={item.image} className="bi-news-media"/>
             <div className="bi-news-copy">
               <NewsMeta category={item.category} date={item.date}/>
@@ -237,7 +241,7 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
               <p className="bi-news-summary">{item.summary}</p>
               <TextLink link={{ href: item.href, label: block.readLabel }} ariaLabel={`${block.readLabel}: ${item.title}`}/>
             </div>
-          </article>)}</div>}
+          </article>)}</HorizontalScroller>}
         </div>
       </section>;
 

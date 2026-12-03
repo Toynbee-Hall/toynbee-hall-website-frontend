@@ -14,9 +14,14 @@ const sectionImages = images.sections
   .flatMap(({ paths, image }) => paths.map(path => ({ path, image })))
   .sort((a, b) => b.path.length - a.path.length);
 
+/** The section photograph for a route (from content/page-banner-images.json), for pages without their own */
+export function bannerImageFor(route: string) {
+  const path = '/' + route.split('/').filter(Boolean).join('/');
+  return sectionImages.find(section => path === section.path || path.startsWith(section.path + '/'))?.image ?? images.default;
+}
+
 export default function PageBanner({ slug, route, title, intro, image, variant, eyebrow = site.shared.pageEyebrow, headingLevel = 1 }: BannerContent) {
-  const path = '/' + (route ?? slug).split('/').filter(Boolean).join('/');
-  const fallback = sectionImages.find(section => path === section.path || path.startsWith(section.path + '/'))?.image ?? images.default;
+  const fallback = bannerImageFor(route ?? slug);
   const photo = image ?? fallback;
   const summary = displayExcerpt(intro, true);
   const Heading = headingLevel === 4 ? 'h4' : 'h1';
