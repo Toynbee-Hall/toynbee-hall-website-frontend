@@ -277,6 +277,9 @@
 /* The copy column takes 58% of the page width, so the photograph gets a little under half */
 .bi-page-banner-split { display: grid; grid-template-columns: calc(var(--banner-inset) + (100cqw - 2 * var(--banner-inset)) * .58) minmax(0, 1fr); min-height: clamp(380px, 40vw, 560px); background: var(--bi-orange-tint); }
 .bi-page-banner-split .bi-page-banner-copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(40px, 6vw, 80px) clamp(32px, 5vw, 72px) clamp(40px, 6vw, 80px) var(--banner-inset); }
+/* All the copy in navy, with the orange rule from the full-bleed banner bringing in the orange */
+.bi-page-banner-split .bi-page-banner-copy::before { display: block; width: 64px; height: 3px; margin-bottom: 20px; background: var(--bi-orange); content: ''; }
+.bi-page-banner-split .bi-page-banner-copy :is(.bi-label, h1, h3, p) { color: var(--bi-navy); }
 
 /* Full bleed: top-level pages. The photograph fills the window; a navy shade keeps the white copy readable */
 /* Tall enough that most of the photograph shows above the shade */
