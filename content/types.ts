@@ -25,18 +25,32 @@ export type QuoteGridBlock = {
   align?: 'center';
   items: { quote: string; name: string; detail?: string; image?: Media }[];
 };
+/** A location: heading, address and link beside an OpenStreetMap embed centred on the marker (no cookies or API key) */
+export type MapBlock = {
+  type: 'map'; id?: string; eyebrow?: string; heading: string; intro?: string; address?: string[];
+  latitude: number; longitude: number;
+  /** Names the map for screen readers, such as "Map showing Toynbee Hall on Commercial Street" */
+  mapTitle: string;
+  link?: Link;
+};
 export type CalloutBlock = { type: 'callout'; heading: string; body: string; link?: Link; /** Brand pages: centre the copy and action */ align?: 'center' };
 export type HeroBlock = {
   type: 'hero'; variant?: 'full-bleed'; eyebrow?: string; headingLines: string[]; body?: string; image?: Media;
+  /** Keep the heading for screen readers and search only, so the hero shows just its video or image and buttons (brand blocks only) */
+  headingHidden?: boolean;
   /** Muted looping background video; `image` is its poster and fallback (required for the video to show). Rendered by the brand blocks only */
   video?: { src: string; type?: string };
+  /** Pathway cards shown as translucent glass panels over the bottom of the video or photograph, under a visible label (brand blocks only) */
+  pathways?: { label: string; items: CardGridBlock['items'] };
   link?: Link; secondaryLink?: Link;
 };
 export type CardGridBlock = {
   type: 'cardGrid'; variant?: 'pathways'; id?: string; eyebrow?: string; heading?: string; headingAccent?: string; intro?: string; numbered?: boolean;
   columns?: 2 | 3;
-  /** 'icon': compact graphics in roundels. 'logo': an organisation's logo or badge on a white plate above white cards (brand blocks only) */
-  imageStyle?: 'icon' | 'logo';
+  /** 'icon': compact graphics in roundels. 'logo': an organisation's logo or badge on a white plate above white cards. 'photo': a tall photograph above white cards (brand blocks only) */
+  imageStyle?: 'icon' | 'logo' | 'photo';
+  /** 'scroll': one row of cards that scrolls sideways, with previous and next buttons (brand blocks only) */
+  layout?: 'scroll';
   /** Brand pages: centre the heading and intro above the cards */
   align?: 'center';
   items: { title: string; description?: string; href?: string; linkLabel?: string; theme?: TintTheme; image?: Media; meta?: string }[];
@@ -121,7 +135,11 @@ export type ReportTheme = 'white' | 'orange-tint' | 'blue-tint' | 'yellow-tint' 
 /** One chapter of a report: numbered, on a full-window colour, with animated statistics */
 export type ReportChapterBlock = {
   type: 'reportChapter'; id: string; number?: string; eyebrow?: string; area?: string; heading: string;
+  /** A line-drawn icon (an SVG under /images/report-icons/) shown large in the chapter's corner instead of `number`, in the chapter's rule colour */
+  icon?: string;
   theme?: ReportTheme; paragraphs?: string[]; image?: Media; imagePosition?: 'left' | 'right';
+  /** 'drawing': show the image whole and larger, with its white paper blended into the chapter colour, for engravings and pencil drawings */
+  imageStyle?: 'drawing';
   /** A short line that fills with colour as it scrolls into view */
   highlight?: string;
   /** `countFrom` sets where a count starts (default 0), for example to count back to a year */
@@ -142,7 +160,7 @@ export type ContentBlock =
   | CardGridBlock | StatementBlock | NewsListBlock | ImageTextBlock | NewsletterSignupBlock
   | LogoGridBlock | EnquiryFormBlock | GalleryBlock | ImpactStatsBlock | StepsBlock | InfoPanelBlock
   | ContactRoutesBlock | ScheduleBlock | ResourceListBlock | AccordionBlock
-  | DonationAppealBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock;
+  | DonationAppealBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock;
 
 /** Fields shared by every page record. `noindex` keeps a page (such as a form completion step) out of search results and the sitemaps. */
 export type PageMeta = { noindex?: boolean };

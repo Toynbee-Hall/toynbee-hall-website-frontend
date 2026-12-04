@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Chapter line icon: an even, thin outline drawing. Used as a CSS mask, so the page sets its colour -->
+  <g fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M38 18h44v24a22 22 0 0 1-44 0zM38 26H28a10 10 0 0 0 12 20M82 26h10a10 10 0 0 1-12 20M56 64v14M64 64v14M50 78h20v10H50zM42 88h36v12H42zM60 28l3 6 7 1-5 4 1 7-6-3-6 3 1-7-5-4 7-1z"/></g>
+</svg>

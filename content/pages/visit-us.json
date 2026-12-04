@@ -82,6 +82,24 @@
       ]
     },
     {
+      "type": "map",
+      "id": "find-us",
+      "heading": "Find us",
+      "intro": "Toynbee Hall is a two-minute walk from Aldgate East station, on Commercial Street.",
+      "address": [
+        "Toynbee Hall",
+        "28 Commercial Street",
+        "London E1 6LS"
+      ],
+      "latitude": 51.516692,
+      "longitude": -0.072192,
+      "mapTitle": "Map showing Toynbee Hall at 28 Commercial Street, near Aldgate East station",
+      "link": {
+        "label": "How to find us",
+        "href": "/contact-us/how-to-find-us/"
+      }
+    },
+    {
       "type": "accordion",
       "heading": "Frequently asked questions",
       "items": [

@@ -1,8 +1,8 @@
 {
   "slug": "audit-464-work-for-us",
   "route": "/get-involved/work-for-us/",
-  "title": "Join our team",
-  "eyebrow": "Work for us",
+  "title": "Careers",
+  "eyebrow": "Join our team",
   "intro": "Join our team and support our work in the East End of London and beyond.",
   "template": "brand",
   "image": {
@@ -59,6 +59,52 @@
             "Family-friendly policies",
             "Learning and development opportunities"
           ]
+        }
+      ]
+    },
+    {
+      "type": "cardGrid",
+      "eyebrow": "How we work together",
+      "heading": "Team",
+      "headingAccent": "Toynbee",
+      "intro": "Our values guide us. Team Toynbee is how we put them into practice every day.",
+      "columns": 2,
+      "items": [
+        {
+          "meta": "One team",
+          "title": "Together",
+          "description": "We work across boundaries, share information and support one another to achieve more as one team.",
+          "image": {
+            "src": "/images/collection/staff-day-together.jpg",
+            "alt": "A group of colleagues chatting and laughing together over coffee"
+          }
+        },
+        {
+          "meta": "Believe in people",
+          "title": "Empower",
+          "description": "We trust people, share knowledge and help one another grow with confidence and ownership.",
+          "image": {
+            "src": "/images/collection/staff-day-smile.jpg",
+            "alt": "A smiling colleague listening during a staff day session"
+          }
+        },
+        {
+          "meta": "Aim higher",
+          "title": "Ambitious",
+          "description": "We challenge ourselves to improve because the people and communities we work alongside deserve our best.",
+          "image": {
+            "src": "/images/collection/staff-day-listening.jpg",
+            "alt": "A colleague listening closely during a table discussion"
+          }
+        },
+        {
+          "meta": "Turn ideas into action",
+          "title": "Make it happen",
+          "description": "We take responsibility, turn ideas into action and follow through on what we say we will do.",
+          "image": {
+            "src": "/images/collection/event-writing.jpg",
+            "alt": "A person writing notes on a worksheet during a workshop"
+          }
         }
       ]
     },

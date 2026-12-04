@@ -64,7 +64,7 @@
     {
       "type": "reportChapter",
       "id": "purpose",
-      "number": "01",
+      "number": "1884",
       "eyebrow": "Our purpose",
       "heading": "Rooted in East London. Creating change far beyond.",
       "theme": "white",
@@ -124,7 +124,7 @@
     {
       "type": "reportChapter",
       "id": "money",
-      "number": "02",
+      "icon": "/images/report-icons/money.svg",
       "eyebrow": "Advocate",
       "area": "Area of impact: Money",
       "heading": "Financial security changes lives.",
@@ -153,7 +153,7 @@
     {
       "type": "reportChapter",
       "id": "housing",
-      "number": "03",
+      "icon": "/images/report-icons/housing.svg",
       "eyebrow": "Advocate",
       "area": "Area of impact: Housing",
       "heading": "A home to return to.",
@@ -191,7 +191,7 @@
     {
       "type": "reportChapter",
       "id": "health",
-      "number": "04",
+      "icon": "/images/report-icons/health.svg",
       "eyebrow": "Advocate",
       "area": "Area of impact: Health and wellbeing",
       "heading": "Cancer shouldn’t mean financial hardship.",
@@ -232,7 +232,7 @@
     {
       "type": "reportChapter",
       "id": "rights",
-      "number": "05",
+      "icon": "/images/report-icons/rights.svg",
       "eyebrow": "Advocate",
       "area": "Area of impact: Rights",
       "heading": "Knowing your rights. Finding a way forward.",
@@ -280,7 +280,7 @@
     {
       "type": "reportChapter",
       "id": "older-people",
-      "number": "06",
+      "icon": "/images/report-icons/older-people.svg",
       "eyebrow": "Bring people together",
       "area": "Area of impact: Community, and health and wellbeing",
       "heading": "20 years of connection.",
@@ -308,7 +308,7 @@
     {
       "type": "reportChapter",
       "id": "children",
-      "number": "07",
+      "icon": "/images/report-icons/children.svg",
       "eyebrow": "Bring people together",
       "area": "Area of impact: Community, and health and wellbeing",
       "heading": "Children deserve the freedom to play.",
@@ -356,7 +356,7 @@
     {
       "type": "reportChapter",
       "id": "disability-rights",
-      "number": "08",
+      "icon": "/images/report-icons/disability-rights.svg",
       "eyebrow": "Champion change",
       "area": "Area of impact: Rights and money",
       "heading": "The people who know the system best should help shape it.",
@@ -391,7 +391,7 @@
     {
       "type": "reportChapter",
       "id": "young-people",
-      "number": "09",
+      "icon": "/images/report-icons/young-people.svg",
       "eyebrow": "Champion change",
       "area": "Area of impact: Community, and health and wellbeing",
       "heading": "Young people should have a say in their futures.",
@@ -435,7 +435,7 @@
     {
       "type": "reportChapter",
       "id": "together",
-      "number": "10",
+      "icon": "/images/report-icons/together.svg",
       "eyebrow": "Celebration and looking ahead",
       "area": "Our people, awards and supporters",
       "heading": "Together, we make change possible.",
@@ -456,7 +456,7 @@
     {
       "type": "reportChapter",
       "id": "recognition",
-      "number": "11",
+      "icon": "/images/report-icons/recognition.svg",
       "eyebrow": "Celebration and looking ahead",
       "heading": "National recognition",
       "theme": "navy",

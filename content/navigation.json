@@ -1,6 +1,6 @@
 [
   {
-    "title": "About us",
+    "title": "About Us",
     "href": "/about-us/",
     "links": [
       {
@@ -12,10 +12,6 @@
         "href": "/about-us/how-we-work/"
       },
       {
-        "label": "Our Community Centre",
-        "href": "/community-services/"
-      },
-      {
         "label": "News and Blogs",
         "href": "/news-and-blogs/"
       },
@@ -24,7 +20,7 @@
         "href": "/about-us/our-team/"
       },
       {
-        "label": "Join our team",
+        "label": "Careers",
         "href": "/get-involved/work-for-us/"
       },
       {
@@ -64,9 +60,13 @@
     ]
   },
   {
-    "title": "Community centre",
+    "title": "Community Centre",
     "href": "/whats-on/",
     "links": [
+      {
+        "label": "Our Community Centre",
+        "href": "/community-services/"
+      },
       {
         "label": "Over 50s activities",
         "href": "/linkage-plus/"
@@ -116,7 +116,7 @@
     ]
   },
   {
-    "title": "Support us",
+    "title": "Support Us",
     "href": "/support-us/",
     "links": [
       {
@@ -162,13 +162,13 @@
         "href": "/events/event-catering/"
       },
       {
-        "label": "Events Blogs",
-        "href": "/category/eventsblogs/"
+        "label": "Venue hire stories",
+        "href": "/news-and-blogs/?category=Venue%20hire%20stories"
       }
     ]
   },
   {
-    "title": "Visit us",
+    "title": "Visit Us",
     "href": "/visit-us/",
     "links": []
   }

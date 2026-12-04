@@ -1,9 +1,16 @@
 'use client';
 
-import { useEffect, useState } from 'react';
+import { useEffect, useState, type ReactNode } from 'react';
 import navigation from '../content/navigation.json';
 import site from '../content/site.json';
 import { logo } from '../content/design-tokens.json';
+
+/* Line icons for the quick links, drawn to match the search icon */
+const shortcutIcons: Record<string, ReactNode> = {
+  careers: <><rect x="3.5" y="7.5" width="17" height="12" rx="1.5"/><path d="M9 7.5V5.5a1.5 1.5 0 0 1 1.5-1.5h3A1.5 1.5 0 0 1 15 5.5v2M3.5 12.5h17"/></>,
+  impact: <path d="M4 20h16M7 20v-6M12 20V8M17 20v-9"/>,
+  contact: <path d="M4.5 5.5h15a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H10l-4.5 3.5v-3.5h-1a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1z"/>
+};
 
 const slugify = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
@@ -66,12 +73,15 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
   const header = <header className="header wrap">
       <a className="brand" href="/" aria-label={`${site.name} home`}>
         <img className="brand-logo" src={logo.approvedAsset} width={logo.width} height={logo.height} alt=""/>
-        <img className="brand-mark" src={logo.compactAsset} width={466} height={466} alt=""/>
+        <span className="brand-mark"><img src={logo.approvedAsset} width={logo.width} height={logo.height} alt=""/></span>
       </a>
       <div className="header-links">
         <div className="header-controls">
           <nav className="header-shortcuts" aria-label="Quick links">
-            {secondaryLinks.map(link => <a className="header-shortcut" href={link.href} key={link.href}>{link.label}</a>)}
+            {secondaryLinks.map(link => <a className="header-shortcut" href={link.href} key={link.href}>
+              {'icon' in link && link.icon && <svg className="header-shortcut-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{shortcutIcons[link.icon]}</svg>}
+              {link.label}
+            </a>)}
             {primaryLinks.map(link => <a className="header-donate" href={link.href} key={link.href}>{link.label}</a>)}
           </nav>
           <button type="button" className="search" aria-label={site.shared.searchLabel}>

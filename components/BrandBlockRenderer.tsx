@@ -37,6 +37,12 @@ function NewsMeta({ category, date }: { category?: string; date?: string }) {
   return <p className="bi-news-meta">{category && <span className="bi-news-category">{category}</span>}{date && <span className="bi-nowrap">{date}</span>}</p>;
 }
 
+/* OpenStreetMap embed around a marker, about four streets across */
+function mapEmbedUrl(lat: number, lon: number) {
+  const bbox = [lon - 0.006, lat - 0.0032, lon + 0.006, lat + 0.0032].map(n => n.toFixed(5)).join(',');
+  return `https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${lat},${lon}`;
+}
+
 function Label({ children }: { children: ReactNode }) {
   return <p className="bi-label">{children}</p>;
 }
@@ -107,9 +113,11 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
 
     case 'reportChapter': {
       const headingId = `${block.id}-heading`;
-      return <section className={`bi-report-chapter bi-report-${block.theme ?? 'white'}${block.imagePosition === 'left' ? ' bi-report-image-left' : ''}${block.image ? '' : ' bi-report-no-image'}`} id={block.id} aria-labelledby={headingId}>
+      return <section className={`bi-report-chapter bi-report-${block.theme ?? 'white'}${block.imagePosition === 'left' ? ' bi-report-image-left' : ''}${block.image ? '' : ' bi-report-no-image'}${block.imageStyle === 'drawing' ? ' bi-report-drawing' : ''}`} id={block.id} aria-labelledby={headingId}>
         <div className="bi-report-wrap">
-          {block.number && <span className="bi-report-number" aria-hidden="true">{block.number}</span>}
+          {block.icon
+            ? <span className="bi-report-icon" aria-hidden="true" style={{ maskImage: `url(${block.icon})`, WebkitMaskImage: `url(${block.icon})` }}/>
+            : block.number && <span className="bi-report-number" aria-hidden="true">{block.number}</span>}
           <header className="bi-report-head">
             {(block.eyebrow || block.area) && <p className="bi-label">{block.eyebrow}{block.eyebrow && block.area && <span aria-hidden="true"> · </span>}{block.area && <span className="bi-report-area">{block.area}</span>}</p>}
             <h2 id={headingId}>{block.heading}</h2>
@@ -149,12 +157,25 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
 
     case 'hero': {
       const Title = pageTitle ? 'h1' : 'h3';
-      return <section className="bi-cover">
+      const pathways = block.pathways;
+      return <section className={`bi-cover${pathways ? ' bi-cover-with-pathways' : ''}`}>
         <div className="bi-cover-copy">
           {block.eyebrow && <Label>{block.eyebrow}</Label>}
-          <Title className="bi-cover-title">{block.headingLines.map(line => <span key={line}>{line}</span>)}</Title>
+          <Title className={block.headingHidden ? 'bi-visually-hidden' : 'bi-cover-title'}>{block.headingLines.map(line => <span key={line}>{line}</span>)}</Title>
           {block.body && <p>{block.body}</p>}
           {(block.link || block.secondaryLink) && <div className="bi-actions">{block.link && <Button link={block.link}/>}{block.secondaryLink && <TextLink link={block.secondaryLink}/>}</div>}
+          {/* Pathway cards as translucent glass panels over the foot of the video */}
+          {pathways && <div className="bi-glass-pathways">
+            <h2 className="bi-glass-label">{pathways.label}</h2>
+            <ul>{pathways.items.map(card => <li key={card.title}>
+              <a className="bi-glass-card" href={card.href}>
+                {card.image && <span className="bi-glass-icon" aria-hidden="true" style={{ maskImage: `url("${card.image.src}")`, WebkitMaskImage: `url("${card.image.src}")` }}/>}
+                <span className="bi-glass-title">{card.title}</span>
+                {card.description && <span className="bi-glass-text">{card.description}</span>}
+                <span className="bi-glass-arrow" aria-hidden="true">→</span>
+              </a>
+            </li>)}</ul>
+          </div>}
         </div>
         {block.image && (block.video ? <HeroVideo video={block.video} image={block.image}/> : <Figure image={block.image} className="bi-cover-media"/>)}
       </section>;
@@ -163,24 +184,30 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
     case 'cardGrid': {
       const icons = block.imageStyle === 'icon';
       const logos = block.imageStyle === 'logo';
+      const photos = block.imageStyle === 'photo';
       const pathways = block.variant === 'pathways';
+      const scroll = block.layout === 'scroll';
       const count = block.items.length;
       const columns = block.columns ?? (count === 5 ? 5 : count % 3 === 0 ? 3 : count === 4 ? 4 : 2);
+      const cards = block.items.map((card, i) => {
+        /* Homepage pathways: a navy lead card (any card with a theme), then white cards with an orange top rule */
+        const surface = pathways ? (card.theme ? 'solid-navy' : 'pathway-plain') : `tint-${tintFor(card.theme, i, icons)}`;
+        const linkLabel = card.linkLabel ?? 'Learn more';
+        return <article className={`bi-card bi-${surface}`} key={`${card.title}-${i}`}>
+          {card.image && (icons ? <Roundel src={card.image.src}/> : logos ? <span className="bi-card-logo"><img src={card.image.src} alt={card.image.alt} loading="lazy"/></span> : isRoundelIcon(card.image.src) ? <img className="bi-roundel-image" src={card.image.src} alt="" width="72" height="72" loading="lazy"/> : <Figure image={card.image} className={`bi-card-media${photos ? ' bi-card-photo' : ''}`}/>)}
+          {block.numbered && !pathways && <span className="bi-card-number" aria-hidden="true">{i + 1}</span>}
+          {card.meta && <Label>{card.meta}</Label>}
+          <h3>{card.href ? <a href={card.href}>{card.title}</a> : card.title}</h3>
+          {card.description && <p>{card.description}</p>}
+          {card.href && <span className="bi-card-link" aria-hidden="true">{linkLabel}</span>}
+        </article>;
+      });
+      const style = `${pathways ? ' bi-cards-pathways' : ''}${logos ? ' bi-cards-logos' : ''}${photos ? ' bi-cards-photos' : ''}`;
       return <section className={`bi-block${pathways ? ' bi-block-pathways' : ''}${block.align === 'center' ? ' bi-block-centred' : ''}`} id={block.id}>
         {(block.eyebrow || block.heading || block.intro) && <div className="bi-block-head">{block.eyebrow && <Label>{block.eyebrow}</Label>}{block.heading && <Heading heading={block.heading} accent={block.headingAccent}/>}{block.intro && <p className="bi-lead">{block.intro}</p>}</div>}
-        <ul className={`bi-cards bi-cols-${columns}${pathways ? ' bi-cards-pathways' : ''}${logos ? ' bi-cards-logos' : ''}`}>{block.items.map((card, i) => {
-          /* Homepage pathways: a navy lead card (any card with a theme), then white cards with an orange top rule */
-          const surface = pathways ? (card.theme ? 'solid-navy' : 'pathway-plain') : `tint-${tintFor(card.theme, i, icons)}`;
-          const linkLabel = card.linkLabel ?? 'Learn more';
-          return <li key={`${card.title}-${i}`}><article className={`bi-card bi-${surface}`}>
-            {card.image && (icons ? <Roundel src={card.image.src}/> : logos ? <span className="bi-card-logo"><img src={card.image.src} alt={card.image.alt} loading="lazy"/></span> : isRoundelIcon(card.image.src) ? <img className="bi-roundel-image" src={card.image.src} alt="" width="72" height="72" loading="lazy"/> : <Figure image={card.image} className="bi-card-media"/>)}
-            {block.numbered && !pathways && <span className="bi-card-number" aria-hidden="true">{i + 1}</span>}
-            {card.meta && <Label>{card.meta}</Label>}
-            <h3>{card.href ? <a href={card.href}>{card.title}</a> : card.title}</h3>
-            {card.description && <p>{card.description}</p>}
-            {card.href && <span className="bi-card-link" aria-hidden="true">{linkLabel}</span>}
-          </article></li>;
-        })}</ul>
+        {scroll
+          ? <HorizontalScroller label={block.heading ?? 'Cards'} className={`bi-cards-row${style}`}>{cards}</HorizontalScroller>
+          : <ul className={`bi-cards bi-cols-${columns}${style}`}>{cards.map(card => <li key={card.key}>{card}</li>)}</ul>}
       </section>;
     }
 
@@ -304,6 +331,20 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
         <p>{block.body}</p>
         {block.link && <div className="bi-actions"><Button link={block.link}/></div>}
       </aside>;
+
+    case 'map': {
+      const headingId = `bi-map-${block.id ?? slugify(block.heading)}`;
+      return <section className="bi-block bi-map" id={block.id} aria-labelledby={headingId}>
+        <div className="bi-map-copy">
+          {block.eyebrow && <Label>{block.eyebrow}</Label>}
+          <Heading id={headingId} heading={block.heading}/>
+          {block.intro && <p className="bi-lead">{block.intro}</p>}
+          {block.address && <address>{block.address.map(line => <span key={line}>{line}</span>)}</address>}
+          {block.link && <div className="bi-actions"><TextLink link={block.link}/></div>}
+        </div>
+        <div className="bi-map-frame"><iframe title={block.mapTitle} src={mapEmbedUrl(block.latitude, block.longitude)} loading="lazy" referrerPolicy="no-referrer"/></div>
+      </section>;
+    }
 
     case 'impactStats':
       return <section className="bi-block">

@@ -62,8 +62,10 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .header-controls { display: flex; align-items: center; gap: 12px; }
 /* Quick links: navy text with a short orange rule on hover, and Donate as an orange button with white SemiBold text */
 .header-shortcuts { display: flex; align-items: center; gap: 24px; color: var(--navy); font-size: 15px; font-weight: 500; }
-.header-shortcut { position: relative; display: inline-flex; align-items: center; min-height: 44px; white-space: nowrap; }
-.header-shortcut::after { position: absolute; bottom: 8px; left: 0; width: 0; height: 2px; background: var(--orange); content: ''; transition: width .15s ease; }
+.header-shortcut { position: relative; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; white-space: nowrap; }
+.header-shortcut-icon { flex: none; color: var(--orange); }
+.header-bar-overlay:not(.header-bar-solid) .header-shortcut-icon { color: currentColor; }
+.header-shortcut::after { position: absolute; bottom: 8px; left: 26px; width: 0; height: 2px; background: var(--orange); content: ''; transition: width .15s ease; }
 .header-shortcut:hover::after, .header-shortcut:focus-visible::after { width: 24px; }
 .header-donate { display: inline-flex; align-items: center; min-height: 44px; padding: 0 22px; background: var(--orange); color: var(--white); font-weight: 600; white-space: nowrap; }
 .header-donate:hover { background: var(--deep-slate); color: var(--white); }
@@ -120,8 +122,10 @@ html:has(.header-bar-sticky) { --header-offset: 72px; scroll-padding-top: 96px; 
 .header-bar .header { transition: min-height .3s ease; }
 .header-bar .brand-logo { transition: width .3s ease; }
 .header-bar-compact .header { min-height: 72px; }
-.brand-mark { display: none; width: 48px; height: auto; }
-/* The full badge is unreadable at the compact size, so the compact header shows its inner tree roundel */
+.brand-mark { display: none; position: relative; width: 48px; aspect-ratio: 1; overflow: hidden; border-radius: 50%; background: var(--orange); }
+/* The badge's ring text is unreadable at the compact size, so the compact header zooms the badge in to its
+   solid orange centre with the white tree, cropped just inside the white ring */
+.brand-mark img { position: absolute; top: -50.9%; left: -50.6%; width: 201.7%; max-width: none; height: auto; }
 .header-bar-compact .header .brand-logo { display: none; }
 .header-bar-compact .header .brand-mark { display: block; }
 /* Below 1001px the single row has no room for all seven sections plus Donate and search, so it keeps two rows */
@@ -1146,7 +1150,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .timeline-head { display: flex; flex-wrap: wrap; align-items: end; justify-content: space-between; gap: 16px 24px; }
 .timeline-head h2 { margin-bottom: 0; }
 .timeline-intro { margin: 10px 0 0; color: var(--grey); font-size: 18px; }
-.timeline-controls { display: flex; gap: 12px; }
+.timeline-controls { display: flex; gap: 12px; margin-left: auto; }
 .timeline-controls button { display: grid; place-items: center; width: 48px; height: 48px; padding: 0; border: 1px solid var(--navy); border-radius: 50%; background: var(--white); color: var(--navy); font: inherit; font-size: 20px; line-height: 1; cursor: pointer; }
 .timeline-controls button:hover:not(:disabled) { background: var(--navy); color: var(--white); }
 .timeline-controls button:disabled { border-color: var(--border); color: var(--grey); opacity: .5; cursor: default; }
@@ -1170,8 +1174,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .timeline-date { margin: 0 0 10px; color: var(--orange); font-size: clamp(36px, 4vw, 48px); font-weight: 500; line-height: 1; }
 .timeline-copy h3 { margin: 0 0 8px; color: var(--navy); font-size: 22px; font-weight: 500; line-height: 1.2; }
 .timeline-copy p:not(.timeline-date) { margin: 0; color: var(--grey); font-size: 16px; }
-.timeline-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; margin-top: 16px; }
+.timeline-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: flex-start; gap: 12px 24px; margin-top: 16px; }
 .timeline-foot p { margin: 0; color: var(--grey); font-size: 14px; }
 @media (max-width: 900px) { .timeline { --timeline-gap: 16px; --timeline-card: calc((100% - var(--timeline-gap)) / 2.15); } }
 @media (max-width: 560px) { .timeline { --timeline-card: 86%; } .timeline-copy { padding: 18px 18px 20px; } }
 @media (prefers-reduced-motion: reduce) { .timeline-track article { transition: none; } }
+
+/* Map block on standard pages */
+.map-block address { font-style: normal; }
+.map-block iframe { display: block; width: 100%; aspect-ratio: 16 / 10; margin-block: 16px; border: 1px solid var(--border); }

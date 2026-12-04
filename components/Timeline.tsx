@@ -91,10 +91,6 @@ export default function Timeline({ block, className = '', headingClassName = '',
         <h2 className={headingClassName} id={headingId}>{block.heading}</h2>
         {block.intro && <p className="timeline-intro">{block.intro}</p>}
       </div>
-      <div className="timeline-controls">
-        <button type="button" aria-label="Previous milestone" aria-controls={`${baseId}-track`} disabled={current === 0} onClick={() => goTo(current - 1)}><span aria-hidden="true">←</span></button>
-        <button type="button" aria-label="Next milestone" aria-controls={`${baseId}-track`} disabled={current === count - 1} onClick={() => goTo(current + 1)}><span aria-hidden="true">→</span></button>
-      </div>
     </div>
 
     <div className="timeline-years" ref={years} role="group" aria-label="Choose a year">
@@ -117,6 +113,10 @@ export default function Timeline({ block, className = '', headingClassName = '',
     <div className="timeline-foot">
       <p role="status" aria-atomic="true">{current + 1} of {count}</p>
       {block.link && <a className={linkClassName} href={block.link.href}>{block.link.label}</a>}
+      <div className="timeline-controls">
+        <button type="button" aria-label="Previous milestone" aria-controls={`${baseId}-track`} disabled={current === 0} onClick={() => goTo(current - 1)}><span aria-hidden="true">←</span></button>
+        <button type="button" aria-label="Next milestone" aria-controls={`${baseId}-track`} disabled={current === count - 1} onClick={() => goTo(current + 1)}><span aria-hidden="true">→</span></button>
+      </div>
     </div>
   </section>;
 }

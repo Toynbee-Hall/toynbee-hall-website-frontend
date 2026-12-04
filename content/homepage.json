@@ -3,76 +3,60 @@
     {
       "type": "hero",
       "variant": "full-bleed",
-      "headingLines": ["Welcome to", "Toynbee Hall"],
+      "headingLines": ["Toynbee Hall"],
+      "headingHidden": true,
       "image": {
         "src": "/images/home/toynbee-hall-courtyard.jpg",
         "alt": "Toynbee Hall’s Victorian red-brick building and courtyard garden in East London."
       },
       "video": { "src": "/video/home/toynbee-hall-hero.mp4", "type": "video/mp4" },
-      "link": { "label": "I am looking for", "href": "#looking-for" }
-    },
-    {
-      "type": "cardGrid",
-      "variant": "pathways",
-      "align": "center",
-      "id": "looking-for",
-      "heading": "I am",
-      "headingAccent": "looking for…",
-      "numbered": true,
-      "imageStyle": "icon",
-      "items": [
-        {
-          "title": "Advice",
-          "description": "Free, expert debt and legal advice and help with benefit applications",
-          "href": "/free-advice/",
-          "theme": "blue",
-          "image": { "src": "/images/pathway-icons/advice.svg", "alt": "" }
-        },
-        {
-          "title": "Community activities",
-          "description": "Free activities and events in our Community Centre, including play sessions for children and families",
-          "href": "/whats-on/",
-          "image": { "src": "/images/pathway-icons/community.svg", "alt": "" }
-        },
-        {
-          "title": "Research and policy",
-          "description": "Community-led research and campaigns for change",
-          "href": "/research/our-approach/",
-          "image": { "src": "/images/pathway-icons/research.svg", "alt": "" }
-        },
-        {
-          "title": "Venue hire",
-          "description": "Use our historic buildings for your events",
-          "href": "/events/",
-          "image": { "src": "/images/pathway-icons/venue.svg", "alt": "" }
-        }
-      ]
-    },
-    {
-      "type": "statement",
-      "eyebrow": "Looking for something else?",
-      "heading": "Toynbee Hall works alongside people facing poverty and injustice to build a fairer and happier East London.",
-      "paragraphs": [
-        "Based in the East End of London since 1884, we are a charity that provides vital support and works in partnership with local communities to tackle unfairness and ensure everyone has an equal chance to thrive.",
-        "Find out more about our work and what we do."
-      ],
-      "link": { "label": "About us", "href": "/about-us/" }
-    },
-    {
-      "type": "splitBanner",
-      "eyebrow": "History and heritage",
-      "heading": "A place for social change",
-      "body": "From opening its doors in Whitechapel in 1884 to providing free legal advice, discover the people and ideas that shaped Toynbee Hall.",
-      "image": {
-        "src": "/images/heritage/toynbee-hall-buildings-archive.jpg",
-        "alt": "Archive photograph of Toynbee Hall’s ivy-covered Victorian buildings, with tall chimneys and gables, around the courtyard."
-      },
-      "imagePosition": "left",
-      "theme": "white",
-      "link": {
-        "label": "Explore the timeline",
-        "href": "/about-us#our-history"
+      "pathways": {
+        "label": "I am looking for…",
+        "items": [
+          {
+            "title": "Advice",
+            "description": "Free, expert debt and legal advice and help with benefit applications",
+            "href": "/free-advice/",
+            "theme": "blue",
+            "image": { "src": "/images/pathway-icons/advice.svg", "alt": "" }
+          },
+          {
+            "title": "Community activities",
+            "description": "Free activities and events in our Community Centre, including play sessions for children and families",
+            "href": "/whats-on/",
+            "image": { "src": "/images/pathway-icons/community.svg", "alt": "" }
+          },
+          {
+            "title": "Research and policy",
+            "description": "Community-led research and campaigns for change",
+            "href": "/research/our-approach/",
+            "image": { "src": "/images/pathway-icons/research.svg", "alt": "" }
+          },
+          {
+            "title": "Venue hire",
+            "description": "Use our historic buildings for your events",
+            "href": "/events/",
+            "image": { "src": "/images/pathway-icons/venue.svg", "alt": "" }
+          }
+        ]
       }
+    },
+    {
+      "type": "reportChapter",
+      "id": "heritage",
+      "number": "1884",
+      "eyebrow": "History and heritage",
+      "heading": "A place for social change.",
+      "theme": "yellow-tint",
+      "imageStyle": "drawing",
+      "paragraphs": [
+        "From opening its doors in Whitechapel in 1884 to providing free legal advice, discover the people and ideas that shaped Toynbee Hall."
+      ],
+      "image": {
+        "src": "/images/heritage/toynbee-hall-opens-1884.jpg",
+        "alt": "A pencil-style engraving of Toynbee Hall’s gabled Victorian building, with tall chimneys and leaded windows, as it looked when it opened in 1884."
+      },
+      "link": { "label": "Explore the timeline", "href": "/about-us#our-history" }
     },
     {
       "type": "newsList",
@@ -176,33 +160,13 @@
       "link": { "label": "More about our venue", "href": "/events/" }
     },
     {
-      "type": "newsletterSignup",
-      "heading": "Join us!",
-      "paragraphs": [
-        "Subscribe to our quarterly e-newsletter to stay up to date with our work."
-      ],
-      "privacy": {
-        "text": "Toynbee Hall needs the contact information you provide to contact you with the latest news, events and updates. You may unsubscribe from these communications at any time. For information on how to unsubscribe, as well as our privacy practices and commitment to protecting your privacy, you can read our",
-        "link": {
-          "label": "data protection policy here.",
-          "href": "/wp-content/uploads/2024/09/Data-Protection-Policy-v3.0.pdf"
-        }
-      },
-      "instructions": "Please complete the fields below:",
-      "fields": [
-        { "name": "email", "label": "Your email address", "type": "email", "required": true, "autoComplete": "email" },
-        { "name": "firstName", "label": "First name", "type": "text", "required": true, "autoComplete": "given-name" },
-        { "name": "lastName", "label": "Last name", "type": "text", "required": true, "autoComplete": "family-name" }
-      ],
-      "submitLabel": "Subscribe"
-    },
-    {
       "type": "cardGrid",
       "align": "center",
       "id": "awards",
       "heading": "Awards and recognition",
       "intro": "In 2026, Toynbee Hall and the Debt Free Advice partnership we lead have been recognised nationally for our advice, our technology and our teams.",
-      "imageStyle": "logo",
+      "imageStyle": "photo",
+      "layout": "scroll",
       "items": [
         {
           "meta": "Winner · 2026",
@@ -210,7 +174,11 @@
           "description": "Innovation & Impact Award for Adviser Intelligence, the tools we built to cut admin for Debt Free Advice advisers.",
           "href": "https://www.toynbeehall.org.uk/01/07/2026/debt-free-advice-partnership-led-by-toynbee-hall-wins-national-innovation-award-for-improving-debt-advice/",
           "linkLabel": "Read the story",
-          "image": { "src": "/images/awards/logos/institute-of-money-advisers.png", "alt": "" }
+          "image": {
+            "src": "/images/awards/ima-innovation-impact.jpg",
+            "alt": "A Debt Free Advice team member holding the Innovation and Impact Award trophy and certificate on stage at the Institute of Money Advisers conference.",
+            "focalPoint": "50% 30%"
+          }
         },
         {
           "meta": "Winner · 2026",
@@ -218,7 +186,11 @@
           "description": "Debt Advice Provider of the Year, and Best Vulnerable Customer Support Team for our Mental Health Crisis Breathing Space team.",
           "href": "https://www.toynbeehall.org.uk/24/11/2026/our-debt-free-advice-partnership-celebrates-four-award-wins-in-2026/",
           "linkLabel": "Read the story",
-          "image": { "src": "/images/awards/logos/collections-vulnerability-awards.png", "alt": "" }
+          "image": {
+            "src": "/images/awards/credit-strategy-double-win.jpg",
+            "alt": "Two Debt Free Advice colleagues in black tie holding their Collections & Vulnerability Awards winner plaques.",
+            "focalPoint": "50% 30%"
+          }
         },
         {
           "meta": "Gold · 2026",
@@ -226,7 +198,11 @@
           "description": "Gold awards for Going the Extra Mile and Best Use of Technology, won by the Debt Free Advice partnership.",
           "href": "https://www.toynbeehall.org.uk/24/11/2026/our-debt-free-advice-partnership-celebrates-four-award-wins-in-2026/",
           "linkLabel": "Read the story",
-          "image": { "src": "/images/awards/logo-placeholders/ukccf.svg", "alt": "" }
+          "image": {
+            "src": "/images/awards/ukccf-gold.jpg",
+            "alt": "Two Debt Free Advice colleagues holding UKCCF Awards 2026 Gold Winner trophies and certificates.",
+            "focalPoint": "50% 30%"
+          }
         },
         {
           "meta": "Highly commended · 2026",
@@ -234,7 +210,11 @@
           "description": "Highly commended for UK Charity of the Year and for the Technology for Good Award.",
           "href": "https://www.toynbeehall.org.uk/24/11/2026/toynbee-hall-receives-double-recognition-at-the-national-charity-awards-2026/",
           "linkLabel": "Read the story",
-          "image": { "src": "/images/awards/logo-placeholders/national-charity-awards.svg", "alt": "" }
+          "image": {
+            "src": "/images/awards/national-charity-awards.jpg",
+            "alt": "Two Toynbee Hall colleagues holding National Charity Today Awards plaques.",
+            "focalPoint": "50% 30%"
+          }
         },
         {
           "meta": "Shortlisted · 2026",
@@ -242,7 +222,11 @@
           "description": "Charity of the Year (£1m–£10m), Best Use of Technology, Charity Collaboration of the Year and Supporting Leader of the Year.",
           "href": "https://www.toynbeehall.org.uk/16/07/2026/five-national-award-nominations-for-toynbee-hall-and-its-debt-free-advice-partnership/",
           "linkLabel": "Read the story",
-          "image": { "src": "/images/awards/logo-placeholders/charity-times.svg", "alt": "" }
+          "image": {
+            "src": "/wp-content/uploads/2026/07/SCP02819-1-1-scaled.jpg",
+            "alt": "A large group of Toynbee Hall staff and partners stands together in front of the red-brick building.",
+            "focalPoint": "50% 85%"
+          }
         },
         {
           "meta": "Shortlisted · 2026",
@@ -250,7 +234,11 @@
           "description": "Frontline Team of the Year, for more than 100 Debt Free Advice advisers across 18 charities.",
           "href": "https://www.toynbeehall.org.uk/16/07/2026/five-national-award-nominations-for-toynbee-hall-and-its-debt-free-advice-partnership/",
           "linkLabel": "Read the story",
-          "image": { "src": "/images/awards/logo-placeholders/third-sector.svg", "alt": "" }
+          "image": {
+            "src": "/wp-content/uploads/2025/05/BBC-FCA-1.png",
+            "alt": "Debt Free Advice advisers at work in a small office with computer screens, one of them wearing a headset.",
+            "focalPoint": "80% 50%"
+          }
         }
       ]
     },

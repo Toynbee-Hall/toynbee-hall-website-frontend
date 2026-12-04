@@ -15,6 +15,17 @@
     "reason": "merge"
   },
   {
+    "source": "/about-us/our-team/trustees/",
+    "destination": "/about-us/our-team/#trustees",
+    "reason": "merge"
+  },
+  {
+    "source": "/category/eventsblogs/",
+    "destination": "/news-and-blogs/?category=Venue%20hire%20stories",
+    "reason": "merge",
+    "note": "Events blogs are a category of the news and blogs listing"
+  },
+  {
     "source": "/employment-rights/",
     "destination": "/free-advice/employment/",
     "reason": "merge"
@@ -183,7 +194,7 @@
   },
   {
     "source": "/events-blogs/",
-    "destination": "/category/eventsblogs/",
+    "destination": "/news-and-blogs/?category=Venue%20hire%20stories",
     "reason": "duplicate",
     "note": "Earlier local placeholder page; the canonical page holds the live content"
   },

@@ -2,7 +2,7 @@
   "slug": "audit-385-our-team",
   "route": "/about-us/our-team/",
   "title": "Our team",
-  "intro": "Meet the senior management team who lead Toynbee Hall, and read our People report on where we are as an organisation.",
+  "intro": "Meet the senior management team who lead Toynbee Hall and the trustees who govern it, and read our People report on where we are as an organisation.",
   "template": "brand",
   "eyebrow": "About us",
   "image": {
@@ -10,29 +10,6 @@
     "alt": "Toynbee Hall staff"
   },
   "blocks": [
-    {
-      "type": "resourceList",
-      "heading": "Our People report 2026",
-      "intro": "Our latest diversity report shows where we are as an organisation. Our EDI strategy sets out what more we need to do to offer fairer and more inclusive opportunities.",
-      "resources": [
-        {
-          "title": "Our People report 2026",
-          "href": "/wp-content/uploads/2026/09/People-Report-2026.pdf",
-          "format": "PDF",
-          "date": "September 2026",
-          "cover": {
-            "src": "/wp-content/uploads/2026/09/cropped-Screenshot-2026-09-23-142505.png",
-            "alt": "Front cover of the Our People report"
-          }
-        },
-        {
-          "title": "Equality, diversity and inclusion strategy 2025–27",
-          "href": "/wp-content/uploads/2025/01/EDI-Strategy-2025-27.pdf",
-          "format": "PDF",
-          "date": "January 2025"
-        }
-      ]
-    },
     {
       "type": "cardGrid",
       "heading": "Senior management team",
@@ -42,8 +19,9 @@
           "title": "Matt Dronfield",
           "meta": "Interim Chief Executive",
           "image": {
-            "src": "/wp-content/uploads/2022/11/cropped-Matt-D.jpg",
-            "alt": "Matt Dronfield"
+            "src": "/images/staff/matt-dronfield.jpg",
+            "alt": "Headshot of Matt Dronfield, Interim Chief Executive, smiling, in a navy jacket and checked tie",
+            "focalPoint": "50% 30%"
           }
         },
         {
@@ -74,6 +52,138 @@
             "alt": "Katie Taylor"
           }
         }
+      ],
+      "id": "senior-management-team"
+    },
+    {
+      "type": "cardGrid",
+      "id": "trustees",
+      "heading": "Our trustees",
+      "intro": "Our trustees have ultimate governance responsibility for Toynbee Hall. They have legal responsibility for the charity’s work, guide our strategy, support the senior management team and make sure we meet our objectives. All our trustees are volunteers.",
+      "columns": 3,
+      "items": [
+        {
+          "title": "Alice Gac",
+          "meta": "Chair",
+          "image": {
+            "src": "/wp-content/uploads/2024/03/cropped-Picture7.jpg",
+            "alt": "Headshot of Alice Gac, Chair of Toynbee Hall",
+            "focalPoint": "50% 25%"
+          }
+        },
+        {
+          "title": "Thomas Nowacki",
+          "meta": "Deputy Chair",
+          "image": {
+            "src": "/wp-content/uploads/2026/03/cropped-Thomas-headshot26-scaled-1.jpg",
+            "alt": "Headshot of Thomas Nowacki, Deputy Chair of Toynbee Hall",
+            "focalPoint": "50% 25%"
+          }
+        },
+        {
+          "title": "Sam Thomas",
+          "meta": "Trustee",
+          "image": {
+            "src": "/wp-content/uploads/2021/02/cropped-cropped-Sam-Thomas-150-x-172.png",
+            "alt": "Headshot of Sam Thomas, a trustee of Toynbee Hall",
+            "focalPoint": "50% 25%"
+          }
+        },
+        {
+          "title": "Yu-Shan Chiu",
+          "meta": "Trustee",
+          "image": {
+            "src": "/wp-content/uploads/2024/03/cropped-Picture8.png",
+            "alt": "Headshot of Yu-Shan Chiu, a trustee of Toynbee Hall",
+            "focalPoint": "50% 25%"
+          }
+        },
+        {
+          "title": "Damola Olaleye",
+          "meta": "Trustee",
+          "image": {
+            "src": "/wp-content/uploads/2024/06/cropped-Damola-Olaleye.jpg",
+            "alt": "Headshot of Damola Olaleye, a trustee of Toynbee Hall",
+            "focalPoint": "50% 25%"
+          }
+        },
+        {
+          "title": "Liam Keogh",
+          "meta": "Trustee",
+          "image": {
+            "src": "/wp-content/uploads/2024/06/cropped-Liam-Keogh.jpg",
+            "alt": "Headshot of Liam Keogh, a trustee of Toynbee Hall",
+            "focalPoint": "50% 25%"
+          }
+        },
+        {
+          "title": "Claire",
+          "meta": "Trustee",
+          "image": {
+            "src": "/wp-content/uploads/2026/03/cropped-Claire-headshot26-scaled-1.jpg",
+            "alt": "Headshot of Claire, a trustee of Toynbee Hall",
+            "focalPoint": "50% 25%"
+          }
+        },
+        {
+          "title": "Nicholas",
+          "meta": "Trustee",
+          "image": {
+            "src": "/wp-content/uploads/2026/03/cropped-Trustee-Nicholas.jpg",
+            "alt": "Headshot of Nicholas, a trustee of Toynbee Hall",
+            "focalPoint": "50% 25%"
+          }
+        },
+        {
+          "title": "Luis",
+          "meta": "Trustee",
+          "image": {
+            "src": "/wp-content/uploads/2026/03/cropped-Trustee-Luis.png",
+            "alt": "Headshot of Luis, a trustee of Toynbee Hall",
+            "focalPoint": "50% 25%"
+          }
+        },
+        {
+          "title": "Camile Claros",
+          "meta": "Trustee",
+          "image": {
+            "src": "/wp-content/uploads/2026/05/cropped-Camile-Claros-scaled-1.jpg",
+            "alt": "Headshot of Camile Claros, a trustee of Toynbee Hall",
+            "focalPoint": "50% 25%"
+          }
+        },
+        {
+          "title": "Kubi",
+          "meta": "Trustee",
+          "image": {
+            "src": "/wp-content/uploads/2026/03/cropped-cropped-Kubi-002-scaled-1.jpg",
+            "alt": "Headshot of Kubi, a trustee of Toynbee Hall",
+            "focalPoint": "50% 25%"
+          }
+        }
+      ]
+    },
+    {
+      "type": "resourceList",
+      "heading": "Our People report 2026",
+      "intro": "Our latest diversity report shows where we are as an organisation. Our EDI strategy sets out what more we need to do to offer fairer and more inclusive opportunities.",
+      "resources": [
+        {
+          "title": "Our People report 2026",
+          "href": "/wp-content/uploads/2026/09/People-Report-2026.pdf",
+          "format": "PDF",
+          "date": "September 2026",
+          "cover": {
+            "src": "/wp-content/uploads/2026/09/cropped-Screenshot-2026-09-23-142505.png",
+            "alt": "Front cover of the Our People report"
+          }
+        },
+        {
+          "title": "Equality, diversity and inclusion strategy 2025–27",
+          "href": "/wp-content/uploads/2025/01/EDI-Strategy-2025-27.pdf",
+          "format": "PDF",
+          "date": "January 2025"
+        }
       ]
     },
     {
@@ -81,12 +191,7 @@
       "heading": "More about our people",
       "items": [
         {
-          "label": "Our trustees",
-          "href": "/about-us/our-team/trustees/",
-          "description": "The Board of Trustees who govern Toynbee Hall."
-        },
-        {
-          "label": "Join our team",
+          "label": "Careers",
           "href": "/get-involved/work-for-us/",
           "description": "Current vacancies and staff benefits."
         }

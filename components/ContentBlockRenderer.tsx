@@ -157,6 +157,11 @@ export default function ContentBlockRenderer({ block, heroHeadingLevel = 1 }: { 
           <figcaption>{item.image && <img className="quote-image" src={item.image.src} alt={item.image.alt}/>}<span><b>{item.name}</b>{item.detail && <span>{item.detail}</span>}</span></figcaption>
         </figure></li>)}</ul>
       </section>;
+    case 'map': {
+      const bbox = [block.longitude - 0.006, block.latitude - 0.0032, block.longitude + 0.006, block.latitude + 0.0032].map(n => n.toFixed(5)).join(',');
+      return <section className="content-block map-block"><h2>{block.heading}</h2>{block.intro && <p>{block.intro}</p>}{block.address && <address>{block.address.map(line => <span key={line}>{line}<br/></span>)}</address>}
+        <iframe title={block.mapTitle} src={`https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${block.latitude},${block.longitude}`} loading="lazy" referrerPolicy="no-referrer"/>{block.link && <ActionLink link={block.link}/>}</section>;
+    }
     case 'callout':
       return <aside className="content-block callout-block"><h2>{block.heading}</h2><p>{block.body}</p>{block.link && <ActionLink link={block.link}/>}</aside>;
     case 'hero': {

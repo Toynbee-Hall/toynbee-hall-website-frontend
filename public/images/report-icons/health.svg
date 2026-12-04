@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- Chapter line icon: an awareness ribbon drawn as an outlined band. Used as a CSS mask, so the page sets its colour -->
+  <defs>
+    <mask id="m" maskUnits="userSpaceOnUse" x="0" y="0" width="120" height="120" fill="none" stroke-linejoin="round">
+      <path d="M44 100 69 55c9-16 4-33-9-33" stroke="#fff" stroke-width="9"/>
+      <path d="M44.73 98.69 69 55c9-16 4-33-9-33" stroke="#000" stroke-width="6"/>
+      <path d="M60 22c-13 0-18 17-9 33l25 45" stroke="#fff" stroke-width="9"/>
+      <path d="M60 22c-13 0-18 17-9 33l24.27 43.69" stroke="#000" stroke-width="6"/>
+    </mask>
+  </defs>
+  <rect width="120" height="120" mask="url(#m)"/>
+</svg>
