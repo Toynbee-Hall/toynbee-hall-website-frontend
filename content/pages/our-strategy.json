@@ -8,91 +8,125 @@
   "eyebrow": "About us",
   "intro": "Our Playbook sets out Toynbee Hall’s purpose and strategic direction: why we’re here, what guides us, how we create change and how we’ll know we’re making progress.",
   "template": "brand",
+  "banner": "full-bleed",
   "image": {
     "src": "/images/live-site/about-strategy.jpg",
     "alt": "Two people working together on a colourful craft project"
   },
   "blocks": [
     {
-      "type": "imageText",
-      "eyebrow": "Since 1884",
-      "heading": "Why we’re",
-      "headingAccent": "here",
-      "paragraphs": [
-        "Toynbee Hall was founded on a simple idea: get close to the realities of poverty, learn what works, and use that understanding to change society more widely.",
-        "Samuel and Henrietta Barnett created Toynbee Hall in 1884 as a place where people could live and work alongside communities, develop practical responses to poverty and take those ideas into national life."
-      ],
-      "images": [
+      "type": "reportContents",
+      "label": "In this strategy",
+      "items": [
         {
-          "src": "/images/heritage/timeline/1904-residents-on-the-lecture-hall-steps.jpg",
-          "alt": "Toynbee Hall residents posed on the steps of the ivy-covered Lecture Hall entrance, with Samuel Barnett seated in the middle.",
-          "caption": "Early Toynbee Hall residents and reformers"
+          "label": "Why we’re here",
+          "href": "#why"
+        },
+        {
+          "label": "Today",
+          "href": "#today"
+        },
+        {
+          "label": "Our purpose",
+          "href": "#purpose"
+        },
+        {
+          "label": "What guides us",
+          "href": "#beliefs"
+        },
+        {
+          "label": "Our model for change",
+          "href": "#model"
+        },
+        {
+          "label": "The difference",
+          "href": "#difference"
+        },
+        {
+          "label": "Creating impact",
+          "href": "#impact"
+        },
+        {
+          "label": "Measuring progress",
+          "href": "#progress"
         }
-      ],
-      "imagePosition": "left"
-    },
-    {
-      "type": "statement",
-      "eyebrow": "What has shaped us",
-      "heading": "Listening, learning and bringing people together.",
-      "paragraphs": [
-        "For more than 140 years, Toynbee Hall has worked alongside people and communities to understand poverty and inequality, provide practical support and pursue wider social change. That approach, rooted in listening, learning and bringing people together across different experiences and perspectives, has shaped us ever since.",
-        "We combine direct support with a determination to understand the wider forces affecting people’s lives, using what we learn to influence the systems and decisions that contribute to poverty and inequality."
       ]
     },
     {
-      "type": "imageText",
+      "type": "reportChapter",
+      "id": "why",
+      "number": "1884",
+      "eyebrow": "Why we’re here",
+      "area": "Since 1884",
+      "heading": "Listening, learning and bringing people together.",
+      "theme": "white",
+      "paragraphs": [
+        "Toynbee Hall was founded on a simple idea: get close to the realities of poverty, learn what works, and use that understanding to change society more widely.",
+        "Samuel and Henrietta Barnett created Toynbee Hall in 1884 as a place where people could live and work alongside communities, develop practical responses to poverty and take those ideas into national life.",
+        "For more than 140 years, Toynbee Hall has worked alongside people and communities to understand poverty and inequality, provide practical support and pursue wider social change. That approach, rooted in listening, learning and bringing people together across different experiences and perspectives, has shaped us ever since.",
+        "We combine direct support with a determination to understand the wider forces affecting people’s lives, using what we learn to influence the systems and decisions that contribute to poverty and inequality."
+      ],
+      "image": {
+        "src": "/images/heritage/timeline/1904-residents-on-the-lecture-hall-steps.jpg",
+        "alt": "Toynbee Hall residents posed on the steps of the ivy-covered Lecture Hall entrance, with Samuel Barnett seated in the middle.",
+        "caption": "Early Toynbee Hall residents and reformers"
+      },
+      "imagePosition": "left",
+      "highlight": "Get close to the realities of poverty, learn what works, and use that understanding to change society more widely.",
+      "quote": {
+        "quote": "I find much to justify hope that, if not in our time, in some time, the forces at work will make a happier and better East London.",
+        "name": "Samuel Barnett, co-founder of Toynbee Hall"
+      }
+    },
+    {
+      "type": "reportChapter",
+      "id": "today",
       "eyebrow": "Today",
-      "heading": "East London is our",
-      "headingAccent": "home",
+      "heading": "East London is our home.",
+      "theme": "blue-tint",
       "paragraphs": [
         "Today, East London remains our home and an important part of who we are, but our reach and influence extend much further. We work with people and communities in different places, build partnerships across sectors and use evidence from our work to engage those with the power to make change.",
         "The way we work will continue to evolve. Our commitment remains the same: turning what we hear, see and learn into action that improves people’s lives today and creates lasting social change for the future."
       ],
-      "images": [
-        {
-          "src": "/images/collection/all-staff-day-team.jpg",
-          "alt": "Toynbee Hall staff gathered in front of the building’s red-brick facade for an all-staff group photograph",
-          "caption": "Team Toynbee today"
-        }
-      ],
-      "imagePosition": "right"
-    },
-    {
-      "type": "splitBanner",
-      "eyebrow": "Our purpose",
-      "heading": "We exist to tackle poverty and inequality, creating lasting social change.",
       "image": {
-        "src": "/images/collection/staff-day-conversation.jpg",
-        "alt": "Two colleagues smiling as they talk during a Toynbee Hall staff day"
+        "src": "/images/collection/all-staff-day-team.jpg",
+        "alt": "Toynbee Hall staff gathered in front of the building’s red-brick facade for an all-staff group photograph",
+        "caption": "Team Toynbee today"
       }
     },
     {
-      "type": "cardGrid",
+      "type": "reportPillar",
+      "id": "purpose",
+      "eyebrow": "Our purpose",
+      "heading": "We exist to tackle poverty and inequality, creating lasting social change.",
+      "theme": "orange"
+    },
+    {
+      "type": "reportChapter",
+      "id": "beliefs",
       "eyebrow": "What guides us",
-      "heading": "Our",
-      "headingAccent": "beliefs",
-      "columns": 3,
-      "items": [
+      "heading": "Our beliefs.",
+      "theme": "yellow-tint",
+      "list": [
         {
           "title": "People closest to society’s challenges should help shape the solutions.",
-          "description": "We listen to people who experience poverty and inequality every day."
+          "detail": "We listen to people who experience poverty and inequality every day."
         },
         {
           "title": "We go where people are, not where it’s easiest to deliver services.",
-          "description": "We make support accessible, rather than expecting people to fit around us."
+          "detail": "We make support accessible, rather than expecting people to fit around us."
         },
         {
           "title": "Places bring people together, and people create change.",
-          "description": "Our home is where communities connect, collaborate and make change happen."
+          "detail": "Our home is where communities connect, collaborate and make change happen."
         },
         {
           "title": "Today’s support should create tomorrow’s change.",
-          "description": "We turn what we learn into better services, stronger policy and lasting change."
+          "detail": "We turn what we learn into better services, stronger policy and lasting change."
         },
         {
           "title": "We never stop learning.",
-          "description": "We stay curious, test new ideas and learn from the people and partners around us."
+          "detail": "We stay curious, test new ideas and learn from the people and partners around us."
         }
       ]
     },
@@ -134,167 +168,129 @@
       ]
     },
     {
-      "type": "cardGrid",
+      "type": "changeModel",
+      "id": "model",
       "eyebrow": "How we create change",
-      "heading": "Our",
-      "headingAccent": "approach",
+      "heading": "Our model for change",
       "intro": "Three ways we act, rooted in listening and learning.",
-      "columns": 3,
-      "numbered": true,
-      "items": [
+      "stages": [
         {
           "title": "Advocate",
-          "description": "Helping people overcome hardship and build brighter futures.",
-          "image": {
-            "src": "/images/collection/debt-free-advice-advisers.jpg",
-            "alt": "A Debt Free Advice adviser talking with a visitor at an information stand"
-          }
+          "body": "Helping people overcome hardship and build brighter futures.",
+          "letter": "A"
         },
         {
           "title": "Bring people together",
-          "description": "Creating spaces where people connect, collaborate and belong.",
-          "image": {
-            "src": "/images/collection/event-small-group.jpg",
-            "alt": "Three people sitting in a circle, talking together at a Toynbee Hall event"
-          }
+          "body": "Creating spaces where people connect, collaborate and belong.",
+          "letter": "B"
         },
         {
           "title": "Champion change",
-          "description": "Turning experience and evidence into wider lasting change.",
-          "image": {
-            "src": "/images/collection/event-discussion.jpg",
-            "alt": "A woman speaking during a group discussion at Toynbee Hall"
-          }
+          "body": "Turning experience and evidence into wider lasting change.",
+          "letter": "C"
         }
-      ]
-    },
-    {
-      "type": "steps",
-      "heading": "Our model for change",
-      "intro": "We listen before we advocate, and learn before we champion change. What we discover starts the cycle again, working towards lasting social change.",
-      "steps": [
-        {
-          "title": "Listen",
-          "body": "Understand people’s experiences."
-        },
-        {
-          "title": "Advocate",
-          "body": "Help people overcome hardship and build brighter futures."
-        },
-        {
-          "title": "Bring people together",
-          "body": "Create spaces where people connect, collaborate and belong."
-        },
+      ],
+      "added": [
         {
           "title": "Learn",
-          "body": "Turn experience into insight."
+          "body": "Turn experience into insight.",
+          "after": 1,
+          "icon": "/images/model-icons/learn.svg"
         },
         {
-          "title": "Champion change",
-          "body": "Turn experience and evidence into wider lasting change."
+          "title": "Listen",
+          "body": "Understand people’s experiences.",
+          "after": 2,
+          "icon": "/images/model-icons/listen.svg"
         }
-      ]
+      ],
+      "centre": {
+        "title": "Lasting social change"
+      },
+      "caption": "We listen before we advocate, and learn before we champion change. What we discover starts the cycle again, working towards lasting social change."
     },
     {
-      "type": "cardGrid",
+      "type": "reportChapter",
+      "id": "difference",
       "eyebrow": "Where we make a difference",
-      "heading": "The difference we",
-      "headingAccent": "want to see",
-      "intro": "People and communities have greater security, agency and opportunity, and the systems around them work fairly.",
-      "columns": 3,
-      "items": [
+      "heading": "The difference we want to see.",
+      "theme": "white",
+      "paragraphs": [
+        "People and communities have greater security, agency and opportunity, and the systems around them work fairly."
+      ],
+      "list": [
         {
           "title": "Money",
-          "description": "People have greater financial security and control over their lives.",
-          "image": {
-            "src": "/images/live-site/debt.jpg",
-            "alt": "A telephone beside a sign reading “Free Advice”"
-          }
+          "detail": "People have greater financial security and control over their lives."
         },
         {
           "title": "Housing",
-          "description": "People have access to secure, suitable homes and can exercise their housing rights.",
-          "image": {
-            "src": "/images/live-site/housing.jpg",
-            "alt": "A London block of flats with lit windows at dusk"
-          }
+          "detail": "People have access to secure, suitable homes and can exercise their housing rights."
         },
         {
           "title": "Health and wellbeing",
-          "description": "Financial and social pressures have less impact on people’s health and wellbeing.",
-          "image": {
-            "src": "/images/live-site/yoga.jpg",
-            "alt": "A group taking part in seated exercise at the Community Centre"
-          }
+          "detail": "Financial and social pressures have less impact on people’s health and wellbeing."
         },
         {
           "title": "Community",
-          "description": "People have stronger connections and opportunities to shape their communities.",
-          "image": {
-            "src": "/images/live-site/community-group.jpg",
-            "alt": "People making artwork together around a table"
-          }
+          "detail": "People have stronger connections and opportunities to shape their communities."
         },
         {
           "title": "Rights",
-          "description": "People understand and can exercise their rights, with fairer systems that respond to their needs.",
-          "image": {
-            "src": "/images/live-site/advice.jpg",
-            "alt": "Private advice booths at the Toynbee Hall Advice Centre"
-          }
+          "detail": "People understand and can exercise their rights, with fairer systems that respond to their needs."
         }
       ]
     },
     {
-      "type": "cardGrid",
-      "heading": "How we will",
-      "headingAccent": "create impact",
-      "columns": 2,
-      "items": [
+      "type": "reportChapter",
+      "id": "impact",
+      "eyebrow": "How we work",
+      "heading": "How we will create impact.",
+      "theme": "orange-tint",
+      "flow": [
         {
           "title": "Support people directly",
-          "description": "Provide advice, advocacy and practical support that helps people resolve problems and increase choice and control."
+          "body": "Provide advice, advocacy and practical support that helps people resolve problems and increase choice and control."
         },
         {
           "title": "Bring people and organisations together",
-          "description": "Create spaces for communities, partnerships and decision-makers to share experience and develop better solutions."
+          "body": "Create spaces for communities, partnerships and decision-makers to share experience and develop better solutions."
         },
         {
           "title": "Turn experience into evidence",
-          "description": "Use what we hear through services, communities, research and data to understand what needs to change."
+          "body": "Use what we hear through services, communities, research and data to understand what needs to change."
         },
         {
           "title": "Influence wider change",
-          "description": "Use evidence, partnerships and lived experience to improve services, shape policy and challenge the causes of poverty and inequality."
+          "body": "Use evidence, partnerships and lived experience to improve services, shape policy and challenge the causes of poverty and inequality."
         }
       ]
     },
     {
-      "type": "cardGrid",
-      "heading": "How we’ll know we’re",
-      "headingAccent": "making progress",
-      "intro": "Our Playbook sets our organisation’s direction. Each year we will set measurable priorities and targets, report progress and publish what we learn: set annually, measured consistently, reported clearly and used to learn and adapt.",
-      "columns": 2,
-      "items": [
+      "type": "reportChapter",
+      "id": "progress",
+      "eyebrow": "Measuring progress",
+      "heading": "How we’ll know we’re making progress.",
+      "theme": "blue-tint",
+      "paragraphs": [
+        "Our Playbook sets our organisation’s direction. Each year we will set measurable priorities and targets, report progress and publish what we learn: set annually, measured consistently, reported clearly and used to learn and adapt."
+      ],
+      "list": [
         {
-          "meta": "People",
           "title": "People are better off",
-          "description": "People experience greater financial security, stronger rights, better access to support and more control over the issues affecting their lives. We will track outcomes reported by people using our services and communities, alongside the practical and financial gains our work helps achieve."
+          "detail": "People experience greater financial security, stronger rights, better access to support and more control over the issues affecting their lives. We will track outcomes reported by people using our services and communities, alongside the practical and financial gains our work helps achieve."
         },
         {
-          "meta": "Change",
           "title": "Our learning leads to change",
-          "description": "Experience and evidence from our services and communities influence decisions beyond the individual people we support. We will track where our evidence contributes to changes in services, practice, policy or wider systems."
+          "detail": "Experience and evidence from our services and communities influence decisions beyond the individual people we support. We will track where our evidence contributes to changes in services, practice, policy or wider systems."
         },
         {
-          "meta": "Reach",
           "title": "More people can reach us",
-          "description": "People can access support in ways, places and channels that work for them. We will measure who we reach, where we reach them and whether people who face the greatest barriers are able to access our work."
+          "detail": "People can access support in ways, places and channels that work for them. We will measure who we reach, where we reach them and whether people who face the greatest barriers are able to access our work."
         },
         {
-          "meta": "Strength",
           "title": "Toynbee Hall is stronger",
-          "description": "A focused, connected and sustainable organisation with the people, partnerships, resources and infrastructure to create lasting impact. We will track our financial resilience, organisational effectiveness, partnerships, use of our estate and progress towards working and learning as one organisation."
+          "detail": "A focused, connected and sustainable organisation with the people, partnerships, resources and infrastructure to create lasting impact. We will track our financial resilience, organisational effectiveness, partnerships, use of our estate and progress towards working and learning as one organisation."
         }
       ]
     },

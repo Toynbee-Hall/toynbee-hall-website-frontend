@@ -770,7 +770,7 @@
    scroll into view. Without scroll-driven animation support, or when visitors prefer reduced motion, the
    blocks show in their finished state. */
 .bi-visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
-.bi-section:is(.bi-section-reportContents, .bi-section-reportPillar, .bi-section-reportChapter) { padding-top: 0; }
+.bi-section:is(.bi-section-reportContents, .bi-section-reportPillar, .bi-section-reportChapter, .bi-section-changeModel) { padding-top: 0; }
 .bi-section-reportContents + .bi-section { margin-top: 0; }
 .bi-report-wrap { position: relative; width: min(var(--bi-width), calc(100% - 2 * var(--bi-gutter))); margin-inline: auto; }
 
@@ -800,6 +800,8 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi-report-pillar-navy { background: var(--bi-navy); color: var(--bi-white); }
 .bi-report-pillar .bi-label { color: inherit; }
 .bi-report-pillar h2 { color: var(--bi-white); font-size: clamp(64px, 13vw, 200px); font-weight: var(--bi-heading-weight); line-height: .95; letter-spacing: -.035em; overflow-wrap: anywhere; }
+/* A sentence rather than a word, such as a purpose statement: still large, but set to read as a line */
+.bi-report-pillar-statement h2 { max-width: 20ch; font-size: clamp(40px, 6.4vw, 96px); line-height: 1.02; letter-spacing: -.025em; overflow-wrap: normal; text-wrap: balance; }
 .bi-report-pillar-body { max-width: 34ch; margin-top: 28px; font-size: clamp(20px, 2.2vw, 28px); line-height: 1.35; }
 .bi-report-pillar-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 36px; list-style: none; }
 .bi-report-pillar-links a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 2px solid currentColor; border-radius: 999px; color: inherit; font-size: 17px; font-weight: 500; text-decoration: none; transition: background-color .2s ease, color .2s ease; }
@@ -902,7 +904,7 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 @media (prefers-reduced-motion: no-preference) {
   @supports (animation-timeline: view()) {
     /* Report sections animate their own parts instead of rising as a whole */
-    :is(.bi-home, .bi-brand-page) .bi-section:not(:first-child):is(.bi-section-reportContents, .bi-section-reportPillar, .bi-section-reportChapter) > * { animation: none; }
+    :is(.bi-home, .bi-brand-page) .bi-section:not(:first-child):is(.bi-section-reportContents, .bi-section-reportPillar, .bi-section-reportChapter, .bi-section-changeModel) > * { animation: none; }
     .bi-report-number { animation: bi-report-drift linear both; animation-timeline: view(); animation-range: cover; }
     /* Icons start a little above their resting place and only drift upwards, so they never sit low beside the heading */
     .bi-report-icon { animation: bi-report-icon-drift linear both; animation-timeline: view(); animation-range: cover; }
@@ -1050,4 +1052,68 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
   .bi-glass-pathways ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .bi-glass-text { display: none; }
   .bi-home .bi-section-hero:first-child .bi-cover-with-pathways .bi-video-toggle { top: 96px; }
+}
+
+/* Our model for change (changeModel): a navy band several screens tall whose stage sticks below the header and the
+   report contents bar. Scrolling moves the three stages from a line into a cycle, draws the ring, then shows the centre.
+   components/ChangeModel.tsx sets positions and fades; without JavaScript the stages sit in a plain row. */
+.bi-model { --model-top: calc(var(--header-offset, 72px) + 64px); --model-line: color-mix(in srgb, var(--bi-light-blue) 55%, var(--bi-navy)); position: relative; background: var(--bi-navy); color: color-mix(in srgb, var(--bi-white) 88%, var(--bi-navy)); }
+.bi-model-ready:not(.bi-model-still) { height: 340vh; }
+.bi-model-ready:not(.bi-model-still) .bi-model-sticky { position: sticky; top: var(--model-top); height: calc(100vh - var(--model-top)); height: calc(100svh - var(--model-top)); }
+.bi-model-inner { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.8fr); grid-template-rows: minmax(0, 1fr) auto; column-gap: clamp(32px, 5vw, 80px); width: min(var(--bi-width), 100% - 2 * var(--bi-gutter)); height: 100%; margin-inline: auto; padding-block: clamp(32px, 6vh, 72px); }
+.bi-model-head { align-self: center; }
+.bi-model-head .bi-label { color: var(--bi-light-blue); }
+.bi-model-head h2 { margin-top: 12px; color: var(--bi-white); font-size: clamp(40px, 5vw, 72px); font-weight: var(--bi-heading-weight); line-height: 1.04; letter-spacing: -.02em; text-wrap: balance; }
+.bi-model-intro { margin-top: 20px; font-size: 18px; line-height: 1.55; }
+.bi-model-caption { grid-column: 1; align-self: end; max-width: 38ch; padding-top: 16px; border-top: 2px solid var(--bi-orange); color: var(--bi-white); font-size: 18px; line-height: 1.5; }
+.bi-model-stage { position: relative; grid-row: 1 / span 2; grid-column: 2; min-height: 0; }
+.bi-model-still .bi-model-stage { min-height: 620px; }
+.bi-model-nodes { display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: 24px; margin: 0; padding: 0; list-style: none; }
+.bi-model-node { display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center; }
+.bi-model-roundel { display: grid; place-items: center; width: 72px; height: 72px; flex: none; border-radius: 50%; background: var(--bi-white); box-shadow: 0 0 0 8px var(--bi-navy); }
+.bi-model-icon { width: 58%; height: 58%; background: var(--bi-orange); mask: center / contain no-repeat; -webkit-mask: center / contain no-repeat; }
+/* Lettered stages, as in the Playbook: a white letter in an orange roundel */
+.bi-model-roundel:has(.bi-model-letter) { background: var(--bi-orange); }
+.bi-model-letter { color: var(--bi-white); font-size: 36px; font-weight: 500; line-height: 1; }
+/* Added steps (Listen, Learn): an outlined roundel with a white icon */
+.bi-model-node-added .bi-model-roundel { width: 60px; height: 60px; border: 2px solid var(--bi-white); background: var(--bi-navy); }
+.bi-model-node-added .bi-model-icon { background: var(--bi-white); }
+.bi-model-ready:not(.bi-model-still) .bi-model-node-added { transform: translate(-50%, -30px); }
+/* Once the cycle forms, the added steps show only their names; their descriptions stay for screen readers */
+.bi-model-ready:not(.bi-model-still) .bi-model-node-added p { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.bi-model-node h3 { color: var(--bi-white); font-size: clamp(19px, 1.8vw, 24px); font-weight: 500; line-height: 1.2; }
+.bi-model-text { display: grid; gap: 8px; justify-items: inherit; }
+.bi-model-node p { max-width: 24ch; margin-inline: auto; font-size: 15px; line-height: 1.45; }
+.bi-model-centre { margin-top: 32px; text-align: center; }
+.bi-model-centre h3 { color: var(--bi-white); font-size: clamp(26px, 3vw, 40px); font-weight: var(--bi-heading-weight); line-height: 1.1; }
+.bi-model-centre p { max-width: 22ch; margin: 8px auto 0; font-size: 15px; line-height: 1.45; }
+/* Animated layout: nodes and centre are placed by their centre point; the roundel's middle sits on the line or ring */
+.bi-model-ready .bi-model-nodes { display: block; }
+.bi-model-ready .bi-model-node { position: absolute; width: clamp(150px, 17vw, 220px); transform: translate(-50%, -36px); }
+.bi-model-ready .bi-model-centre { position: absolute; width: clamp(150px, 15vw, 220px); margin: 0; transform: translate(-50%, -50%); }
+.bi-model-lines { position: absolute; inset: 0; overflow: visible; fill: none; stroke: var(--model-line); stroke-width: 2; }
+.bi-model-arrow { stroke: var(--bi-orange); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+@media (max-width: 900px) {
+  .bi-model-inner { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto; row-gap: 16px; padding-block: 24px; }
+  .bi-model-head { align-self: start; }
+  .bi-model-head h2 { font-size: clamp(32px, 8vw, 48px); }
+  .bi-model-intro { margin-top: 12px; font-size: 16px; }
+  .bi-model-ready:not(.bi-model-still) .bi-model-intro { display: none; }
+  .bi-model-stage { grid-row: 2; grid-column: 1; }
+  .bi-model-caption { grid-column: 1; font-size: 16px; }
+  .bi-model-nodes { grid-template-columns: minmax(0, 1fr); }
+  .bi-model-ready .bi-model-node { width: 150px; transform: translate(-50%, -30px); }
+  .bi-model-roundel { width: 60px; height: 60px; box-shadow: 0 0 0 6px var(--bi-navy); }
+  .bi-model-letter { font-size: 30px; }
+  .bi-model-node-added .bi-model-roundel { width: 48px; height: 48px; }
+  .bi-model-ready:not(.bi-model-still) .bi-model-node-added { transform: translate(-50%, -24px); }
+  .bi-model-node h3 { font-size: 17px; }
+  .bi-model-node p { font-size: 14px; }
+  .bi-model-ready .bi-model-centre { width: 120px; }
+  /* First stage on narrow screens: a list down the left, each stage's text beside its icon */
+  .bi-model-ready .bi-model-node-row { flex-direction: row; align-items: flex-start; gap: 16px; width: calc(100vw - 2 * var(--bi-gutter)); text-align: left; transform: translate(-30px, -30px); }
+  .bi-model-node-row .bi-model-text { padding-top: 4px; }
+  .bi-model-node-row p { max-width: none; margin-top: 4px; }
+  .bi-model-centre h3 { font-size: 22px; }
+  .bi-model-ready .bi-model-centre p { display: none; }
 }

@@ -1754,6 +1754,111 @@
             }
           },
           "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "description": "Our model for change, told on scroll: three stages in a line move into a cycle, added steps pop into it, then the centre appears inside it. Brand pages only.",
+          "required": [
+            "type",
+            "id",
+            "heading",
+            "stages",
+            "centre"
+          ],
+          "properties": {
+            "type": {
+              "const": "changeModel"
+            },
+            "id": {
+              "type": "string"
+            },
+            "eyebrow": {
+              "type": "string"
+            },
+            "heading": {
+              "type": "string"
+            },
+            "intro": {
+              "type": "string"
+            },
+            "stages": {
+              "type": "array",
+              "minItems": 3,
+              "maxItems": 3,
+              "items": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "body"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "body": {
+                    "type": "string"
+                  },
+                  "letter": {
+                    "type": "string",
+                    "maxLength": 2
+                  },
+                  "icon": {
+                    "type": "string",
+                    "pattern": "\\.svg$"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "added": {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "required": [
+                  "title",
+                  "body",
+                  "after"
+                ],
+                "properties": {
+                  "title": {
+                    "type": "string"
+                  },
+                  "body": {
+                    "type": "string"
+                  },
+                  "after": {
+                    "type": "integer",
+                    "minimum": 0,
+                    "maximum": 2
+                  },
+                  "icon": {
+                    "type": "string",
+                    "pattern": "\\.svg$"
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "centre": {
+              "type": "object",
+              "required": [
+                "title"
+              ],
+              "properties": {
+                "title": {
+                  "type": "string"
+                },
+                "body": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "caption": {
+              "type": "string"
+            }
+          },
+          "additionalProperties": false
         }
       ]
     },

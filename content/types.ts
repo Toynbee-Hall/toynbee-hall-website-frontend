@@ -154,13 +154,25 @@ export type ReportChapterBlock = {
   link?: Link;
 };
 
+/** Our model for change, told on scroll: three stages in a line move into a cycle, added steps pop into it, then the centre appears inside it (brand pages only) */
+export type ChangeModelBlock = {
+  type: 'changeModel'; id: string; eyebrow?: string; heading: string; intro?: string;
+  /** Exactly three stages, each marked by a `letter` (A, B, C, in an orange roundel) or an `icon` (an SVG used as a mask) */
+  stages: { title: string; body: string; letter?: string; icon?: string }[];
+  /** Steps that pop into the cycle once it has formed, each placed after the stage at index `after`, in an outlined roundel */
+  added?: { title: string; body: string; after: number; icon?: string }[];
+  centre: { title: string; body?: string };
+  /** Shown below once the centre appears */
+  caption?: string;
+};
+
 export type ContentBlock =
   | ReportContentsBlock | ReportPillarBlock | ReportChapterBlock
   | RichTextBlock | LongFormBlock | LinkListBlock | QuoteBlock | QuoteGridBlock | CalloutBlock | HeroBlock
   | CardGridBlock | StatementBlock | NewsListBlock | ImageTextBlock | NewsletterSignupBlock
   | LogoGridBlock | EnquiryFormBlock | GalleryBlock | ImpactStatsBlock | StepsBlock | InfoPanelBlock
   | ContactRoutesBlock | ScheduleBlock | ResourceListBlock | AccordionBlock
-  | DonationAppealBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock;
+  | DonationAppealBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | ChangeModelBlock;
 
 /** Fields shared by every page record. `noindex` keeps a page (such as a form completion step) out of search results and the sitemaps. */
 export type PageMeta = { noindex?: boolean };

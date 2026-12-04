@@ -4,6 +4,7 @@ import Timeline from './Timeline';
 import HeroVideo from './HeroVideo';
 import InlineLinks from './InlineLinks';
 import CountUp from './CountUp';
+import ChangeModel from './ChangeModel';
 import HorizontalScroller from './HorizontalScroller';
 import ReportContents from './ReportContents';
 
@@ -102,7 +103,7 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
       return <ReportContents label={block.label} items={block.items}/>;
 
     case 'reportPillar':
-      return <section className={`bi-report-pillar bi-report-pillar-${block.theme ?? 'orange'}`} id={block.id} aria-labelledby={`${block.id}-heading`}>
+      return <section className={`bi-report-pillar bi-report-pillar-${block.theme ?? 'orange'}${block.heading.length > 32 ? ' bi-report-pillar-statement' : ''}`} id={block.id} aria-labelledby={`${block.id}-heading`}>
         <div className="bi-report-wrap">
           {block.eyebrow && <Label>{block.eyebrow}</Label>}
           <h2 id={`${block.id}-heading`}>{block.heading}</h2>
@@ -345,6 +346,9 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
         <div className="bi-map-frame"><iframe title={block.mapTitle} src={mapEmbedUrl(block.latitude, block.longitude)} loading="lazy" referrerPolicy="no-referrer"/></div>
       </section>;
     }
+
+    case 'changeModel':
+      return <ChangeModel block={block}/>;
 
     case 'impactStats':
       return <section className="bi-block">
