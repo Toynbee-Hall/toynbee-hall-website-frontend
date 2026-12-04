@@ -1,7 +1,8 @@
 export type Link = { label: string; href: string };
 
 /** Media items always carry alt text; use an empty string only for decorative images. */
-export type Media = { src: string; alt: string; caption?: string; credit?: string };
+/** focalPoint is a CSS object-position, such as "50% 25%", that keeps faces in view when the image is cropped */
+export type Media = { src: string; alt: string; caption?: string; credit?: string; focalPoint?: string };
 export type TintTheme = 'orange' | 'jade' | 'blue' | 'yellow';
 
 export type RichTextBlock = { type: 'richText'; heading?: string; headingAccent?: string; paragraphs: string[] };

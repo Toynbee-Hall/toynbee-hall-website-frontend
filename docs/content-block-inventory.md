@@ -186,7 +186,7 @@ Where relevant, blocks should use structured fields rather than custom markup:
 - `type` and optional `theme` limited to approved design tokens/patterns.
 - `heading`, optional `eyebrow`, and concise `body` or structured text.
 - Links as `{ label, href }`; avoid unlabeled destinations.
-- Media as `{ src, alt, caption }`, with empty `alt` only for decorative imagery.
+- Media as `{ src, alt, caption }`, with empty `alt` only for decorative imagery. Add `"focalPoint": "50% 25%"` (a CSS object-position) when a cropped image would cut off faces; set it so the crop centres on people’s faces.
 - Repeated items in ordered arrays, preserving the editorial order.
 - Optional dates, categories, audience labels, metadata and source links where the block needs them.
 - Explicit accessible labels and field descriptions for interactive controls.
@@ -217,13 +217,13 @@ Where relevant, blocks should use structured fields rather than custom markup:
 | `enquiryForm` | 20. Enquiry form | Labelled text, email, phone, select, checkbox and textarea fields. When only a `fallbackLink` is supplied, the local fields are read-only and the link opens the live form. |
 | `logoGrid` | Funder and partner logos | `label` names the section when there is no visible heading. |
 | `longForm` | 10. Rich text / long-form article | Ordered headings, paragraphs with inline links, lists, images and pull quotes. |
-| `imageGallery` | 4/16. Image with caption / venue gallery | Responsive image grid; every image includes alt text, optional caption and credit. |
+| `imageGallery` | 4/16. Image with caption / venue gallery | Responsive image grid; every image includes alt text, optional caption and credit. Five images show as four tall tiles (good for portrait photos) over one full-width image. |
 | `impactStats` | 5. Impact statistics | Values include a label and optional context/source link. |
 | `steps` | 11. Numbered process | Optional `connected` variant and decorative `icon` per step. |
 | `infoPanel` | 12. Eligibility and important information | Blue, orange or jade tint; text remains explicit and understandable without color. |
 | `contactRoutes` | 14. Contact details / contact routes | Clickable email and phone routes, address and opening hours. |
 | `schedule` | 15. Schedule / timetable | Semantic table that scrolls horizontally on small screens. |
-| `resourceList` | 17. Download / report / resource list | Optional cover image, file format, size and publication date. |
+| `resourceList` | 17. Download / report / resource list | Two columns (one on phones). Optional cover image, file format, size and publication date; items without a cover show a plain tile with the file format. |
 | `accordion` | 18. Accordion / expandable detail | Native `<details>` and `<summary>` disclosure controls. |
 | `timeline` | History timeline | Milestones on a horizontal rail that people can swipe, scroll or step through with previous/next buttons, a year selector or the arrow, Home and End keys. The year selector shows each distinct `date` once and jumps to that date's first milestone, so long timelines with repeated years stay manageable. Each item has a `date` (with an optional machine-readable `dateTime`), `title`, `body` and optional `image`; add a `link` to the full chronology. Rendered by `components/Timeline.tsx`; without JavaScript it remains a scrollable list. |
 | `donationAppeal` | 19. Donation or fundraising appeal | Impact copy and primary/secondary links; payment remains with the donation provider. |

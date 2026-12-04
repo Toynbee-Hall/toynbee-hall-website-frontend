@@ -503,23 +503,28 @@
       "images": [
         {
           "src": "/images/awards/ima-innovation-impact.jpg",
-          "alt": "A Debt Free Advice team member holding the Innovation and Impact Award trophy and certificate on stage at the Institute of Money Advisers conference."
+          "alt": "A Debt Free Advice team member holding the Innovation and Impact Award trophy and certificate on stage at the Institute of Money Advisers conference.",
+          "focalPoint": "50% 28%"
         },
         {
           "src": "/images/awards/credit-strategy-double-win.jpg",
-          "alt": "Two Debt Free Advice colleagues in black tie holding their Collections & Vulnerability Awards winner plaques."
+          "alt": "Two Debt Free Advice colleagues in black tie holding their Collections & Vulnerability Awards winner plaques.",
+          "focalPoint": "50% 30%"
         },
         {
           "src": "/images/awards/ukccf-gold.jpg",
-          "alt": "Kay Nkumbula and a Debt Free Advice colleague holding UKCCF Awards 2026 Gold Winner trophies and certificates."
+          "alt": "Kay Nkumbula and a Debt Free Advice colleague holding UKCCF Awards 2026 Gold Winner trophies and certificates.",
+          "focalPoint": "50% 30%"
         },
         {
           "src": "/images/awards/national-charity-awards.jpg",
-          "alt": "Two Toynbee Hall colleagues holding National Charity Today Awards plaques."
+          "alt": "Two Toynbee Hall colleagues holding National Charity Today Awards plaques.",
+          "focalPoint": "50% 30%"
         },
         {
           "src": "/wp-content/uploads/2025/07/Image-scaled.jpg",
-          "alt": "The Debt Free Advice team in evening dress on stage at an awards ceremony"
+          "alt": "The Debt Free Advice team in evening dress on stage at an awards ceremony",
+          "focalPoint": "50% 20%"
         }
       ]
     },

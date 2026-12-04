@@ -43,7 +43,7 @@ function Label({ children }: { children: ReactNode }) {
 
 function Figure({ image, className = '' }: { image: Media; className?: string }) {
   return <figure className={`bi-figure ${className}`}>
-    <img src={image.src} alt={image.alt} loading="lazy"/>
+    <img src={image.src} alt={image.alt} loading="lazy" style={image.focalPoint ? { objectPosition: image.focalPoint } : undefined}/>
     {(image.caption || image.credit) && <figcaption>{image.caption}{image.caption && image.credit && ' · '}{image.credit && `Photo: ${image.credit}`}</figcaption>}
   </figure>;
 }
@@ -352,10 +352,10 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
       return <section className="bi-block">
         <Heading heading={block.heading}/>
         {block.intro && <p className="bi-lead">{block.intro}</p>}
-        <ul className="bi-ruled-list">{block.resources.map((resource, i) => {
+        <ul className="bi-ruled-list bi-resource-list">{block.resources.map((resource, i) => {
           const meta = [resource.format, resource.fileSize, resource.date].filter(Boolean).join(' · ');
-          return <li key={`${resource.href}-${i}`} className={resource.cover ? 'bi-resource-with-cover' : undefined}>
-            {resource.cover && <Figure image={resource.cover} className="bi-resource-cover"/>}
+          return <li key={`${resource.href}-${i}`} className="bi-resource-with-cover">
+            {resource.cover ? <Figure image={resource.cover} className="bi-resource-cover"/> : <span className="bi-resource-placeholder" aria-hidden="true">{resource.format ?? 'File'}</span>}
             <div><a className="bi-list-title" href={resource.href}>{resource.title}</a>{resource.summary && <p>{resource.summary}</p>}{meta && <p className="bi-meta">{meta}</p>}</div>
           </li>;
         })}</ul>

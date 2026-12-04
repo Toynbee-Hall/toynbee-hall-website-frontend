@@ -422,7 +422,11 @@
 .bi-list-title { display: inline-block; padding-block: 6px; color: var(--bi-navy); font-size: 20px; font-weight: 400; text-decoration: none; }
 .bi-list-title:hover { text-decoration: underline; text-underline-offset: 4px; }
 .bi-resource-with-cover { display: grid; grid-template-columns: 96px minmax(0, 1fr); gap: 18px; align-items: start; }
-.bi-resource-cover img { width: 96px; border: 1px solid var(--bi-cell-line); }
+.bi-resource-cover img { width: 96px; aspect-ratio: 5 / 7; object-fit: cover; object-position: top; border: 1px solid var(--bi-cell-line); }
+/* Reports and downloads sit in two columns, each with a cover or a plain placeholder so the rows line up */
+.bi-resource-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; margin-top: 24px; }
+.bi-resource-list .bi-list-title { padding-top: 0; }
+.bi-resource-placeholder { display: grid; place-items: center; width: 96px; aspect-ratio: 5 / 7; border: 1px solid var(--bi-cell-line); background: var(--bi-orange-tint); color: var(--bi-navy); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
 .bi-resource-cover figcaption { display: none; }
 
 .bi-related { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; list-style: none; }
@@ -451,7 +455,9 @@
 .bi-gallery-count-2 .bi-figure:nth-child(2) { grid-column: span 5; grid-row: span 2; }
 .bi-gallery-count-3 .bi-figure:nth-child(1) { grid-column: span 7; }
 .bi-gallery-count-3 .bi-figure:nth-child(n + 2) { grid-column: span 5; }
-.bi-gallery-count-5 .bi-figure:nth-child(5) { grid-column: 1 / -1; }
+/* Five images: four tall tiles in a row, suited to portrait photos, over one full-width photo */
+.bi-gallery-count-5 .bi-figure:nth-child(-n + 4) { grid-column: span 3; grid-row: span 2; }
+.bi-gallery-count-5 .bi-figure:nth-child(5) { grid-column: 1 / -1; grid-row: span 2; }
 @media (prefers-reduced-motion: no-preference) {
   .bi-gallery .bi-figure img { transition: transform .4s ease; }
   .bi-gallery .bi-figure:hover img { transform: scale(1.03); }
@@ -511,9 +517,14 @@
   .bi-scroller-track > * { flex-basis: 82%; }
   /* Two-column mosaic: every third photo spans the full width */
   .bi-gallery { grid-template-columns: repeat(2, minmax(0, 1fr)); grid-auto-rows: 150px; gap: 8px; }
+  .bi-resource-list { grid-template-columns: minmax(0, 1fr); gap: 24px; }
+  .bi-resource-cover img, .bi-resource-placeholder { width: 72px; }
+  .bi-resource-with-cover { grid-template-columns: 72px minmax(0, 1fr); }
   .bi-gallery .bi-figure:nth-child(n) { grid-column: span 1; grid-row: span 1; }
   .bi-gallery .bi-figure:nth-child(3n + 1) { grid-column: 1 / -1; grid-row: span 2; }
   :is(.bi-gallery-count-1, .bi-gallery-count-2) .bi-figure:nth-child(n) { grid-column: 1 / -1; grid-row: span 2; }
+  .bi-gallery-count-5 .bi-figure:nth-child(-n + 4) { grid-column: span 1; grid-row: span 2; }
+  .bi-gallery-count-5 .bi-figure:nth-child(5) { grid-column: 1 / -1; grid-row: span 2; }
 }
 
 /* Homepage and brand pages: the same blocks as the inventory, stacked in the page width */

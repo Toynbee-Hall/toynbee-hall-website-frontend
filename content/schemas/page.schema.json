@@ -58,6 +58,11 @@
         },
         "credit": {
           "type": "string"
+        },
+        "focalPoint": {
+          "type": "string",
+          "pattern": "^\\d{1,3}% \\d{1,3}%$",
+          "description": "Where to centre the crop, as horizontal and vertical percentages (for example \"50% 25%\" to keep faces near the top in view)."
         }
       },
       "additionalProperties": false
