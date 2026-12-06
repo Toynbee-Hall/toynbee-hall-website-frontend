@@ -17,7 +17,7 @@
       "items": [
         {
           "title": "Guided tours",
-          "description": "Discover our buildings, heritage and history, and learn about our work and social impact today.",
+          "description": "Discover our buildings, heritage and history, and learn about our work and social impact today. Tours are offered for a suggested donation, which supports our work in the East End.",
           "href": "mailto:events@toynbeehall.org.uk?subject=Guided%20tour%20enquiry",
           "linkLabel": "Book a tour",
           "image": {
@@ -43,7 +43,7 @@
       "paragraphs": [
         "Visitors are welcome to explore our history and learn more about our work and social impact through a guided tour and presentation.",
         "Each guided tour of Toynbee Hall includes a presentation and a question and answer session. Lunch can be included.",
-        "Tours are for groups of up to 20 people. Each additional participant is charged extra."
+        "Tours are for groups of up to 20 people, with a suggested donation for each additional participant. See tour prices below."
       ],
       "images": [
         {
@@ -55,6 +55,29 @@
         "label": "Ask about availability",
         "href": "mailto:events@toynbeehall.org.uk?subject=Guided%20tour%20enquiry"
       }
+    },
+    {
+      "type": "impactStats",
+      "eyebrow": "Tour prices",
+      "heading": "A suggested donation for every tour",
+      "intro": "Toynbee Hall is a charity. We ask every group to make a donation for their tour, which helps fund our advice, community and research work in the East End.",
+      "stats": [
+        {
+          "value": "£[TBC]",
+          "label": "Guided tour",
+          "detail": "For a group of up to 20 people, including a presentation and a question and answer session."
+        },
+        {
+          "value": "£[TBC]",
+          "label": "Each additional person",
+          "detail": "For groups of more than 20 people."
+        },
+        {
+          "value": "£[TBC]",
+          "label": "Lunch, per person",
+          "detail": "Optional. Let our Events Team know when you book."
+        }
+      ]
     },
     {
       "type": "cardGrid",
@@ -115,11 +138,11 @@
         },
         {
           "title": "How much does a tour cost?",
-          "body": "Please contact our Events Team at events@toynbeehall.org.uk for information on pricing."
+          "body": "We ask for a suggested donation of £[TBC] for a guided tour for up to 20 people, plus £[TBC] for each additional person. Lunch is £[TBC] per person. Your donation helps fund our work in the East End."
         },
         {
           "title": "How many people can come on a tour?",
-          "body": "Tours are for groups of up to 20 people. Each additional participant is charged extra."
+          "body": "Tours are for groups of up to 20 people. Larger groups are welcome, with a suggested donation of £[TBC] for each additional person."
         },
         {
           "title": "Can lunch be included?",
@@ -139,7 +162,7 @@
       "type": "callout",
       "align": "center",
       "heading": "Arrange your visit",
-      "body": "Contact our Events Team for availability and pricing, or to plan a tour for your group.",
+      "body": "Tours are offered for a suggested donation. Contact our Events Team to check availability and plan a tour for your group.",
       "link": {
         "label": "Email the Events Team",
         "href": "mailto:events@toynbeehall.org.uk?subject=Guided%20tour%20enquiry"
