@@ -8,10 +8,6 @@
         "href": "/about-us/our-strategy/"
       },
       {
-        "label": "How we work with local people",
-        "href": "/about-us/how-we-work/"
-      },
-      {
         "label": "News and Blogs",
         "href": "/news-and-blogs/"
       },
@@ -78,10 +74,6 @@
       {
         "label": "Young people activities",
         "href": "/research/codesign-wellbeing/"
-      },
-      {
-        "label": "Public Art Projections",
-        "href": "/community-led-public-art-projections/"
       }
     ]
   },

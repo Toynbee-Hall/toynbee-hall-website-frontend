@@ -218,7 +218,7 @@
   },
   {
     "source": "/how-we-work-with-local-people/",
-    "destination": "/about-us/how-we-work/",
+    "destination": "/about-us/our-strategy/#local-people",
     "reason": "duplicate",
     "note": "Earlier local placeholder page; the canonical page holds the live content"
   },
@@ -242,7 +242,7 @@
   },
   {
     "source": "/our-history/",
-    "destination": "/about-us/our-history/",
+    "destination": "/about-us/#our-history",
     "reason": "duplicate",
     "note": "Earlier local placeholder page; the canonical page holds the live content"
   },
@@ -341,5 +341,30 @@
     "destination": "/research/more-than-just-education/",
     "reason": "merge",
     "note": "Duplicate download page for the same report"
+  },
+  {
+    "source": "/about-us/how-we-work/",
+    "destination": "/about-us/our-strategy/#local-people",
+    "reason": "merge"
+  },
+  {
+    "source": "/about-us/our-history/",
+    "destination": "/about-us/#our-history",
+    "reason": "merge"
+  },
+  {
+    "source": "/free-advice/advice-faqs/",
+    "destination": "/free-advice/",
+    "reason": "merge"
+  },
+  {
+    "source": "/donate-paypal/",
+    "destination": "/donate/",
+    "reason": "merge"
+  },
+  {
+    "source": "/get-involved/support-us/our-supporters/",
+    "destination": "/support-us/",
+    "reason": "remove"
   }
 ]

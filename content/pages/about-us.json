@@ -740,7 +740,7 @@
     {
       "type": "cardGrid",
       "heading": "Explore our heritage",
-      "columns": 3,
+      "columns": 2,
       "items": [
         {
           "title": "Meet the Barnetts",
@@ -771,15 +771,26 @@
             "src": "/images/live-site/history.jpg",
             "alt": "Archival photograph of Bangladeshi community leaders meeting around a table"
           }
+        },
+        {
+          "title": "140 years of Toynbee Hall",
+          "description": "Watch a short film about our 140-year history.",
+          "href": "/23/12/2024/celebrating-140-years-of-toynbee-hall-a-legacy-of-empowerment-and-community/",
+          "linkLabel": "Watch the film",
+          "image": {
+            "src": "/wp-content/uploads/2024/12/63-1Y7A9165-2.jpg",
+            "alt": "A large crowd gathers behind giant illuminated numbers reading 140, with orange balloons, at the anniversary celebration."
+          }
         }
-      ]
+      ],
+      "intro": "Many of the young men and women who came to Toynbee Hall, including Clement Attlee and William Beveridge, went on to bring about radical social change. Our digital archive, Explore Toynbee Hall, puts 140 years of social history at your fingertips: stories from our past, the influential people who passed through our doors, and the role of our local community."
     },
     {
       "type": "cardGrid",
       "heading": "Explore",
       "align": "center",
       "headingAccent": "Toynbee Hall",
-      "columns": 3,
+      "columns": 2,
       "items": [
         {
           "title": "Our strategy",
@@ -791,29 +802,11 @@
           "linkLabel": "Read more"
         },
         {
-          "title": "How we work with local people",
-          "href": "/about-us/how-we-work/",
-          "image": {
-            "src": "/images/live-site/about-local-people.jpg",
-            "alt": "Participants in a group discussion around a table"
-          },
-          "linkLabel": "Read more"
-        },
-        {
           "title": "Our Community Centre",
           "href": "/community-services/",
           "image": {
             "src": "/images/live-site/community.jpg",
             "alt": "Community Centre participants holding up colourful artwork"
-          },
-          "linkLabel": "Read more"
-        },
-        {
-          "title": "Our history",
-          "href": "/about-us/our-history/",
-          "image": {
-            "src": "/images/live-site/history.jpg",
-            "alt": "Archival photograph of Bangladeshi community leaders meeting around a table"
           },
           "linkLabel": "Read more"
         },

@@ -1,6 +1,7 @@
 {
   "slug": "audit-465-gift-aid",
   "route": "/gift-aid/",
+  "hidden": true,
   "title": "Gift Aid Declaration Form",
   "intro": "",
   "image": {

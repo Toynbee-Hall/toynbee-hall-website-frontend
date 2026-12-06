@@ -1,6 +1,7 @@
 {
   "slug": "audit-496-proms-at-st-judes",
   "route": "/proms-at-st-judes/",
+  "hidden": true,
   "title": "Proms at St Jude’s",
   "intro": "Proms at St Jude’s is a world class festival of music and culture taking place each June in Hampstead Garden Suburb, London NW11.",
   "image": {

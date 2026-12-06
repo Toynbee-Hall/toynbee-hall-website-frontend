@@ -2,10 +2,10 @@
   "slug": "audit-512-kec",
   "route": "/research/kec/",
   "title": "Knowledge Exchange Circle",
-  "intro": "A new forum for knowledge exchange and co-production that aims to address social issues in East London and beyond.",
+  "intro": "A pilot forum, reported in October 2023, where people affected by an issue and policymakers met as equals to shape East London’s recovery from COVID-19.",
   "image": {
-    "src": "/wp-content/uploads/2021/08/cropped-Pandemic-Stories-cover-image.jpg",
-    "alt": "Pandemic Stories Full Findings"
+    "src": "/wp-content/uploads/2025/02/cropped-Knowledge-Exchange-Circle.jpg",
+    "alt": "People watch an illustrator add to a large hand-drawn wall chart of ideas about power and co-production"
   },
   "template": "brand",
   "blocks": [
@@ -14,76 +14,56 @@
       "sections": [
         {
           "type": "heading",
-          "level": 3,
-          "text": "A new forum for knowledge exchange and co-production that aims to address social issues in East London and beyond."
+          "level": 2,
+          "text": "What the Knowledge Exchange Circle is"
         },
         {
           "type": "paragraph",
-          "text": "The Knowledge Exchange Circle (KEC) is a forum developed by Toynbee Hall as regular co-designed gatherings that enable people impacted by an issue, policymakers, and stakeholders to connect, share knowledge, and build relationships on equal terms to inspire action. Our goal is a new model for how communities and policymakers collaborate, leading to better decisions."
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "/wp-content/uploads/2025/02/cropped-Knowledge-Exchange-Circle.jpg",
-            "alt": "Photograph from Toynbee Hall"
-          }
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Read reflections from the London Policy and Strategy Network"
+          "text": "The Knowledge Exchange Circle (KEC) is a forum developed by Toynbee Hall: regular, co-designed gatherings where people affected by an issue, policymakers and other stakeholders connect, share knowledge and build relationships on equal terms to inspire action. Our goal is a new model for how communities and policymakers work together, leading to better decisions."
         },
         {
           "type": "heading",
           "level": 2,
-          "text": "Our Pilot Programme"
+          "text": "Our pilot programme"
         },
         {
           "type": "paragraph",
-          "text": "In our pilot programme we looked to co-design East London’s recovery from COVID-19. Working with peer researchers from marginalised groups we created a structure which – through iterative design – shaped a forum that better equalised the power gap between resident and stakeholders. As part of the core group of 30 policymakers and organisations such as the DWP, London Councils, GLA, NHS, and Ofgem, joined low-income people to explore priorities for the area across the course of a year. This core group selected three key priorities and formulated sub groups to explore the topics of education and employment, debt, and co-design itself."
+          "text": "Our pilot set out to co-design East London’s recovery from COVID-19. Working with peer researchers from marginalised groups, we designed and refined a structure that narrowed the power gap between residents and stakeholders."
+        },
+        {
+          "type": "paragraph",
+          "text": "Over a year, a core group of 30 people, including low-income residents and policymakers from organisations such as the DWP, London Councils, the GLA, the NHS and Ofgem, explored priorities for the area. The group chose three priorities and set up sub-groups on education and employment, debt, and co-design itself. We reported on the pilot in October 2023."
         },
         {
           "type": "image",
           "image": {
             "src": "/wp-content/uploads/2025/02/Knowledge-Exchange-Circle-Visual-Notes.jpg",
-            "alt": "Photograph from Toynbee Hall",
-            "caption": "Knowledge Exchange Circle Visual Notes"
+            "alt": "A long hand-drawn illustration of the Knowledge Exchange Circle's themes, from power and data to co-production, with a list of actions",
+            "caption": "Visual notes from the final event of the first Knowledge Exchange Circle"
           }
         },
         {
           "type": "paragraph",
-          "text": "Visual notes from our final event for the first iteration of the Knowledge Exchange Circle"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Reflections from Participants"
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Find out more about our other research projects"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you’d like to learn more about our work, and how you can collaborate with us, please email research@toynbeehall.org.uk",
+          "text": "Read reflections on the pilot from the London Policy and Strategy Network.",
           "links": [
             {
-              "text": "research@toynbeehall.org.uk",
-              "href": "mailto:research@toynbeehall.org.uk"
+              "text": "Read reflections on the pilot from the London Policy and Strategy Network.",
+              "href": "https://medium.com/@lpsn/participatory-action-research-and-co-producing-east-londons-recovery-3aa2bb0c4485"
             }
           ]
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Subscribe to our monthly e-newsletter and keep up to date with our latest research"
-        },
-        {
-          "type": "paragraph",
-          "text": "Please complete the fields below:"
         }
       ]
+    },
+    {
+      "type": "callout",
+      "align": "center",
+      "heading": "Work with us",
+      "body": "To find out more about our research and how you can collaborate with us, email research@toynbeehall.org.uk or browse our research library.",
+      "link": {
+        "label": "Our research library",
+        "href": "/research/research-library-2/"
+      }
     }
-  ]
+  ],
+  "eyebrow": "Research"
 }

@@ -42,12 +42,8 @@
           "href": "/about-us/our-strategy/"
         },
         {
-          "label": "How we work with local people",
-          "href": "/about-us/how-we-work/"
-        },
-        {
           "label": "Our history",
-          "href": "/about-us/our-history/"
+          "href": "/about-us/#our-history"
         },
         {
           "label": "The Profumo connection",
@@ -108,14 +104,6 @@
           "href": "/free-advice/employment/"
         },
         {
-          "label": "Advice FAQs",
-          "href": "/free-advice/advice-faqs/"
-        },
-        {
-          "label": "General advice",
-          "href": "/general-advice/"
-        },
-        {
           "label": "Macmillan Money and More",
           "href": "/macmillan-benefits-advice/"
         },
@@ -172,10 +160,6 @@
         {
           "label": "Let us Play",
           "href": "/play/"
-        },
-        {
-          "label": "Community-led public art projections",
-          "href": "/community-led-public-art-projections/"
         }
       ]
     },
@@ -304,14 +288,6 @@
           "href": "/donate/"
         },
         {
-          "label": "Donate with PayPal",
-          "href": "/donate-paypal/"
-        },
-        {
-          "label": "Gift Aid declaration",
-          "href": "/gift-aid/"
-        },
-        {
           "label": "Leave a gift in your will",
           "href": "/get-involved/support-us/leave-a-gift-in-your-will/"
         },
@@ -322,10 +298,6 @@
         {
           "label": "Corporate partnerships",
           "href": "/get-involved/corporate-partnerships/"
-        },
-        {
-          "label": "Proms at St Jude’s",
-          "href": "/proms-at-st-judes/"
         },
         {
           "label": "Our commitment to our supporters",

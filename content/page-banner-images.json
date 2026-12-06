@@ -60,8 +60,7 @@
     {
       "paths": [
         "/play",
-        "/research/codesign-wellbeing",
-        "/community-led-public-art-projections"
+        "/research/codesign-wellbeing"
       ],
       "image": {
         "src": "/images/staff/dfa-awards-community-dinner.jpg",
@@ -72,7 +71,6 @@
       "paths": [
         "/get-involved",
         "/donate",
-        "/donate-paypal",
         "/get-involved/corporate-partnerships"
       ],
       "image": {
@@ -119,15 +117,6 @@
     },
     {
       "paths": [
-        "/about-us/how-we-work"
-      ],
-      "image": {
-        "src": "/images/live-site/community-group.jpg",
-        "alt": "People making artwork together around a table"
-      }
-    },
-    {
-      "paths": [
         "/whats-on",
         "/linkage-plus"
       ],
@@ -145,15 +134,6 @@
       "image": {
         "src": "/images/live-site/support.jpg",
         "alt": "Supporters in orange shirts gathered on the steps outside a stone building"
-      }
-    },
-    {
-      "paths": [
-        "/about-us/our-history"
-      ],
-      "image": {
-        "src": "/images/live-site/history.jpg",
-        "alt": "Archival photograph of Bangladeshi community leaders meeting around a table"
       }
     },
     {

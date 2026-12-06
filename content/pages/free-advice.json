@@ -131,10 +131,6 @@
           "href": "/free-advice/employment/"
         },
         {
-          "label": "Advice FAQs",
-          "href": "/free-advice/advice-faqs/"
-        },
-        {
           "label": "Macmillan Money and More",
           "href": "/macmillan-benefits-advice/"
         }
@@ -157,6 +153,46 @@
         {
           "quote": "I can’t thank you enough for your kindness and assistance. I have so much going on in my head at the moment, as well as managing my loved ones fears, that all this paperwork and wondering how I will manage financially is somewhat scary. I wonder if you know how valued you are to all you help?",
           "name": "Toynbee Hall advice client"
+        }
+      ]
+    },
+    {
+      "type": "accordion",
+      "heading": "Frequently asked questions",
+      "items": [
+        {
+          "title": "What does Toynbee Hall do?",
+          "body": "Toynbee Hall is a charity in the East End of London, founded in 1884. We give free advice and support to people across London, and challenge the systems and policies that cause inequality and financial hardship. Our Free Legal Advice Centre is the world’s longest-running free legal advice service."
+        },
+        {
+          "title": "How can you help me?",
+          "body": "We can help with a wide range of problems, from debt and money worries to benefits, housing and employment. Our debt advice takes a personal approach to each case, and our Free Legal Advice Centre’s volunteer lawyers help you understand your rights. Macmillan Money and More offers financial support to people affected by cancer in London."
+        },
+        {
+          "title": "How do I get advice?",
+          "body": "Call our Customer Care Team on 0800 808 5701, 8am to 8pm, 7 days a week, or email advice@toynbeehall.org.uk. We’ll ask a few questions so we understand your situation, then direct you to the right service and adviser."
+        },
+        {
+          "title": "Am I eligible?",
+          "body": "Some services are for particular groups of people. City Advice is for people who live in the City of London, and Macmillan Money and More is for people affected by cancer in London. Each service page explains who it can help. If we can’t help you, we’ll point you to a service that can.",
+          "links": [
+            {
+              "label": "City Advice",
+              "href": "/cityadvice/"
+            },
+            {
+              "label": "Macmillan Money and More",
+              "href": "/macmillan-benefits-advice/"
+            }
+          ]
+        },
+        {
+          "title": "What should I have ready?",
+          "body": "Gather any letters, bills, statements and other paperwork about your problem. It’s better to have too much than too little: the more information your adviser has, the sooner they can get to the heart of the issue. When you call, we can tell you what to bring or send for your appointment."
+        },
+        {
+          "title": "What happens after I’ve spoken to an adviser?",
+          "body": "It depends on your situation, but we’ll keep you up to date with progress. Please tell us about any changes, and be as open and accurate as you can, so we can give the right advice. To follow something up, call 0800 808 5701 or email advice@toynbeehall.org.uk."
         }
       ]
     },

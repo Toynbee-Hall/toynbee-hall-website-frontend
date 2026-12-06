@@ -59,8 +59,34 @@ Where the live pages contradict each other, I didn't guess. Each rewritten page 
 
 ## Not done here
 
-- The 16 pages without a majority decision.
 - Removing anything from the live WordPress site, or its member, plugin and donor data.
 - News posts newer than the October 2026 crawl, which are not in `content/pages/` yet.
 - Testing form submissions and payments, and connecting forms to a backend.
-- **Hidden pages:** a page record with `"hidden": true` is off the site while it is reviewed: it is not built, its address returns Page not found, and it is left out of listings and the sitemap. Remove the flag, and restore any links to it, to publish it again. Hidden now: Volunteer (`/get-involved/volunteer/`, pending review; links removed from the Support Us menu, the footer, Support us, Careers and the visitor sitemap) and Play in Christchurch Gardens (`/whats-on/play-christchurch-gardens/`, activity stopped).
+- **Hidden pages:** a page record with `"hidden": true` is off the site while it is reviewed: it is not built, its address returns Page not found, and it is left out of listings and the sitemap. Remove the flag, and restore any links to it, to publish it again. Hidden now:
+    - Volunteer (`/get-involved/volunteer/`): pending the stakeholder's review. Reviewer notes: show current roles or say plainly none are open, explain how to register interest, drop the job-type filters and keep the FLAC newsletter separate. Links removed from the Support Us menu, the footer, Support us, Careers and the visitor sitemap.
+    - Play in Christchurch Gardens (`/whats-on/play-christchurch-gardens/`): activity stopped.
+    - General Advice (`/general-advice/`): until the service lead confirms the Wednesday civil legal session still runs. Removed from the visitor sitemap.
+    - Community Led Public Art Projections (`/community-led-public-art-projections/`): until communications confirm the call for art is open. If it is, shorten the 13 rules and use a form that doesn't need a Google account. Removed from the Community Centre menu, the visitor sitemap and the projector news article.
+    - Gift Aid Declaration Form (`/gift-aid/`): until Fundraising confirm whether a separate Gift Aid route is used and who receives the forms. The form also needs field labels and a privacy link. Removed from the visitor sitemap.
+    - Proms at St Jude's (`/proms-at-st-judes/`): until Fundraising update it: it still invites people to the 2025 festival (the partner site promotes 2027), links the broken 2022–23 impact report and repeats the donation form three times. Removed from the visitor sitemap.
+
+## Decisions on the 16 split pages (December 2026)
+
+| Page | Decision | What was done |
+|---|---|---|
+| `/about-us/how-we-work/` | Merge into Our strategy | Now the "Local people" chapter of Our strategy; redirects to `/about-us/our-strategy/#local-people`. The "community living room" invitation is left out until confirmed. |
+| `/about-us/our-history/` | Merge into About us | Redirects to `/about-us/#our-history`. Attlee and Beveridge, the archive description and the 140-years film are on About us; the exhibition hours are left out because the exhibition no longer formally runs. |
+| `/about-us/our-team/` | Keep | Trustee biographies copied from the live site. Senior management biographies to follow; the cards already support "Read biography". |
+| `/about-us/our-team/trustees/` | Keep merged | Redirects to the trustees section of Our team. |
+| `/free-advice/advice-faqs/` | Merge into Help and Advice | The questions and preparation tips, updated, are an accordion on `/free-advice/`; the old drop-in times and 020 7392 2953 are removed. |
+| `/general-advice/` | Hide until confirmed | See Hidden pages. |
+| `/community-led-public-art-projections/` | Hide until confirmed | See Hidden pages. |
+| `/research/coproducing-disability-benefits/` | Rewrite | Brand blocks, the two MP briefings linked, policy changes described as proposals, and one route to Take part. The research lead should date the policy context and confirm recruitment. |
+| `/research/kec/` | Rewrite as a finished pilot | Presented as the pilot reported in October 2023, with the London Policy and Strategy Network reflections. |
+| `/events/meeting-room-1-2-3/` | Keep as is | Unchanged. |
+| `/donate-paypal/` | Merge into Donate | Redirects to `/donate/`; PayPal links removed from Donate. Fundraising to confirm whether PayPal is offered. |
+| `/get-involved/support-us/our-commitment-to-our-supporters/` | Rewrite | Clear sections, the four complaint stages as steps, and the missing Fundraising Regulator link. Lizzie and the data protection lead to approve the promises. |
+| `/get-involved/support-us/our-supporters/` | Remove | Redirects to `/support-us/`. |
+| `/gift-aid/` | Hide until confirmed | See Hidden pages. |
+| `/proms-at-st-judes/` | Hide until confirmed | See Hidden pages. |
+| `/get-involved/volunteer/` | Keep hidden for review | See Hidden pages. |

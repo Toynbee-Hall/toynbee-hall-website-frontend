@@ -47,6 +47,10 @@
           "href": "#impact"
         },
         {
+          "label": "Local people",
+          "href": "#local-people"
+        },
+        {
           "label": "Measuring progress",
           "href": "#progress"
         }
@@ -265,6 +269,28 @@
           "body": "Use evidence, partnerships and lived experience to improve services, shape policy and challenge the causes of poverty and inequality."
         }
       ]
+    },
+    {
+      "type": "reportChapter",
+      "id": "local-people",
+      "eyebrow": "How we work with local people",
+      "heading": "Local people shape our work.",
+      "theme": "jade-tint",
+      "paragraphs": [
+        "We take an asset-based approach and believe everyone has something valuable to offer in the fight for a fairer London. What we learn here, we use to influence change across the UK.",
+        "Our research team supports local people to do Participatory Action Research. We start with the experts, people with lived experience, and involve them at every stage, from collecting data to sharing findings with decision-makers.",
+        "Most of our services are shaped by, and delivered with, the people who use them. Where a service is commissioned, we build in paid Community Advocate roles so people using it can tell us and commissioners what could be better.",
+        "We hand over power where we can: local people decide who delivers activities in the Community Centre and commission public art, and our youth programme gives micro grants directly to young people.",
+        "Paid community members meet every candidate for frontline research, policy and community roles, and our trustees include people who have used our services."
+      ],
+      "image": {
+        "src": "/images/live-site/community-group.jpg",
+        "alt": "People making artwork together around a table"
+      },
+      "link": {
+        "label": "See what’s on",
+        "href": "/whats-on/"
+      }
     },
     {
       "type": "reportChapter",

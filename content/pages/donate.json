@@ -67,11 +67,7 @@
       "otherLabel": "Or enter your own amount",
       "giftAid": "If you’re a UK taxpayer, Gift Aid could make your {amount} worth {withGiftAid} to us, at no extra cost to you. You can add it on the next page.",
       "action": "https://www.toynbeehall.org.uk/donate/#donate-form",
-      "note": "You’ll complete your donation securely on the next page.",
-      "secondaryLink": {
-        "label": "Prefer PayPal? Donate with PayPal",
-        "href": "/donate-paypal/"
-      }
+      "note": "You’ll complete your donation securely on the next page."
     },
     {
       "type": "longForm",
@@ -103,7 +99,7 @@
       "type": "cardGrid",
       "heading": "More ways to give",
       "intro": "However you choose to give, we are incredibly grateful for your support.",
-      "columns": 3,
+      "columns": 2,
       "items": [
         {
           "title": "Give by post",
@@ -114,12 +110,6 @@
           "description": "Email or call our fundraising team to make a bank transfer, or to set up a standing order or Direct Debit.",
           "href": "mailto:fundraising@toynbeehall.org.uk",
           "linkLabel": "Email the fundraising team"
-        },
-        {
-          "title": "Donate with PayPal",
-          "description": "Make a one-off donation through PayPal.",
-          "href": "/donate-paypal/",
-          "linkLabel": "Donate with PayPal"
         },
         {
           "title": "Leave a gift in your will",

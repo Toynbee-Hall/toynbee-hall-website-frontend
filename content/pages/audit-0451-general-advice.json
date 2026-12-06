@@ -1,6 +1,7 @@
 {
   "slug": "audit-451-general-advice",
   "route": "/general-advice/",
+  "hidden": true,
   "title": "General Advice",
   "intro": "These sessions are by appointment only.",
   "image": {
