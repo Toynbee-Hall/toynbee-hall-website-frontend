@@ -1,0 +1,61 @@
+{
+  "slug": "news-our-debt-free-advice-partnership-celebrates-four-award-wins-in-2026",
+  "route": "/24/11/2026/our-debt-free-advice-partnership-celebrates-four-award-wins-in-2026/",
+  "title": "Our Debt Free Advice partnership celebrates four award wins in 2026",
+  "intro": "It’s been an incredible year for Debt Free Advice, with four awards recognising the dedication, expertise and innovation behind our work.",
+  "image": {
+    "src": "/wp-content/uploads/2026/11/award-2.jpg",
+    "alt": "Two Debt Free Advice colleagues in black tie holding their Collections & Vulnerability Awards, beside text reading Double award win: Best Vulnerable Customer Support Team and Debt Advice Provider of the Year."
+  },
+  "template": "article",
+  "publishedAt": "2026-11-24",
+  "category": "News",
+  "blocks": [
+    {
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "paragraph",
+          "text": "We’re delighted to have celebrated two double wins at prestigious industry award ceremonies: Credit Strategy’s Collections & Vulnerability Awards 2026 and The UK Contact Centre Forum Awards 2026."
+        },
+        {
+          "type": "paragraph",
+          "text": "At the Credit Strategy Collections & Vulnerability Awards 2026, we were proud to receive:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "🏆 Best Vulnerable Customer Support Team – recognising the incredible work of our Mental Health Crisis Breathing Space team.",
+            "🏆 Debt Advice Provider of the Year – celebrating Debt Free Advice and our partnership delivering free, confidential debt advice across London."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "We were equally delighted to take home two Gold Awards at The UK Contact Centre Forum Awards 2026, winning:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "🏆 Going the Extra Mile",
+            "🏆 Best Use of Technology"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These four awards are a fantastic recognition of the dedication, care and hard work shown by our teams and delivery partners every day. They also celebrate our continued commitment to providing accessible, free and confidential debt advice, supporting people facing financial difficulties and helping them take steps towards a more secure future."
+        },
+        {
+          "type": "paragraph",
+          "text": "A huge congratulations and thank you to everyone across our teams and partnerships who made these achievements possible. We’re incredibly proud of what we’ve accomplished together!"
+        },
+        {
+          "type": "image",
+          "image": {
+            "src": "/wp-content/uploads/2026/11/award-1.jpg",
+            "alt": "Kay Nkumbula and a Debt Free Advice colleague holding UKCCF Awards 2026 Gold Winner trophies and certificates for Going the Extra Mile and Best Use of Technology."
+          }
+        }
+      ]
+    }
+  ]
+}

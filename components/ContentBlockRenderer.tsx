@@ -184,6 +184,7 @@ export default function ContentBlockRenderer({ block, heroHeadingLevel = 1 }: { 
             {image && <MediaFigure image={image} className="service-card-image"/>}{block.numbered && <span className="card-number" aria-hidden="true">{String(i + 1).padStart(2, '0')}</span>}{card.meta && <p className="eyebrow">{card.meta}</p>}
             <h3>{card.href ? <a href={card.href}>{card.title}</a> : card.title}</h3>
             {card.description && <p>{card.description}</p>}
+            {card.more && <details className="card-more"><summary>{card.more.summary}</summary>{card.more.paragraphs.map((p, j) => <p key={j}>{p}</p>)}</details>}
             {card.href && <a className="text-link" href={card.href} aria-label={`${linkLabel}: ${card.title}`}>{linkLabel} <b aria-hidden="true">↗</b></a>}
           </article></li>;
         })}</ul></section>;

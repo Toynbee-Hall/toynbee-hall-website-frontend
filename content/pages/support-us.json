@@ -13,7 +13,7 @@
     {
       "type": "cardGrid",
       "heading": "Ways to support us",
-      "columns": 3,
+      "columns": 2,
       "items": [
         {
           "title": "Donate",
@@ -29,16 +29,6 @@
           "image": {
             "src": "/wp-content/uploads/2022/04/cropped-IMG_20220403_090356-1414x1080-1.jpg",
             "alt": "Toynbee Hall supporters taking part in a sponsored run"
-          }
-        },
-        {
-          "title": "Volunteer",
-          "description": "Find a volunteering opportunity that suits you and make a difference in your community.",
-          "href": "/get-involved/volunteer/",
-          "linkLabel": "Volunteer with us",
-          "image": {
-            "src": "/wp-content/uploads/2024/07/cropped-toynebee-219.jpg",
-            "alt": "A Community Centre volunteer"
           }
         },
         {

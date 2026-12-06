@@ -1,0 +1,91 @@
+{
+  "slug": "news-toynbee-halls-big-give-appeal-support-young-peoples-research",
+  "route": "/24/11/2026/toynbee-halls-big-give-appeal-support-young-peoples-research/",
+  "title": "Toynbee Hall’s Big Give appeal: support young people’s research",
+  "intro": "This December, help Toynbee Hall raise £10,000 to train and support 10 young people to investigate the challenges facing their generation and influence the decisions that shape their futures.",
+  "image": {
+    "src": "/wp-content/uploads/2026/11/Blue_Sky.png",
+    "alt": "Father Christmas pointing beside the words “Have your Christmas donations doubled. 1–8 December” and the Big Give Christmas Challenge logo."
+  },
+  "template": "article",
+  "publishedAt": "2026-11-24",
+  "category": "News",
+  "blocks": [
+    {
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "paragraph",
+          "text": "From midday on Tuesday 1 December to midday on Tuesday 8 December 2026, donations through our Big Give Christmas Challenge campaign can be doubled while match funding lasts."
+        },
+        {
+          "type": "paragraph",
+          "text": "10 young people. £10,000. The power to create change."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "From lived experience to Parliament"
+        },
+        {
+          "type": "paragraph",
+          "text": "What happens when people directly affected by decisions have the opportunity to influence them?"
+        },
+        {
+          "type": "paragraph",
+          "text": "This year, Toynbee Hall worked alongside Disabled people to bring their experiences and expertise into national discussions about welfare payments for Disabled people."
+        },
+        {
+          "type": "paragraph",
+          "text": "Working with Disability Rights UK and the Commission on Social Security, we supported Disabled people to research the issues affecting their communities. These peer researchers helped survey 2,000 Disabled people about their experiences of the social security system."
+        },
+        {
+          "type": "paragraph",
+          "text": "But their work didn’t stop there."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our researchers attended meetings at the Houses of Parliament, where they engaged MPs to help share the survey. They also attended the Labour Party Conference."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is the power of research led by people with lived experience. With the right training, resources and opportunities, people can turn their knowledge into evidence that reaches decision-makers."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Help 10 young people make their voices heard"
+        },
+        {
+          "type": "paragraph",
+          "text": "Now, we want to support 10 young people to do the same."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our Christmas appeal will help provide the training and support they need to investigate the challenges that matter to them, gather evidence and help influence decisions about their futures."
+        },
+        {
+          "type": "paragraph",
+          "text": "By supporting young people to become researchers, we can create opportunities for their experiences and ideas to inform change."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "One donation, twice the difference"
+        },
+        {
+          "type": "paragraph",
+          "text": "For one week, your donation through the Big Give Christmas Challenge can be matched—so £10 could become £20, at no extra cost to you."
+        },
+        {
+          "type": "paragraph",
+          "text": "Save the date: midday on Tuesday 1 December. The campaign closes at midday on Tuesday 8 December, and donations can be doubled while match funding lasts."
+        },
+        {
+          "type": "paragraph",
+          "text": "Together, we can help more young people turn their experiences into evidence for change.Find out how the Big Give Christmas Challenge works in the video below."
+        }
+      ]
+    }
+  ]
+}

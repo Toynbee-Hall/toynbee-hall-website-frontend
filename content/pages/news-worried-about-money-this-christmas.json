@@ -1,0 +1,77 @@
+{
+  "slug": "news-worried-about-money-this-christmas",
+  "route": "/05/11/2026/worried-about-money-this-christmas/",
+  "title": "Worried about money this Christmas?",
+  "intro": "As London’s Christmas lights begin to go on, many people are already worrying about how they’ll afford the weeks ahead.",
+  "image": {
+    "src": "/images/home/news-worried-about-money-christmas.png",
+    "alt": "Two men smiling in front of BBC Broadcasting House, with the BBC Radio London and Toynbee Hall logos and the words Talk Money Week."
+  },
+  "template": "article",
+  "publishedAt": "2026-11-05",
+  "category": "News",
+  "blocks": [
+    {
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "paragraph",
+          "text": "For some of the people supported by Toynbee Hall, making ends meet means juggling two or three jobs alongside caring responsibilities, and still struggling to cover the bills."
+        },
+        {
+          "type": "paragraph",
+          "text": "Speaking on BBC Radio London for Talk Money Week, Toynbee Hall CEO Matt Dronfield highlighted the financial pressures facing households and the free support available through Debt Free Advice, the debt advice service led by Toynbee Hall."
+        },
+        {
+          "type": "paragraph",
+          "text": "Matt also highlighted the work of the British Gas Energy Trust, where he is a trustee, in supporting people struggling with energy bills."
+        },
+        {
+          "type": "paragraph",
+          "text": "His message was clear: you don’t need to wait until you’ve missed a payment to ask for help."
+        },
+        {
+          "type": "paragraph",
+          "text": "To hear the full interview, use the attached: https://www.linkedin.com/feed/update/urn:li:activity:7524015540307136513/",
+          "links": [
+            {
+              "text": "https://www.linkedin.com/feed/update/urn:li:activity:7524015540307136513/",
+              "href": "https://www.linkedin.com/feed/update/urn:li:activity:7524015540307136513/"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you’re managing to pay your bills this month but are worried about how you’ll afford next month, now is the right time to speak to an adviser."
+        },
+        {
+          "type": "paragraph",
+          "text": "Through Debt Free Advice, trained advisers can help you understand your options, check what financial support you may be entitled to and work out practical next steps."
+        },
+        {
+          "type": "paragraph",
+          "text": "The service is completely free, confidential and judgement-free."
+        },
+        {
+          "type": "paragraph",
+          "text": "Get free debt advice"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you’re worried about money, you don’t have to face it alone."
+        },
+        {
+          "type": "list",
+          "items": [
+            "Visit www.debtfreeadvice.com",
+            "Call 0800 808 5700"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "And if you know someone who might be struggling, please share this advice with them. A conversation today could make a real difference tomorrow."
+        }
+      ]
+    }
+  ]
+}

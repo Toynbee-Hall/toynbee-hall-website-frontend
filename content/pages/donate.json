@@ -11,6 +11,69 @@
   },
   "blocks": [
     {
+      "type": "donationForm",
+      "id": "donate-form",
+      "eyebrow": "Donate now",
+      "heading": "Make a donation",
+      "intro": "Choose how much and how often you’d like to give. It only takes a few minutes.",
+      "image": {
+        "src": "/wp-content/uploads/2024/01/cropped-toynebee-6-web-1.jpg",
+        "alt": "Two women helping each other in a LinkAge Plus sewing class"
+      },
+      "frequencies": [
+        {
+          "id": "one-off",
+          "label": "One-off",
+          "legend": "Choose a one-off amount",
+          "submitLabel": "Donate {amount}",
+          "defaultAmount": 22,
+          "amounts": [
+            {
+              "value": 10,
+              "impact": "£10 could provide a data top-up for a young person using only their phone to keep up with their schoolwork."
+            },
+            {
+              "value": 22,
+              "impact": "£22 could help a digital volunteer connect an isolated person to the digital world, from their first online grocery shop to getting medical advice online."
+            },
+            {
+              "value": 80,
+              "impact": "£80 could pay for specialist legal and welfare benefits advice for someone at risk of domestic violence or homelessness."
+            }
+          ]
+        },
+        {
+          "id": "monthly",
+          "label": "Monthly",
+          "legend": "Choose a monthly amount",
+          "submitLabel": "Give {amount} a month",
+          "defaultAmount": 10,
+          "amounts": [
+            {
+              "value": 5,
+              "impact": "£5 a month adds up to £60 a year towards free advice and community activities in Tower Hamlets."
+            },
+            {
+              "value": 10,
+              "impact": "£10 a month could provide a data top-up every month for a young person keeping up with their schoolwork."
+            },
+            {
+              "value": 22,
+              "impact": "£22 a month could help a digital volunteer connect a new isolated person to the digital world every month."
+            }
+          ]
+        }
+      ],
+      "otherLabel": "Or enter your own amount",
+      "giftAid": "If you’re a UK taxpayer, Gift Aid could make your {amount} worth {withGiftAid} to us, at no extra cost to you. You can add it on the next page.",
+      "action": "https://www.toynbeehall.org.uk/donate/#donate-form",
+      "note": "You’ll complete your donation securely on the next page.",
+      "secondaryLink": {
+        "label": "Prefer PayPal? Donate with PayPal",
+        "href": "/donate-paypal/"
+      }
+    },
+    {
       "type": "longForm",
       "sections": [
         {
@@ -31,10 +94,6 @@
           "alt": "Local residents taking part in a seated exercise session in the Toynbee Hall Community Centre"
         },
         {
-          "src": "/wp-content/uploads/2024/01/cropped-toynebee-6-web-1.jpg",
-          "alt": "Two women helping each other in a LinkAge Plus sewing class"
-        },
-        {
           "src": "/wp-content/uploads/2023/07/cropped-cropped-homepage-slider-i-am-looking-for.jpg",
           "alt": "Yesmin speaking during a panel discussion at a Financial Health Exchange event"
         }
@@ -42,16 +101,10 @@
     },
     {
       "type": "cardGrid",
-      "heading": "Ways to donate",
+      "heading": "More ways to give",
       "intro": "However you choose to give, we are incredibly grateful for your support.",
       "columns": 3,
       "items": [
-        {
-          "title": "Donate online",
-          "description": "Make a one-off donation or set up a regular gift online.",
-          "href": "https://www.toynbeehall.org.uk/donate/#donate-form",
-          "linkLabel": "Donate online"
-        },
         {
           "title": "Give by post",
           "description": "Send a cheque or CAF voucher to The Fundraising Team, Toynbee Hall, 28 Commercial Street, London, E1 6LS. Include a note with your details so we can thank you."
@@ -61,24 +114,24 @@
           "description": "Email or call our fundraising team to make a bank transfer, or to set up a standing order or Direct Debit.",
           "href": "mailto:fundraising@toynbeehall.org.uk",
           "linkLabel": "Email the fundraising team"
-        }
-      ]
-    },
-    {
-      "type": "linkList",
-      "heading": "Other ways to give",
-      "items": [
-        {
-          "label": "Donate with PayPal",
-          "href": "/donate-paypal/"
         },
         {
-          "label": "Leave a gift in your will",
-          "href": "/get-involved/support-us/leave-a-gift-in-your-will/"
+          "title": "Donate with PayPal",
+          "description": "Make a one-off donation through PayPal.",
+          "href": "/donate-paypal/",
+          "linkLabel": "Donate with PayPal"
         },
         {
-          "label": "Fundraise for us",
-          "href": "/get-involved/support-us/fundraise-for-us/"
+          "title": "Leave a gift in your will",
+          "description": "Leave your mark for the next 140 years and give people living in the East End an equal chance to thrive.",
+          "href": "/get-involved/support-us/leave-a-gift-in-your-will/",
+          "linkLabel": "Leave a gift in your will"
+        },
+        {
+          "title": "Fundraise for us",
+          "description": "From hosting a coffee morning to running a marathon, we can support you to fundraise for people facing injustice and inequality.",
+          "href": "/get-involved/support-us/fundraise-for-us/",
+          "linkLabel": "Fundraise for us"
         }
       ]
     },
@@ -93,6 +146,16 @@
           "address": "The Fundraising Team, Toynbee Hall, 28 Commercial Street, London, E1 6LS"
         }
       ]
+    },
+    {
+      "type": "donationAppeal",
+      "eyebrow": "Make change happen",
+      "heading": "Help us create a fairer future",
+      "body": "With your support, we can work towards a future with an end to poverty, injustice and inequality.",
+      "primaryLink": {
+        "label": "Donate now",
+        "href": "#donate-form"
+      }
     },
     {
       "type": "infoPanel",

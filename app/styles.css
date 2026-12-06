@@ -1183,3 +1183,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 /* Map block on standard pages */
 .map-block address { font-style: normal; }
 .map-block iframe { display: block; width: 100%; aspect-ratio: 16 / 10; margin-block: 16px; border: 1px solid var(--border); }
+
+/* Longer card text, such as a biography, folded under a summary button */
+.card-more summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--navy); font-weight: 500; cursor: pointer; }
+.card-more p { margin-top: 8px; }
+/* A mouse can drag the timeline cards; snapping waits until the drag ends */
+@media (pointer: fine) { .timeline-track { cursor: grab; } }
+.timeline-track.is-dragging { cursor: grabbing; scroll-snap-type: none; user-select: none; }

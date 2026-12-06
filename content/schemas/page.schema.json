@@ -391,6 +391,26 @@
                       },
                       "meta": {
                         "type": "string"
+                      },
+                      "more": {
+                        "type": "object",
+                        "required": [
+                          "summary",
+                          "paragraphs"
+                        ],
+                        "properties": {
+                          "summary": {
+                            "type": "string"
+                          },
+                          "paragraphs": {
+                            "type": "array",
+                            "minItems": 1,
+                            "items": {
+                              "type": "string"
+                            }
+                          }
+                        },
+                        "additionalProperties": false
                       }
                     },
                     "additionalProperties": false
@@ -488,6 +508,26 @@
                   },
                   "meta": {
                     "type": "string"
+                  },
+                  "more": {
+                    "type": "object",
+                    "required": [
+                      "summary",
+                      "paragraphs"
+                    ],
+                    "properties": {
+                      "summary": {
+                        "type": "string"
+                      },
+                      "paragraphs": {
+                        "type": "array",
+                        "minItems": 1,
+                        "items": {
+                          "type": "string"
+                        }
+                      }
+                    },
+                    "additionalProperties": false
                   }
                 },
                 "additionalProperties": false
@@ -1400,6 +1440,109 @@
           "type": "object",
           "required": [
             "type",
+            "heading",
+            "frequencies",
+            "action"
+          ],
+          "properties": {
+            "type": {
+              "const": "donationForm"
+            },
+            "id": {
+              "type": "string"
+            },
+            "eyebrow": {
+              "type": "string"
+            },
+            "heading": {
+              "type": "string"
+            },
+            "intro": {
+              "type": "string"
+            },
+            "image": {
+              "$ref": "#/$defs/media"
+            },
+            "frequencies": {
+              "type": "array",
+              "minItems": 1,
+              "maxItems": 2,
+              "items": {
+                "type": "object",
+                "required": [
+                  "id",
+                  "label",
+                  "submitLabel",
+                  "amounts"
+                ],
+                "properties": {
+                  "id": {
+                    "type": "string",
+                    "pattern": "^[a-z-]+$"
+                  },
+                  "label": {
+                    "type": "string"
+                  },
+                  "legend": {
+                    "type": "string"
+                  },
+                  "submitLabel": {
+                    "type": "string",
+                    "description": "Button text; {amount} is replaced by the chosen amount."
+                  },
+                  "defaultAmount": {
+                    "type": "number",
+                    "minimum": 1
+                  },
+                  "amounts": {
+                    "type": "array",
+                    "minItems": 2,
+                    "maxItems": 4,
+                    "items": {
+                      "type": "object",
+                      "required": [
+                        "value"
+                      ],
+                      "properties": {
+                        "value": {
+                          "type": "number",
+                          "minimum": 1
+                        },
+                        "impact": {
+                          "type": "string"
+                        }
+                      },
+                      "additionalProperties": false
+                    }
+                  }
+                },
+                "additionalProperties": false
+              }
+            },
+            "otherLabel": {
+              "type": "string"
+            },
+            "giftAid": {
+              "type": "string",
+              "description": "Shown under the amounts; {amount} and {withGiftAid} are replaced."
+            },
+            "action": {
+              "type": "string",
+              "description": "The secure payment page; amount and frequency are added as query parameters."
+            },
+            "note": {
+              "type": "string"
+            },
+            "secondaryLink": {
+              "$ref": "#/$defs/link"
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
             "items"
           ],
           "properties": {
@@ -2014,6 +2157,10 @@
         "noindex": {
           "type": "boolean",
           "description": "Keep this page out of search results and the sitemaps, for example a form completion step."
+        },
+        "hidden": {
+          "type": "boolean",
+          "description": "Take the page off the site while it is reviewed: not built, not listed and not in the sitemap."
         }
       },
       "additionalProperties": false
@@ -2073,6 +2220,10 @@
         "noindex": {
           "type": "boolean",
           "description": "Keep this page out of search results and the sitemaps, for example a form completion step."
+        },
+        "hidden": {
+          "type": "boolean",
+          "description": "Take the page off the site while it is reviewed: not built, not listed and not in the sitemap."
         }
       },
       "additionalProperties": false
@@ -2134,6 +2285,10 @@
         "noindex": {
           "type": "boolean",
           "description": "Keep this page out of search results and the sitemaps, for example a form completion step."
+        },
+        "hidden": {
+          "type": "boolean",
+          "description": "Take the page off the site while it is reviewed: not built, not listed and not in the sitemap."
         }
       },
       "additionalProperties": false
@@ -2198,6 +2353,10 @@
         "noindex": {
           "type": "boolean",
           "description": "Keep this page out of search results and the sitemaps, for example a form completion step."
+        },
+        "hidden": {
+          "type": "boolean",
+          "description": "Take the page off the site while it is reviewed: not built, not listed and not in the sitemap."
         }
       },
       "additionalProperties": false
@@ -2264,6 +2423,10 @@
         "noindex": {
           "type": "boolean",
           "description": "Keep this page out of search results and the sitemaps, for example a form completion step."
+        },
+        "hidden": {
+          "type": "boolean",
+          "description": "Take the page off the site while it is reviewed: not built, not listed and not in the sitemap."
         }
       },
       "additionalProperties": false
@@ -2330,6 +2493,10 @@
         "noindex": {
           "type": "boolean",
           "description": "Keep this page out of search results and the sitemaps, for example a form completion step."
+        },
+        "hidden": {
+          "type": "boolean",
+          "description": "Take the page off the site while it is reviewed: not built, not listed and not in the sitemap."
         }
       },
       "additionalProperties": false

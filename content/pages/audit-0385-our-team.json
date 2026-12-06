@@ -69,6 +69,12 @@
             "src": "/wp-content/uploads/2024/03/cropped-Picture7.jpg",
             "alt": "Headshot of Alice Gac, Chair of Toynbee Hall",
             "focalPoint": "50% 25%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Alice is a senior insurance professional, chartered accountant, former Managing Director and former Head of Risk, Resilience & Response for Lloyd’s of London, with experience across financial services and education sectors in the UK and internationally. Alice is both a finance and risk professional and held a number of board positions including Finance Director and Chief Underwriting Officer. Alice regularly sits as panel member to hear School Admission Appeals for both Southwark Education Commission and Wandsworth Borough Council. She has also been a volunteer teacher for 10 years and delivers financial literacy training to primary schools in Tower Hamlets through The Switch."
+            ]
           }
         },
         {
@@ -78,6 +84,12 @@
             "src": "/wp-content/uploads/2026/03/cropped-Thomas-headshot26-scaled-1.jpg",
             "alt": "Headshot of Thomas Nowacki, Deputy Chair of Toynbee Hall",
             "focalPoint": "50% 25%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Thomas has lived close to Toynbee Hall for many years. He is an operational risk manager, with over 25 years’ experience in identifying and managing risks in technology and operations across global organisations, mainly in finance. He has worked for UBS since 2011 and has supported several local nonprofit arts organisations."
+            ]
           }
         },
         {
@@ -87,6 +99,12 @@
             "src": "/wp-content/uploads/2021/02/cropped-cropped-Sam-Thomas-150-x-172.png",
             "alt": "Headshot of Sam Thomas, a trustee of Toynbee Hall",
             "focalPoint": "50% 25%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Sam is a senior research fellow at the Institute for Social Policy, Housing and Equalities Research (I-SPHERE) at Heriot-Watt University. In previous roles, he managed major grant funding programmes at the Health Foundation and led policy work for the Making Every Adult Matter coalition, working across the national charities Clinks, Mind, and Homeless Link to address multiple disadvantage."
+            ]
           }
         },
         {
@@ -96,6 +114,12 @@
             "src": "/wp-content/uploads/2024/03/cropped-Picture8.png",
             "alt": "Headshot of Yu-Shan Chiu, a trustee of Toynbee Hall",
             "focalPoint": "50% 25%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Yu-Shan is a resident of Tower Hamlets and a social impact consultant at The Social Investment Consultancy. In this capacity, Yu-Shan has supported 30+ clients on impact evaluation, business development, and diversity, equity and inclusion. She focuses on social issues such as poverty, social mobility, racial justice, and arts and culture. Prior to her current role Yu-Shan was a consultant in the Social Innovation department at KPMG."
+            ]
           }
         },
         {
@@ -105,6 +129,12 @@
             "src": "/wp-content/uploads/2024/06/cropped-Damola-Olaleye.jpg",
             "alt": "Headshot of Damola Olaleye, a trustee of Toynbee Hall",
             "focalPoint": "50% 25%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Damola is a human resources professional committed to helping people become the best version of themselves and helping leaders move the dial in ensuring positive and empowering work environments. She has a breadth of experience in learning and talent management, performance and reward, risk and governance, project planning, HR communications, driving employee engagement. She is an associate member of the Chartered Institute of Personnel Development and volunteers at her local CIPD branch. She is very keen on social justice issues."
+            ]
           }
         },
         {
@@ -114,33 +144,60 @@
             "src": "/wp-content/uploads/2024/06/cropped-Liam-Keogh.jpg",
             "alt": "Headshot of Liam Keogh, a trustee of Toynbee Hall",
             "focalPoint": "50% 25%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Liam Keogh is a business leader, entrepreneur, investor, advisor and communications, marketing and PR specialist with a deep connection to East London. He was educated and lives in the area and has always based his businesses in that part of the capital."
+            ]
           }
         },
         {
-          "title": "Claire",
+          "title": "Claire Collins",
           "meta": "Trustee",
           "image": {
             "src": "/wp-content/uploads/2026/03/cropped-Claire-headshot26-scaled-1.jpg",
-            "alt": "Headshot of Claire, a trustee of Toynbee Hall",
+            "alt": "Headshot of Claire Collins, a trustee of Toynbee Hall",
             "focalPoint": "50% 25%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Claire has worked in the Further Education sector in London for 21 years. Since 2016 she has been Group Director HR & Organisational Development, where she has led on EDI initiatives and consultations on pay and reward."
+            ]
           }
         },
         {
-          "title": "Nicholas",
+          "title": "Nicholas Bowman-Scargill",
           "meta": "Trustee",
           "image": {
             "src": "/wp-content/uploads/2026/03/cropped-Trustee-Nicholas.jpg",
-            "alt": "Headshot of Nicholas, a trustee of Toynbee Hall",
+            "alt": "Headshot of Nicholas Bowman-Scargill, a trustee of Toynbee Hall",
             "focalPoint": "50% 25%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Nicholas is an entrepreneur, business owner and industry leader in the UK's manufacturing, watch making and luxury goods sectors. In 2016, he revived Fears Watches, which is one of Britain's oldest and most successful watch makers.",
+              "He has significant experience in brand building, manufacturing, investment fundraising, and company leadership as well as importing and exporting, which he has used to sell products domestically and internationally."
+            ]
           }
         },
         {
-          "title": "Luis",
+          "title": "Luis Hui",
           "meta": "Trustee",
           "image": {
             "src": "/wp-content/uploads/2026/03/cropped-Trustee-Luis.png",
-            "alt": "Headshot of Luis, a trustee of Toynbee Hall",
+            "alt": "Headshot of Luis Hui, a trustee of Toynbee Hall",
             "focalPoint": "50% 25%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Luis has lived in London for over 20 years and lived in Tower Hamlets for five years.",
+              "Luis brings over 20 years’ experience in governance, finance and strategy across private, public and charitable organisations. Luis has served on and chaired multi-sector boards, overseeing complex risk, audit and compliance matters and multi-million-pound budgets.",
+              "Other relevant experience includes being President of the Rotary Club of London and member of the Court of a City livery Company."
+            ]
           }
         },
         {
@@ -150,15 +207,28 @@
             "src": "/wp-content/uploads/2026/05/cropped-Camile-Claros-scaled-1.jpg",
             "alt": "Headshot of Camile Claros, a trustee of Toynbee Hall",
             "focalPoint": "50% 25%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Camile is a policy professional with experience in research, advocacy and policy influencing within the voluntary and community sector. She previously led the policy workstream at the Lancet Countdown on Health and Climate Change, where she developed organisational strategy, built cross-sector partnerships and strengthened policy impact.",
+              "With an academic background in Gender Studies and experience advocating alongside First Nations and migrant communities, Camile is now based in Tower Hamlets. She is committed to advancing equity, inclusion and community-led change, aligning closely with Toynbee Hall’s mission and values."
+            ]
           }
         },
         {
-          "title": "Kubi",
+          "title": "Kubi Ayandipo",
           "meta": "Trustee",
           "image": {
             "src": "/wp-content/uploads/2026/03/cropped-cropped-Kubi-002-scaled-1.jpg",
-            "alt": "Headshot of Kubi, a trustee of Toynbee Hall",
+            "alt": "Headshot of Kubi Ayandipo, a trustee of Toynbee Hall",
             "focalPoint": "50% 25%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Kubi is a long term resident of Tower Hamlets and was previously a Treasurer of her children’s Parent and Teacher’s Association. She has a strong interest in organisations focused on empowerment, sustainability and long-term social impact."
+            ]
           }
         }
       ]

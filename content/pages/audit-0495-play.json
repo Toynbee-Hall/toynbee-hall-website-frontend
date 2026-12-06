@@ -3,7 +3,7 @@
   "route": "/play/",
   "title": "Let us Play",
   "eyebrow": "Community Centre",
-  "intro": "Let us Play is a free play programme for children and their families at Toynbee Hall, outdoors in all weathers and indoors too. Everyone is welcome.",
+  "intro": "Let us Play is a free play programme for children and their families at Toynbee Hall. Everyone is welcome.",
   "template": "brand",
   "image": {
     "src": "/wp-content/uploads/2024/06/WhatsApp-Image-2023-11-27-at-10.49.26-6.jpeg",
@@ -29,19 +29,6 @@
       ]
     },
     {
-      "type": "imageGallery",
-      "images": [
-        {
-          "src": "/wp-content/uploads/2024/06/WhatsApp-Image-2023-11-27-at-10.49.26-6.jpeg",
-          "alt": "Families taking part in a Let us Play session"
-        },
-        {
-          "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2024/06/cropped-cropped-IMG-20231127-WA0040-e1719500382763.jpg",
-          "alt": "A child drawing with chalk on the courtyard floor"
-        }
-      ]
-    },
-    {
       "type": "relatedContent",
       "heading": "Play sessions",
       "items": [
@@ -49,11 +36,6 @@
           "title": "Play Art Club",
           "href": "/whats-on/play-art-club/",
           "summary": "Free art club for children and their families at Toynbee Hall, 28 Commercial Street. Wednesdays, 4pm to 6pm."
-        },
-        {
-          "title": "Play in Christchurch Gardens",
-          "href": "/whats-on/play-christchurch-gardens/",
-          "summary": "Free outdoor play for children and their families in Christchurch Gardens, Commercial Street, E1 6LY. Wednesdays, 3:30pm to 5pm."
         }
       ]
     },

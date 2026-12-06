@@ -5,6 +5,7 @@ import HeroVideo from './HeroVideo';
 import InlineLinks from './InlineLinks';
 import CountUp from './CountUp';
 import ChangeModel from './ChangeModel';
+import DonationForm from './DonationForm';
 import HorizontalScroller from './HorizontalScroller';
 import ReportContents from './ReportContents';
 
@@ -200,6 +201,7 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
           {card.meta && <Label>{card.meta}</Label>}
           <h3>{card.href ? <a href={card.href}>{card.title}</a> : card.title}</h3>
           {card.description && <p>{card.description}</p>}
+          {card.more && <details className="bi-card-more"><summary>{card.more.summary}<span className="bi-visually-hidden">: {card.title}</span></summary>{card.more.paragraphs.map((p, j) => <p key={j}>{p}</p>)}</details>}
           {card.href && <span className="bi-card-link" aria-hidden="true">{linkLabel}</span>}
         </article>;
       });
@@ -460,6 +462,9 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
         {block.impact && <p className="bi-appeal-impact">{block.impact}</p>}
         <div className="bi-actions"><Button link={block.primaryLink} variant="white"/>{block.secondaryLink && <TextLink link={block.secondaryLink}/>}</div>
       </section>;
+
+    case 'donationForm':
+      return <DonationForm block={block}/>;
 
     case 'newsletterSignup': {
       const id = `bi-signup-${slugify(block.heading)}`;

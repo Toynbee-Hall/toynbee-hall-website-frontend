@@ -1,0 +1,43 @@
+{
+  "slug": "news-toynbee-hall-receives-double-recognition-at-the-national-charity-awards-2026",
+  "route": "/24/11/2026/toynbee-hall-receives-double-recognition-at-the-national-charity-awards-2026/",
+  "title": "Toynbee Hall receives double recognition at the National Charity Awards 2026",
+  "intro": "We’re delighted to share more fantastic news for Toynbee Hall, having received Highly Commended recognition in two categories at the National Charity Today Awards™ 2026, held in Peterborough.",
+  "image": {
+    "src": "/wp-content/uploads/2026/11/award-3.jpg",
+    "alt": "Two Toynbee Hall colleagues holding National Charity Awards trophies, beside text reading Highly Commended: UK Charity of the Year and Technology for Good Award."
+  },
+  "template": "article",
+  "publishedAt": "2026-11-24",
+  "category": "News",
+  "blocks": [
+    {
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "paragraph",
+          "text": "The two categories were:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "🏆 UK Charity of the Year",
+            "🏆 Technology for Good Award"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "This double recognition is a wonderful achievement and reflects the dedication, innovation and commitment of our teams and partners."
+        },
+        {
+          "type": "paragraph",
+          "text": "At Toynbee Hall, we’re proud of the work we do to support people and communities, and these awards recognise the collective effort that goes into making a positive difference every day."
+        },
+        {
+          "type": "paragraph",
+          "text": "A huge thank you to everyone who contributes to our work and helps make our achievements possible. Congratulations also to all the winners and finalists at this year’s awards!"
+        }
+      ]
+    }
+  ]
+}

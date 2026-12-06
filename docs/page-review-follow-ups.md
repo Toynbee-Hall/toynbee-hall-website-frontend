@@ -63,3 +63,4 @@ Where the live pages contradict each other, I didn't guess. Each rewritten page 
 - Removing anything from the live WordPress site, or its member, plugin and donor data.
 - News posts newer than the October 2026 crawl, which are not in `content/pages/` yet.
 - Testing form submissions and payments, and connecting forms to a backend.
+- **Hidden pages:** a page record with `"hidden": true` is off the site while it is reviewed: it is not built, its address returns Page not found, and it is left out of listings and the sitemap. Remove the flag, and restore any links to it, to publish it again. Hidden now: Volunteer (`/get-involved/volunteer/`, pending review; links removed from the Support Us menu, the footer, Support us, Careers and the visitor sitemap) and Play in Christchurch Gardens (`/whats-on/play-christchurch-gardens/`, activity stopped).

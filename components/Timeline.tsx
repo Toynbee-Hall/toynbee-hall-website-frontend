@@ -1,7 +1,7 @@
 'use client';
 
 import { useCallback, useEffect, useRef, useState } from 'react';
-import type { KeyboardEvent } from 'react';
+import type { KeyboardEvent, MouseEvent, PointerEvent } from 'react';
 import type { TimelineBlock } from '../content/types';
 
 const slugify = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -16,7 +16,7 @@ type Props = {
 };
 
 /*
- * A horizontal timeline of milestones. People can swipe or scroll the cards, choose a year,
+ * A horizontal timeline of milestones. People can swipe, scroll or drag the cards with a mouse, choose a year,
  * use the previous and next buttons, or use the arrow, Home and End keys on the card rail.
  * Without JavaScript it is still a scrollable list of every milestone.
  */
@@ -77,6 +77,43 @@ export default function Timeline({ block, className = '', headingClassName = '',
 
   useEffect(() => () => clearTimeout(settle.current), []);
 
+  /* Mouse drag: touch screens and trackpads already scroll the rail, so a mouse can drag it too, settling on the nearest card */
+  const drag = useRef<{ x: number; left: number; moved: boolean } | null>(null);
+  const dragged = useRef(false);
+  const onPointerDown = (event: PointerEvent<HTMLOListElement>) => {
+    const rail = track.current;
+    if (event.pointerType !== 'mouse' || event.button !== 0 || !rail) return;
+    drag.current = { x: event.clientX, left: rail.scrollLeft, moved: false };
+    dragged.current = false;
+  };
+  const onPointerMove = (event: PointerEvent<HTMLOListElement>) => {
+    const rail = track.current, state = drag.current;
+    if (!rail || !state) return;
+    const distance = event.clientX - state.x;
+    if (!state.moved && Math.abs(distance) < 6) return;
+    if (!state.moved) { state.moved = true; rail.setPointerCapture(event.pointerId); rail.classList.add('is-dragging'); }
+    rail.scrollLeft = state.left - distance;
+  };
+  const onPointerUp = (event: PointerEvent<HTMLOListElement>) => {
+    const rail = track.current, state = drag.current;
+    drag.current = null;
+    if (!rail || !state?.moved) return;
+    dragged.current = true;
+    rail.classList.remove('is-dragging');
+    if (rail.hasPointerCapture(event.pointerId)) rail.releasePointerCapture(event.pointerId);
+    /* Move on a card when the drag went far enough that way, otherwise settle back */
+    const distance = event.clientX - state.x;
+    let nearest = 0;
+    cards().forEach((_, i) => { if (Math.abs(rail.scrollLeft - offsetOf(i)) < Math.abs(rail.scrollLeft - offsetOf(nearest))) nearest = i; });
+    const from = cards().findIndex((_, i) => offsetOf(i) >= state.left - 1);
+    const target = nearest === from && Math.abs(distance) > 60 ? from + (distance < 0 ? 1 : -1) : nearest;
+    goTo(Math.min(count - 1, Math.max(0, target)));
+  };
+  /* A drag should not also count as a click on anything in the card */
+  const onClickCapture = (event: MouseEvent<HTMLOListElement>) => {
+    if (dragged.current) { event.preventDefault(); event.stopPropagation(); dragged.current = false; }
+  };
+
   const onKeyDown = (event: KeyboardEvent<HTMLOListElement>) => {
     const destinations: Record<string, number> = { ArrowLeft: current - 1, ArrowRight: current + 1, Home: 0, End: count - 1 };
     if (!(event.key in destinations)) return;
@@ -97,7 +134,7 @@ export default function Timeline({ block, className = '', headingClassName = '',
       {dates.map(({ date, first }) => <button type="button" key={date} aria-pressed={block.items[current]?.date === date} aria-controls={`${baseId}-track`} onClick={() => goTo(first)}>{date}</button>)}
     </div>
 
-    <ol className="timeline-track" id={`${baseId}-track`} ref={track} tabIndex={0} aria-label={`${block.heading}: use the arrow keys to move between milestones`} onScroll={onScroll} onKeyDown={onKeyDown}>
+    <ol className="timeline-track" id={`${baseId}-track`} ref={track} tabIndex={0} aria-label={`${block.heading}: use the arrow keys to move between milestones`} onScroll={onScroll} onKeyDown={onKeyDown} onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp} onPointerCancel={onPointerUp} onClickCapture={onClickCapture} onDragStart={event => event.preventDefault()}>
       {block.items.map((item, i) => <li key={`${item.date}-${i}`} className={i === current ? 'is-current' : undefined} aria-current={i === current ? 'step' : undefined}>
         <article>
           {item.image && <figure className="timeline-media"><img src={item.image.src} alt={item.image.alt} loading="lazy"/>{(item.image.caption || item.image.credit) && <figcaption>{item.image.caption}{item.image.caption && item.image.credit && ' · '}{item.image.credit}</figcaption>}</figure>}

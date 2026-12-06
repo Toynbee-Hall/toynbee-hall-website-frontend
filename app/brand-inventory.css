@@ -1117,3 +1117,59 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
   .bi-model-centre h3 { font-size: 22px; }
   .bi-model-ready .bi-model-centre p { display: none; }
 }
+
+/* Donation form: a photo beside a quick "Donate now" panel in an orange tint frame (after Breast Cancer Now's donate page).
+   One-off or monthly, suggested amounts with an impact line each, your own amount, Gift Aid, then on to the payment page. */
+.bi-donate { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: clamp(10px, 1.4vw, 16px); padding: clamp(10px, 1.4vw, 16px); background: var(--bi-orange-tint); scroll-margin-top: calc(var(--header-offset, 72px) + 24px); }
+.bi-donate:not(:has(.bi-donate-media)) { grid-template-columns: minmax(0, 640px); justify-content: center; }
+.bi-donate-media { position: relative; min-height: 360px; margin: 0; }
+.bi-donate-media img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+.bi-donate-panel { display: grid; align-content: start; gap: 20px; padding: clamp(24px, 3.4vw, 44px); background: var(--bi-white); }
+.bi-donate-panel .bi-heading { margin-bottom: 0; }
+.bi-donate-panel .bi-label { margin-bottom: -12px; }
+.bi-donate-intro { color: var(--deep-slate); font-size: 18px; }
+.bi-donate fieldset { min-width: 0; margin: 0; padding: 0; border: 0; }
+.bi-donate :is(.bi-donate-toggle, .bi-donate-options) input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.bi-donate :is(.bi-donate-toggle, .bi-donate-options) label { display: flex; align-items: center; justify-content: center; cursor: pointer; transition: background-color .15s, color .15s; }
+.bi-donate :is(.bi-donate-toggle, .bi-donate-options) input:focus-visible + label { outline: 3px solid var(--bi-navy); outline-offset: 3px; }
+.bi-donate-toggle { display: grid; grid-auto-columns: minmax(0, 1fr); grid-auto-flow: column; gap: 4px; padding: 4px; background: var(--bi-blue-tint); }
+.bi-donate-toggle label { min-height: 44px; color: var(--bi-navy); font-weight: 500; }
+.bi-donate-toggle input:checked + label { background: var(--bi-navy); color: var(--bi-white); }
+.bi-donate-toggle label:hover { background: var(--bi-white); }
+.bi-donate-toggle input:checked + label:hover { background: var(--bi-navy); }
+.bi-donate-legend { margin-bottom: 10px; padding: 0; color: var(--bi-navy); font-weight: 500; }
+.bi-donate-options { display: grid; grid-template-columns: repeat(auto-fit, minmax(72px, 1fr)); gap: 10px; }
+.bi-donate-options label { min-height: 56px; border: 1px solid var(--bi-navy); color: var(--bi-navy); font-size: 22px; font-weight: 500; }
+.bi-donate-options label:hover { background: var(--bi-blue-tint); }
+.bi-donate-options input:checked + label { border-color: var(--bi-navy); background: var(--bi-navy); color: var(--bi-white); }
+.bi-donate-other { display: grid; gap: 6px; margin-top: 14px; }
+.bi-donate-other > label { color: var(--deep-slate); font-size: 15px; }
+.bi-donate-pound { display: flex; align-items: center; min-height: 52px; border: 1px solid var(--bi-grey); background: var(--bi-white); }
+.bi-donate-other-active .bi-donate-pound { border-color: var(--bi-navy); box-shadow: inset 0 0 0 1px var(--bi-navy); }
+.bi-donate-pound > span { padding-left: 14px; color: var(--bi-navy); font-size: 20px; }
+.bi-donate-pound input { flex: 1; min-width: 0; min-height: 50px; padding: 8px 12px 8px 6px; border: 0; background: transparent; color: var(--deep-slate); font: inherit; font-size: 20px; }
+.bi-donate-pound:has(input:focus-visible) { outline: 3px solid var(--bi-navy); outline-offset: 3px; }
+.bi .bi-donate-pound input:focus-visible { outline: 0; }
+.bi-donate-error { color: var(--deep-slate); font-size: 15px; }
+.bi-donate-error::before { margin-right: 6px; color: var(--bi-orange); content: '!'; font-weight: 500; }
+.bi-donate-impact { display: grid; gap: 8px; }
+.bi-donate-impact:empty { display: none; }
+.bi-donate-impact p { padding: 14px 16px; border-left: 4px solid var(--bi-orange); background: var(--bi-orange-tint); color: var(--deep-slate); }
+.bi-donate-impact .bi-donate-giftaid { padding-block: 0; border-left-color: var(--bi-jade); background: none; font-size: 15px; }
+/* Matches the header Donate button: orange with white SemiBold text, set large so it keeps its contrast */
+.bi-donate-submit { display: flex; align-items: center; justify-content: center; width: 100%; min-height: 56px; padding: 12px 22px; border: 0; background: var(--bi-orange); color: var(--bi-white); font: inherit; font-size: 20px; font-weight: 600; cursor: pointer; }
+.bi-donate-submit:hover { background: var(--deep-slate); }
+.bi-donate-note { color: var(--deep-slate); font-size: 15px; }
+.bi-donate-note a { color: var(--bi-navy); }
+@media (max-width: 900px) {
+  .bi-donate { grid-template-columns: minmax(0, 1fr); }
+  .bi-donate-media { min-height: 0; aspect-ratio: 16 / 9; }
+}
+
+/* Longer card text, such as a trustee biography, folded under a summary button */
+.bi-card-more { width: 100%; margin-top: auto; padding-top: 8px; }
+.bi-card-more summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--bi-navy); font-weight: 600; cursor: pointer; list-style: none; }
+.bi-card-more summary::-webkit-details-marker { display: none; }
+.bi-card-more summary::after { width: 10px; height: 10px; margin-left: 12px; border-right: 2px solid var(--bi-orange); border-bottom: 2px solid var(--bi-orange); content: ''; transform: translateY(-3px) rotate(45deg); transition: transform .2s; }
+.bi-card-more[open] summary::after { transform: translateY(2px) rotate(225deg); }
+.bi-card-more p { margin-top: 10px; color: var(--deep-slate); font-size: 16px; }

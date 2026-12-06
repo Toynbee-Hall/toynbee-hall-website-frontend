@@ -2,6 +2,7 @@
   "slug": "audit-461-volunteer",
   "route": "/get-involved/volunteer/",
   "title": "Volunteer",
+  "hidden": true,
   "intro": "Toynbee Hall was founded on the principles of volunteering, and we have been proudly placing volunteers at the heart of our work for over 130 years.",
   "image": {
     "src": "/images/live-site/support.jpg",

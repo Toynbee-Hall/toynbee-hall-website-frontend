@@ -53,7 +53,8 @@ export type CardGridBlock = {
   layout?: 'scroll';
   /** Brand pages: centre the heading and intro above the cards */
   align?: 'center';
-  items: { title: string; description?: string; href?: string; linkLabel?: string; theme?: TintTheme; image?: Media; meta?: string }[];
+  /** `more`: longer text, such as a biography, folded away under a summary button (for cards without a link) */
+  items: { title: string; description?: string; href?: string; linkLabel?: string; theme?: TintTheme; image?: Media; meta?: string; more?: { summary: string; paragraphs: string[] } }[];
 };
 export type SplitBannerBlock = {
   type: 'splitBanner'; eyebrow?: string; heading: string; body?: string; image: Media;
@@ -109,6 +110,16 @@ export type AccordionBlock = { type: 'accordion'; heading?: string; items: { tit
 export type DonationAppealBlock = {
   type: 'donationAppeal'; eyebrow?: string; heading: string; body: string; impact?: string;
   primaryLink: Link; secondaryLink?: Link;
+};
+/**
+ * A quick donation panel: one-off or monthly, suggested amounts with an impact line each, your own amount and Gift Aid.
+ * `action` is the secure payment page; the chosen `amount` and `frequency` are added to its address.
+ * In `submitLabel` and `giftAid`, {amount} is the chosen amount and {withGiftAid} that amount plus 25%.
+ */
+export type DonationFormBlock = {
+  type: 'donationForm'; id?: string; eyebrow?: string; heading: string; intro?: string; image?: Media;
+  frequencies: { id: string; label: string; legend?: string; submitLabel: string; defaultAmount?: number; amounts: { value: number; impact?: string }[] }[];
+  otherLabel?: string; giftAid?: string; action: string; note?: string; secondaryLink?: Link;
 };
 /** Milestones on a horizontal, swipeable timeline. `dateTime` is a machine-readable year for single dates. */
 export type TimelineBlock = {
@@ -172,10 +183,13 @@ export type ContentBlock =
   | CardGridBlock | StatementBlock | NewsListBlock | ImageTextBlock | NewsletterSignupBlock
   | LogoGridBlock | EnquiryFormBlock | GalleryBlock | ImpactStatsBlock | StepsBlock | InfoPanelBlock
   | ContactRoutesBlock | ScheduleBlock | ResourceListBlock | AccordionBlock
-  | DonationAppealBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | ChangeModelBlock;
+  | DonationAppealBlock | DonationFormBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | ChangeModelBlock;
 
-/** Fields shared by every page record. `noindex` keeps a page (such as a form completion step) out of search results and the sitemaps. */
-export type PageMeta = { noindex?: boolean };
+/**
+ * Fields shared by every page record. `noindex` keeps a page (such as a form completion step) out of search results and the sitemaps.
+ * `hidden` takes a page off the site while it is being reviewed: it is not built, its address returns Page not found, and listings and the sitemap leave it out.
+ */
+export type PageMeta = { noindex?: boolean; hidden?: boolean };
 
 export type StandardPageContent = PageMeta & {
   template?: 'standard'; slug: string; route?: string; aliases?: string[]; title: string; intro: string;
