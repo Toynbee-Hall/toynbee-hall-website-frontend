@@ -100,7 +100,7 @@
       "steps": [
         {
           "title": "Contact our helpline",
-          "body": "Email flac@toynbeehall.org.uk or call our Customer Care Team on 0800 808 5701. They will direct you to the Free Legal Advice Centre for the next steps."
+          "body": "Email flac@toynbeehall.org.uk or call our Customer Care Team on 0800 808 5701, 8am to 8pm, 7 days a week. They will direct you to the Free Legal Advice Centre for the next steps."
         },
         {
           "title": "We’ll call you back",
@@ -119,6 +119,7 @@
         {
           "name": "Free Legal Advice Centre",
           "phone": "0800 808 5701",
+          "hours": "8am to 8pm, 7 days a week",
           "email": "flac@toynbeehall.org.uk"
         }
       ]

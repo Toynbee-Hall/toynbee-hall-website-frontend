@@ -51,6 +51,7 @@
         {
           "name": "Tower Hamlets Advice",
           "phone": "0800 808 5701",
+          "hours": "8am to 8pm, 7 days a week",
           "email": "advice@toynbeehall.org.uk"
         }
       ]
@@ -60,9 +61,9 @@
       "heading": "Other benefits advice",
       "items": [
         {
-          "label": "Macmillan Benefits Advice",
+          "label": "Macmillan Money and More",
           "href": "/macmillan-benefits-advice/",
-          "description": "For people with a diagnosis of cancer in Tower Hamlets, Newham, Hackney and the City of London."
+          "description": "Financial support for people affected by cancer in London."
         },
         {
           "label": "City Advice benefits advice",

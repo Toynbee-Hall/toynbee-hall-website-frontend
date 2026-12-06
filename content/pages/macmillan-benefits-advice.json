@@ -1,81 +1,86 @@
 {
   "slug": "audit-473-macmillan-benefits-advice",
   "route": "/macmillan-benefits-advice/",
-  "title": "Macmillan Benefits Advice",
+  "title": "Macmillan Money and More",
   "eyebrow": "Advice",
-  "intro": "Free, clear welfare benefits advice for people who have been diagnosed with cancer, so you can focus on your treatment, recovery and wellbeing.",
+  "intro": "Free, confidential financial wellbeing support for people affected by cancer in London.",
   "template": "brand",
   "image": {
-    "src": "/images/staff/cityhall-community-conversation.jpg",
-    "alt": "A Toynbee Hall adviser in conversation"
+    "src": "/images/partners/macmillan-money-and-more-adviser.jpg",
+    "alt": "A Macmillan Money and More adviser in a green Macmillan fleece talks with a client across a desk"
   },
   "blocks": [
     {
-      "type": "longForm",
-      "sections": [
+      "type": "imageText",
+      "heading": "Cancer can affect your money as well as your health",
+      "paragraphs": [
+        "A cancer diagnosis can change your finances quickly. You may have less income, extra costs, questions about benefits, or worries about work, rent, bills, travel to appointments or everyday living costs.",
+        "Macmillan Money and More offers free, confidential financial wellbeing support for people affected by cancer in London. We can help you understand what support may be available and guide you through the next steps.",
+        "You do not need to know exactly what help you need before you contact us. Our team will listen, ask a few questions and help work out the right support for your situation."
+      ],
+      "images": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "Together through it all"
+          "src": "/images/partners/macmillan-money-and-more-logo.png",
+          "alt": "Macmillan Money and More"
+        }
+      ],
+      "imagePosition": "right",
+      "link": {
+        "label": "Get free advice",
+        "href": "https://debtfreeadvice.com/macmillan/referral"
+      }
+    },
+    {
+      "type": "steps",
+      "variant": "connected",
+      "heading": "What happens when you get in touch",
+      "steps": [
+        {
+          "title": "We listen",
+          "body": "You tell us what is happening and what you are worried about. We may ask about your income, benefits, health situation, household, caring responsibilities and any urgent money worries."
         },
         {
-          "type": "paragraph",
-          "text": "Understanding and getting your welfare benefits should be the least of your worries when you’re facing a cancer diagnosis. Our team gives free, clear and thorough advice to people with cancer, so you have the information and support you need to manage your finances."
+          "title": "We check your options",
+          "body": "We look at the financial support that may apply to your situation. This could include benefits, grants, travel or utility costs, forms, evidence or wider money worries."
+        },
+        {
+          "title": "We agree next steps",
+          "body": "Some issues can be resolved through information, guidance or signposting. If you need more detailed support, we can connect you with a specialist adviser through the London-wide partnership."
+        },
+        {
+          "title": "We support you in the right way",
+          "body": "Support may be available by phone, online, video appointment or, where needed and available, face-to-face through local advice partners or healthcare settings."
         }
       ]
     },
     {
       "type": "cardGrid",
-      "heading": "We can advise on",
+      "heading": "We can help with",
       "columns": 3,
       "items": [
         {
-          "title": "Benefits",
-          "description": "Find out which benefits you’re entitled to, and get expert help with your application.",
-          "image": {
-            "src": "/wp-content/uploads/2024/01/DebtMoney-135-x-135.png",
-            "alt": ""
-          }
+          "title": "Benefits and financial support check",
+          "description": "We can help you understand what benefits, grants or other financial support may be available."
         },
         {
-          "title": "Charitable grants",
-          "description": "Get funding from charities to ease the financial burden during your treatment.",
-          "image": {
-            "src": "/wp-content/uploads/2024/01/charitable-grants-135-x-135.png",
-            "alt": ""
-          }
+          "title": "Claims, renewals, forms and evidence",
+          "description": "We can help with forms, renewals and gathering the information needed to support your claim."
         },
         {
-          "title": "Healthcare and travel costs",
-          "description": "Get help with unexpected health-related costs, such as travel to hospital appointments and treatment.",
-          "image": {
-            "src": "/wp-content/uploads/2024/01/Healthcare-travel-expenses-135-x-135.png",
-            "alt": ""
-          }
+          "title": "Travel and utility costs",
+          "description": "We can help you understand what support may be available with costs linked to cancer, including travel to appointments, transport schemes and help with household bills."
         },
         {
-          "title": "Household budgeting",
-          "description": "Manage your household and fuel costs and make the most of the help available.",
-          "image": {
-            "src": "/wp-content/uploads/2024/01/Household-budgeting-135-x-135.png",
-            "alt": ""
-          }
+          "title": "DWP and local authority issues",
+          "description": "We can help you deal with letters, requests for information, delays or questions from the DWP, your council or other organisations."
         },
         {
-          "title": "Transport concessions",
-          "description": "Understand and apply for travel concessions, including a Blue Badge for disabled parking.",
-          "image": {
-            "src": "/wp-content/uploads/2024/01/Transport-privileges-135-x-135.png",
-            "alt": ""
-          }
+          "title": "Benefit decisions, appeals and next steps",
+          "description": "Where appropriate, we can help you challenge a decision, ask for it to be looked at again, or prepare for an appeal."
         },
         {
-          "title": "Other issues",
-          "description": "We can help with debt, employment or housing issues, or refer you to specialist advisers.",
-          "image": {
-            "src": "/wp-content/uploads/2024/01/Benefits-135x135-1.png",
-            "alt": ""
-          }
+          "title": "Wider money worries linked to cancer",
+          "description": "We can help you think through money worries linked to cancer, including bills, debt, housing costs or changes to income."
         }
       ]
     },
@@ -85,54 +90,46 @@
         {
           "type": "heading",
           "level": 2,
-          "text": "Who we can help"
+          "text": "Who the service is for"
         },
         {
           "type": "paragraph",
-          "text": "You can use this service if either of these applies to you:"
+          "text": "This service is for people affected by cancer in London, including:"
         },
         {
           "type": "list",
           "items": [
-            "You live in Tower Hamlets, Newham, Hackney or the City of London.",
-            "You are an inpatient or outpatient at St Bartholomew’s Hospital, The Royal London Hospital, Homerton University Hospital, Newham University Hospital or Whipps Cross University Hospital."
+            "people diagnosed with cancer",
+            "people having treatment",
+            "people recovering after treatment",
+            "people receiving palliative or end-of-life care",
+            "carers",
+            "family members and those closest to someone affected by cancer"
           ]
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "/wp-content/uploads/2024/01/Macmillan-Map.png",
-            "alt": "Map of London with Tower Hamlets, Hackney, Newham and the City of London highlighted"
-          }
         },
         {
           "type": "paragraph",
-          "text": "If you need support but neither applies to you, Macmillan Cancer Support can help.",
-          "links": [
-            {
-              "text": "Macmillan Cancer Support can help",
-              "href": "https://www.macmillan.org.uk/cancer-information-and-support/get-help"
-            }
-          ]
+          "text": "You may be able to get support if cancer is affecting your income, benefits, housing, work, caring responsibilities, travel costs, household bills or ability to manage money."
         }
       ]
     },
     {
       "type": "contactRoutes",
-      "heading": "How to get advice",
+      "heading": "Get free advice",
       "contacts": [
         {
-          "name": "At the hospital",
-          "description": "If you’re being treated at one of our partner hospitals, ask a nurse or doctor for the Macmillan benefits team."
-        },
-        {
           "name": "By phone",
-          "phone": "020 7392 2958",
-          "hours": "Monday to Thursday, 12:30pm to 3:30pm"
+          "description": "Call our free helpline.",
+          "phone": "0800 808 5871",
+          "hours": "8am to 8pm, 7 days a week"
         },
         {
-          "name": "By email",
-          "email": "macmillan.advice@toynbeehall.org.uk"
+          "name": "Online",
+          "description": "Fill in a short form and our team will contact you.",
+          "link": {
+            "label": "Get free advice",
+            "href": "https://debtfreeadvice.com/macmillan/referral"
+          }
         }
       ]
     }

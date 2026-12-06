@@ -55,6 +55,7 @@
           "name": "Tower Hamlets Advice (benefit applications)",
           "description": "For Tower Hamlets residents only.",
           "phone": "0800 808 5701",
+          "hours": "8am to 8pm, 7 days a week",
           "email": "advice@toynbeehall.org.uk",
           "link": {
             "label": "Help with benefit applications",
@@ -65,6 +66,7 @@
           "name": "Debt advice (Debt Free Advice)",
           "description": "Speak to a debt adviser by phone, or through web chat or video on the Debt Free Advice website.",
           "phone": "0800 808 5700",
+          "hours": "8am to 8pm, 7 days a week",
           "link": {
             "label": "Visit debtfreeadvice.com",
             "href": "https://debtfreeadvice.com"
@@ -73,6 +75,7 @@
         {
           "name": "Free Legal Advice Centre",
           "phone": "0800 808 5701",
+          "hours": "8am to 8pm, 7 days a week",
           "email": "flac@toynbeehall.org.uk",
           "link": {
             "label": "Free legal advice",
@@ -83,6 +86,7 @@
           "name": "City Advice",
           "description": "Free advice for people in the City of London.",
           "phone": "0800 808 5853",
+          "hours": "8am to 8pm, 7 days a week",
           "email": "city.advice@toynbeehall.org.uk",
           "link": {
             "label": "City Advice",
@@ -90,12 +94,12 @@
           }
         },
         {
-          "name": "Macmillan Benefits Advice",
-          "description": "Welfare benefits advice for people with a diagnosis of cancer.",
-          "phone": "020 7392 2958",
-          "email": "macmillanad@toynbeehall.org.uk",
+          "name": "Macmillan Money and More",
+          "description": "Financial support for people affected by cancer in London.",
+          "phone": "0800 808 5871",
+          "hours": "8am to 8pm, 7 days a week",
           "link": {
-            "label": "Macmillan Benefits Advice",
+            "label": "Macmillan Money and More",
             "href": "/macmillan-benefits-advice/"
           }
         }

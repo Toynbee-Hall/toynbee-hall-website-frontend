@@ -219,7 +219,7 @@ Where relevant, blocks should use structured fields rather than custom markup:
 | `longForm` | 10. Rich text / long-form article | Ordered headings, paragraphs with inline links, lists, images and pull quotes. |
 | `imageGallery` | 4/16. Image with caption / venue gallery | Responsive image grid; every image includes alt text, optional caption and credit. Five images show as four tall tiles (good for portrait photos) over one full-width image. |
 | `impactStats` | 5. Impact statistics | Values include a label and optional context/source link. |
-| `steps` | 11. Numbered process | Optional `connected` variant and decorative `icon` per step. |
+| `steps` | 11. Numbered process | Optional `connected` variant and decorative `icon` per step. Connected steps sit three to a row on wide screens, or four in one row when there are exactly four. |
 | `infoPanel` | 12. Eligibility and important information | Blue, orange or jade tint; text remains explicit and understandable without color. |
 | `contactRoutes` | 14. Contact details / contact routes | Clickable email and phone routes, address and opening hours. |
 | `schedule` | 15. Schedule / timetable | Semantic table that scrolls horizontally on small screens. |

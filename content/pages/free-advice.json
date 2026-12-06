@@ -103,7 +103,7 @@
         },
         {
           "title": "Give us a call",
-          "description": "Call 0800 808 5701 and our Customer Care Team will direct you to the right service.",
+          "description": "Call 0800 808 5701, 8am to 8pm, 7 days a week. Our Customer Care Team will direct you to the right service.",
           "href": "tel:08008085701",
           "linkLabel": "Call 0800 808 5701",
           "theme": "blue",
@@ -135,7 +135,7 @@
           "href": "/free-advice/advice-faqs/"
         },
         {
-          "label": "Macmillan Benefits Advice",
+          "label": "Macmillan Money and More",
           "href": "/macmillan-benefits-advice/"
         }
       ]

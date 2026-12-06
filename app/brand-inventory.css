@@ -396,6 +396,8 @@
 .bi-step-number { display: grid; place-items: center; width: 56px; height: 56px; border-radius: 50%; background: var(--bi-orange); color: var(--bi-white); font-size: 26px; font-weight: 500; }
 .bi-steps-connected { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 32px; }
 .bi-steps-connected > li { position: relative; grid-template-columns: minmax(0, 1fr); gap: 16px; }
+/* Four connected steps sit in one row on wide screens rather than three and one */
+@media (min-width: 901px) { .bi-steps-connected:has(> li:nth-child(4):last-child) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
 .bi-steps-connected > li:not(:last-child)::after { position: absolute; z-index: 0; top: 36px; left: 88px; right: -24px; height: 2px; background: var(--bi-rule-colour); content: ''; }
 
 .bi-panel { max-width: 70ch; padding: clamp(20px, 3vw, 32px); }
