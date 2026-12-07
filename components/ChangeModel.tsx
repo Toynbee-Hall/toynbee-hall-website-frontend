@@ -35,7 +35,8 @@ function measure(el: HTMLElement, cycle: Node[]): Layout {
   const w = el.clientWidth, h = el.clientHeight, narrow = w < 560;
   /* On narrow screens the line runs down the left of the stage, with each stage's text beside it; elsewhere across it */
   const line = narrow ? [.1, .42, .74].map(f => ({ x: 30, y: h * f })) : [1 / 6, 1 / 2, 5 / 6].map(f => ({ x: w * f, y: h * .38 }));
-  const r = Math.min(w * .3, h * .34);
+  /* A slightly larger ring on narrow screens leaves room for the centre text below the top stage's title */
+  const r = Math.min(w * (narrow ? .36 : .3), h * .34);
   const centre = { x: w / 2, y: h * (narrow ? .46 : .5) };
   /* The second stage (B) sits at the top, so A rises from the left and C from the right without crossing */
   const step = 360 / cycle.length;
@@ -129,7 +130,9 @@ export default function ChangeModel({ block }: { block: ChangeModelBlock }) {
               </div>
             </li>;
           })}</ol>
-          <div className="bi-model-centre" style={layout ? { left: layout.centre.x, top: layout.centre.y, opacity: centre, scale: `${.85 + .15 * centre}` } : undefined}>
+          {/* The centre text sits a little below the middle, clear of the top stage's title, and is sized from the ring
+              so it fits inside it on short windows (such as laptops with display scaling) */}
+          <div className="bi-model-centre" style={layout ? { left: layout.centre.x, top: layout.centre.y + layout.r * .12, opacity: centre, scale: `${.85 + .15 * centre}`, '--model-r': `${layout.r}px` } as CSSProperties : undefined}>
             <h3>{block.centre.title}</h3>
             {block.centre.body && <p>{block.centre.body}</p>}
           </div>

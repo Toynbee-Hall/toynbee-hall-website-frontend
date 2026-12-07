@@ -1047,11 +1047,15 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .navigation .navgroup-toggle .nav-chevron { transform: translateY(-2px) rotate(45deg); }
   .navigation .navgroup-open .navgroup-toggle .nav-chevron { transform: translateY(2px) rotate(-135deg); }
   .navigation .dropdown, .navigation .navgroup:hover .dropdown, .navigation .navgroup:focus-within .dropdown { display: none; position: static; width: auto; margin: 0 0 16px; padding: 4px 16px; border: 0; background: var(--blue-tint); box-shadow: none; }
-  .navigation .navgroup-open .dropdown { display: block; }
+  /* Matches the hidden rule's weight (it includes :hover and :focus-within), so a tapped-open section stays open while focus is inside it */
+  .navigation .navgroup.navgroup-open .dropdown { display: block; }
   .navigation .dropdown a { margin: 0; border-color: color-mix(in srgb, var(--light-blue) 45%, var(--white)); }
   .navigation .dropdown a:hover, .navigation .dropdown a:focus-visible { margin-inline: -16px; padding-inline: 16px; background: color-mix(in srgb, var(--light-blue) 30%, var(--white)); }
   .navigation-extras { display: flex; flex-wrap: wrap; gap: 4px 24px; padding-top: 16px; font-size: 16px; }
-  .navigation-extras a { display: inline-flex; align-items: center; min-height: 44px; }
+  .navigation-extras a { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; }
+  .navigation-extras svg { flex: none; color: var(--orange); }
+  /* Search sits before Donate on small screens */
+  .header-controls .search { order: -1; }
 }
 
 @media (max-width: 700px) {

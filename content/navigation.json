@@ -4,7 +4,7 @@
     "href": "/about-us/",
     "links": [
       {
-        "label": "Our strategy",
+        "label": "Our Strategy",
         "href": "/about-us/our-strategy/"
       },
       {
@@ -12,7 +12,7 @@
         "href": "/news-and-blogs/"
       },
       {
-        "label": "Our team",
+        "label": "Our Team",
         "href": "/about-us/our-team/"
       },
       {
@@ -20,7 +20,7 @@
         "href": "/get-involved/work-for-us/"
       },
       {
-        "label": "Contact us",
+        "label": "Contact Us",
         "href": "/contact-us/"
       }
     ]
@@ -64,15 +64,15 @@
         "href": "/community-services/"
       },
       {
-        "label": "Over 50s activities",
+        "label": "Over 50s Activities",
         "href": "/linkage-plus/"
       },
       {
-        "label": "Children’s activities",
+        "label": "Children’s Activities",
         "href": "/play/"
       },
       {
-        "label": "Young people activities",
+        "label": "Young People Activities",
         "href": "/research/codesign-wellbeing/"
       }
     ]
@@ -86,11 +86,11 @@
         "href": "/research/our-approach/"
       },
       {
-        "label": "Universal Credit disability benefits",
+        "label": "Universal Credit Disability Benefits",
         "href": "/research/coproducing-disability-benefits/"
       },
       {
-        "label": "Temporary accommodation",
+        "label": "Temporary Accommodation",
         "href": "/research/betterta/"
       },
       {
@@ -116,15 +116,15 @@
         "href": "/donate/"
       },
       {
-        "label": "Corporate partnerships",
+        "label": "Corporate Partnerships",
         "href": "/get-involved/corporate-partnerships/"
       },
       {
-        "label": "Fundraise for us",
+        "label": "Fundraise for Us",
         "href": "/get-involved/support-us/fundraise-for-us/"
       },
       {
-        "label": "Leave a gift in your will",
+        "label": "Leave a Gift in Your Will",
         "href": "/get-involved/support-us/leave-a-gift-in-your-will/"
       }
     ]
@@ -150,7 +150,7 @@
         "href": "/events/event-catering/"
       },
       {
-        "label": "Venue hire stories",
+        "label": "Venue Hire Stories",
         "href": "/news-and-blogs/?category=Venue%20hire%20stories"
       }
     ]

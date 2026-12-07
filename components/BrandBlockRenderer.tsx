@@ -8,6 +8,7 @@ import ChangeModel from './ChangeModel';
 import DonationForm from './DonationForm';
 import HorizontalScroller from './HorizontalScroller';
 import ReportContents from './ReportContents';
+import CardBiography from './CardBiography';
 
 /*
  * Renders the shared content blocks using only the Toynbee Hall Brand Guidelines (2024):
@@ -201,7 +202,7 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
           {card.meta && <Label>{card.meta}</Label>}
           <h3>{card.href ? <a href={card.href}>{card.title}</a> : card.title}</h3>
           {card.description && <p>{card.description}</p>}
-          {card.more && <details className="bi-card-more"><summary>{card.more.summary}<span className="bi-visually-hidden">: {card.title}</span></summary>{card.more.paragraphs.map((p, j) => <p key={j}>{p}</p>)}</details>}
+          {card.more && <CardBiography name={card.title} role={card.meta} image={card.image} summary={card.more.summary} paragraphs={card.more.paragraphs}/>}
           {card.href && <span className="bi-card-link" aria-hidden="true">{linkLabel}</span>}
         </article>;
       });

@@ -1,9 +1,14 @@
 'use client';
 
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useState, type MouseEvent, type ReactNode } from 'react';
 import navigation from '../content/navigation.json';
 import site from '../content/site.json';
+import donatePage from '../content/pages/donate.json';
 import { logo } from '../content/design-tokens.json';
+import type { DonationFormBlock } from '../content/types';
+import DonationForm from './DonationForm';
+import Modal from './Modal';
+import '../app/brand-inventory.css';
 
 /* Line icons for the quick links, drawn to match the search icon */
 const shortcutIcons: Record<string, ReactNode> = {
@@ -12,7 +17,16 @@ const shortcutIcons: Record<string, ReactNode> = {
   contact: <path d="M4.5 5.5h15a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H10l-4.5 3.5v-3.5h-1a1 1 0 0 1-1-1v-9a1 1 0 0 1 1-1z"/>
 };
 
+function ShortcutIcon({ link, className }: { link: { icon?: string }; className?: string }) {
+  if (!link.icon || !shortcutIcons[link.icon]) return null;
+  return <svg className={className} width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{shortcutIcons[link.icon]}</svg>;
+}
+
 const slugify = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+/* The quick donation form from the Donate page, reused in the header pop-up (without its photo, and with its own id) */
+const donateForm = (donatePage.blocks as Array<{ type: string }>).find(block => block.type === 'donationForm') as DonationFormBlock | undefined;
+const quickDonateForm: DonationFormBlock | undefined = donateForm && { ...donateForm, id: 'quick-donate', image: undefined };
 
 /*
  * Shared site header. On desktop each section opens its links on hover or keyboard focus.
@@ -32,8 +46,18 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
   const [solid, setSolid] = useState(false);
   const [compact, setCompact] = useState(false);
   const [openGroup, setOpenGroup] = useState<string | null>(null);
+  const [donateOpen, setDonateOpen] = useState(false);
   const primaryLinks = site.headerLinks.filter(link => link.primary);
   const secondaryLinks = site.headerLinks.filter(link => !link.primary);
+
+  /* The Donate button opens the quick donation form over the page. Without JavaScript, or with a
+     modifier key (new tab or window), it stays an ordinary link to the Donate page */
+  const openDonate = (event: MouseEvent<HTMLAnchorElement>) => {
+    if (!quickDonateForm || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    setMenuOpen(false);
+    setDonateOpen(true);
+  };
 
   /* Escape closes the menu panel */
   useEffect(() => {
@@ -79,10 +103,10 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
         <div className="header-controls">
           <nav className="header-shortcuts" aria-label="Quick links">
             {secondaryLinks.map(link => <a className="header-shortcut" href={link.href} key={link.href}>
-              {'icon' in link && link.icon && <svg className="header-shortcut-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{shortcutIcons[link.icon]}</svg>}
+              <ShortcutIcon link={link} className="header-shortcut-icon"/>
               {link.label}
             </a>)}
-            {primaryLinks.map(link => <a className="header-donate" href={link.href} key={link.href}>{link.label}</a>)}
+            {primaryLinks.map(link => <a className="header-donate" href={link.href} key={link.href} aria-haspopup={quickDonateForm ? 'dialog' : undefined} onClick={openDonate}>{link.label}</a>)}
           </nav>
           <button type="button" className="search" aria-label={site.shared.searchLabel}>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
@@ -110,7 +134,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
               {group.links.length > 0 && <div className="dropdown" id={panelId}>{group.links.map(link => <a href={link.href} key={link.href}>{link.label}</a>)}</div>}
             </div>;
           })}
-          <div className="navigation-extras">{secondaryLinks.map(link => <a href={link.href} key={link.href}>{link.label}</a>)}</div>
+          <div className="navigation-extras">{secondaryLinks.map(link => <a href={link.href} key={link.href}><ShortcutIcon link={link}/>{link.label}</a>)}</div>
         </nav>
       </div>
     </header>;
@@ -120,5 +144,9 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
     {overlay
       ? <div className={`header-bar header-bar-overlay${solid || menuOpen ? ' header-bar-solid header-bar-compact' : ''}`}>{header}</div>
       : <div className={`header-bar header-bar-sticky header-bar-solid${compact ? ' header-bar-compact' : ''}`}>{header}</div>}
+    {quickDonateForm && <Modal open={donateOpen} onClose={() => setDonateOpen(false)} labelledBy="quick-donate-heading" className="bi-dialog-donate">
+      <DonationForm block={quickDonateForm}/>
+      <p className="bi-dialog-donate-more">Find more ways to give on our <a href="/donate/">Donate page</a>.</p>
+    </Modal>}
   </>;
 }

@@ -4,15 +4,15 @@
     "Toynbee",
     "Hall"
   ],
-  "strapline": "Working with communities in the East End since 1884",
+  "strapline": "For a fairer future since 1884",
   "headerLinks": [
     { "label": "Donate", "href": "/donate/", "primary": true },
     { "label": "Careers", "href": "/get-involved/work-for-us/", "icon": "careers" },
-    { "label": "Our impact", "href": "/about-us/our-impact/", "icon": "impact" },
-    { "label": "Contact us", "href": "/contact-us/", "icon": "contact" }
+    { "label": "Our Impact", "href": "/about-us/our-impact/", "icon": "impact" },
+    { "label": "Contact Us", "href": "/contact-us/", "icon": "contact" }
   ],
   "footer": {
-    "summary": "Working with communities in the East End since 1884.",
+    "summary": "For a fairer future since 1884.",
     "address": [
       "28 Commercial Street",
       "London, E1 6LS"
@@ -152,7 +152,7 @@
   },
   "language": "en",
   "metadata": {
-    "title": "Toynbee Hall | Working with communities in the East End since 1884",
+    "title": "Toynbee Hall | For a fairer future since 1884",
     "description": "Toynbee Hall works alongside people facing poverty and injustice to build a fairer and happier East London."
   },
   "shared": {

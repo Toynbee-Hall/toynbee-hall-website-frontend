@@ -773,6 +773,8 @@
    blocks show in their finished state. */
 .bi-visually-hidden { position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
 .bi-section:is(.bi-section-reportContents, .bi-section-reportPillar, .bi-section-reportChapter, .bi-section-changeModel) { padding-top: 0; }
+/* A plain section followed by a full-bleed report band keeps its own space below, so its content doesn't sit on the band */
+.bi-section:not(.bi-section-reportContents, .bi-section-reportPillar, .bi-section-reportChapter, .bi-section-changeModel):has(+ .bi-section:is(.bi-section-reportPillar, .bi-section-reportChapter, .bi-section-changeModel)) { padding-bottom: var(--bi-section-space); }
 .bi-section-reportContents + .bi-section { margin-top: 0; }
 .bi-report-wrap { position: relative; width: min(var(--bi-width), calc(100% - 2 * var(--bi-gutter))); margin-inline: auto; }
 
@@ -870,9 +872,10 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi-report-list-title a { text-decoration: none; }
 .bi-report-list-title a::after { margin-left: 10px; color: var(--bi-orange); content: '↓'; }
 .bi-report-list-detail { font-size: 18px; }
-.bi-report-quote { position: relative; z-index: 1; max-width: 34ch; margin: clamp(56px, 7vw, 96px) 0 0; }
+/* The measure is set on the quote text itself, so `ch` follows its large size rather than the 16px figure */
+.bi-report-quote { position: relative; z-index: 1; margin: clamp(56px, 7vw, 96px) 0 0; }
 .bi-report-quote blockquote { margin: 0; }
-.bi-report-quote blockquote p { color: var(--report-strong); font-size: clamp(26px, 3.2vw, 42px); line-height: 1.25; }
+.bi-report-quote blockquote p { max-width: 30ch; color: var(--report-strong); font-size: clamp(26px, 3.2vw, 42px); line-height: 1.25; }
 .bi-report-quote blockquote p::before { display: block; height: .55em; color: var(--bi-orange); font-size: 2.6em; line-height: 1; content: '“'; }
 .bi-report-quote figcaption { display: flex; align-items: center; gap: 14px; margin-top: 20px; color: var(--report-strong); font-size: 16px; font-weight: 600; }
 .bi-report-quote figcaption::before { width: 40px; height: 2px; background: var(--bi-orange); content: ''; }
@@ -1038,7 +1041,8 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
   -webkit-backdrop-filter: blur(20px) saturate(170%); backdrop-filter: blur(20px) saturate(170%);
   color: var(--bi-white); text-decoration: none; transition: background-color .2s ease, transform .2s ease;
 }
-.bi-glass-card:hover { background-color: color-mix(in srgb, var(--bi-white) 14%, transparent); transform: translateY(-3px); }
+/* Hover lifts the card and lightens the glass; the text stays white (the general link hover would turn it black) */
+.bi-glass-card:hover { background-color: color-mix(in srgb, var(--bi-white) 14%, transparent); color: var(--bi-white); transform: translateY(-3px); }
 .bi .bi-glass-card:focus-visible { outline: 3px solid var(--bi-white); outline-offset: 3px; }
 .bi-glass-icon { width: 36px; height: 36px; margin-bottom: 6px; background: var(--bi-white); mask: center / contain no-repeat; -webkit-mask: center / contain no-repeat; }
 .bi-glass-title { font-size: clamp(19px, 1.7vw, 22px); font-weight: 500; line-height: 1.2; }
@@ -1093,6 +1097,8 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi-model-ready .bi-model-nodes { display: block; }
 .bi-model-ready .bi-model-node { position: absolute; width: clamp(150px, 17vw, 220px); transform: translate(-50%, -36px); }
 .bi-model-ready .bi-model-centre { position: absolute; width: clamp(150px, 15vw, 220px); margin: 0; transform: translate(-50%, -50%); }
+.bi-model-ready .bi-model-centre { width: min(clamp(150px, 15vw, 220px), var(--model-r, 220px) * 1.1); }
+.bi-model-ready .bi-model-centre h3 { font-size: clamp(20px, var(--model-r, 235px) * .17, 40px); }
 .bi-model-lines { position: absolute; inset: 0; overflow: visible; fill: none; stroke: var(--model-line); stroke-width: 2; }
 .bi-model-arrow { stroke: var(--bi-orange); stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
 @media (max-width: 900px) {
@@ -1168,10 +1174,37 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
   .bi-donate-media { min-height: 0; aspect-ratio: 16 / 9; }
 }
 
-/* Longer card text, such as a trustee biography, folded under a summary button */
+/* Longer card text, such as a trustee biography, opened in a pop-up from a button on the card */
 .bi-card-more { width: 100%; margin-top: auto; padding-top: 8px; }
-.bi-card-more summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--bi-navy); font-weight: 600; cursor: pointer; list-style: none; }
-.bi-card-more summary::-webkit-details-marker { display: none; }
-.bi-card-more summary::after { width: 10px; height: 10px; margin-left: 12px; border-right: 2px solid var(--bi-orange); border-bottom: 2px solid var(--bi-orange); content: ''; transform: translateY(-3px) rotate(45deg); transition: transform .2s; }
-.bi-card-more[open] summary::after { transform: translateY(2px) rotate(225deg); }
-.bi-card-more p { margin-top: 10px; color: var(--deep-slate); font-size: 16px; }
+.bi-card-more-button { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--bi-navy); font: inherit; font-weight: 500; cursor: pointer; }
+.bi-card-more-button::after { width: 9px; height: 9px; margin-left: 12px; border-top: 2px solid var(--bi-orange); border-right: 2px solid var(--bi-orange); content: ''; transform: rotate(45deg); transition: transform .2s; }
+.bi-card-more-button:hover { text-decoration: underline; text-underline-offset: 4px; }
+.bi-card-more-button:hover::after { transform: translateX(3px) rotate(45deg); }
+.bi-card-more-button:focus-visible { outline: 3px solid var(--bi-navy); outline-offset: 3px; }
+
+/* Pop-up over the page (components/Modal.tsx): a white panel on a dimmed deep-slate backdrop */
+html:has(.bi-dialog[open]) { overflow: hidden; }
+.bi-dialog { width: min(720px, calc(100% - 32px)); max-width: none; max-height: calc(100dvh - 32px); margin: auto; padding: 0; border: 0; background: var(--bi-white); color: var(--bi-grey); overflow: auto; overscroll-behavior: contain; box-shadow: 0 24px 64px rgb(31 41 51 / .3); }
+.bi-dialog::backdrop { background: rgb(31 41 51 / .72); }
+.bi-dialog-inner { position: relative; padding: clamp(24px, 4vw, 44px); }
+.bi-dialog-close { position: absolute; top: 8px; right: 8px; z-index: 1; display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 0; background: var(--bi-white); color: var(--deep-slate); cursor: pointer; }
+.bi-dialog-close:hover { background: var(--bi-blue-tint); }
+.bi-dialog-close:focus-visible { outline: 3px solid var(--bi-navy); outline-offset: -3px; }
+.bi-biography { display: flex; align-items: center; gap: clamp(16px, 3vw, 28px); padding-right: 40px; }
+.bi-biography-photo { flex: none; width: clamp(88px, 18vw, 140px); aspect-ratio: 1; object-fit: cover; }
+.bi-biography-head .bi-label { margin-bottom: 6px; }
+.bi-biography-head .bi-heading { margin-bottom: 0; font-size: clamp(28px, 3.4vw, 40px); }
+.bi-biography-text { display: grid; gap: 14px; margin-top: clamp(20px, 3vw, 28px); padding-top: clamp(20px, 3vw, 28px); border-top: 2px solid var(--bi-rule-colour); max-width: var(--bi-measure); }
+.bi-biography-text p { color: var(--deep-slate); font-size: 17px; line-height: 1.6; }
+@media (max-width: 520px) {
+  .bi-biography { flex-direction: column; align-items: flex-start; }
+}
+
+/* Quick donation pop-up from the header Donate button */
+.bi-dialog-donate { width: min(640px, calc(100% - 32px)); background: var(--bi-orange-tint); }
+.bi-dialog-donate .bi-dialog-inner { padding: clamp(8px, 1.4vw, 16px); }
+.bi-dialog-donate .bi-donate { padding: 0; background: none; }
+.bi-dialog-donate .bi-donate-panel { padding-top: clamp(40px, 5vw, 48px); }
+.bi-dialog-donate .bi-dialog-close { top: clamp(8px, 1.4vw, 16px); right: clamp(8px, 1.4vw, 16px); }
+.bi-dialog-donate-more { margin-top: 12px; padding: 0 4px; color: var(--deep-slate); font-size: 15px; }
+.bi-dialog-donate-more a { color: var(--bi-navy); }
