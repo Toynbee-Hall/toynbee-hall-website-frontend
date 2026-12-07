@@ -387,6 +387,8 @@
 .bi-prose { max-width: var(--bi-measure); }
 .bi-prose :is(p, li) { font-size: 18px; line-height: 1.5; }
 .bi-prose h3 { margin: 24px 0 8px; }
+/* A section heading part-way through the text gets clear space above it, so each part reads as its own section */
+.bi-prose > * + .bi-heading { margin-top: clamp(40px, 5vw, 56px); }
 .bi-prose :is(ul, ol) { margin-block: 12px; padding-left: 1.2em; }
 .bi-prose li + li { margin-top: 6px; }
 
@@ -410,11 +412,19 @@
 .bi-stat-value { color: var(--bi-orange); font-size: clamp(52px, 6vw, 69px); font-weight: 300; line-height: 1; }
 .bi-stats h3 { margin-top: 10px; }
 
-.bi-contacts { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 32px 24px; margin-top: 8px; list-style: none; }
-.bi-contacts h3 { margin-bottom: 8px; }
-.bi-contacts dl { display: grid; gap: 4px; margin-top: 12px; }
-.bi-contacts dt { color: var(--bi-navy); font-weight: 600; }
-.bi-contacts dd + dt { margin-top: 8px; }
+/* Contact details: one white card per contact (cell lines, orange top rule), three across at most, so long lists of
+   hubs or teams stay in tidy rows. Labels sit directly above their values; the link closes each card. */
+.bi-contacts { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: clamp(16px, 2vw, 24px); margin-top: 8px; padding: 0; list-style: none; }
+.bi-contacts > li { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(20px, 2.4vw, 28px); border: 1px solid var(--bi-cell-line); border-top: 4px solid var(--bi-orange); background: var(--bi-white); }
+.bi-contacts h3 { color: var(--bi-navy); font-size: 22px; font-weight: var(--bi-heading-weight); line-height: 1.25; }
+.bi-contacts h3 + p { margin-top: 8px; color: var(--bi-grey); font-size: 16px; }
+.bi-contacts dl { display: grid; gap: 2px; align-self: stretch; margin: 16px 0 0; }
+.bi-contacts dt { color: var(--bi-navy); font-size: 15px; font-weight: 600; }
+.bi-contacts dd { margin: 0; overflow-wrap: anywhere; }
+.bi-contacts dd + dt { margin-top: 12px; }
+/* The link sits at the foot of the card; a long label wraps with the orange dash right after its last word */
+.bi-contacts .bi-text-link { display: inline; margin-top: auto; padding-top: 16px; line-height: 1.4; }
+.bi-contacts .bi-text-link::after { display: inline-block; vertical-align: middle; }
 
 .bi-table-wrap { overflow-x: auto; margin-top: 16px; }
 .bi-table { width: 100%; min-width: 560px; border-collapse: collapse; }

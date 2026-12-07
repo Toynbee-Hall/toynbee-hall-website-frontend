@@ -221,7 +221,7 @@ Where relevant, blocks should use structured fields rather than custom markup:
 | `impactStats` | 5. Impact statistics | Values include a label and optional context/source link. |
 | `steps` | 11. Numbered process | Optional `connected` variant and decorative `icon` per step. Connected steps sit three to a row on wide screens, or four in one row when there are exactly four. |
 | `infoPanel` | 12. Eligibility and important information | Blue, orange or jade tint; text remains explicit and understandable without color. |
-| `contactRoutes` | 14. Contact details / contact routes | Clickable email and phone routes, address and opening hours. |
+| `contactRoutes` | 14. Contact details / contact routes | Clickable email and phone routes, address and opening hours. Each contact is a white card with an orange top rule, up to three across, with its optional `link` at the foot of the card. |
 | `schedule` | 15. Schedule / timetable | Semantic table that scrolls horizontally on small screens. |
 | `resourceList` | 17. Download / report / resource list | Two columns (one on phones). Optional cover image, file format, size and publication date; items without a cover show a plain tile with the file format. |
 | `accordion` | 18. Accordion / expandable detail | Native `<details>` and `<summary>` disclosure controls. |

@@ -372,7 +372,6 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
       return <section className="bi-block">
         {block.heading && <Heading heading={block.heading}/>}
         <ul className="bi-contacts">{block.contacts.map(contact => <li key={`${contact.name}-${contact.email ?? contact.phone ?? ''}`}>
-          <span className="bi-rule" aria-hidden="true"/>
           <h3>{contact.name}</h3>
           {contact.description && <p>{contact.description}</p>}
           <dl>
