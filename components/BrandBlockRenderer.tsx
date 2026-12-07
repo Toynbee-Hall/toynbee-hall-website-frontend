@@ -9,6 +9,7 @@ import DonationForm from './DonationForm';
 import HorizontalScroller from './HorizontalScroller';
 import ReportContents from './ReportContents';
 import CardBiography from './CardBiography';
+import WhatsOn from './WhatsOn';
 
 /*
  * Renders the shared content blocks using only the Toynbee Hall Brand Guidelines (2024):
@@ -183,6 +184,9 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
         {block.image && (block.video ? <HeroVideo video={block.video} image={block.image}/> : <Figure image={block.image} className="bi-cover-media"/>)}
       </section>;
     }
+
+    case 'whatsOn':
+      return <WhatsOn block={block}/>;
 
     case 'cardGrid': {
       const icons = block.imageStyle === 'icon';

@@ -2002,6 +2002,122 @@
             }
           },
           "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "description": "Homepage “What’s on at Toynbee Hall”: the next Community Centre sessions from the live Team Screen feed, grouped by day, beside advice topics and a venue hire card.",
+          "required": [
+            "type",
+            "heading",
+            "community",
+            "advice",
+            "hire"
+          ],
+          "properties": {
+            "type": {
+              "const": "whatsOn"
+            },
+            "id": {
+              "type": "string"
+            },
+            "heading": {
+              "type": "string"
+            },
+            "community": {
+              "type": "object",
+              "required": [
+                "heading",
+                "feed",
+                "link"
+              ],
+              "properties": {
+                "heading": {
+                  "type": "string"
+                },
+                "feed": {
+                  "type": "string",
+                  "format": "uri"
+                },
+                "count": {
+                  "type": "integer",
+                  "minimum": 1,
+                  "maximum": 10
+                },
+                "link": {
+                  "$ref": "#/$defs/link"
+                },
+                "unavailable": {
+                  "type": "string"
+                }
+              },
+              "additionalProperties": false
+            },
+            "advice": {
+              "type": "object",
+              "required": [
+                "heading",
+                "items",
+                "link"
+              ],
+              "properties": {
+                "heading": {
+                  "type": "string"
+                },
+                "items": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "label",
+                      "href",
+                      "icon"
+                    ],
+                    "properties": {
+                      "label": {
+                        "type": "string"
+                      },
+                      "href": {
+                        "type": "string"
+                      },
+                      "icon": {
+                        "type": "string"
+                      }
+                    },
+                    "additionalProperties": false
+                  }
+                },
+                "link": {
+                  "$ref": "#/$defs/link"
+                }
+              },
+              "additionalProperties": false
+            },
+            "hire": {
+              "type": "object",
+              "required": [
+                "heading",
+                "text",
+                "image",
+                "link"
+              ],
+              "properties": {
+                "heading": {
+                  "type": "string"
+                },
+                "text": {
+                  "type": "string"
+                },
+                "image": {
+                  "$ref": "#/$defs/media"
+                },
+                "link": {
+                  "$ref": "#/$defs/link"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
         }
       ]
     },

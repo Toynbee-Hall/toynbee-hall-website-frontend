@@ -42,6 +42,62 @@
       }
     },
     {
+      "type": "whatsOn",
+      "id": "whats-on",
+      "heading": "What’s on at Toynbee Hall",
+      "community": {
+        "heading": "Community Centre",
+        "feed": "https://team.toynbeehall.org.uk/screen/api/display/community-centre",
+        "count": 3,
+        "link": {
+          "label": "See the full timetable",
+          "href": "/whats-on/"
+        },
+        "unavailable": "Our Community Centre runs free activities for all ages every week."
+      },
+      "advice": {
+        "heading": "Advice Hub",
+        "items": [
+          {
+            "label": "Debt and Money",
+            "href": "/debt-advice/",
+            "icon": "/images/advice-icons/debt.svg"
+          },
+          {
+            "label": "Benefits",
+            "href": "/free-advice/benefits/",
+            "icon": "/images/advice-icons/benefits.svg"
+          },
+          {
+            "label": "Housing",
+            "href": "/free-advice/housing/",
+            "icon": "/images/advice-icons/housing.svg"
+          },
+          {
+            "label": "Employment",
+            "href": "/free-advice/employment/",
+            "icon": "/images/advice-icons/employment.svg"
+          }
+        ],
+        "link": {
+          "label": "See all advice services",
+          "href": "/free-advice/"
+        }
+      },
+      "hire": {
+        "heading": "Hire a space",
+        "text": "Meetings, workshops and celebrations.",
+        "image": {
+          "src": "/wp-content/uploads/2025/09/P1043727-scaled.jpg",
+          "alt": "A speaker presenting to a full room of people seated at tables in the wood-panelled Lecture Hall"
+        },
+        "link": {
+          "label": "Explore our spaces",
+          "href": "/events/"
+        }
+      }
+    },
+    {
       "type": "reportChapter",
       "id": "heritage",
       "number": "1884",

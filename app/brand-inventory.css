@@ -1255,3 +1255,45 @@ html:has(.bi-dialog[open]) { overflow: hidden; }
   .bi-search-form { flex-direction: column; }
   .bi-search-form button { width: 100%; }
 }
+
+/* Homepage "What's on at Toynbee Hall" (components/WhatsOn.tsx): live Community Centre sessions beside advice topics and venue hire */
+.bi-whats-on-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(16px, 2vw, 24px); }
+.bi-whats-on-side { display: grid; grid-template-rows: auto 1fr; gap: clamp(16px, 2vw, 24px); }
+.bi-whats-on-panel { display: flex; flex-direction: column; align-items: flex-start; padding: clamp(24px, 2.6vw, 32px); border: 1px solid var(--bi-cell-line); border-top: 4px solid var(--bi-orange); background: var(--bi-white); }
+.bi-whats-on-panel h3 { color: var(--bi-navy); font-size: 24px; font-weight: var(--bi-heading-weight); line-height: 1.2; }
+.bi-whats-on-panel > .bi-text-link { margin-top: auto; padding-top: 16px; }
+.bi-whats-on-panel ul { align-self: stretch; margin: 16px 0 0; padding: 0; list-style: none; }
+.bi-whats-on-day { align-self: stretch; margin-top: 20px; }
+.bi-whats-on-day .bi-label { margin-bottom: 0; }
+.bi-whats-on-day ul { margin-top: 8px; }
+.bi-whats-on-day li { display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; align-items: center; column-gap: 16px; padding-block: 12px; border-top: 1px solid var(--bi-cell-line); }
+.bi-whats-on-tile { display: grid; place-items: center; width: 48px; height: 48px; background: var(--bi-orange); }
+.bi-whats-on-tile img { width: 28px; height: 28px; }
+.bi-whats-on-session p { margin-top: 2px; color: var(--bi-grey); font-size: 15px; line-height: 1.4; }
+.bi-whats-on-session .bi-whats-on-name { margin-top: 0; color: var(--bi-navy); font-size: 18px; font-weight: 500; line-height: 1.3; }
+.bi-whats-on-time { color: var(--bi-navy); font-size: 16px; white-space: nowrap; text-align: right; }
+.bi-whats-on-unavailable { margin-top: 16px; color: var(--bi-grey); }
+.bi-whats-on-advice ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 24px; }
+.bi-whats-on-advice li { border-bottom: 1px solid var(--bi-cell-line); }
+.bi-whats-on-advice li:nth-child(-n + 2) { border-top: 1px solid var(--bi-cell-line); }
+.bi .bi-whats-on-advice li a { display: flex; align-items: center; gap: 14px; min-height: 60px; color: var(--bi-navy); font-weight: 400; text-decoration: none; }
+.bi-whats-on-advice li a img { flex: none; width: 36px; height: 36px; }
+.bi-whats-on-advice li a:hover span { text-decoration: underline; text-underline-offset: 3px; }
+.bi-whats-on-hire { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: stretch; padding: 0; }
+.bi-whats-on-hire > img { width: 100%; height: 100%; min-height: 200px; object-fit: cover; }
+.bi-whats-on-hire-copy { display: flex; flex: 1; flex-direction: column; align-items: flex-start; gap: 10px; align-self: stretch; padding: clamp(24px, 2.6vw, 32px); }
+.bi-whats-on-hire-copy p { color: var(--bi-grey); }
+.bi-whats-on-hire-copy .bi-text-link { margin-top: auto; }
+@media (max-width: 1100px) {
+  .bi-whats-on-grid { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 700px) {
+  .bi-whats-on-grid { grid-template-columns: minmax(0, 1fr); }
+  .bi-whats-on-day li { grid-template-columns: 48px minmax(0, 1fr); align-items: start; }
+  .bi-whats-on-tile { grid-row: span 2; }
+  .bi-whats-on-time { grid-column: 2; text-align: left; }
+  .bi-whats-on-advice ul { grid-template-columns: minmax(0, 1fr); }
+  .bi-whats-on-advice li:nth-child(2) { border-top: 0; }
+  .bi-whats-on-hire { grid-template-columns: minmax(0, 1fr); }
+  .bi-whats-on-hire > img { height: auto; min-height: 0; aspect-ratio: 3 / 2; }
+}

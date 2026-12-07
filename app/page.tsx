@@ -8,6 +8,9 @@ import './brand-inventory.css';
 
 const data = homepage as HomePageContent;
 
+/* Rebuilt every five minutes, so the What's on timetable moves on as sessions finish */
+export const revalidate = 300;
+
 // Blocks that run the full window width; their content still lines up with the page width.
 const fullWindow = new Set(['hero', 'splitBanner', 'newsletterSignup', 'reportChapter']);
 

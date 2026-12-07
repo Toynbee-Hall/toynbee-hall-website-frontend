@@ -177,13 +177,23 @@ export type ChangeModelBlock = {
   caption?: string;
 };
 
+/**
+ * Homepage "What's on at Toynbee Hall": the next Community Centre sessions from the live Team Screen feed (`feed`),
+ * advice topics with icons, and a venue hire card.
+ */
+export type WhatsOnBlock = {
+  type: 'whatsOn'; id?: string; heading: string;
+  community: { heading: string; feed: string; count?: number; link: Link; unavailable?: string };
+  advice: { heading: string; items: { label: string; href: string; icon: string }[]; link: Link };
+  hire: { heading: string; text: string; image: Media; link: Link };
+};
 export type ContentBlock =
   | ReportContentsBlock | ReportPillarBlock | ReportChapterBlock
   | RichTextBlock | LongFormBlock | LinkListBlock | QuoteBlock | QuoteGridBlock | CalloutBlock | HeroBlock
   | CardGridBlock | StatementBlock | NewsListBlock | ImageTextBlock | NewsletterSignupBlock
   | LogoGridBlock | EnquiryFormBlock | GalleryBlock | ImpactStatsBlock | StepsBlock | InfoPanelBlock
   | ContactRoutesBlock | ScheduleBlock | ResourceListBlock | AccordionBlock
-  | DonationAppealBlock | DonationFormBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | ChangeModelBlock;
+  | DonationAppealBlock | DonationFormBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | ChangeModelBlock | WhatsOnBlock;
 
 /**
  * Fields shared by every page record. `noindex` keeps a page (such as a form completion step) out of search results and the sitemaps.
