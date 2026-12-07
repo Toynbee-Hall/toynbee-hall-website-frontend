@@ -64,6 +64,9 @@ a:focus-visible, button:focus-visible, input:focus-visible {
 .header-shortcuts { display: flex; align-items: center; gap: 24px; color: var(--navy); font-size: 15px; font-weight: 500; }
 .header-shortcut { position: relative; display: inline-flex; align-items: center; gap: 8px; min-height: 44px; white-space: nowrap; }
 .header-shortcut-icon { flex: none; color: var(--orange); }
+/* The Recite Me accessibility button (components/ReciteMe.tsx) reads like the quick links */
+.header-recite { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0; border: 0; background: none; color: inherit; font: inherit; cursor: pointer; }
+.header-recite:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
 .header-bar-overlay:not(.header-bar-solid) .header-shortcut-icon { color: currentColor; }
 .header-shortcut::after { position: absolute; bottom: 8px; left: 26px; width: 0; height: 2px; background: var(--orange); content: ''; transition: width .15s ease; }
 .header-shortcut:hover::after, .header-shortcut:focus-visible::after { width: 24px; }

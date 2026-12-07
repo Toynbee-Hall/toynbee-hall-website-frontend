@@ -25,7 +25,7 @@ The team named these as the things that can't slip.
 - [x] **Our strategy, Samuel Barnett quote:** the quote is too narrow and leaves white space on the right. Fix the line width. *Done: the width was measured against the small caption font. The quote now runs across about 30 characters at its own size.*
 - [x] **Our strategy, Our values:** put back the space under the three coloured boxes. They currently sit on the blue line. *Done: any section followed by a full-width coloured band now keeps its usual space below.*
 - [x] **Our strategy, model for change (A, B, C):** on Lizzie's Windows laptop in Chrome, "Lasting social change" overlaps the "Bring people together" text while scrolling. Reproduce on Windows Chrome, including display scaling and magnification, then fix it. See her screenshot in the meeting chat. *Done: this happened on shorter windows, like a 1536 × 730 laptop at 125% scaling. The centre text is now sized and placed from the ring. Checked at 1536 × 730, 1366 × 600, 1280 × 800 and 375 × 812. Ask Lizzie to check it on her laptop.*
-- [ ] **Recite Me:** add the Recite Me accessibility toolbar that the old site uses. It was left out on purpose earlier. Get the account details from Lizzie.
+- [x] **Recite Me:** add the Recite Me accessibility toolbar that the old site uses. It was left out on purpose earlier. Get the account details from Lizzie. *Done: it uses the same Recite Me account key as the old site, in `content/site.json` under `accessibility.reciteMeKey`. An "Accessibility" button sits with the header quick links and at the bottom of the mobile menu. Nothing loads until someone presses it. Once the toolbar is open, Recite Me sets a `Recite.Persist` cookie so it stays open from page to page, so add this cookie to the cookies page. Ask Lizzie to check that the Recite Me licence covers the new domain.*
 - [ ] **Google Analytics:** move GA to the new site at launch. Jacob has the login, and Lizzie will look for it too. Update the cookies page and the consent banner, because the site currently says it sets no cookies.
 - [ ] **Privacy and data protection:** use the latest version of each policy from the current site, and check the "last reviewed" date when you open it.
 - [ ] **Community Led Public Art Projections:** remove the Google form, which needs a Google sign-in even in a private window. Replace it with a "Contact us" link to the communications inbox. The page is hidden for now.
@@ -78,7 +78,7 @@ Keep sending questions to Lizzie and the team until launch. They will answer qui
   - undated debt client stories
   - Virgin Money Giving
   - the 2022 cost-of-living payments
-  - the Recite Me toolbar, which isn't on this site yet. **7 December:** it's needed for launch (see Go-live tasks)
+  - the Recite Me toolbar. **7 December:** added (see Go-live tasks)
   - images that return "not found" on the live site
   - the old legal template text on the privacy and cookies pages
 - **Forms:** the live enquiry forms are rebuilt as `enquiryForm` blocks with the same questions: the venue quote form, the City Advice forms (eligibility first), and the advice contact forms. Until form handling is set up on this site, each form is shown disabled, with a button to the live form.

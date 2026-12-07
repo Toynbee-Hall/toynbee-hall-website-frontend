@@ -8,6 +8,7 @@ import { logo } from '../content/design-tokens.json';
 import type { DonationFormBlock } from '../content/types';
 import DonationForm from './DonationForm';
 import Modal from './Modal';
+import ReciteMeButton, { useReciteMe } from './ReciteMe';
 import '../app/brand-inventory.css';
 
 /* Line icons for the quick links, drawn to match the search icon */
@@ -48,6 +49,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const [donateOpen, setDonateOpen] = useState(false);
   const [searchOpen, setSearchOpen] = useState(false);
+  useReciteMe();
   const primaryLinks = site.headerLinks.filter(link => link.primary);
   const secondaryLinks = site.headerLinks.filter(link => !link.primary);
 
@@ -115,6 +117,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
       <div className="header-links">
         <div className="header-controls">
           <nav className="header-shortcuts" aria-label="Quick links">
+            <ReciteMeButton className="header-shortcut header-recite" iconClassName="header-shortcut-icon"/>
             {secondaryLinks.map(link => <a className="header-shortcut" href={link.href} key={link.href}>
               <ShortcutIcon link={link} className="header-shortcut-icon"/>
               {link.label}
@@ -147,7 +150,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
               {group.links.length > 0 && <div className="dropdown" id={panelId}>{group.links.map(link => <a href={link.href} key={link.href}>{link.label}</a>)}</div>}
             </div>;
           })}
-          <div className="navigation-extras">{secondaryLinks.map(link => <a href={link.href} key={link.href}><ShortcutIcon link={link}/>{link.label}</a>)}</div>
+          <div className="navigation-extras">{secondaryLinks.map(link => <a href={link.href} key={link.href}><ShortcutIcon link={link}/>{link.label}</a>)}<ReciteMeButton className="header-recite"/></div>
         </nav>
       </div>
     </header>;
