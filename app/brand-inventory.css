@@ -1024,7 +1024,7 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 @media (max-width: 900px) { .bi-map { grid-template-columns: minmax(0, 1fr); } .bi-map-frame { aspect-ratio: 4 / 3; } }
 
 /* Homepage hero with pathways: the "I am looking for…" cards sit as translucent glass panels across the foot of the
-   video. A deep slate fade behind them keeps the white copy readable whatever the video shows. */
+   video, kept short: the icon, title and arrow share one line with the description beneath. A deep slate fade behind them keeps the white copy readable whatever the video shows. */
 .bi-home .bi-section-hero:first-child .bi-cover-with-pathways { align-items: end; }
 .bi-home .bi-section-hero:first-child .bi-cover-with-pathways .bi-cover-copy { padding-bottom: clamp(24px, 6vh, 64px); }
 .bi-cover-with-pathways::after { position: absolute; z-index: 0; inset: 0; background: linear-gradient(to top, color-mix(in srgb, var(--deep-slate) 72%, transparent), color-mix(in srgb, var(--deep-slate) 40%, transparent) 50%, transparent 75%); content: ''; pointer-events: none; }
@@ -1034,7 +1034,7 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi-glass-pathways ul { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(12px, 1.6vw, 20px); margin: 0; padding: 0; list-style: none; }
 .bi-glass-pathways li { display: flex; }
 .bi-glass-card {
-  position: relative; display: flex; flex-direction: column; align-items: flex-start; gap: 8px; width: 100%; min-height: 44px; padding: clamp(18px, 2vw, 24px);
+  position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-content: start; align-items: center; gap: 6px 12px; width: 100%; min-height: 44px; padding: clamp(14px, 1.4vw, 18px) clamp(16px, 1.6vw, 20px);
   border: 1px solid color-mix(in srgb, var(--bi-white) 38%, transparent); border-radius: 20px;
   background: linear-gradient(140deg, color-mix(in srgb, var(--bi-white) 24%, transparent), color-mix(in srgb, var(--bi-white) 6%, transparent) 60%), color-mix(in srgb, var(--deep-slate) 22%, transparent);
   box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bi-white) 55%, transparent), inset 0 -1px 0 color-mix(in srgb, var(--bi-white) 12%, transparent), 0 16px 40px color-mix(in srgb, var(--deep-slate) 28%, transparent);
@@ -1044,10 +1044,10 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 /* Hover lifts the card and lightens the glass; the text stays white (the general link hover would turn it black) */
 .bi-glass-card:hover { background-color: color-mix(in srgb, var(--bi-white) 14%, transparent); color: var(--bi-white); transform: translateY(-3px); }
 .bi .bi-glass-card:focus-visible { outline: 3px solid var(--bi-white); outline-offset: 3px; }
-.bi-glass-icon { width: 36px; height: 36px; margin-bottom: 6px; background: var(--bi-white); mask: center / contain no-repeat; -webkit-mask: center / contain no-repeat; }
-.bi-glass-title { font-size: clamp(19px, 1.7vw, 22px); font-weight: 500; line-height: 1.2; }
-.bi-glass-text { color: color-mix(in srgb, var(--bi-white) 88%, transparent); font-size: 15px; line-height: 1.45; }
-.bi-glass-arrow { margin-top: auto; padding-top: 8px; font-size: 20px; line-height: 1; transition: translate .2s ease; }
+.bi-glass-icon { grid-column: 1; width: 28px; height: 28px; background: var(--bi-white); mask: center / contain no-repeat; -webkit-mask: center / contain no-repeat; }
+.bi-glass-title { grid-column: 2; font-size: clamp(18px, 1.5vw, 20px); font-weight: 500; line-height: 1.2; }
+.bi-glass-text { grid-column: 1 / -1; color: color-mix(in srgb, var(--bi-white) 88%, transparent); font-size: 15px; line-height: 1.45; }
+.bi-glass-arrow { grid-row: 1; grid-column: 3; font-size: 20px; line-height: 1; transition: translate .2s ease; }
 .bi-glass-card:hover .bi-glass-arrow { translate: 4px 0; }
 /* Without backdrop blur, the panels fall back to a firmer deep slate so the copy stays readable */
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
@@ -1056,7 +1056,8 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 @media (prefers-reduced-motion: reduce) { .bi-glass-card, .bi-glass-arrow { transition: none; } .bi-glass-card:hover { transform: none; } }
 @media (max-width: 900px) {
   .bi-glass-pathways ul { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .bi-glass-text { display: none; }
+  .bi-glass-text, .bi-glass-arrow { display: none; }
+  .bi-glass-card { column-gap: 10px; }
   .bi-home .bi-section-hero:first-child .bi-cover-with-pathways .bi-video-toggle { top: 96px; }
 }
 

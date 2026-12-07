@@ -1,9 +1,8 @@
 import site from '../content/site.json';
-import { logo } from '../content/design-tokens.json';
 
 /*
  * Site footer on the deep slate surface: a large sign-off with the support call to action, then the
- * badge (on its own white tile, as the brand requires), three link columns and social links, then
+ * white embossed badge (supplied for the footer, at public/brand/toynbee-hall-white-badge.webp), three link columns and social links, then
  * the charity and legal line. All wording and links live in content/site.json.
  */
 export default function SiteFooter() {
@@ -22,7 +21,7 @@ export default function SiteFooter() {
     </div>
     <div className="wrap footer-main">
       <div className="footer-brand">
-        <a className="footer-badge" href="/" aria-label={`${site.name} home`}><img src={logo.approvedAsset} width={logo.width} height={logo.height} alt=""/></a>
+        <a className="footer-badge" href="/" aria-label={`${site.name} home`}><img src="/brand/toynbee-hall-white-badge.webp" width="1000" height="1000" alt=""/></a>
         <p>{footer.summary}</p>
         <address>{footer.address[0]}<br/>{footer.address[1]}</address>
       </div>
