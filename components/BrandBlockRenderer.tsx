@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import type { BannerStyle, ContentBlock, Link, Media, TintTheme } from '../content/types';
+import type { BannerStyle, BannerTone, ContentBlock, Link, Media, TintTheme } from '../content/types';
 import Timeline from './Timeline';
 import HeroVideo from './HeroVideo';
 import InlineLinks from './InlineLinks';
@@ -76,12 +76,13 @@ const tintFor = (theme: TintTheme | undefined, index: number, cycle: boolean) =>
 
 /**
  * The brand page banner, in three styles chosen from /banner-options/. Text is always left aligned.
- * - 'split' (default): copy on the orange tint, the photograph at full height to the window edge.
+ * - 'split' (default): copy on the orange tint, the photograph at full height to the window edge. `tone="cream"` puts the
+ *   copy on the cream (yellow) tint instead; news, events, resources and listings use cream, the other brand pages orange.
  * - 'full-bleed': for top-level pages; the photograph fills the window with a navy shade behind white copy.
  * - 'text': for informational pages such as policies; no photograph.
  */
 /** `children` adds page details under the intro, such as a post's date and share links */
-export function BrandPageBanner({ eyebrow, title, intro, image, variant = 'split', headingLevel = 1, children }: { eyebrow?: string; title: string; intro?: string; image?: Media; variant?: BannerStyle; headingLevel?: 1 | 3; children?: ReactNode }) {
+export function BrandPageBanner({ eyebrow, title, intro, image, variant = 'split', tone = 'orange', headingLevel = 1, children }: { eyebrow?: string; title: string; intro?: string; image?: Media; variant?: BannerStyle; tone?: BannerTone; headingLevel?: 1 | 3; children?: ReactNode }) {
   const Title = headingLevel === 3 ? 'h3' : 'h1';
   const style = variant === 'text' || !image ? 'text' : variant;
   const copy = <div className="bi-page-banner-copy">
@@ -92,7 +93,7 @@ export function BrandPageBanner({ eyebrow, title, intro, image, variant = 'split
     {children}
   </div>;
   const media = image && <figure className="bi-figure bi-page-banner-media"><img src={image.src} alt={image.alt}/></figure>;
-  return <header className={`bi-page-banner bi-page-banner-${style}`}>
+  return <header className={`bi-page-banner bi-page-banner-${style}${tone === 'cream' && style !== 'full-bleed' ? ' bi-page-banner-cream' : ''}`}>
     {style === 'split' && <>{copy}{media}</>}
     {style === 'full-bleed' && <>{media}<div className="bi-page-banner-inner">{copy}</div></>}
     {style === 'text' && <div className="bi-page-banner-inner">{copy}</div>}

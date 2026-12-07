@@ -285,6 +285,9 @@
 .bi-page-banner-split .bi-page-banner-copy::before { display: block; width: 64px; height: 3px; margin-bottom: 20px; background: var(--bi-orange); content: ''; }
 .bi-page-banner-split .bi-page-banner-copy :is(.bi-label, h1, h3, p) { color: var(--bi-navy); }
 
+/* Cream tone: the same banner on the cream (yellow) tint, used for news, events, resources and listings */
+.bi-page-banner-cream:is(.bi-page-banner-split, .bi-page-banner-text) { background: var(--bi-yellow-tint); }
+
 /* Full bleed: top-level pages. The photograph fills the window; a navy shade keeps the white copy readable */
 /* Tall enough that most of the photograph shows above the shade */
 .bi-page-banner-full-bleed { position: relative; display: flex; align-items: flex-end; min-height: clamp(560px, 88svh, 900px); overflow: hidden; background: var(--bi-navy); }

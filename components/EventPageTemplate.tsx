@@ -27,7 +27,7 @@ export default function EventPageTemplate({ data }: { data: EventPageContent }) 
 
   return <main id="main" className={`bi bi-brand-page bi-article-page bi-event-page ${brandFont.variable}`}>
     <div className="bi-section bi-section-pageBanner">
-      <BrandPageBanner eyebrow="Event" title={data.title} intro={intro} image={data.image ?? bannerImageFor(data.route ?? data.slug)}>
+      <BrandPageBanner tone="cream" eyebrow="Event" title={data.title} intro={intro} image={data.image ?? bannerImageFor(data.route ?? data.slug)}>
         {date && <p className="bi-article-meta">{data.startsAt ? <time dateTime={data.startsAt}>{date}</time> : <span>{date}</span>}{data.timeLabel && <span>{data.timeLabel}</span>}</p>}
       </BrandPageBanner>
     </div>

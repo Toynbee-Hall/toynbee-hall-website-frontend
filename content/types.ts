@@ -229,10 +229,12 @@ export type ListingPageContent = PageMeta & {
 };
 /** Page banner styles for brand pages: 'split' (default), 'full-bleed' for top-level pages, 'text' for informational pages without a photograph */
 export type BannerStyle = 'split' | 'full-bleed' | 'text';
+/** Background of the split and text banners: the orange tint (default on brand pages) or the cream (yellow) tint */
+export type BannerTone = 'orange' | 'cream';
 /** A page built only from the brand inventory blocks, with the brand page banner (see /brand-content-block-inventory/) */
 export type BrandPageContent = PageMeta & {
   template: 'brand'; slug: string; route?: string; aliases?: string[]; title: string; intro: string;
-  eyebrow?: string; image: Media; banner?: BannerStyle; blocks: ContentBlock[];
+  eyebrow?: string; image: Media; banner?: BannerStyle; bannerTone?: BannerTone; blocks: ContentBlock[];
 };
 export type PageContent = BrandPageContent | StandardPageContent | ArticlePageContent | EventPageContent | ResourcePageContent | ListingPageContent;
 export type HomePageContent = { blocks: ContentBlock[] };

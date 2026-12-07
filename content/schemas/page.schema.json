@@ -2265,7 +2265,14 @@
             "full-bleed",
             "text"
           ],
-          "description": "Page banner style. split (default): copy on the orange tint beside a full-height photograph. full-bleed: top-level pages, with the photograph filling the window behind white copy. text: informational pages such as policies, with no photograph."
+          "description": "Page banner style. split (default): copy on the orange tint (or cream, see bannerTone) beside a full-height photograph. full-bleed: top-level pages, with the photograph filling the window behind white copy. text: informational pages such as policies, with no photograph."
+        },
+        "bannerTone": {
+          "enum": [
+            "orange",
+            "cream"
+          ],
+          "description": "Background of the split and text banners. orange (default): the orange tint. cream: the cream (yellow) tint, as on news, events and resources. Ignored by full-bleed banners."
         },
         "blocks": {
           "$ref": "#/$defs/contentBlocks"

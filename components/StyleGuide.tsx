@@ -130,8 +130,11 @@ export default function StyleGuide() {
         <Example title="Page banner · Full-bleed photograph" use="Top-level pages such as About us open with a photograph of people across the window, a navy shade and a large white headline, with the text on the left." wide>
           <BrandPageBanner eyebrow={site.shared.pageEyebrow} title={aboutUs.title} intro={aboutUs.intro} image={aboutUs.image} variant="full-bleed" headingLevel={3}/>
         </Example>
-        <Example title="Page banner · Split (default)" use="Other pages open with an orange headline and grey intro on the orange tint, beside a full-height photograph that runs to the window edge." wide>
+        <Example title="Page banner · Split, orange (default)" use="Other designed pages open with a navy headline and intro on the orange tint, beside a full-height photograph that runs to the window edge." wide>
           <BrandPageBanner eyebrow={site.shared.pageEyebrow} title={aboutUs.title} intro={aboutUs.intro} image={aboutUs.image} variant="split" headingLevel={3}/>
+        </Example>
+        <Example title="Page banner · Split, cream" use="News and blogs, events, resources and listings use the same split banner on the cream tint. A designed page can choose it with &quot;bannerTone&quot;: &quot;cream&quot;." wide>
+          <BrandPageBanner eyebrow={site.shared.pageEyebrow} title={aboutUs.title} intro={aboutUs.intro} image={aboutUs.image} variant="split" tone="cream" headingLevel={3}/>
         </Example>
         <Example title="Page banner · Text only" use="Informational pages such as policies, the sitemap and confirmation pages use the orange tint with no photograph." wide>
           <BrandPageBanner eyebrow={site.shared.pageEyebrow} title={aboutUs.title} intro={aboutUs.intro} variant="text" headingLevel={3}/>

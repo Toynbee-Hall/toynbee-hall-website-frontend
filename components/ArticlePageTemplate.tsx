@@ -55,7 +55,7 @@ export default function ArticlePageTemplate({ data }: { data: ArticlePageContent
 
   return <main id="main" className={`bi bi-brand-page bi-article-page ${brandFont.variable}`}>
     <div className="bi-section bi-section-pageBanner">
-      <BrandPageBanner eyebrow={data.category ?? 'News and blogs'} title={data.title} intro={intro} image={data.image ?? bannerImageFor(data.route ?? data.slug)}>
+      <BrandPageBanner tone="cream" eyebrow={data.category ?? 'News and blogs'} title={data.title} intro={intro} image={data.image ?? bannerImageFor(data.route ?? data.slug)}>
         {(data.author || data.publishedAt || data.updatedAt) && <p className="bi-article-meta">
           {data.publishedAt && <time dateTime={data.publishedAt}>{formatDate(data.publishedAt)}</time>}
           {data.author && <span>By {data.author}</span>}
