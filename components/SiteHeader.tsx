@@ -47,6 +47,7 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
   const [compact, setCompact] = useState(false);
   const [openGroup, setOpenGroup] = useState<string | null>(null);
   const [donateOpen, setDonateOpen] = useState(false);
+  const [searchOpen, setSearchOpen] = useState(false);
   const primaryLinks = site.headerLinks.filter(link => link.primary);
   const secondaryLinks = site.headerLinks.filter(link => !link.primary);
 
@@ -58,6 +59,18 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
     setMenuOpen(false);
     setDonateOpen(true);
   };
+
+  /* The search button opens a search box over the page; without JavaScript it goes to the search page */
+  const openSearch = (event: MouseEvent<HTMLAnchorElement>) => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey || event.button !== 0) return;
+    event.preventDefault();
+    setMenuOpen(false);
+    setSearchOpen(true);
+  };
+  /* Focus the search box once the pop-up is open */
+  useEffect(() => {
+    if (searchOpen) requestAnimationFrame(() => document.getElementById('header-search-query')?.focus());
+  }, [searchOpen]);
 
   /* Escape closes the menu panel */
   useEffect(() => {
@@ -108,11 +121,11 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
             </a>)}
             {primaryLinks.map(link => <a className="header-donate" href={link.href} key={link.href} aria-haspopup={quickDonateForm ? 'dialog' : undefined} onClick={openDonate}>{link.label}</a>)}
           </nav>
-          <button type="button" className="search" aria-label={site.shared.searchLabel}>
+          <a className="search" href="/search/" aria-label={site.shared.searchLabel} aria-haspopup="dialog" onClick={openSearch}>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
               <circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4.5 4.5"/>
             </svg>
-          </button>
+          </a>
           <button type="button" className="mobile-menu" aria-controls="main-navigation" aria-expanded={menuOpen} onClick={() => setMenuOpen(!menuOpen)}>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" aria-hidden="true">
               {menuOpen ? <path d="M6 6l12 12M18 6 6 18"/> : <path d="M4 7h16M4 12h16M4 17h16"/>}
@@ -144,6 +157,14 @@ export default function SiteHeader({ overlay = false }: { overlay?: boolean }) {
     {overlay
       ? <div className={`header-bar header-bar-overlay${solid || menuOpen ? ' header-bar-solid header-bar-compact' : ''}`}>{header}</div>
       : <div className={`header-bar header-bar-sticky header-bar-solid${compact ? ' header-bar-compact' : ''}`}>{header}</div>}
+    <Modal open={searchOpen} onClose={() => setSearchOpen(false)} labelledBy="header-search-heading" className="bi-dialog-search">
+      <h2 id="header-search-heading">Search our website</h2>
+      <form className="bi-search-form" action="/search/" method="get" role="search">
+        <label className="bi-visually-hidden" htmlFor="header-search-query">Search the Toynbee Hall website</label>
+        <input id="header-search-query" type="search" name="q" placeholder="Search for advice, activities, research…" autoComplete="off" enterKeyHint="search" required/>
+        <button type="submit">Search</button>
+      </form>
+    </Modal>
     {quickDonateForm && <Modal open={donateOpen} onClose={() => setDonateOpen(false)} labelledBy="quick-donate-heading" className="bi-dialog-donate">
       <DonationForm block={quickDonateForm}/>
       <p className="bi-dialog-donate-more">Find more ways to give on our <a href="/donate/">Donate page</a>.</p>
