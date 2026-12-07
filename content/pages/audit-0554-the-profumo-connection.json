@@ -9,6 +9,7 @@
     "src": "/wp-content/uploads/2020/01/cropped-Profumo-1.png",
     "alt": "John Profumo at Toynbee Hall"
   },
+  "bannerTone": "cream",
   "blocks": [
     {
       "type": "longForm",

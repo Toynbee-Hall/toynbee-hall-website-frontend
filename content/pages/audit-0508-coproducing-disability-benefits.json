@@ -8,6 +8,7 @@
     "alt": "A large group sits around tables in a red-walled meeting room, including a wheelchair user."
   },
   "template": "brand",
+  "bannerTone": "cream",
   "blocks": [
     {
       "type": "longForm",

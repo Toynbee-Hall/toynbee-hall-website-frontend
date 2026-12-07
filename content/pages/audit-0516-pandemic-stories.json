@@ -9,6 +9,7 @@
     "src": "/wp-content/uploads/2021/03/cropped-Pandemic-Stories-tall-1.jpg",
     "alt": "East London skyline at sunrise with the Pandemic Stories heading and a microphone icon"
   },
+  "bannerTone": "cream",
   "blocks": [
     {
       "type": "infoPanel",

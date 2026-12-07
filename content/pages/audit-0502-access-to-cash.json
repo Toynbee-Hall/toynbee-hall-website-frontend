@@ -9,6 +9,7 @@
     "src": "/wp-content/uploads/2020/10/stencil.default2.jpg",
     "alt": "A cash machine showing ‘ATM out of use due to social distancing’"
   },
+  "bannerTone": "cream",
   "blocks": [
     {
       "type": "infoPanel",

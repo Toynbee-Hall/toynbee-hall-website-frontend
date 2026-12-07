@@ -1,6 +1,7 @@
 import freeAdvice from '../content/pages/free-advice.json';
 import debtAdvice from '../content/pages/audit-0415-debt-advice.json';
 import cookies from '../content/pages/audit-0413-cookies.json';
+import thrivingTogether from '../content/pages/audit-0505-codesign-wellbeing.json';
 import site from '../content/site.json';
 import { inventoryExamples } from '../content/inventory-examples';
 import type { ReactNode } from 'react';
@@ -28,10 +29,11 @@ const pairings = [
   { title: 'White text at 18pt or larger only', note: 'On orange and jade', swatches: ['orange', 'jade'], text: 'white' },
 ];
 
-/* Examples that are page furniture rather than content blocks: the three page banner styles, each with a page that uses it */
+/* Examples that are page furniture rather than content blocks: the page banner styles and tones, each with a page that uses it */
 const pageExamples: Record<string, ReactNode> = {
   pageBannerFullBleed: <BrandPageBanner eyebrow={site.shared.pageEyebrow} title={freeAdvice.title} intro={freeAdvice.intro} image={freeAdvice.image} variant="full-bleed" headingLevel={3}/>,
   pageBanner: <BrandPageBanner eyebrow={debtAdvice.eyebrow ?? site.shared.pageEyebrow} title={debtAdvice.title} intro={debtAdvice.intro} image={debtAdvice.image} variant="split" headingLevel={3}/>,
+  pageBannerCream: <BrandPageBanner eyebrow={thrivingTogether.eyebrow ?? site.shared.pageEyebrow} title={thrivingTogether.title} intro={thrivingTogether.intro} image={thrivingTogether.image} variant="split" tone="cream" headingLevel={3}/>,
   pageBannerText: <BrandPageBanner eyebrow={cookies.eyebrow ?? site.shared.pageEyebrow} title={cookies.title} intro={cookies.intro} variant="text" headingLevel={3}/>,
 };
 
@@ -39,7 +41,8 @@ const groups = [
   { id: 'introduce', title: 'Introduce a page', intro: 'Open with a clear statement and real photography.', blocks: [
     { title: 'Page introduction', use: 'White headline lines set in orange bands, as on the guidelines cover, with the button, over a full-width background photograph.', kind: 'hero' },
     { title: 'Page banner · Full-bleed photograph', use: 'For top-level pages such as About us and Help and Advice. A photograph of people fills the window, with a navy shade behind a large white headline and intro. Set "banner": "full-bleed".', kind: 'pageBannerFullBleed' },
-    { title: 'Page banner · Split (default)', use: 'The default banner for brand pages, as on Debt advice. An orange headline and grey intro on the orange tint, beside a full-height photograph that runs to the window edge.', kind: 'pageBanner' },
+    { title: 'Page banner · Split, orange (default)', use: 'The default banner for brand pages, as on Debt advice and the venue hire pages. A navy headline and intro on the orange tint, beside a full-height photograph that runs to the window edge.', kind: 'pageBanner' },
+    { title: 'Page banner · Split, cream', use: 'The same banner on the cream tint, as on Thriving Together and the other research and campaign pages, the community activity pages, and every news story, event, resource and listing. Set "bannerTone": "cream".', kind: 'pageBannerCream' },
     { title: 'Page banner · Text only', use: 'For informational pages such as Cookies and privacy. An orange headline and intro on the orange tint, with no photograph. Set "banner": "text".', kind: 'pageBannerText' },
     { title: 'Split banner', use: 'An orange panel with a large white headline and white supporting copy, beside a photograph. A navy version is available.', kind: 'splitBanner' },
     { title: 'Mission statement', use: 'A white section for a key statement, with an orange headline, grey text and a navy button.', kind: 'statement' },
@@ -90,7 +93,7 @@ const groups = [
   ]},
 ];
 
-const fullWidth = new Set(['hero', 'pageBanner', 'pageBannerFullBleed', 'pageBannerText', 'splitBanner', 'statement', 'pathways', 'homepagePathways', 'values', 'cards', 'image', 'editorialImage', 'captionedImage', 'mosaicGallery', 'stats', 'listing', 'quotes', 'editorialQuote', 'connectedSteps', 'contact', 'schedule', 'logos', 'awards', 'donate', 'newsletter', 'heritageIntro', 'timeline', 'heritageStories']);
+const fullWidth = new Set(['hero', 'pageBanner', 'pageBannerCream', 'pageBannerFullBleed', 'pageBannerText', 'splitBanner', 'statement', 'pathways', 'homepagePathways', 'values', 'cards', 'image', 'editorialImage', 'captionedImage', 'mosaicGallery', 'stats', 'listing', 'quotes', 'editorialQuote', 'connectedSteps', 'contact', 'schedule', 'logos', 'awards', 'donate', 'newsletter', 'heritageIntro', 'timeline', 'heritageStories']);
 
 export default function BrandBlockInventory() {
   return <div className="bi">

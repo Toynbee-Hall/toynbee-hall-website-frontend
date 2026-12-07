@@ -9,6 +9,7 @@
     "src": "/wp-content/uploads/2025/06/cropped-pexels-shtefutsa-17938493-scaled-1.jpg",
     "alt": "A residential street of terraced houses in London"
   },
+  "bannerTone": "cream",
   "blocks": [
     {
       "type": "infoPanel",

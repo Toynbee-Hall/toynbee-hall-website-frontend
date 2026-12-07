@@ -8,6 +8,7 @@
     "alt": "People watch an illustrator add to a large hand-drawn wall chart of ideas about power and co-production"
   },
   "template": "brand",
+  "bannerTone": "cream",
   "blocks": [
     {
       "type": "longForm",

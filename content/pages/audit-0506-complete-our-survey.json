@@ -9,6 +9,7 @@
     "src": "/images/live-site/about-local-people.jpg",
     "alt": "Local people working in small groups around tables at a participatory workshop"
   },
+  "bannerTone": "cream",
   "blocks": [
     {
       "type": "longForm",

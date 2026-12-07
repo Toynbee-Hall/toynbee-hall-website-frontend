@@ -9,6 +9,7 @@
     "src": "/wp-content/uploads/2022/04/1.jpg",
     "alt": "Aerial view of Tower Hamlets"
   },
+  "bannerTone": "cream",
   "blocks": [
     {
       "type": "infoPanel",

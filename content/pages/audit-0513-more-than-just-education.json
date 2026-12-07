@@ -9,6 +9,7 @@
     "src": "/wp-content/uploads/2022/02/cropped-More-than-just-education-feature-image.png",
     "alt": "More than just education"
   },
+  "bannerTone": "cream",
   "blocks": [
     {
       "type": "infoPanel",
