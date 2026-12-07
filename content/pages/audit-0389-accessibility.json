@@ -34,6 +34,34 @@
           ]
         },
         {
+          "type": "heading",
+          "level": 3,
+          "text": "Making our website easier to access"
+        },
+        {
+          "type": "paragraph",
+          "text": "Our website has the Recite Me accessibility tool to help anyone who finds it hard to use. To get started, press the Accessibility button at the top of any page. Recite Me provides:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "translation into 103 languages",
+            "text to speech, which reads content aloud for people with sight impairments",
+            "adjustable colour schemes and text sizes, for people with dyslexia and sight impairments",
+            "a text-only view and a reading ruler, for people with dyslexia and sight impairments"
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Nothing from Recite Me loads until you press the button. Our cookies page lists the two cookies it saves when you use it.",
+          "links": [
+            {
+              "text": "cookies page",
+              "href": "/cookies/"
+            }
+          ]
+        },
+        {
           "type": "paragraph",
           "text": "You can also use your browser or device settings to change colours, text size and fonts, or to have pages read aloud. AbilityNet’s My Computer My Way explains how.",
           "links": [

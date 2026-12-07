@@ -994,6 +994,19 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi-aside-count { min-width: 32px; padding: 2px 8px; background: var(--bi-orange-tint); color: var(--bi-navy); font-size: 14px; font-weight: 600; text-align: center; }
 .bi-aside-cta p { font-size: 16px; }
 .bi-aside-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 18px; }
+/* Event details and resource downloads (event and resource pages) */
+.bi-aside-details { display: grid; margin: 0; }
+.bi-aside-details dt { padding-top: 12px; border-top: 1px solid var(--bi-cell-line); color: var(--bi-navy); font-size: 15px; font-weight: 600; }
+.bi-aside-details dt:first-child { padding-top: 0; border-top: 0; }
+.bi-aside-details dd { margin: 2px 0 12px; overflow-wrap: anywhere; }
+.bi-aside-panel > .bi-button { margin-top: 8px; }
+.bi-aside-downloads { margin: 0; padding: 0; list-style: none; }
+.bi-aside-downloads li { display: grid; gap: 2px; padding-block: 12px; border-top: 1px solid var(--bi-cell-line); }
+.bi-aside-downloads li:first-child { padding-top: 0; border-top: 0; }
+.bi-aside-downloads a { font-weight: 600; text-decoration: underline; text-decoration-color: var(--bi-orange); text-underline-offset: 3px; }
+.bi-aside-downloads span { color: var(--bi-grey); font-size: 14px; }
+.bi-article-body > .bi-aside-panel { max-width: 480px; }
+.bi-article-layout-single { grid-template-columns: minmax(0, 1fr); }
 
 .bi-article-more .listing-grid { margin-top: 8px; }
 

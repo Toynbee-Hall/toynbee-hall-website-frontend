@@ -70,7 +70,7 @@ Use the supplied orange Toynbee Hall badge at `public/brand/toynbee-hall-orange-
 - **Standard page header:** every standard page, full-width or with a sidebar, uses a framed photo overlapping the orange title panel, with the faded logo mark on the pale backdrop.
 - **Brand page banners** come in three styles, set per page with `banner`, all with left-aligned text: `full-bleed` for top-level pages (a photograph of people across the window, a navy shade and a large white headline), `split` as the default (orange headline and grey intro on the orange tint beside a full-height photograph) and `text` for informational pages such as policies (orange tint, no photograph). See `/banner-options/`.
 - **Split banner (in-page block):** half orange panel with a white headline, deep-slate label and body, and a cropped logo watermark, beside a contextual photo. Use it further down a page to introduce a section or highlight one action.
-- **Article, event, resource and listing headers** use logo orange with white headings and deep-slate eyebrows, metadata and supporting copy.
+- **Article, event, resource and listing headers** use the brand split banner (title, summary and metadata on orange tint beside the photograph or cover), with breadcrumbs below. Event details and downloads sit in a white side panel with an orange top rule.
 - **Primary action** uses logo orange with white text, a clear focus state and a generous hit area.
 - **Story feature** pairs an orange surface with a contextual photo, a white headline, deep-slate supporting copy and a white action button. The homepage leads its news section with this treatment.
 - **Service cards:** white or pale brand tints, navy headings, short descriptions and consistent link treatment.

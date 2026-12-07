@@ -180,6 +180,36 @@
       ]
     },
     {
+      "type": "logoGrid",
+      "label": "Trusted by organisations in every sector",
+      "logos": [
+        {
+          "src": "/wp-content/uploads/2025/09/Core-Local-Trust-trusting-local-people-transparent-green-1.png",
+          "alt": "Local Trust"
+        },
+        {
+          "src": "/wp-content/uploads/2025/09/CBD-RGB-Primary-Green.png",
+          "alt": "Connected by Data"
+        },
+        {
+          "src": "/wp-content/uploads/2025/10/caf-master-logo_orange.png",
+          "alt": "Charities Aid Foundation"
+        },
+        {
+          "src": "/wp-content/uploads/2025/10/QM_logo_Blue_RGB.png",
+          "alt": "Queen Mary University of London"
+        },
+        {
+          "src": "/wp-content/uploads/2025/09/YIF_Logo_Light_RGB_1200px.png",
+          "alt": "Youth Investment Fund"
+        },
+        {
+          "src": "/wp-content/uploads/2025/09/Koreo-Logo@2x-2.png",
+          "alt": "Koreo"
+        }
+      ]
+    },
+    {
       "type": "contactRoutes",
       "heading": "Get a quote",
       "contacts": [
