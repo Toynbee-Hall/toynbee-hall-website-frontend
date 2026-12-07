@@ -21,11 +21,41 @@
         },
         {
           "type": "paragraph",
-          "text": "This website does not set any cookies of its own, and it does not use analytics or advertising cookies. You can browse it without accepting any cookies."
+          "text": "This website does not set any cookies when you visit it, and it does not use analytics or advertising cookies. You can browse it without accepting any cookies. The only cookies it uses are set by our accessibility toolbar, and only if you choose to open it."
         },
         {
           "type": "paragraph",
           "text": "If we add optional cookies in the future, such as analytics to help us understand how people use the website, we will ask for your permission before setting them, let you change your choice at any time, and list them on this page."
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Accessibility and language tools (Recite Me)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Accessibility button at the top of each page opens the Recite Me toolbar. It can read pages aloud, translate them, and change text size, colours and spacing. Nothing from Recite Me loads until you press the button."
+        },
+        {
+          "type": "paragraph",
+          "text": "When you open the toolbar, Recite Me saves two cookies on your device so that it works as you asked:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "Recite.Persist remembers that the toolbar is open, so it stays open as you move between pages. It lasts one year.",
+            "Recite.Preferences remembers the settings you choose in the toolbar, such as text size, colours and reading voice. It lasts one year."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "These cookies are only set when you ask for the toolbar, and they are needed for it to work, so we don’t ask for separate permission. They don’t identify you and aren’t used for advertising. Closing the toolbar stops it opening on each page, and you can delete the cookies in your browser settings at any time. Recite Me’s privacy policy explains how it handles data.",
+          "links": [
+            {
+              "text": "Recite Me’s privacy policy",
+              "href": "https://reciteme.com/policies/privacy-policy/"
+            }
+          ]
         },
         {
           "type": "heading",
