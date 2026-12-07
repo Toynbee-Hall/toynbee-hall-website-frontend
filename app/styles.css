@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600&display=swap');
+/* Outfit is stored in the site (app/brand-font.ts) and set on <html> as --bi-font */
 
 :root {
   --orange: #f16e00;
@@ -31,7 +31,7 @@ body {
   margin: 0;
   color: var(--grey);
   background: var(--white);
-  font-family: 'Outfit', Arial, sans-serif;
+  font-family: var(--bi-font), Arial, sans-serif;
   font-size: var(--body-size);
   line-height: var(--body-leading);
 }
@@ -495,7 +495,7 @@ html:has(.header-bar-sticky) { --header-offset: 72px; scroll-padding-top: 96px; 
 .swatch-chip { min-height: 106px; display: flex; align-items: center; justify-content: center; font-size: 48px; font-weight: 500; }
 .swatch-meta { padding: 13px 15px 15px; display: grid; grid-template-columns: 1fr auto; gap: 4px 10px; }
 .swatch-meta strong { color: var(--navy); }
-.swatch-meta code { color: var(--grey); font: 13px 'Outfit',Arial,sans-serif; }
+.swatch-meta code { color: var(--grey); font: 13px var(--bi-font), Arial, sans-serif; }
 .swatch-meta p { grid-column: 1 / -1; margin: 3px 0 0; color: var(--grey); font-size: 14px; }
 .guide-section > h3, .guide-section .wrap > h3 { margin: 38px 0 14px; color: var(--navy); font-size: 24px; }
 .contrast-grid { display: grid; grid-template-columns: repeat(4,1fr); gap: 12px; }
