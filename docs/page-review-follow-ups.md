@@ -30,7 +30,7 @@ The team named these as the things that can't slip.
 - [ ] **Privacy and data protection:** use the latest version of each policy from the current site, and check the "last reviewed" date when you open it.
 - [ ] **Community Led Public Art Projections:** remove the Google form, which needs a Google sign-in even in a private window. Replace it with a "Contact us" link to the communications inbox. The page is hidden for now.
 - [ ] **Homepage video:** wait for the final video from G. The version shared in the meeting can't be used. It still has numbers at the bottom, and it opens on about 12 seconds of an empty building. Lizzie is feeding back. She suggested cropping it from about 1:07. If no final version arrives, keep the current video.
-- [ ] **Tour donations copy:** replace the placeholder suggested donations on Visit us. Lizzie will send Jimmy's costings and the copy.
+- [x] **Tour donations copy:** replace the placeholder suggested donations on Visit us. Lizzie will send Jimmy's costings and the copy. *Done: tour with presentation and Q&A (no lunch, up to 20) £1,000; tour only (30 minutes, up to 15) £300; £17 for each additional person.*
 - [ ] **Explore page image:** check whether the photo of Ali ringing the bell is missing. Images go straight to the server until there is a CMS.
 
 ### Waiting on someone else

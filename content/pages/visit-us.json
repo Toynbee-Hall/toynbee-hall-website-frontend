@@ -42,8 +42,8 @@
       "heading": "What to expect on your tour",
       "paragraphs": [
         "Visitors are welcome to explore our history and learn more about our work and social impact through a guided tour and presentation.",
-        "Each guided tour of Toynbee Hall includes a presentation and a question and answer session. Lunch can be included.",
-        "Tours are for groups of up to 20 people, with a suggested donation for each additional participant. See tour prices below."
+        "Choose a 30-minute tour of the building, or a tour with a presentation and a question and answer session. Lunch isn’t included in the price, so ask our Events Team if you’d like to add it.",
+        "The tour with a presentation is for groups of up to 20 people, and the tour only is for up to 15, with a suggested donation for each additional person. See tour prices below."
       ],
       "images": [
         {
@@ -63,14 +63,19 @@
       "intro": "Toynbee Hall is a charity. We ask every group to make a donation for their tour, which helps fund our advice, community and research work in the East End.",
       "stats": [
         {
-          "value": "£[TBC]",
-          "label": "Guided tour",
-          "detail": "For a group of up to 20 people, including a presentation and a question and answer session."
+          "value": "£1,000",
+          "label": "Tour with presentation",
+          "detail": "A tour with a presentation and a question and answer session, for up to 20 people. Lunch is not included."
         },
         {
-          "value": "£[TBC]",
+          "value": "£300",
+          "label": "Tour only",
+          "detail": "A 30-minute tour of the building, for up to 15 people."
+        },
+        {
+          "value": "£17",
           "label": "Each additional person",
-          "detail": "For groups of more than 20 people."
+          "detail": "On either tour, for each person over the group size."
         }
       ]
     },
@@ -133,15 +138,15 @@
         },
         {
           "title": "How much does a tour cost?",
-          "body": "We ask for a suggested donation of £[TBC] for a guided tour for up to 20 people, plus £[TBC] for each additional person. Your donation helps fund our work in the East End."
+          "body": "We ask for a suggested donation of £1,000 for a tour with a presentation and a question and answer session for up to 20 people, or £300 for a 30-minute tour of the building for up to 15 people. Each additional person is £17. Your donation helps fund our work in the East End."
         },
         {
           "title": "How many people can come on a tour?",
-          "body": "Tours are for groups of up to 20 people. Larger groups are welcome, with a suggested donation of £[TBC] for each additional person."
+          "body": "The tour with a presentation is for up to 20 people, and the tour only is for up to 15. Larger groups are welcome, with a suggested donation of £17 for each additional person."
         },
         {
           "title": "Can lunch be included?",
-          "body": "Yes. Lunch can be included with your tour. Let our Events Team know when you book."
+          "body": "Lunch isn’t included in the tour price. If you’d like to add lunch, let our Events Team know when you book."
         },
         {
           "title": "Are tours accessible?",
