@@ -22,26 +22,27 @@
             "src": "/images/staff/matt-dronfield.jpg",
             "alt": "Headshot of Matt Dronfield, Interim Chief Executive, smiling, in a navy jacket and checked tie",
             "focalPoint": "50% 30%"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Matt became Interim Chief Executive of Toynbee Hall in July 2026. He leads the charity’s work to tackle poverty and inequality, drawing on what people tell Toynbee Hall through its advice services and community programmes to improve support and inform its research and policy work.",
+              "Before joining Toynbee Hall, he spent nine years at a regional youth charity developing programmes to help young people into work. He joined in January 2019 to lead Debt Free Advice, a London-wide partnership of charities, and went on to become Director of Advice Services.",
+              "His work in the advice sector includes developing video kiosks that connect people with specialist debt advisers in community settings and prisons. During Toynbee Hall’s term as chair of the Global Credit Counselling Alliance, he brought together advice organisations from different advice leaders from the UK, South Korea and the United States to share what works. He also speaks in the media and at sector events, raising the profile of Toynbee Hall’s services and highlighting the impact of debt and rising living costs.",
+              "Outside Toynbee Hall, Matt is a trustee of AdviceUK and British Gas Energy Trust and Chair of Governors at Hall Mead School. He is also a non-executive director of RHP Group, where he chairs the Governance and People Committee."
+            ]
           }
         },
         {
-          "title": "Elizabeth Stevenson",
-          "meta": "Head of Fundraising and Communications",
-          "image": {
-            "src": "/wp-content/uploads/2026/03/cropped-Lizzie-headshot26-scaled-1.jpg",
-            "alt": "Elizabeth Stevenson"
-          }
-        },
-        {
-          "title": "David French",
-          "meta": "Director of Finance and Operations"
-        },
-        {
-          "title": "Stephanie Ebohon",
-          "meta": "Head of People and Culture",
-          "image": {
-            "src": "/wp-content/uploads/2025/08/cropped-Stephanie-Headshot.jpg",
-            "alt": "Stephanie Ebohon"
+          "title": "Kate Barron",
+          "meta": "Interim Director of Advice Services",
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Kate became Interim Director of Advice Services in July 2026. She leads Toynbee Hall’s advice services and partnerships, including City Advice, Debt Free Advice and Macmillan Money & More, as well as its Free Legal Advice Centre. Her work brings together charities, councils and other partners to make specialist advice easier to access.",
+              "Her first role at Toynbee Hall was as Projects Manager for Debt Free Advice in September 2023. She went on to become Senior Manager for the partnership before taking up her current role.",
+              "One example of that partnership work is Macmillan Money & More, which Kate helped launch. It brings specialist benefits advice to people affected by cancer through hospitals and community settings, so they can get help with the financial impact of a diagnosis closer to where they receive care and support."
+            ]
           }
         },
         {
@@ -49,7 +50,57 @@
           "meta": "Director of Policy, Research and Communities",
           "image": {
             "src": "/wp-content/uploads/2026/03/cropped-Katie-headshot26-scaled-1.jpg",
-            "alt": "Katie Taylor"
+            "alt": "Headshot of Katie Taylor, Director of Policy, Research and Communities at Toynbee Hall"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Katie leads Toynbee Hall’s community programmes in Tower Hamlets and its research and policy work on issues including poverty and social security. She joined in January 2024 as Head of Communities and Social Change.",
+              "Much of her work starts with people who know first-hand how a service or policy affects their lives. She has worked alongside Disabled peer researchers to examine how the benefits system works in practice and bring their recommendations to policymakers.",
+              "Alongside this research, Katie works with other charities to make the case for policy change. She represented Toynbee Hall in a joint call with Child Poverty Action Group to end the two-child limit."
+            ]
+          }
+        },
+        {
+          "title": "David French",
+          "meta": "Director of Finance and Operations",
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "David joined Toynbee Hall in June 2026 as Director of Finance and Operations. He leads the charity’s financial planning and reporting and oversees its buildings, facilities and IT. Part of his role is caring for Toynbee Hall’s historic East London buildings and making sure they work for the people who use them today, from residents coming in for advice or community activities to organisations hiring space.",
+              "Before joining Toynbee Hall, he was Director of Finance, IT and Facilities at St Joseph’s Hospice in Hackney. David is a fellow of the Association of Chartered Certified Accountants and holds an MBA."
+            ]
+          }
+        },
+        {
+          "title": "Stephanie Ebohon",
+          "meta": "Head of People and Culture",
+          "image": {
+            "src": "/wp-content/uploads/2025/08/cropped-Stephanie-Headshot.jpg",
+            "alt": "Headshot of Stephanie Ebohon, Head of People and Culture at Toynbee Hall"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Stephanie joined Toynbee Hall in August 2025 as Head of People and Culture. She leads the charity’s work to make Toynbee Hall a fair and inclusive place to work, where colleagues can develop the skills they need to support the people and communities the charity serves.",
+              "Before joining Toynbee Hall, she worked in HR across the charity, retail and healthcare sectors. Stephanie is an associate member of the Chartered Institute of Personnel and Development and holds a master’s degree in Business and Human Resource Management."
+            ]
+          }
+        },
+        {
+          "title": "Elizabeth Stevenson",
+          "meta": "Head of Fundraising and Communications",
+          "image": {
+            "src": "/wp-content/uploads/2026/03/cropped-Lizzie-headshot26-scaled-1.jpg",
+            "alt": "Headshot of Elizabeth Stevenson, Head of Fundraising and Communications at Toynbee Hall"
+          },
+          "more": {
+            "summary": "Read biography",
+            "paragraphs": [
+              "Lizzie joined Toynbee Hall in May 2023 as Head of Fundraising and now leads both fundraising and communications. She builds relationships with funders and supporters, and her team helps people find Toynbee Hall’s services, understand what the charity does and get involved in its work.",
+              "One example is the Big Give appeal to train local young people as peer researchers. The appeal supports young people to investigate issues that affect them and take their findings to people who can act on them.",
+              "Outside Toynbee Hall, Lizzie is a trustee of Lewisham Toy Library, where she has served as co-chair."
+            ]
           }
         }
       ],
