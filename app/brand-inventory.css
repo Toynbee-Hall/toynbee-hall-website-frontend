@@ -445,7 +445,12 @@
 /* Reports and downloads sit in two columns, each with a cover or a plain placeholder so the rows line up */
 .bi-resource-list { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 32px 48px; margin-top: 24px; }
 .bi-resource-list .bi-list-title { padding-top: 0; }
-.bi-resource-placeholder { display: grid; place-items: center; width: 96px; aspect-ratio: 5 / 7; border: 1px solid var(--bi-cell-line); background: var(--bi-orange-tint); color: var(--bi-navy); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+/* Default cover when a resource has no image: a line icon and the file type on a tint chosen by type */
+.bi-resource-placeholder { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 10px; width: 96px; aspect-ratio: 5 / 7; padding: 8px; border: 1px solid var(--bi-cell-line); border-top: 4px solid var(--bi-orange); background: var(--bi-orange-tint); color: var(--bi-navy); font-size: 13px; line-height: 1.2; text-align: center; }
+.bi-file-icon { width: 44%; aspect-ratio: 1; background: currentColor; mask: center / contain no-repeat; -webkit-mask: center / contain no-repeat; }
+.bi-file-word, .bi-file-audio { background: var(--bi-blue-tint); }
+.bi-file-web, .bi-file-spreadsheet { background: var(--bi-jade-tint); }
+.bi-file-video { background: var(--bi-yellow-tint); }
 .bi-resource-cover figcaption { display: none; }
 
 .bi-related { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px; list-style: none; }

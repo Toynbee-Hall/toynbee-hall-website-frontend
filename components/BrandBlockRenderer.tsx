@@ -100,6 +100,27 @@ export function BrandPageBanner({ eyebrow, title, intro, image, variant = 'split
   </header>;
 }
 
+/* Default covers for resources without a cover image: a tinted card with a line icon and the file type (public/brand/file-types/) */
+const fileTypes = [
+  { key: 'pdf', label: 'PDF', test: /pdf/i, ext: /\.pdf$/i },
+  { key: 'word', label: 'Word', test: /word|docx?\b/i, ext: /\.docx?$/i },
+  { key: 'spreadsheet', label: 'Spreadsheet', test: /excel|spreadsheet|xlsx?\b|csv/i, ext: /\.(xlsx?|csv)$/i },
+  { key: 'video', label: 'Video', test: /video|film/i, ext: /youtube\.com|youtu\.be|vimeo\.com|\.mp4$/i },
+  { key: 'audio', label: 'Audio', test: /podcast|audio/i, ext: /\.mp3$|soundcloud|spotify/i },
+  { key: 'file', label: 'File', test: /^$/, ext: /\.(zip|pptx?|txt|rtf|odt)$/i },
+] as const;
+export function fileTypeOf({ format = '', href }: { format?: string; href: string }) {
+  const path = href.split(/[?#]/)[0];
+  return fileTypes.find(type => type.test.test(format)) ?? fileTypes.find(type => type.ext.test(path)) ?? { key: 'web', label: 'Web page' };
+}
+const DefaultCover = ({ resource }: { resource: { format?: string; href: string } }) => {
+  const type = fileTypeOf(resource);
+  return <span className={`bi-resource-placeholder bi-file-${type.key}`} aria-hidden="true">
+    <span className="bi-file-icon" style={{ maskImage: `url("/brand/file-types/${type.key}.svg")`, WebkitMaskImage: `url("/brand/file-types/${type.key}.svg")` }}/>
+    <span>{type.label}</span>
+  </span>;
+};
+
 /** `pageTitle` renders a hero heading as the page's h1, for use outside the inventory. */
 export default function BrandBlockRenderer({ block, pageTitle = false }: { block: ContentBlock; pageTitle?: boolean }) {
   switch (block.type) {
@@ -407,7 +428,7 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
         <ul className="bi-ruled-list bi-resource-list">{block.resources.map((resource, i) => {
           const meta = [resource.format, resource.fileSize, resource.date].filter(Boolean).join(' · ');
           return <li key={`${resource.href}-${i}`} className="bi-resource-with-cover">
-            {resource.cover ? <Figure image={resource.cover} className="bi-resource-cover"/> : <span className="bi-resource-placeholder" aria-hidden="true">{resource.format ?? 'File'}</span>}
+            {resource.cover ? <Figure image={resource.cover} className="bi-resource-cover"/> : <DefaultCover resource={resource}/>}
             <div><a className="bi-list-title" href={resource.href}>{resource.title}</a>{resource.summary && <p>{resource.summary}</p>}{meta && <p className="bi-meta">{meta}</p>}</div>
           </li>;
         })}</ul>
