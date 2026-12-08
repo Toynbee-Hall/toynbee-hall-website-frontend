@@ -198,13 +198,11 @@
       "heading": "Get a quote for venue hire",
       "intro": "Tell us about your event to check availability and get a tailored quote. We’ll get back to you as soon as we can, or call us on 020 7392 2920.",
       "submitLabel": "Request a quote",
+      "successMessage": "Thank you for enquiring about holding your event at Toynbee Hall. We’ll be in touch very soon.",
+      "failureMessage": "Please try again, or call us on 020 7392 2920.",
       "privacy": {
         "label": "How we use your details",
         "href": "/data-protection-privacy-gdpr/"
-      },
-      "fallbackLink": {
-        "label": "Use the quote form on the current website",
-        "href": "https://www.toynbeehall.org.uk/events/the-lecture-hall/#contact-1"
       },
       "fields": [
         {
@@ -231,38 +229,77 @@
           "type": "text"
         },
         {
-          "name": "event-date",
+          "name": "event_date",
           "label": "Event date",
           "type": "text",
           "hint": "If you’re flexible, tell us a range of dates."
         },
         {
-          "name": "attendees",
+          "name": "number_of_people",
           "label": "How many people will attend?",
           "type": "text"
         },
         {
-          "name": "details",
+          "name": "event_details",
           "label": "Tell us about your event and anything you need",
           "type": "textarea"
         },
         {
-          "name": "heard",
+          "name": "how_did_you_hear_about_us",
           "label": "How did you hear about us?",
           "type": "select",
           "options": [
-            "Google search",
-            "Recommendation or referral",
-            "Word of mouth",
-            "Our website",
-            "A venue directory, such as Tag Venue or Space Hire",
-            "Social media",
-            "Email",
-            "Attending an event here",
-            "Other"
+            {
+              "label": "Google search",
+              "value": "Google Search"
+            },
+            {
+              "label": "Recommendation or referral",
+              "value": "Reccomendation / Refferal"
+            },
+            {
+              "label": "Word of mouth",
+              "value": "Word of Mouth"
+            },
+            {
+              "label": "Our website",
+              "value": "Your Website"
+            },
+            {
+              "label": "A venue directory, such as Tag Venue or Space Hire",
+              "value": "Directories e.g. Tag Venue, Space Hire"
+            },
+            {
+              "label": "Social media",
+              "value": "Social Media"
+            },
+            {
+              "label": "Email",
+              "value": "Email"
+            },
+            {
+              "label": "Attending an event here",
+              "value": "From attending an event here"
+            },
+            {
+              "label": "Other",
+              "value": "Other"
+            }
           ]
         }
-      ]
+      ],
+      "hubspot": {
+        "portalId": "5559737",
+        "formId": "9e6757cd-fcd9-463b-8d19-8d9560c26d92",
+        "region": "na1",
+        "consent": {
+          "processingText": "By sending this form, you agree that Toynbee Hall can store and process the details above to reply to your enquiry.",
+          "communications": {
+            "subscriptionTypeId": 6086817,
+            "label": "I agree to receive other communications from Toynbee Hall Trading."
+          }
+        }
+      }
     },
     {
       "type": "cardGrid",

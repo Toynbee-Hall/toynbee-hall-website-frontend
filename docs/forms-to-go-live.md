@@ -12,20 +12,26 @@ A form sends its answers once its block has an `action` (the address that receiv
 
 It needs the address of the secure payment page (Blackbaud or another provider) in `action`. The form adds `amount` (in pounds) and `frequency` (`one-off` or `monthly`), so the payment page needs to accept those, or the names need changing in `DonationForm.tsx`. Its note says "You'll complete your donation securely on the next page".
 
-## 2. Venue hire quotes (6 pages)
+## 2. Venue hire quotes (6 pages): connected to HubSpot
 
-Fields: first name*, last name*, email*, organisation, event date, number of people, event details, "How did you hear about us?" (drop-down). * = required.
+Done on 8 December. All six pages send to the HubSpot form the old site used: portal `5559737`, form `9e6757cd-fcd9-463b-8d19-8d9560c26d92`, region na1.
 
-| Page | Heading | Now |
-|---|---|---|
-| `/events/` | Get a quote for venue hire | Greyed out; the button links to the old site's form (`#contact-1`) |
-| `/events/the-lecture-hall/` | Get a quote for venue hire | As above |
-| `/events/the-ashbee-hall/` | Get a quote for venue hire | As above |
-| `/events/event-catering/` | Get a quote for venue hire | As above |
-| `/events/summer-evening-receptions-at-toynbee-hall/` | Register your interest for summer 2027 | As above. The button says "Request a quote", which doesn't match the heading |
-| `/events/christmas-party-hire-festive-dining-london/` | Enquire about a Christmas party | As above |
+- **Fields:** first name*, last name*, email*, organisation, event date, number of people, event details, and "How did you hear about us?" (* = required). Each uses the HubSpot internal name.
+- **Drop-down:** the choices keep the website's wording, but send HubSpot's exact values, such as "Reccomendation / Refferal". If those values change in HubSpot, update them in the six page files too, or the enquiries will fail.
+- **Consent:** sending the form counts as consent to process the details, as set in HubSpot. There is also the optional "other communications from Toynbee Hall Trading" tick box.
+- **Page:** each enquiry records the page it was sent from.
+- **Who gets told:** set in the HubSpot form's options, not on the website.
 
-All six are the same form, so they could share one destination (for example events@toynbeehall.org.uk or the bookings system). It would help to record which page the enquiry came from.
+| Page | Heading |
+|---|---|
+| `/events/` | Get a quote for venue hire |
+| `/events/the-lecture-hall/` | Get a quote for venue hire |
+| `/events/the-ashbee-hall/` | Get a quote for venue hire |
+| `/events/event-catering/` | Get a quote for venue hire |
+| `/events/summer-evening-receptions-at-toynbee-hall/` | Register your interest for summer 2027 (the button now matches) |
+| `/events/christmas-party-hire-festive-dining-london/` | Enquire about a Christmas party |
+
+To connect another form the same way, create it in HubSpot's legacy form editor, then add `hubspot` with its IDs to the form block, using the HubSpot internal names as field names.
 
 ## 3. City Advice requests for help (5 pages)
 

@@ -12,6 +12,7 @@ import VirtualTour from './VirtualTour';
 import CardBiography from './CardBiography';
 import WhatsOn from './WhatsOn';
 import CommunityTimetable from './CommunityTimetable';
+import EnquiryForm from './EnquiryForm';
 
 /*
  * Renders the shared content blocks using only the Toynbee Hall Brand Guidelines (2024):
@@ -533,30 +534,12 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
 
     case 'enquiryForm': {
       const id = `bi-form-${slugify(block.heading)}`;
-      const fallback = !block.action && block.fallbackLink;
+      const fallback = !block.action && !block.hubspot && block.fallbackLink;
       return <section className="bi-block" aria-labelledby={id}>
         {block.eyebrow && <Label>{block.eyebrow}</Label>}
         <Heading id={id} heading={block.heading}/>
         {block.intro && <p className="bi-lead">{block.intro}</p>}
-        <form className="bi-form bi-form-panel bi-tint-blue" action={block.action} method={block.action ? 'post' : undefined}>
-          <fieldset disabled={Boolean(fallback)}>
-            {block.fields.map((field, i) => {
-              const fieldId = `${id}-${field.name}`;
-              const hintId = `${fieldId}-hint`;
-              const described = field.hint ? hintId : undefined;
-              if (field.type === 'checkbox') return <div className="bi-field bi-field-check" key={`${field.name}-${i}`}><input id={fieldId} name={field.name} type="checkbox" required={field.required} aria-describedby={described}/><label htmlFor={fieldId}>{field.label}{field.required && <span aria-hidden="true"> *</span>}</label>{field.hint && <small id={hintId}>{field.hint}</small>}</div>;
-              return <div className="bi-field" key={`${field.name}-${i}`}>
-                <label htmlFor={fieldId}>{field.label}{field.required && <span aria-hidden="true"> *</span>}</label>
-                {field.type === 'textarea' ? <textarea id={fieldId} name={field.name} required={field.required} aria-describedby={described} rows={5}/>
-                  : field.type === 'select' ? <select id={fieldId} name={field.name} required={field.required} aria-describedby={described}><option value="">Please select</option>{field.options?.map(option => <option key={option} value={option}>{option}</option>)}</select>
-                  : <input id={fieldId} name={field.name} type={field.type} required={field.required} aria-describedby={described}/>}
-                {field.hint && <small id={hintId}>{field.hint}</small>}
-              </div>;
-            })}
-          </fieldset>
-          {block.privacy && <p className="bi-small"><a href={block.privacy.href}>{block.privacy.label}</a></p>}
-          {fallback ? <Button link={fallback}/> : <button className="bi-button bi-button-navy" type={block.action ? 'submit' : 'button'}>{block.submitLabel}</button>}
-        </form>
+        <EnquiryForm block={block} id={id} fallback={fallback || undefined}/>
       </section>;
     }
   }

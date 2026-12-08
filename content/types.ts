@@ -87,10 +87,21 @@ export type NewsletterSignupBlock = {
   fields: { name: string; label: string; type: 'email' | 'text'; required?: boolean; autoComplete?: string }[];
   submitLabel: string; action?: string; fallbackLink?: Link;
 };
+/** A drop-down choice: shown and sent as the same text, or shown as `label` and sent as `value` */
+export type FieldOption = string | { label: string; value: string };
+/**
+ * An enquiry form. `hubspot` sends the answers to a HubSpot form (field `name`s are the HubSpot internal names);
+ * `action` posts the form to an address instead; with neither, the fields are greyed out and `fallbackLink` shows.
+ */
 export type EnquiryFormBlock = {
   type: 'enquiryForm'; eyebrow?: string; heading: string; intro?: string; action?: string;
-  submitLabel: string; privacy?: Link; fallbackLink?: Link;
-  fields: Array<{ name: string; label: string; type: 'text' | 'email' | 'tel' | 'textarea' | 'select' | 'checkbox'; required?: boolean; options?: string[]; hint?: string }>;
+  hubspot?: {
+    portalId: string; formId: string; region?: string;
+    /** The HubSpot form's consent settings: the processing notice shown above the button, and an optional marketing tick box */
+    consent?: { processingText: string; communications?: { subscriptionTypeId: number; label: string } };
+  };
+  submitLabel: string; successMessage?: string; failureMessage?: string; privacy?: Link; fallbackLink?: Link;
+  fields: Array<{ name: string; label: string; type: 'text' | 'email' | 'tel' | 'textarea' | 'select' | 'checkbox'; required?: boolean; options?: FieldOption[]; hint?: string }>;
 };
 export type LogoGridBlock = { type: 'logoGrid'; label: string; heading?: string; logos: Media[] };
 export type GalleryBlock = { type: 'imageGallery'; heading?: string; intro?: string; images: Media[] };

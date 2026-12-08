@@ -1643,6 +1643,37 @@
             "action": {
               "type": "string"
             },
+            "hubspot": {
+              "type": "object",
+              "description": "Send the answers to this HubSpot form. Field names are the HubSpot internal names.",
+              "required": ["portalId", "formId"],
+              "properties": {
+                "portalId": { "type": "string" },
+                "formId": { "type": "string" },
+                "region": { "type": "string", "description": "From the embed code, such as na1 or eu1." },
+                "consent": {
+                  "type": "object",
+                  "required": ["processingText"],
+                  "properties": {
+                    "processingText": { "type": "string" },
+                    "communications": {
+                      "type": "object",
+                      "required": ["subscriptionTypeId", "label"],
+                      "properties": { "subscriptionTypeId": { "type": "integer" }, "label": { "type": "string" } },
+                      "additionalProperties": false
+                    }
+                  },
+                  "additionalProperties": false
+                }
+              },
+              "additionalProperties": false
+            },
+            "successMessage": {
+              "type": "string"
+            },
+            "failureMessage": {
+              "type": "string"
+            },
             "fallbackLink": {
               "$ref": "#/$defs/link"
             },
@@ -1685,7 +1716,10 @@
                   "options": {
                     "type": "array",
                     "items": {
-                      "type": "string"
+                      "oneOf": [
+                        { "type": "string" },
+                        { "type": "object", "required": ["label", "value"], "properties": { "label": { "type": "string" }, "value": { "type": "string" } }, "additionalProperties": false }
+                      ]
                     }
                   },
                   "hint": {
