@@ -77,6 +77,15 @@
         {
           "type": "heading",
           "level": 2,
+          "text": "Forms on our website"
+        },
+        {
+          "type": "paragraph",
+          "text": "When you contact us, ask about hiring a venue or sign up for supporter updates through our website, your details go to HubSpot, which we use to manage enquiries and contacts. Requests for help from City Advice and LinkAge Plus referrals go through Microsoft Forms, so they stay within our own Microsoft 365 account. We use these details to reply to you and to provide what you asked for."
+        },
+        {
+          "type": "heading",
+          "level": 2,
           "text": "Advice services"
         },
         {
@@ -95,12 +104,20 @@
         {
           "type": "heading",
           "level": 2,
-          "text": "Cookies"
+          "text": "Cookies and website analytics"
         },
         {
           "type": "paragraph",
-          "text": "Our cookies page explains how this website uses cookies.",
+          "text": "We use Google Analytics to understand how people use our website, such as which pages they visit and how they found us, so we can improve it. It only runs if you accept analytics cookies in the banner when you first visit. It doesn’t tell us who you are. Google processes this information on our behalf and may do so outside the UK, with the safeguards UK data protection law requires."
+        },
+        {
+          "type": "paragraph",
+          "text": "You can change your choice at any time using the Cookie settings link at the bottom of every page. Our cookies page lists the cookies we use.",
           "links": [
+            {
+              "text": "Cookie settings",
+              "href": "#cookie-settings"
+            },
             {
               "text": "cookies page",
               "href": "/cookies/"
