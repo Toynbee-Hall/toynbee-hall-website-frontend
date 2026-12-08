@@ -112,62 +112,21 @@
       ]
     },
     {
-      "type": "enquiryForm",
+      "type": "formEmbed",
+      "id": "ask-for-help",
       "heading": "Ask City Advice for help",
       "intro": "Fill in this form and one of our advisers will get back to you. Please answer the eligibility questions first.",
-      "submitLabel": "Send",
+      "src": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=n7WTeSOPeE6Rd-ZLHBrvQuGDTEEXyDFCh3qSWdhBCtVUOEsySFYzMzBXVkgzSktMU1c2REZPMjlTQy4u&embed=true",
+      "title": "City Advice request for help form (Microsoft Forms)",
+      "height": 1000,
+      "link": {
+        "label": "Open the form on its own",
+        "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=n7WTeSOPeE6Rd-ZLHBrvQuGDTEEXyDFCh3qSWdhBCtVUOEsySFYzMzBXVkgzSktMU1c2REZPMjlTQy4u"
+      },
       "privacy": {
         "label": "How we use your details",
         "href": "/data-protection-privacy-gdpr/"
-      },
-      "fallbackLink": {
-        "label": "Use the form on the current website",
-        "href": "https://www.toynbeehall.org.uk/cityadvice/housing/"
-      },
-      "fields": [
-        {
-          "name": "eligible",
-          "label": "I live in the City of London Square Mile or on a City of London Corporation estate",
-          "type": "checkbox",
-          "required": true
-        },
-        {
-          "name": "home-postcode",
-          "label": "Your home postcode",
-          "type": "text",
-          "required": true,
-          "hint": "We use this to check you can use City Advice."
-        },
-        {
-          "name": "name",
-          "label": "Name",
-          "type": "text",
-          "required": true
-        },
-        {
-          "name": "phone",
-          "label": "Phone number",
-          "type": "tel",
-          "required": true
-        },
-        {
-          "name": "email",
-          "label": "Email",
-          "type": "email",
-          "required": true
-        },
-        {
-          "name": "query",
-          "label": "Tell us briefly what you need help with",
-          "type": "textarea",
-          "required": true
-        },
-        {
-          "name": "no-news",
-          "label": "Please don’t contact me with news about Toynbee Hall",
-          "type": "checkbox"
-        }
-      ]
+      }
     },
     {
       "type": "linkList",

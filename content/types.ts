@@ -50,6 +50,8 @@ export type VirtualTourBlock = {
 export type FormEmbedBlock = {
   type: 'formEmbed'; id?: string; eyebrow?: string; heading: string; intro?: string;
   src: string; title: string; height?: number; link?: Link;
+  /** A link to how the details are used, shown under the frame */
+  privacy?: Link;
 };
 export type CalloutBlock = { type: 'callout'; heading: string; body: string; link?: Link; /** Brand pages: centre the copy and action */ align?: 'center' };
 export type HeroBlock = {

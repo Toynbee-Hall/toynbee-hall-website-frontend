@@ -1604,7 +1604,8 @@
             "src": { "type": "string", "pattern": "^https://", "description": "The form's embed address." },
             "title": { "type": "string", "description": "Names the frame for screen readers." },
             "height": { "type": "number", "minimum": 300, "description": "Frame height in pixels on wider screens (default 900)." },
-            "link": { "$ref": "#/$defs/link" }
+            "link": { "$ref": "#/$defs/link" },
+            "privacy": { "$ref": "#/$defs/link" }
           },
           "additionalProperties": false
         },

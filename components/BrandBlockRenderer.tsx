@@ -370,7 +370,11 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
         <Heading id={headingId} heading={block.heading}/>
         {block.intro && <p className="bi-lead">{block.intro}</p>}
         <iframe src={block.src} title={block.title} loading="lazy" style={{ '--bi-embed-height': `${block.height ?? 900}px` } as CSSProperties}/>
-        {block.link && <p className="bi-form-embed-link"><a href={block.link.href} target="_blank" rel="noopener">{block.link.label}<span className="bi-visually-hidden"> (opens in a new tab)</span></a></p>}
+        {(block.link || block.privacy) && <p className="bi-form-embed-link">
+          {block.link && <a href={block.link.href} target="_blank" rel="noopener">{block.link.label}<span className="bi-visually-hidden"> (opens in a new tab)</span></a>}
+          {block.link && block.privacy && ' · '}
+          {block.privacy && <a href={block.privacy.href}>{block.privacy.label}</a>}
+        </p>}
       </section>;
     }
 

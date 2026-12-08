@@ -35,9 +35,9 @@ Done on 8 December. All six pages send to the HubSpot form the old site used: po
 
 To connect another form the same way, create it in HubSpot's legacy form editor, then add `hubspot` with its IDs to the form block, using the HubSpot internal names as field names.
 
-## 3. City Advice requests for help (5 pages)
+## 3. City Advice requests for help (5 pages): Microsoft Forms
 
-Fields: "I live in the City of London Square Mile or on a City of London Corporation estate"* (tick box), home postcode*, name*, phone*, email*, "Tell us briefly what you need help with"*, and "Please don't contact me with news about Toynbee Hall" (tick box).
+Done on 8 December. All five pages show one shared Microsoft Form, "City Advice", in the page (the `formEmbed` block, `#ask-for-help`), with a link to open it on its own and a "How we use your details" link. On the old site this was a contact form that emailed someone. The form asks whether the person lives in the City or on a City of London Corporation estate, which topic they need help with, their home postcode, name, phone and email, and what they need help with, plus a "don't contact me with news" option. The answers stay in Toynbee Hall's Microsoft 365. New-response emails are set in the form's own settings, and it must stay open to "Anyone can respond".
 
 | Page |
 |---|
@@ -46,8 +46,6 @@ Fields: "I live in the City of London Square Mile or on a City of London Corpora
 | `/cityadvice/help-with-debt-problems/` |
 | `/cityadvice/housing/` |
 | `/cityadvice/welfare-benefits-advice/` |
-
-Each is greyed out and links to the same page on the old site. These collect personal details about someone's money, housing or work problem, so they should go straight to the City Advice team's secure system or inbox, not a general one. It would help to record which topic page they came from.
 
 ## 4. General contact (3 pages): connected to HubSpot
 
