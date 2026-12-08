@@ -8,7 +8,7 @@ Every page sets its own details from its page record, in `content/seo.ts`:
 - **Description:** the page intro, cut to about 160 characters, without the "… Read more" left from imported excerpts.
 - **Canonical address:** the page's own address, without a trailing slash, as the site serves it. Old addresses ending in a slash redirect permanently to it.
 - **Link-preview cards (Open Graph and X):** the title, description and page photograph, which chat apps, email and social media show when someone pastes a link. Pages without a photograph use the building and courtyard photo from the homepage. News and blog posts are marked as articles, with their date and category.
-- **Pages kept out of search:** pages marked `noindex`, the 404 page and search results. The style guide and block inventories are internal references, so they aren't listed either, although the footer still links to them.
+- **Pages kept out of search:** pages marked `noindex`, the 404 page and search results. The style guide and block inventories are internal references, so they aren't listed either, and the footer doesn't link to them. Their addresses still work: `/style-guide/` and `/brand-content-block-inventory/`.
 - **Icons:** the orange badge as the browser tab icon (`app/icon.png`) and the iPhone home-screen icon (`app/apple-icon.tsx`, on white).
 - **The charity (schema.org):** the homepage gives search engines Toynbee Hall's name, address, logo, charity number and social media accounts.
 - **`/robots.txt`:** lets search engines read everything except search results, and points to the sitemap.
