@@ -97,7 +97,7 @@ export default function EnquiryForm({ block, id, fallback }: { block: EnquiryFor
     {consent?.processingText && <p className="bi-small">{consent.processingText}</p>}
     {block.privacy && <p className="bi-small"><a href={block.privacy.href}>{block.privacy.label}</a></p>}
     {status.state === 'failed' && <div className="bi-form-error" role="alert" tabIndex={-1} ref={message}>
-      <p>Sorry, your enquiry didn’t send. {status.reason || block.failureMessage || 'Please try again, or call us.'}</p>
+      <p>Sorry, that didn’t send. {status.reason || block.failureMessage || 'Please try again, or call us.'}</p>
     </div>}
     {fallback
       ? <a className="bi-button bi-button-navy" href={fallback.href}>{fallback.label}</a>

@@ -49,15 +49,15 @@ Fields: "I live in the City of London Square Mile or on a City of London Corpora
 
 Each is greyed out and links to the same page on the old site. These collect personal details about someone's money, housing or work problem, so they should go straight to the City Advice team's secure system or inbox, not a general one. It would help to record which topic page they came from.
 
-## 4. General contact (3 pages)
+## 4. General contact (3 pages): connected to HubSpot
 
-Fields: your name*, your email*, subject, your message.
+Done on 8 December. All three send to the HubSpot form "Website contact form": portal `5559737`, form `543c56e2-11f8-4848-a21a-8b9bea9a61d6`. Fields (all required, as set in HubSpot): first name, last name, email, subject, message. Who gets told is set in the HubSpot form's notification options; check it goes to whoever received the old site's contact emails. Sending the form counts as consent to process the details. There is no marketing tick box, because HubSpot's only subscription type is "Toynbee Hall Trading".
 
-| Page | Heading | Now |
-|---|---|---|
-| `/about-us/` | Contact us | Greyed out; "Open the live contact form" links to `/contact-us/`. After launch, that is the new Contact us page, which has email and phone details but no form, so it doesn't loop |
-| `/debt-advice/` | Need help with something else? | Greyed out; links to the same page on the old site |
-| `/free-advice/benefits/` | Need help with something else? | As above |
+| Page | Heading |
+|---|---|
+| `/about-us/` | Contact us |
+| `/debt-advice/` | Need help with something else? |
+| `/free-advice/benefits/` | Need help with something else? |
 
 ## 5. Newsletter sign-ups (8 pages)
 
@@ -80,7 +80,7 @@ The seven e-newsletter forms were connected to Dotdigital on 8 December. They ad
 
 **To come back to (8 December):** the server's Dotdigital login is in place and the route answers on staging, but the first real test sign-up hasn't been confirmed. No email is expected: Dotdigital only sends one if a welcome programme is set up for the list. Check instead that the test address appears in E-News-list-September-2024-Consented with its name and consent record. If it doesn't, check the site's logs on the server (`docker logs toynbee-nextjs 2>&1 | grep "Newsletter sign-up"`).
 
-**Still to do:** `/subscribe-to-our-supporter-mailing-list/` (Sign up for supporter updates). On the old site this was a plain contact form that emailed someone (name, email, areas of interest), not Dotdigital. It is to become a HubSpot form, like the venue forms, once it has been created in HubSpot. Until then its Subscribe button does nothing.
+**Supporter updates** (`/subscribe-to-our-supporter-mailing-list/`): on the old site this was a plain contact form that emailed someone. Since 8 December it sends to the HubSpot form "Supporter mailing list" (form `894a8555-8d13-4e31-9952-bc099dd91ad8`): first name, last name, email and "Which parts of our work are you interested in supporting?" (all required). The notice above the button says signing up means agreeing to receive supporter updates. HubSpot only has a "Toynbee Hall Trading" subscription type, so it doesn't record a marketing subscription. If fundraising wants one, create a "Supporter updates" subscription type in HubSpot and add it to the form's `consent.communications`.
 
 ## 6. Forms on other websites (these work, so check they're still open)
 

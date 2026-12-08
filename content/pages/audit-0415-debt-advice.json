@@ -178,14 +178,16 @@
         "label": "How we use your details",
         "href": "/data-protection-privacy-gdpr/"
       },
-      "fallbackLink": {
-        "label": "Use the form on the current website",
-        "href": "https://www.toynbeehall.org.uk/debt-advice/"
-      },
       "fields": [
         {
-          "name": "name",
-          "label": "Your name",
+          "name": "firstname",
+          "label": "First name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "lastname",
+          "label": "Last name",
           "type": "text",
           "required": true
         },
@@ -198,14 +200,26 @@
         {
           "name": "subject",
           "label": "Subject",
-          "type": "text"
+          "type": "text",
+          "required": true
         },
         {
           "name": "message",
           "label": "Your message",
-          "type": "textarea"
+          "type": "textarea",
+          "required": true
         }
-      ]
+      ],
+      "hubspot": {
+        "portalId": "5559737",
+        "region": "na1",
+        "formId": "543c56e2-11f8-4848-a21a-8b9bea9a61d6",
+        "consent": {
+          "processingText": "By sending this form, you agree that Toynbee Hall can store and process the details above to reply to your message."
+        }
+      },
+      "successMessage": "Thank you for your message. We’ll reply as soon as we can.",
+      "failureMessage": "Please try again, or email info@toynbeehall.org.uk."
     }
   ]
 }

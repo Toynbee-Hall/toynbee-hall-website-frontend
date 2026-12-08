@@ -11,48 +11,51 @@
   },
   "blocks": [
     {
-      "type": "newsletterSignup",
+      "type": "enquiryForm",
       "heading": "Sign up for supporter updates",
-      "paragraphs": [
-        "We’ll send you news about our fundraising campaigns and ways to support our work. You can unsubscribe at any time using the link in our emails, or by emailing fundraising@toynbeehall.org.uk."
-      ],
-      "privacy": {
-        "text": "Toynbee Hall needs the contact information you provide to send you these updates. To find out how we use and protect your personal data, read our",
-        "link": {
-          "label": "privacy notice.",
-          "href": "/data-protection-privacy-gdpr/"
+      "intro": "We’ll send you news about our fundraising campaigns and ways to support our work. You can unsubscribe at any time using the link in our emails, or by emailing fundraising@toynbeehall.org.uk.",
+      "hubspot": {
+        "portalId": "5559737",
+        "region": "na1",
+        "formId": "894a8555-8d13-4e31-9952-bc099dd91ad8",
+        "consent": {
+          "processingText": "By signing up, you agree that Toynbee Hall can store the details above and send you supporter updates."
         }
       },
-      "instructions": "Please complete the fields below:",
       "fields": [
+        {
+          "name": "firstname",
+          "label": "First name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "lastname",
+          "label": "Last name",
+          "type": "text",
+          "required": true
+        },
         {
           "name": "email",
           "label": "Your email address",
           "type": "email",
-          "required": true,
-          "autoComplete": "email"
+          "required": true
         },
         {
-          "name": "firstName",
-          "label": "First name",
-          "type": "text",
-          "required": true,
-          "autoComplete": "given-name"
-        },
-        {
-          "name": "lastName",
-          "label": "Last name",
-          "type": "text",
-          "required": true,
-          "autoComplete": "family-name"
-        },
-        {
-          "name": "interests",
+          "name": "which_parts_of_our_work_are_you_interested_in_supporting",
           "label": "Which parts of our work are you interested in supporting?",
-          "type": "text"
+          "type": "textarea",
+          "required": true,
+          "hint": "For example our advice services, the Community Centre or our research."
         }
       ],
-      "submitLabel": "Subscribe"
+      "submitLabel": "Sign up",
+      "privacy": {
+        "label": "Read our privacy notice",
+        "href": "/data-protection-privacy-gdpr/"
+      },
+      "successMessage": "Thank you for signing up. We’ll be in touch with news about our work and ways to support it.",
+      "failureMessage": "Please try again, or email fundraising@toynbeehall.org.uk and we’ll add you."
     }
   ]
 }
