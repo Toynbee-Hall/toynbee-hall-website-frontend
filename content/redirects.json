@@ -606,5 +606,143 @@
     "destination": "/support-us/",
     "reason": "hidden",
     "note": "Hidden pending the stakeholder's review; remove this redirect when the page is shown again"
+  },
+  {
+    "source": "/14/01/2019/jemimahs-story/",
+    "destination": "/21/01/2019/jemimahs-story/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/about-us/regenerating-our-estate/",
+    "destination": "/about-us/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/celebratingpetticoatlane/",
+    "destination": "/event-cat/celebrating-petticoat-lane/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/free-advice/legal-advice/",
+    "destination": "/free-advice/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/get-involved/fundraise/leave-a-gift-in-your-will/",
+    "destination": "/get-involved/support-us/leave-a-gift-in-your-will/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/get-involved/",
+    "destination": "/support-us/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/get-involved/volunteer/pro-bono-legal-advisers/",
+    "destination": "/support-us/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/know-your-rights/",
+    "destination": "/cityadvice/helpguides/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/making-renting-better-for-young-people/",
+    "destination": "/youngrenters/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/making-tower-hamlets-safer/",
+    "destination": "/25/04/2019/toynbee-hall-launches-two-new-community-led-projects-to-make-communities-safer-and-renting-fairer-for-younger-people/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/safer-and-more-welcoming-homes-and-communities/",
+    "destination": "/25/04/2019/toynbee-hall-launches-two-new-community-led-projects-to-make-communities-safer-and-renting-fairer-for-younger-people/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/other-projects/financial-health/",
+    "destination": "/research/our-approach/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/other-projects/learning-programmes/community-money-mentors/",
+    "destination": "/28/02/2019/mark-carney-discusses-challenges-around-money-with-community-money-mentors/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/other-projects/older-peoples-and-wellbeing-services/wellbeing-centre-activity-diary/",
+    "destination": "/whats-on/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/other-projects/research/",
+    "destination": "/research/our-approach/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/other-projects/research/research-and-evaluation/",
+    "destination": "/research/our-approach/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/other-projects/youth-projects/",
+    "destination": "/03/10/2019/toynbee-hall-launch-new-youth-activism-project-when-we-speak/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/our-work/",
+    "destination": "/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/stories-of-71-commemorating-bangladesh-struggle-and-liberation/",
+    "destination": "/26/03/2021/bangladesh-50-stories-of-71-honouring-the-memories-experiences-of-local-british-bengali-people/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/what-is-when-we-speak/",
+    "destination": "/03/10/2019/toynbee-hall-launch-new-youth-activism-project-when-we-speak/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/when-we-speak/",
+    "destination": "/03/10/2019/toynbee-hall-launch-new-youth-activism-project-when-we-speak/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/young-activists/",
+    "destination": "/03/10/2019/toynbee-hall-launch-new-youth-activism-project-when-we-speak/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/the-befriending-service/",
+    "destination": "/linkage-plus/",
+    "reason": "remove",
+    "note": "Old address linked from an older news post; the page no longer exists"
   }
 ]
