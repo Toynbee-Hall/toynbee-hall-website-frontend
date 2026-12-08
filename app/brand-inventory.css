@@ -285,8 +285,11 @@
 .bi-page-banner-split .bi-page-banner-copy::before { display: block; width: 64px; height: 3px; margin-bottom: 20px; background: var(--bi-orange); content: ''; }
 .bi-page-banner-split .bi-page-banner-copy :is(.bi-label, h1, h3, p) { color: var(--bi-navy); }
 
-/* Cream tone: the same banner on the cream (yellow) tint, used for news, events, resources and listings */
+/* Cream tone: the same banner on the cream (yellow) tint, used for news, events, resources, listings and the policy pages.
+   Text-only cream banners have a navy headline, as orange on cream is too pale for large text (2.7:1) */
 .bi-page-banner-cream:is(.bi-page-banner-split, .bi-page-banner-text) { background: var(--bi-yellow-tint); }
+.bi-page-banner-cream.bi-page-banner-text .bi-page-banner-copy :is(h1, h3) { color: var(--bi-navy); }
+.bi-page-banner-cream.bi-page-banner-text .bi-rule { background: var(--bi-orange); }
 
 /* Full bleed: top-level pages. The photograph fills the window; a navy shade keeps the white copy readable */
 /* Tall enough that most of the photograph shows above the shade */

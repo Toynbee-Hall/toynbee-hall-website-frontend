@@ -10,6 +10,7 @@
     "alt": "Toynbee Hall’s Victorian red-brick building and courtyard garden"
   },
   "banner": "text",
+  "bannerTone": "cream",
   "blocks": [
     {
       "type": "longForm",
