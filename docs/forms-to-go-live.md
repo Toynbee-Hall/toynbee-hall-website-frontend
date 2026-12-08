@@ -78,6 +78,8 @@ The seven e-newsletter forms were connected to Dotdigital on 8 December. They ad
 | `/play/` | Sign up to our e-newsletter |
 | `/research/our-approach/` | Keep up to date with our latest research |
 
+**To come back to (8 December):** the server's Dotdigital login is in place and the route answers on staging, but the first real test sign-up hasn't been confirmed. No email is expected: Dotdigital only sends one if a welcome programme is set up for the list. Check instead that the test address appears in E-News-list-September-2024-Consented with its name and consent record. If it doesn't, check the site's logs on the server (`docker logs toynbee-nextjs 2>&1 | grep "Newsletter sign-up"`).
+
 **Still to do:** `/subscribe-to-our-supporter-mailing-list/` (Sign up for supporter updates). On the old site this was a plain contact form that emailed someone (name, email, areas of interest), not Dotdigital. It is to become a HubSpot form, like the venue forms, once it has been created in HubSpot. Until then its Subscribe button does nothing.
 
 ## 6. Forms on other websites (these work, so check they're still open)
