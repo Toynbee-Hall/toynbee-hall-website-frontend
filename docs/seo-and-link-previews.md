@@ -19,7 +19,7 @@ The live address comes from `NEXT_PUBLIC_SITE_URL` (default `https://www.toynbee
 ## On the day of the switch
 
 1. **Google Search Console:**
-   - Check the `toynbeehall.org.uk` property is verified. Domain verification by DNS carries over; an HTML-file or meta-tag check from the old site does not.
+   - The `toynbeehall.org.uk` property is verified by a DNS TXT record, so it stays verified after the switch (see `docs/go-live-server-switch.md`).
    - Submit `https://www.toynbeehall.org.uk/sitemap.xml`.
    - Use URL inspection on the homepage and a few key pages, and request indexing.
 2. **Google Analytics (GA4, `G-4YEMFBFJ39`, the property the old site used through ExactMetrics):**
