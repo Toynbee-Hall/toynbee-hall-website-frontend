@@ -1376,11 +1376,11 @@ html:has(.bi-dialog[open]) { overflow: hidden; }
 .bi-timetable-date { display: grid; justify-items: center; min-width: 64px; padding: 6px 10px; background: var(--bi-blue-tint); color: var(--bi-navy); }
 .bi-timetable-date span:first-child { font-size: 32px; font-weight: 500; line-height: 1.1; }
 .bi-timetable-date span:last-child { font-size: 13px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; }
-.bi-timetable-day:is(.is-next, .is-today) .bi-timetable-date { background: var(--bi-orange-tint); }
+.bi-timetable-day:is(.is-next, .is-today) .bi-timetable-date { background: var(--bi-yellow-tint); }
 .bi-timetable-day-name { display: grid; gap: 2px; }
 .bi-timetable-day-name > span:first-child { font-size: clamp(24px, 2.4vw, 28px); font-weight: 500; line-height: 1.15; }
 .bi-timetable-status { color: var(--bi-grey); font-size: 16px; font-weight: 400; }
-.bi-timetable-day:is(.is-next, .is-today) .bi-timetable-status { color: var(--deep-slate); font-weight: 500; }
+.bi-timetable-day:is(.is-next, .is-today) .bi-timetable-status { color: var(--bi-navy); font-weight: 500; }
 .bi-timetable-day:is(.is-next, .is-today) .bi-timetable-status::before { display: inline-block; width: 10px; height: 10px; margin-right: 8px; border-radius: 50%; background: var(--bi-orange); content: ''; }
 .bi-timetable-chevron { width: 14px; height: 14px; justify-self: center; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: translateY(3px) rotate(-135deg); transition: transform .2s ease; }
 .bi-timetable-day h4 button[aria-expanded="false"] .bi-timetable-chevron { transform: translateY(-3px) rotate(45deg); }
@@ -1390,10 +1390,10 @@ html:has(.bi-dialog[open]) { overflow: hidden; }
 .bi-timetable-icon { display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; background: var(--bi-orange-tint); }
 .bi-timetable-icon span { width: 22px; height: 22px; background: var(--bi-orange); -webkit-mask: center / contain no-repeat; mask: center / contain no-repeat; }
 .bi-timetable-sessions p { margin: 0; }
-.bi-timetable-time { color: var(--bi-navy); font-size: 17px; font-weight: 500; }
-.bi-timetable-name { margin-top: 4px !important; color: var(--deep-slate); font-size: 20px; font-weight: 500; line-height: 1.25; }
+.bi-timetable-time { color: var(--bi-navy); font-size: 16px; font-weight: 400; }
+.bi-timetable-name { margin-top: 4px !important; color: var(--bi-navy); font-size: 20px; font-weight: 500; line-height: 1.25; }
 .bi-timetable-meta, .bi-timetable-joining { margin-top: 6px !important; color: var(--bi-grey); font-size: 16px; line-height: 1.45; }
-.bi-timetable-joining { color: var(--deep-slate); }
+.bi-timetable-joining { color: var(--bi-grey); }
 .bi-timetable a.bi-phone { color: var(--bi-navy); white-space: nowrap; }
 .bi-timetable-day.is-past .bi-timetable-sessions { opacity: .75; }
 .bi-timetable-empty, .bi-timetable-unavailable p { color: var(--bi-grey); font-size: 18px; }

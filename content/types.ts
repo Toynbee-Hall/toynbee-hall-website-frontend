@@ -202,7 +202,9 @@ export type WhatsOnBlock = {
  * sessions, joining details and off-site locations beside each activity, then `help` and a print button.
  */
 export type CommunityTimetableBlock = {
-  type: 'communityTimetable'; id?: string; heading: string; intro?: string; feed: string;
+  type: 'communityTimetable'; id?: string; heading: string; feed: string;
+  /** `{days}` becomes the weekdays with sessions in the fortnight, such as "Mondays, Wednesdays and Thursdays"; `{fortnightly}` becomes `fortnightlyNote` when any session runs every other week */
+  intro?: string; fortnightlyNote?: string;
   /** Locations inside Toynbee Hall; the first is the usual one and isn't repeated, and any other location is shown as off-site */
   onSiteLocations?: string[];
   help?: string; printLabel?: string; unavailable: string; fallbackLink?: Link;

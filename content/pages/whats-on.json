@@ -15,7 +15,8 @@
       "type": "communityTimetable",
       "id": "timetable",
       "heading": "Community Centre timetable",
-      "intro": "Join us on Mondays, Wednesdays and Thursdays. Some activities run every other week. Choose a week to see what’s on.",
+      "intro": "Join us on {days}. {fortnightly} Choose a week to see what’s on.",
+      "fortnightlyNote": "Some activities run every other week.",
       "feed": "https://team.toynbeehall.org.uk/screen/api/display/community-centre",
       "onSiteLocations": [
         "Community Centre",
