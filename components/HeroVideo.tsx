@@ -9,9 +9,10 @@ import type { Media } from '../content/types';
  * what visitors see when the video cannot load or play, before it has buffered, when they prefer
  * reduced motion or have Save-Data on (the video is then not downloaded unless they press play).
  * The video is decorative; the photograph carries the alt text. A pause / play button meets
- * WCAG 2.2.2 for moving content that lasts longer than five seconds.
+ * WCAG 2.2.2 for moving content that lasts longer than five seconds. `sources` (such as AV1 WebM) are tried before
+ * `src`; a browser skips any whose `type` it can't play.
  */
-export default function HeroVideo({ video, image }: { video: { src: string; type?: string }; image: Media }) {
+export default function HeroVideo({ video, image }: { video: { src: string; type?: string; sources?: { src: string; type: string }[] }; image: Media }) {
   const ref = useRef<HTMLVideoElement>(null);
   const [load, setLoad] = useState(false);
   const [playing, setPlaying] = useState(false);
@@ -51,6 +52,7 @@ export default function HeroVideo({ video, image }: { video: { src: string; type
       onPause={() => setPlaying(false)}
       onError={() => { setFailed(true); setPlaying(false); }}
     >
+      {video.sources?.map(source => <source key={source.src} src={source.src} type={source.type}/>)}
       <source src={video.src} type={video.type ?? 'video/mp4'} onError={() => { setFailed(true); setPlaying(false); }}/>
     </video>}
     {!failed && <button type="button" className="bi-video-toggle" onClick={toggle} aria-label={playing ? 'Pause background video' : 'Play background video'}>

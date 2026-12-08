@@ -57,7 +57,8 @@ export type HeroBlock = {
   /** Keep the heading for screen readers and search only, so the hero shows just its video or image and buttons (brand blocks only) */
   headingHidden?: boolean;
   /** Muted looping background video; `image` is its poster and fallback (required for the video to show). Rendered by the brand blocks only */
-  video?: { src: string; type?: string };
+  /** `sources` are smaller encodings (such as AV1 WebM, with codecs in `type`) offered before `src`, which every browser can play */
+  video?: { src: string; type?: string; sources?: { src: string; type: string }[] };
   /** Pathway cards shown as translucent glass panels over the bottom of the video or photograph, under a visible label (brand blocks only) */
   pathways?: { label: string; items: CardGridBlock['items'] };
   link?: Link; secondaryLink?: Link;

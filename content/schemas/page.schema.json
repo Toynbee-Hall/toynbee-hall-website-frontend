@@ -382,6 +382,16 @@
                 "type": {
                   "type": "string",
                   "description": "MIME type; defaults to video/mp4."
+                },
+                "sources": {
+                  "type": "array",
+                  "description": "Smaller encodings offered before src, such as AV1 WebM; give the codecs in type so browsers that can't play them skip them.",
+                  "items": {
+                    "type": "object",
+                    "required": ["src", "type"],
+                    "properties": { "src": { "type": "string" }, "type": { "type": "string" } },
+                    "additionalProperties": false
+                  }
                 }
               },
               "additionalProperties": false
