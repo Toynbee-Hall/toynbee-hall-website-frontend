@@ -144,18 +144,25 @@
       "type": "formEmbed",
       "id": "ask-for-help",
       "heading": "Ask City Advice for help",
-      "intro": "Fill in this form and one of our advisers will get back to you. Please answer the eligibility questions first.",
+      "intro": "Fill in our short online form and one of our advisers will get back to you.",
       "src": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=n7WTeSOPeE6Rd-ZLHBrvQuGDTEEXyDFCh3qSWdhBCtVUOEsySFYzMzBXVkgzSktMU1c2REZPMjlTQy4u&embed=true",
       "title": "City Advice request for help form (Microsoft Forms)",
-      "height": 1000,
       "link": {
-        "label": "Open the form on its own",
+        "label": "Ask City Advice for help",
         "href": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=n7WTeSOPeE6Rd-ZLHBrvQuGDTEEXyDFCh3qSWdhBCtVUOEsySFYzMzBXVkgzSktMU1c2REZPMjlTQy4u"
       },
       "privacy": {
         "label": "How we use your details",
         "href": "/data-protection-privacy-gdpr/"
-      }
+      },
+      "asks": [
+        "Whether you live in the City of London Square Mile or on a City of London Corporation estate",
+        "What you need help with",
+        "Your home postcode",
+        "Your name, phone number and email address",
+        "A short description of your problem"
+      ],
+      "note": "It takes about five minutes."
     },
     {
       "type": "linkList",

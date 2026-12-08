@@ -1593,7 +1593,7 @@
         },
         {
           "type": "object",
-          "description": "A form from another service (such as Microsoft Forms) in a frame, with a link to open it on its own.",
+          "description": "A form from another service (such as Microsoft Forms): a panel with a button that opens it, or the form in a frame.",
           "required": ["type", "heading", "src", "title"],
           "properties": {
             "type": { "const": "formEmbed" },
@@ -1605,7 +1605,10 @@
             "title": { "type": "string", "description": "Names the frame for screen readers." },
             "height": { "type": "number", "minimum": 300, "description": "Frame height in pixels on wider screens (default 900)." },
             "link": { "$ref": "#/$defs/link" },
-            "privacy": { "$ref": "#/$defs/link" }
+            "privacy": { "$ref": "#/$defs/link" },
+            "display": { "enum": ["panel", "frame"], "description": "panel (default): a panel listing what the form asks, with a button that opens it. frame: the form in the page." },
+            "asks": { "type": "array", "items": { "type": "string" }, "description": "What the form asks for, listed in the panel." },
+            "note": { "type": "string", "description": "A line under the list, such as how long the form takes." }
           },
           "additionalProperties": false
         },

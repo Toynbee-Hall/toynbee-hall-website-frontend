@@ -1214,6 +1214,12 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi-form-embed iframe { display: block; width: 100%; height: var(--bi-embed-height, 900px); max-height: 85vh; border: 1px solid var(--bi-cell-line); background: var(--bi-white); }
 .bi-form-embed-link { margin-top: 12px; }
 .bi-form-embed-link a { color: var(--bi-navy); }
+.bi-form-launch { display: grid; justify-items: start; gap: 16px; color: var(--deep-slate); }
+.bi-form-launch-label { color: var(--bi-navy); font-weight: 500; }
+.bi-form-launch ul { display: grid; gap: 8px; margin: -8px 0 0; padding-left: 1.2em; }
+.bi-form-launch li::marker { color: var(--bi-orange); }
+.bi-form-launch .bi-button { gap: 10px; }
+.bi-form-launch .bi-small a { color: var(--bi-navy); }
 
 /* The provider's secure donation form (Blackbaud), embedded under the donation panel; the form draws its own fields */
 .bi-donate-embed { display: grid; gap: 16px; width: min(100%, 760px); margin-inline: auto; scroll-margin-top: calc(var(--header-offset, 72px) + 24px); }

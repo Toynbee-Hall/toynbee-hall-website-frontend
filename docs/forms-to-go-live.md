@@ -37,7 +37,7 @@ To connect another form the same way, create it in HubSpot's legacy form editor,
 
 ## 3. City Advice requests for help (5 pages): Microsoft Forms
 
-Done on 8 December. All five pages show one shared Microsoft Form, "City Advice", in the page (the `formEmbed` block, `#ask-for-help`), with a link to open it on its own and a "How we use your details" link. On the old site this was a contact form that emailed someone. The form asks whether the person lives in the City or on a City of London Corporation estate, which topic they need help with, their home postcode, name, phone and email, and what they need help with, plus a "don't contact me with news" option. The answers stay in Toynbee Hall's Microsoft 365. New-response emails are set in the form's own settings, and it must stay open to "Anyone can respond".
+Done on 8 December. All five pages link to one shared Microsoft Form, "City Advice" (the `formEmbed` block, `#ask-for-help`): a panel lists what the form asks for, with an "Ask City Advice for help" button that opens it in a new tab and a "How we use your details" link. The form isn't shown inside the page, because Microsoft's styling and scrolling clashed with the site. On the old site this was a contact form that emailed someone. The form asks whether the person lives in the City or on a City of London Corporation estate, which topic they need help with, their home postcode, name, phone and email, and what they need help with, plus a "don't contact me with news" option. The answers stay in Toynbee Hall's Microsoft 365. New-response emails are set in the form's own settings, and it must stay open to "Anyone can respond".
 
 | Page |
 |---|
@@ -84,7 +84,7 @@ The seven e-newsletter forms were connected to Dotdigital on 8 December. They ad
 
 | Page | Form | Where it goes |
 |---|---|---|
-| `/linkage-plus/` | Referral form | Microsoft Forms, shown in the page (the `formEmbed` block) with a link to open it on its own |
+| `/linkage-plus/` | Referral form | Microsoft Forms, opened from a panel with an "Open the referral form" button (the `formEmbed` block) |
 | `/research/complete-our-survey/` | Universal Credit interviews registration | Microsoft Forms |
 | `/research/consent/` | Research consent form | Jotform |
 | `/research/take-part/` | Temporary accommodation survey | Alchemer |

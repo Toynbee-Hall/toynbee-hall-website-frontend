@@ -44,12 +44,15 @@ export type VirtualTourBlock = {
   tourTitle: string;
 };
 /**
- * A form from another service (such as Microsoft Forms) shown in the page in a frame, with a link to open it on its own.
- * `src` is the form's embed address (https only); `height` is the frame height in pixels on wider screens.
+ * A form from another service (such as Microsoft Forms). By default (`display: 'panel'`) a tinted panel lists what the
+ * form asks for (`asks`) and a `note`, with a button (`link`) that opens the form in a new tab, because the service's own
+ * styling and scrolling clash with the page. `display: 'frame'` shows `src` (the embed address, https only) in a frame
+ * `height` pixels tall instead, with `link` under it.
  */
 export type FormEmbedBlock = {
   type: 'formEmbed'; id?: string; eyebrow?: string; heading: string; intro?: string;
   src: string; title: string; height?: number; link?: Link;
+  display?: 'panel' | 'frame'; asks?: string[]; note?: string;
   /** A link to how the details are used, shown under the frame */
   privacy?: Link;
 };

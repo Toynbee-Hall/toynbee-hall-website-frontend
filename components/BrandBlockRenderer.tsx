@@ -365,16 +365,33 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
 
     case 'formEmbed': {
       const headingId = `bi-embed-${block.id ?? slugify(block.heading)}`;
+      const privacy = block.privacy && <a href={block.privacy.href}>{block.privacy.label}</a>;
+      const newTab = <span className="bi-visually-hidden"> (opens in a new tab)</span>;
       return <section className="bi-block bi-form-embed" id={block.id} aria-labelledby={headingId}>
         {block.eyebrow && <Label>{block.eyebrow}</Label>}
         <Heading id={headingId} heading={block.heading}/>
         {block.intro && <p className="bi-lead">{block.intro}</p>}
-        <iframe src={block.src} title={block.title} loading="lazy" style={{ '--bi-embed-height': `${block.height ?? 900}px` } as CSSProperties}/>
-        {(block.link || block.privacy) && <p className="bi-form-embed-link">
-          {block.link && <a href={block.link.href} target="_blank" rel="noopener">{block.link.label}<span className="bi-visually-hidden"> (opens in a new tab)</span></a>}
-          {block.link && block.privacy && ' · '}
-          {block.privacy && <a href={block.privacy.href}>{block.privacy.label}</a>}
-        </p>}
+        {block.display === 'frame'
+          ? <>
+              <iframe src={block.src} title={block.title} loading="lazy" style={{ '--bi-embed-height': `${block.height ?? 900}px` } as CSSProperties}/>
+              {(block.link || privacy) && <p className="bi-form-embed-link">
+                {block.link && <a href={block.link.href} target="_blank" rel="noopener">{block.link.label}{newTab}</a>}
+                {block.link && privacy && ' · '}
+                {privacy}
+              </p>}
+            </>
+          : <div className="bi-form-panel bi-tint-blue bi-form-launch">
+              {block.asks && <>
+                <p className="bi-form-launch-label">You’ll be asked for</p>
+                <ul>{block.asks.map(ask => <li key={ask}>{ask}</li>)}</ul>
+              </>}
+              {block.note && <p>{block.note}</p>}
+              <a className="bi-button bi-button-navy" href={block.link?.href ?? block.src.replace(/[?&]embed=true/, '')} target="_blank" rel="noopener">
+                {block.link?.label ?? 'Open the form'}{newTab}
+                <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+              </a>
+              {privacy && <p className="bi-small">{privacy}</p>}
+            </div>}
       </section>;
     }
 
