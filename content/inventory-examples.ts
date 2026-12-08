@@ -136,6 +136,7 @@ export const inventoryExamples: Record<string, ContentBlock | undefined> = {
   form: aboutBlocks.find(block => block.type === 'enquiryForm'),
   /* Six or more photographs, from the Ashbee Hall gallery */
   mosaicGallery: blocksOf(ashbeeHall).find(block => block.type === 'imageGallery'),
+  virtualTour: blocksOf(ashbeeHall).find(block => block.type === 'virtualTour'),
   /* History and heritage: the homepage history section, and the timeline and heritage cards on About us */
   heritageIntro: home.find(block => block.type === 'splitBanner'),
   timeline: aboutBlocks.find(block => block.type === 'timeline'),

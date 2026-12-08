@@ -8,6 +8,7 @@ import ChangeModel from './ChangeModel';
 import DonationForm from './DonationForm';
 import HorizontalScroller from './HorizontalScroller';
 import ReportContents from './ReportContents';
+import VirtualTour from './VirtualTour';
 import CardBiography from './CardBiography';
 import WhatsOn from './WhatsOn';
 
@@ -361,6 +362,17 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
         <p>{block.body}</p>
         {block.link && <div className="bi-actions"><Button link={block.link}/></div>}
       </aside>;
+
+    case 'virtualTour': {
+      const headingId = `bi-tour-${block.id ?? slugify(block.heading)}`;
+      return <section className="bi-block bi-tour" id={block.id} aria-labelledby={headingId}>
+        {block.eyebrow && <Label>{block.eyebrow}</Label>}
+        <Heading id={headingId} heading={block.heading}/>
+        {block.intro && <p className="bi-lead">{block.intro}</p>}
+        <VirtualTour image={block.image} tourUrl={block.tourUrl} tourTitle={block.tourTitle}/>
+        <p className="bi-tour-new-window"><a href={block.tourUrl} target="_blank" rel="noopener">Open the tour in a new window<span className="bi-visually-hidden"> (opens in a new tab)</span></a></p>
+      </section>;
+    }
 
     case 'map': {
       const headingId = `bi-map-${block.id ?? slugify(block.heading)}`;

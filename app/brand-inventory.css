@@ -1329,3 +1329,29 @@ html:has(.bi-dialog[open]) { overflow: hidden; }
   .bi-whats-on-hire { grid-template-columns: minmax(0, 1fr); }
   .bi-whats-on-hire > img { height: auto; min-height: 0; aspect-ratio: 3 / 2; }
 }
+
+/* 3D virtual tour (virtualTour block, components/VirtualTour.tsx): a wide photograph with a navy shade, a "3D virtual tour" tag
+   and a large orange badge, so it reads as a tour at a glance. The whole photograph starts the tour in the page */
+.bi-tour-viewer { position: relative; aspect-ratio: 16 / 9; margin-top: clamp(20px, 3vw, 32px); overflow: hidden; background: var(--bi-navy); }
+.bi-tour-loading { position: absolute; inset: 0; display: grid; place-items: center; margin: 0; color: var(--bi-white); font-size: 19px; }
+.bi-tour-viewer iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.bi .bi-tour-start { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: clamp(16px, 2vw, 24px); padding: 24px; color: var(--bi-white); text-align: center; text-decoration: none; }
+.bi-tour-start img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .6s ease; }
+.bi-tour-start::after { position: absolute; inset: 0; background: radial-gradient(circle at center, color-mix(in srgb, var(--bi-navy) 70%, transparent) 0%, color-mix(in srgb, var(--bi-navy) 45%, transparent) 60%, color-mix(in srgb, var(--bi-navy) 30%, transparent) 100%); content: ''; }
+.bi-tour-start > :not(img) { position: relative; z-index: 1; }
+.bi-tour-chip { position: absolute !important; top: clamp(16px, 2vw, 24px); left: clamp(16px, 2vw, 24px); padding: 8px 14px; background: var(--bi-white); color: var(--bi-navy); font-size: 15px; font-weight: 500; line-height: 1.2; }
+.bi-tour-badge { display: grid; place-items: center; width: clamp(88px, 10vw, 128px); aspect-ratio: 1; border-radius: 50%; background: var(--bi-orange); color: var(--bi-white); box-shadow: 0 0 0 10px color-mix(in srgb, var(--bi-white) 25%, transparent); transition: transform .3s ease; }
+.bi-tour-badge svg { width: 56%; height: 56%; }
+.bi-tour-cta { display: grid; gap: 6px; }
+.bi-tour-cta strong { font-size: clamp(26px, 3.4vw, 44px); font-weight: var(--bi-heading-weight); line-height: 1.1; }
+.bi-tour-cta span { font-size: clamp(16px, 1.4vw, 19px); }
+.bi .bi-tour-start:hover { color: var(--bi-white); }
+.bi-tour-start:hover img, .bi-tour-start:focus-visible img { transform: scale(1.04); }
+.bi-tour-start:hover .bi-tour-badge, .bi-tour-start:focus-visible .bi-tour-badge { transform: scale(1.08); }
+.bi .bi-tour-start:focus-visible { outline: 3px solid var(--bi-white); outline-offset: -8px; }
+/* A slow pulse around the badge draws the eye to it */
+@keyframes bi-tour-pulse { 0%, 100% { box-shadow: 0 0 0 10px color-mix(in srgb, var(--bi-white) 25%, transparent); } 50% { box-shadow: 0 0 0 20px color-mix(in srgb, var(--bi-white) 0%, transparent); } }
+.bi-tour-badge { animation: bi-tour-pulse 2.4s ease-in-out infinite; }
+.bi-tour-new-window { margin-top: 12px; font-size: 16px; }
+@media (prefers-reduced-motion: reduce) { .bi-tour-badge { animation: none; } .bi-tour-start img, .bi-tour-badge { transition: none; } }
+@media (max-width: 700px) { .bi-tour-viewer { aspect-ratio: 4 / 5; } }

@@ -251,6 +251,22 @@
         },
         {
           "type": "object",
+          "description": "A 3D virtual tour: heading and intro above a photograph with a large 3D tour badge, which loads the tour in the page when clicked.",
+          "required": ["type", "heading", "image", "tourUrl", "tourTitle"],
+          "properties": {
+            "type": { "const": "virtualTour" },
+            "id": { "type": "string" },
+            "eyebrow": { "type": "string" },
+            "heading": { "type": "string" },
+            "intro": { "type": "string" },
+            "image": { "$ref": "#/$defs/media", "description": "A wide photograph of the space shown before the tour starts." },
+            "tourUrl": { "type": "string", "pattern": "^https://", "description": "The tour's share link, such as https://my.matterport.com/show/?m=…" },
+            "tourTitle": { "type": "string", "description": "Names the tour frame for screen readers." }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
           "description": "A location: heading, address and link beside an OpenStreetMap embed centred on the marker.",
           "required": [
             "type",

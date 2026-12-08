@@ -55,6 +55,7 @@ const groups = [
     { title: 'Image and text feature', use: 'A photograph beside a heading, copy and one action.', kind: 'image' },
     { title: 'Editorial photo feature', use: 'The same feature with the heading set in orange.', kind: 'editorialImage' },
     { title: 'Image with caption / gallery', use: 'Two captioned photographs in an uneven split, so neither reads as a template.', kind: 'captionedImage' },
+    { title: '3D virtual tour', use: 'A wide photograph of the space with a navy shade, a "3D virtual tour" tag and a large orange badge, so it reads as a tour at a glance. Clicking anywhere on it loads the tour in the page; a link underneath opens it in a new window. From the venue hire pages.', kind: 'virtualTour' },
     { title: 'Bento gallery', use: 'Six or more photographs in a mosaic of large and small tiles that repeats every six. Captions sit on a white strip; alt text stays on every photo.', kind: 'mosaicGallery' },
   ]},
   { id: 'impact', title: 'Show the work and its impact', intro: 'Let photography and lived experience lead. Keep figures sourced and in context.', blocks: [
@@ -93,7 +94,7 @@ const groups = [
   ]},
 ];
 
-const fullWidth = new Set(['hero', 'pageBanner', 'pageBannerCream', 'pageBannerFullBleed', 'pageBannerText', 'splitBanner', 'statement', 'pathways', 'homepagePathways', 'values', 'cards', 'image', 'editorialImage', 'captionedImage', 'mosaicGallery', 'stats', 'listing', 'quotes', 'editorialQuote', 'connectedSteps', 'contact', 'schedule', 'logos', 'awards', 'donate', 'newsletter', 'heritageIntro', 'timeline', 'heritageStories']);
+const fullWidth = new Set(['hero', 'pageBanner', 'pageBannerCream', 'pageBannerFullBleed', 'pageBannerText', 'splitBanner', 'statement', 'pathways', 'homepagePathways', 'values', 'cards', 'image', 'editorialImage', 'captionedImage', 'mosaicGallery', 'virtualTour', 'stats', 'listing', 'quotes', 'editorialQuote', 'connectedSteps', 'contact', 'schedule', 'logos', 'awards', 'donate', 'newsletter', 'heritageIntro', 'timeline', 'heritageStories']);
 
 export default function BrandBlockInventory() {
   return <div className="bi">

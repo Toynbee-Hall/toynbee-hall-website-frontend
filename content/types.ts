@@ -33,6 +33,16 @@ export type MapBlock = {
   mapTitle: string;
   link?: Link;
 };
+/** A 3D virtual tour: heading and intro above a photograph with a large "3D tour" badge, which loads the tour in the page when clicked */
+export type VirtualTourBlock = {
+  type: 'virtualTour'; id?: string; eyebrow?: string; heading: string; intro?: string;
+  /** A wide photograph of the space shown before the tour starts */
+  image: Media;
+  /** The tour's share link, such as https://my.matterport.com/show/?m=… */
+  tourUrl: string;
+  /** Names the tour frame for screen readers, such as "3D virtual tour of Toynbee Hall" */
+  tourTitle: string;
+};
 export type CalloutBlock = { type: 'callout'; heading: string; body: string; link?: Link; /** Brand pages: centre the copy and action */ align?: 'center' };
 export type HeroBlock = {
   type: 'hero'; variant?: 'full-bleed'; eyebrow?: string; headingLines: string[]; body?: string; image?: Media;
@@ -193,7 +203,7 @@ export type ContentBlock =
   | CardGridBlock | StatementBlock | NewsListBlock | ImageTextBlock | NewsletterSignupBlock
   | LogoGridBlock | EnquiryFormBlock | GalleryBlock | ImpactStatsBlock | StepsBlock | InfoPanelBlock
   | ContactRoutesBlock | ScheduleBlock | ResourceListBlock | AccordionBlock
-  | DonationAppealBlock | DonationFormBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | ChangeModelBlock | WhatsOnBlock;
+  | DonationAppealBlock | DonationFormBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | VirtualTourBlock | ChangeModelBlock | WhatsOnBlock;
 
 /**
  * Fields shared by every page record. `noindex` keeps a page (such as a form completion step) out of search results and the sitemaps.

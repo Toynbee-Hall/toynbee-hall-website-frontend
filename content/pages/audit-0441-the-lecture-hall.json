@@ -83,13 +83,16 @@
       ]
     },
     {
-      "type": "callout",
+      "type": "virtualTour",
+      "id": "virtual-tour",
       "heading": "Take a 3D virtual tour",
-      "body": "Explore the Lecture Hall and the rest of the venue online.",
-      "link": {
-        "label": "Open the virtual tour",
-        "href": "https://my.matterport.com/show/?m=CdDQ3Np9HS6"
-      }
+      "intro": "Explore the Lecture Hall and the rest of the venue online.",
+      "image": {
+        "src": "/wp-content/uploads/2025/09/Lecture-Hall-Ground-Floor.jpg",
+        "alt": "The empty wood-panelled Lecture Hall"
+      },
+      "tourUrl": "https://my.matterport.com/show/?m=CdDQ3Np9HS6",
+      "tourTitle": "3D virtual tour of Toynbee Hall"
     },
     {
       "type": "cardGrid",
