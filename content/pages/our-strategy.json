@@ -373,7 +373,10 @@
           "autoComplete": "family-name"
         }
       ],
-      "submitLabel": "Subscribe"
+      "submitLabel": "Subscribe",
+      "list": "e-newsletter",
+      "successMessage": "Thank you for subscribing. Look out for our next e-newsletter in your inbox.",
+      "failureMessage": "Please try again later, or email info@toynbeehall.org.uk and we’ll add you."
     }
   ]
 }

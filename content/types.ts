@@ -43,6 +43,14 @@ export type VirtualTourBlock = {
   /** Names the tour frame for screen readers, such as "3D virtual tour of Toynbee Hall" */
   tourTitle: string;
 };
+/**
+ * A form from another service (such as Microsoft Forms) shown in the page in a frame, with a link to open it on its own.
+ * `src` is the form's embed address (https only); `height` is the frame height in pixels on wider screens.
+ */
+export type FormEmbedBlock = {
+  type: 'formEmbed'; id?: string; eyebrow?: string; heading: string; intro?: string;
+  src: string; title: string; height?: number; link?: Link;
+};
 export type CalloutBlock = { type: 'callout'; heading: string; body: string; link?: Link; /** Brand pages: centre the copy and action */ align?: 'center' };
 export type HeroBlock = {
   type: 'hero'; variant?: 'full-bleed'; eyebrow?: string; headingLines: string[]; body?: string; image?: Media;
@@ -86,6 +94,8 @@ export type NewsletterSignupBlock = {
   privacy?: { text: string; link: Link }; instructions?: string;
   fields: { name: string; label: string; type: 'email' | 'text'; required?: boolean; autoComplete?: string }[];
   submitLabel: string; action?: string; fallbackLink?: Link;
+  /** A key in `newsletter.lists` in content/site.json: the Dotdigital list to add people to, through /api/newsletter */
+  list?: string; successMessage?: string; failureMessage?: string;
 };
 /** A drop-down choice: shown and sent as the same text, or shown as `label` and sent as `value` */
 export type FieldOption = string | { label: string; value: string };
@@ -236,7 +246,7 @@ export type ContentBlock =
   | CardGridBlock | StatementBlock | NewsListBlock | ImageTextBlock | NewsletterSignupBlock
   | LogoGridBlock | EnquiryFormBlock | GalleryBlock | ImpactStatsBlock | StepsBlock | InfoPanelBlock
   | ContactRoutesBlock | ScheduleBlock | ResourceListBlock | AccordionBlock
-  | DonationAppealBlock | DonationFormBlock | DonationEmbedBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | VirtualTourBlock | ChangeModelBlock | WhatsOnBlock | CommunityTimetableBlock;
+  | DonationAppealBlock | DonationFormBlock | DonationEmbedBlock | FormEmbedBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | VirtualTourBlock | ChangeModelBlock | WhatsOnBlock | CommunityTimetableBlock;
 
 /**
  * Fields shared by every page record. `noindex` keeps a page (such as a form completion step) out of search results and the sitemaps.

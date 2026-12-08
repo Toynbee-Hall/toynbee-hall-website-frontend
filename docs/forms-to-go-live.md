@@ -61,26 +61,30 @@ Fields: your name*, your email*, subject, your message.
 
 ## 5. Newsletter sign-ups (8 pages)
 
-Fields: email*, first name*, last name*.
+The seven e-newsletter forms were connected to Dotdigital on 8 December. They add people to the list the old site's Dotdigital plugin used: **E-News-list-September-2024-Consented** (address book `71002699`). Dotdigital also has a newer "E-Newsletter December 2025 - Consented" list (`103713630`); to send sign-ups there instead, change `newsletter.lists` in `content/site.json`.
 
-| Page | Heading | Now |
-|---|---|---|
-| `/about-us/` | Subscribe to our e-newsletter | Greyed out; links to the same page on the old site |
-| `/about-us/our-impact/` | Sign up to our e-newsletter | **Does nothing.** The fields can be filled in, but Subscribe has no effect and shows no message |
-| `/about-us/our-strategy/` | Subscribe to our e-newsletter | Does nothing (as above) |
-| `/support-us/` | Sign up to our e-newsletter | Does nothing |
-| `/get-involved/support-us/fundraise-for-us/` | Sign up to our e-newsletter | Does nothing |
-| `/play/` | Sign up to our e-newsletter | Does nothing |
-| `/research/our-approach/` | Keep up to date with our latest research | Does nothing |
-| `/subscribe-to-our-supporter-mailing-list/` | Sign up for supporter updates | Does nothing. This is a separate supporter (fundraising) list, with an extra question: "Which parts of our work are you interested in supporting?" |
+- **How it works:** the form sends to `/api/newsletter` on this site (`app/api/newsletter/route.ts`). The site records the consent on the contact in Dotdigital (the privacy wording shown, the time, the page, IP address and browser), then adds the contact to the list as single opt-in, with `FIRSTNAME` and `LASTNAME`.
+- **Login:** the Dotdigital API user's email and password are server settings, not in git. On the server they go in `.env` in `/var/www/toynbee/toynbee-hall-website-frontend`, as `DOTDIGITAL_API_USER=` and `DOTDIGITAL_API_PASSWORD=`; `docker-compose.yml` passes them to the site. Locally they go in `.env.local`. Without them the forms say sorry and suggest emailing info@toynbeehall.org.uk.
+- **People who unsubscribed before** aren't added again; the form tells them so.
+- **Messages:** "Thank you for subscribing…" or the sorry message replace the form on the page. Dotdigital sends nothing itself, unless a welcome programme is set up for the list in Dotdigital.
 
-The first seven are the quarterly e-newsletter, so one sign-up form or list from the email provider would cover them. The supporter list needs its own.
+| Page | Heading |
+|---|---|
+| `/about-us/` | Subscribe to our e-newsletter |
+| `/about-us/our-impact/` | Sign up to our e-newsletter |
+| `/about-us/our-strategy/` | Subscribe to our e-newsletter |
+| `/support-us/` | Sign up to our e-newsletter |
+| `/get-involved/support-us/fundraise-for-us/` | Sign up to our e-newsletter |
+| `/play/` | Sign up to our e-newsletter |
+| `/research/our-approach/` | Keep up to date with our latest research |
+
+**Still to do:** `/subscribe-to-our-supporter-mailing-list/` (Sign up for supporter updates). On the old site this was a plain contact form that emailed someone (name, email, areas of interest), not Dotdigital. It is to become a HubSpot form, like the venue forms, once it has been created in HubSpot. Until then its Subscribe button does nothing.
 
 ## 6. Forms on other websites (these work, so check they're still open)
 
 | Page | Form | Where it goes |
 |---|---|---|
-| `/linkage-plus/` | Referral form | Microsoft Forms |
+| `/linkage-plus/` | Referral form | Microsoft Forms, shown in the page (the `formEmbed` block) with a link to open it on its own |
 | `/research/complete-our-survey/` | Universal Credit interviews registration | Microsoft Forms |
 | `/research/consent/` | Research consent form | Jotform |
 | `/research/take-part/` | Temporary accommodation survey | Alchemer |

@@ -921,7 +921,10 @@
             },
             "fallbackLink": {
               "$ref": "#/$defs/link"
-            }
+            },
+            "list": { "type": "string", "description": "A key in newsletter.lists in content/site.json: the Dotdigital list to add people to." },
+            "successMessage": { "type": "string" },
+            "failureMessage": { "type": "string" }
           },
           "additionalProperties": false
         },
@@ -1575,6 +1578,23 @@
             "secondaryLink": {
               "$ref": "#/$defs/link"
             }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "description": "A form from another service (such as Microsoft Forms) in a frame, with a link to open it on its own.",
+          "required": ["type", "heading", "src", "title"],
+          "properties": {
+            "type": { "const": "formEmbed" },
+            "id": { "type": "string" },
+            "eyebrow": { "type": "string" },
+            "heading": { "type": "string" },
+            "intro": { "type": "string" },
+            "src": { "type": "string", "pattern": "^https://", "description": "The form's embed address." },
+            "title": { "type": "string", "description": "Names the frame for screen readers." },
+            "height": { "type": "number", "minimum": 300, "description": "Frame height in pixels on wider screens (default 900)." },
+            "link": { "$ref": "#/$defs/link" }
           },
           "additionalProperties": false
         },

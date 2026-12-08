@@ -232,6 +232,12 @@
       }
     ]
   },
+  "newsletter": {
+    "$comment": "Dotdigital address books that the newsletterSignup block can add people to, by the key in its `list`. The API user's email and password are server settings (DOTDIGITAL_API_USER, DOTDIGITAL_API_PASSWORD), never in git.",
+    "lists": {
+      "e-newsletter": 71002699
+    }
+  },
   "analytics": {
     "$comment": "Google Analytics 4 (the property the old site used through ExactMetrics). It loads only after a visitor accepts analytics cookies, and only on the live hosts, so staging and local copies send nothing.",
     "measurementId": "G-4YEMFBFJ39",

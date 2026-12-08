@@ -7,6 +7,9 @@ services:
     restart: always
     environment:
       NODE_ENV: production
+      # Newsletter sign-ups (app/api/newsletter/route.ts). Set in .env beside this file on the server, not in git
+      DOTDIGITAL_API_USER: ${DOTDIGITAL_API_USER:-}
+      DOTDIGITAL_API_PASSWORD: ${DOTDIGITAL_API_PASSWORD:-}
     networks:
       - toynbee-network
 

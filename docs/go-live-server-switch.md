@@ -26,7 +26,8 @@ staging.toynbeehall.org.uk and the bare IP keep the password at every stage. All
 ## Before the switch
 
 1. Push the change that adds this setup (stage 0 changes nothing on staging).
-2. Optional: lower the TTL on the `toynbeehall.org.uk` A record to 600 seconds (10 minutes), so the change spreads faster. Do it at least an hour before the switch.
+2. Make sure `.env` on the server has the Dotdigital API user for newsletter sign-ups (`DOTDIGITAL_API_USER`, `DOTDIGITAL_API_PASSWORD`; see `docs/forms-to-go-live.md`).
+3. Optional: lower the TTL on the `toynbeehall.org.uk` A record to 600 seconds (10 minutes), so the change spreads faster. Do it at least an hour before the switch.
 
 ## The switch
 

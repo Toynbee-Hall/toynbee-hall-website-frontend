@@ -879,10 +879,9 @@
         }
       ],
       "submitLabel": "Subscribe",
-      "fallbackLink": {
-        "label": "Subscribe on the live site",
-        "href": "https://www.toynbeehall.org.uk/about-us/"
-      }
+      "list": "e-newsletter",
+      "successMessage": "Thank you for subscribing. Look out for our next e-newsletter in your inbox.",
+      "failureMessage": "Please try again later, or email info@toynbeehall.org.uk and we’ll add you."
     },
     {
       "type": "enquiryForm",

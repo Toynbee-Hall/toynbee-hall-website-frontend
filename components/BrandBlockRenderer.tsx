@@ -1,4 +1,4 @@
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import type { BannerStyle, BannerTone, ContentBlock, Link, Media, TintTheme } from '../content/types';
 import Timeline from './Timeline';
 import HeroVideo from './HeroVideo';
@@ -14,6 +14,7 @@ import CardBiography from './CardBiography';
 import WhatsOn from './WhatsOn';
 import CommunityTimetable from './CommunityTimetable';
 import EnquiryForm from './EnquiryForm';
+import NewsletterSignup from './NewsletterSignup';
 
 /*
  * Renders the shared content blocks using only the Toynbee Hall Brand Guidelines (2024):
@@ -362,6 +363,17 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
         {block.link && <div className="bi-actions"><Button link={block.link}/></div>}
       </aside>;
 
+    case 'formEmbed': {
+      const headingId = `bi-embed-${block.id ?? slugify(block.heading)}`;
+      return <section className="bi-block bi-form-embed" id={block.id} aria-labelledby={headingId}>
+        {block.eyebrow && <Label>{block.eyebrow}</Label>}
+        <Heading id={headingId} heading={block.heading}/>
+        {block.intro && <p className="bi-lead">{block.intro}</p>}
+        <iframe src={block.src} title={block.title} loading="lazy" style={{ '--bi-embed-height': `${block.height ?? 900}px` } as CSSProperties}/>
+        {block.link && <p className="bi-form-embed-link"><a href={block.link.href} target="_blank" rel="noopener">{block.link.label}<span className="bi-visually-hidden"> (opens in a new tab)</span></a></p>}
+      </section>;
+    }
+
     case 'callout':
       return <aside className={`bi-panel bi-tint-blue bi-callout${block.align === 'center' ? ' bi-callout-centred' : ''}`}>
         <h2>{block.heading}</h2>
@@ -515,25 +527,12 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
 
     case 'newsletterSignup': {
       const id = `bi-signup-${slugify(block.heading)}`;
-      const fallback = !block.action && block.fallbackLink;
-      return <section className="bi-form-section bi-tint-jade" aria-labelledby={id}>
-        <div>
-          {block.eyebrow && <Label>{block.eyebrow}</Label>}
-          <Heading id={id} heading={block.heading}/>
-          {block.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
-          {block.privacy && <p className="bi-small">{block.privacy.text} <a href={block.privacy.link.href}>{block.privacy.link.label}</a></p>}
-        </div>
-        <form className="bi-form" action={block.action} method={block.action ? 'post' : undefined}>
-          <fieldset disabled={Boolean(fallback)}>
-            {fallback ? <p className="bi-small">Use the live form to subscribe.</p> : block.instructions && <p className="bi-small">{block.instructions} Fields marked * are required.</p>}
-            {block.fields.map(field => <div className="bi-field" key={field.name}>
-              <label htmlFor={`${id}-${field.name}`}>{field.label}{field.required && <span aria-hidden="true"> *</span>}</label>
-              <input id={`${id}-${field.name}`} name={field.name} type={field.type} required={field.required} autoComplete={field.autoComplete}/>
-            </div>)}
-          </fieldset>
-          {fallback ? <Button link={fallback}/> : <button className="bi-button bi-button-navy" type={block.action ? 'submit' : 'button'}>{block.submitLabel}</button>}
-        </form>
-      </section>;
+      return <NewsletterSignup block={block} id={id} intro={<div>
+        {block.eyebrow && <Label>{block.eyebrow}</Label>}
+        <Heading id={id} heading={block.heading}/>
+        {block.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
+        {block.privacy && <p className="bi-small">{block.privacy.text} <a href={block.privacy.link.href}>{block.privacy.link.label}</a></p>}
+      </div>}/>;
     }
 
     case 'enquiryForm': {
