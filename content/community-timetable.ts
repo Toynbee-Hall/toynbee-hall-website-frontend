@@ -2,8 +2,10 @@
 /*
  * The Community Centre timetable from Team Screen, the live feed behind the office screens
  * (GET https://team.toynbeehall.org.uk/screen/api/display/community-centre, `activities`).
- * Fetched on the server and cached for five minutes. Times are London times. A session stays listed until it
- * finishes, then the next one comes into view, so on a Friday the list already shows the following week.
+ * Fetched on the server and cached for five minutes. Times are London times. The dated sessions are worked out once
+ * here (start and end dates, weekly, fortnightly or monthly repeats, and cancelled dates) and used by both the homepage
+ * "What's on" list (`upcomingSessions`) and the two-week timetable on /whats-on/ (`fortnightTimetable`), so a change in
+ * Team Screen shows in both. A session stays listed until it finishes.
  */
 
 type FeedActivity = {
@@ -15,7 +17,7 @@ type FeedActivity = {
 
 export type TimetableSession = {
   id: string; name: string; date: string; start: string; end: string;
-  audience?: string; location?: string; joining?: string; icon?: string;
+  audience?: string; location?: string; joining?: string; icon?: string; fortnightly?: boolean;
 };
 export type TimetableDay = { date: string; label: string; sessions: TimetableSession[] };
 
@@ -79,34 +81,52 @@ async function iconFor(activity: FeedActivity, feedUrl: string) {
 
 const dayLabel = (date: string) => new Date(toDay(date) * 86_400_000).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
 
-/** The next `count` sessions (including any running now), grouped by day; undefined if the feed can't be read */
-export async function upcomingSessions(feedUrl: string, count = 3, now = new Date()): Promise<TimetableDay[] | undefined> {
-  let activities: FeedActivity[];
+/** The activities in the feed; undefined if it can't be read */
+async function loadActivities(feedUrl: string): Promise<FeedActivity[] | undefined> {
   try {
     const response = await fetch(feedUrl, { next: { revalidate: cacheSeconds }, headers: { accept: 'application/json' } });
     if (!response.ok) return undefined;
     const data = await response.json();
-    if (!Array.isArray(data?.activities)) return undefined;
-    activities = data.activities;
+    return Array.isArray(data?.activities) ? data.activities : undefined;
   } catch {
     return undefined;
   }
+}
+
+/* The activities that run on a date, in time order */
+const runningOn = (activities: FeedActivity[], date: string) => activities
+  .filter(activity => runsOn(activity, date))
+  .sort((a, b) => a.start.localeCompare(b.start) || a.end.localeCompare(b.end) || a.name.localeCompare(b.name));
+
+/* The screen adds the place to some names, such as "Community Saunas — Hackney"; the location is shown separately */
+const cleanName = (name: string, location?: string) =>
+  location ? name.replace(new RegExp(`\\s*[—–-]\\s*${location.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}$`, 'i'), '') : name;
+
+async function toSession(activity: FeedActivity, date: string, feedUrl: string): Promise<TimetableSession> {
+  return {
+    id: `${activity.id}-${date}`, name: cleanName(activity.name, activity.location), date, start: activity.start, end: activity.end,
+    audience: activity.audience || undefined, location: activity.location || undefined, joining: activity.joining || undefined,
+    icon: await iconFor(activity, feedUrl), fortnightly: (activity.repeat ?? '').toLowerCase() === 'fortnightly' || undefined,
+  };
+}
+
+const notFinished = (date: string, end: string, today: { date: string; time: string }) => date > today.date || (date === today.date && end > today.time);
+
+/** The next `count` sessions (including any running now), grouped by day; undefined if the feed can't be read */
+export async function upcomingSessions(feedUrl: string, count = 3, now = new Date()): Promise<TimetableDay[] | undefined> {
+  const activities = await loadActivities(feedUrl);
+  if (!activities) return undefined;
 
   const today = londonNow(now);
   const found: Array<{ activity: FeedActivity; date: string }> = [];
   for (let offset = 0; offset < lookAheadDays && found.length < count; offset += 1) {
     const date = fromDay(toDay(today.date) + offset);
-    activities
-      .filter(activity => runsOn(activity, date) && (date > today.date || activity.end > today.time))
-      .sort((a, b) => a.start.localeCompare(b.start) || a.end.localeCompare(b.end) || a.name.localeCompare(b.name))
+    runningOn(activities, date)
+      .filter(activity => notFinished(date, activity.end, today))
       .forEach(activity => { if (found.length < count) found.push({ activity, date }); });
   }
 
-  const sessions = await Promise.all(found.map(async ({ activity, date }) => ({
-    id: `${activity.id}-${date}`, name: activity.name, date, start: activity.start, end: activity.end,
-    audience: activity.audience || undefined, location: activity.location || undefined, joining: activity.joining || undefined,
-    icon: await iconFor(activity, feedUrl),
-  })));
+  const sessions = await Promise.all(found.map(({ activity, date }) => toSession(activity, date, feedUrl)));
   return sessions.reduce<TimetableDay[]>((days, session) => {
     const day = days.at(-1);
     if (day?.date === session.date) day.sessions.push(session);
@@ -115,9 +135,50 @@ export async function upcomingSessions(feedUrl: string, count = 3, now = new Dat
   }, []);
 }
 
-/* "14:00" → "2pm", "14:50" → "2.50pm", "12:00" → "12pm" */
-export function formatTime(time: string) {
-  const [hours, minutes] = time.split(':').map(Number);
-  const hour = hours % 12 || 12;
-  return `${hour}${minutes ? `.${String(minutes).padStart(2, '0')}` : ''}${hours < 12 ? 'am' : 'pm'}`;
+/** past: before today, or today once every session has finished; next: the first day with a session still to come (`today` if that is today) */
+export type DayStatus = 'past' | 'today' | 'next' | 'upcoming';
+export type FortnightDay = { date: string; weekday: string; dayOfMonth: number; month: string; isToday: boolean; status: DayStatus; sessions: TimetableSession[] };
+export type FortnightWeek = { label: string; range: string; days: FortnightDay[] };
+
+const monthName = (date: string, style: 'long' | 'short') => new Date(toDay(date) * 86_400_000).toLocaleDateString('en-GB', { month: style, timeZone: 'UTC' });
+/* "7 to 13 December", or "28 December to 3 January" across months */
+const weekRange = (first: string, last: string) => first.slice(5, 7) === last.slice(5, 7)
+  ? `${+first.slice(8, 10)} to ${+last.slice(8, 10)} ${monthName(last, 'long')}`
+  : `${+first.slice(8, 10)} ${monthName(first, 'long')} to ${+last.slice(8, 10)} ${monthName(last, 'long')}`;
+
+/**
+ * Two weeks of sessions, Monday to Sunday, with only the days that have sessions. It starts with this week, or with
+ * next week once this week's last session has finished, so people are always led to the next open day.
+ * Undefined if the feed can't be read.
+ */
+export async function fortnightTimetable(feedUrl: string, now = new Date()): Promise<FortnightWeek[] | undefined> {
+  const activities = await loadActivities(feedUrl);
+  if (!activities) return undefined;
+
+  const today = londonNow(now);
+  const thisMonday = toDay(today.date) - ((weekday(today.date) + 6) % 7);
+  const datesFrom = (monday: number) => Array.from({ length: 7 }, (_, i) => fromDay(monday + i));
+  const stillToCome = datesFrom(thisMonday).some(date => runningOn(activities, date).some(activity => notFinished(date, activity.end, today)));
+  const firstMonday = stillToCome ? thisMonday : thisMonday + 7;
+  const labels = stillToCome ? ['This week', 'Next week'] : ['Next week', 'The week after'];
+
+  let nextOpen: string | undefined;
+  return Promise.all([firstMonday, firstMonday + 7].map(async (monday, index) => {
+    const dates = datesFrom(monday);
+    const days = await Promise.all(dates.map(async date => {
+      const running = runningOn(activities, date);
+      if (!running.length) return undefined;
+      const open = running.some(activity => notFinished(date, activity.end, today));
+      let status: DayStatus = open ? 'upcoming' : 'past';
+      if (open && !nextOpen) { nextOpen = date; status = date === today.date ? 'today' : 'next'; }
+      return {
+        date, weekday: new Date(toDay(date) * 86_400_000).toLocaleDateString('en-GB', { weekday: 'long', timeZone: 'UTC' }),
+        dayOfMonth: +date.slice(8, 10), month: monthName(date, 'short'), isToday: date === today.date, status,
+        sessions: await Promise.all(running.map(activity => toSession(activity, date, feedUrl))),
+      };
+    }));
+    return { label: labels[index], range: weekRange(dates[0], dates[6]), days: days.filter((day): day is FortnightDay => !!day) };
+  }));
 }
+
+export { formatTime, formatTimeRange } from './format-time';

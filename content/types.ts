@@ -197,13 +197,23 @@ export type WhatsOnBlock = {
   advice: { heading: string; items: { label: string; href: string; icon: string }[]; link: Link };
   hire: { heading: string; text: string; image: Media; link: Link };
 };
+/**
+ * The two-week Community Centre timetable on /whats-on/, from the live Team Screen `feed`: week tabs, the days with
+ * sessions, joining details and off-site locations beside each activity, then `help` and a print button.
+ */
+export type CommunityTimetableBlock = {
+  type: 'communityTimetable'; id?: string; heading: string; intro?: string; feed: string;
+  /** Locations inside Toynbee Hall; the first is the usual one and isn't repeated, and any other location is shown as off-site */
+  onSiteLocations?: string[];
+  help?: string; printLabel?: string; unavailable: string; fallbackLink?: Link;
+};
 export type ContentBlock =
   | ReportContentsBlock | ReportPillarBlock | ReportChapterBlock
   | RichTextBlock | LongFormBlock | LinkListBlock | QuoteBlock | QuoteGridBlock | CalloutBlock | HeroBlock
   | CardGridBlock | StatementBlock | NewsListBlock | ImageTextBlock | NewsletterSignupBlock
   | LogoGridBlock | EnquiryFormBlock | GalleryBlock | ImpactStatsBlock | StepsBlock | InfoPanelBlock
   | ContactRoutesBlock | ScheduleBlock | ResourceListBlock | AccordionBlock
-  | DonationAppealBlock | DonationFormBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | VirtualTourBlock | ChangeModelBlock | WhatsOnBlock;
+  | DonationAppealBlock | DonationFormBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | VirtualTourBlock | ChangeModelBlock | WhatsOnBlock | CommunityTimetableBlock;
 
 /**
  * Fields shared by every page record. `noindex` keeps a page (such as a form completion step) out of search results and the sitemaps.

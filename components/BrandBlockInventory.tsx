@@ -76,6 +76,7 @@ const groups = [
   ]},
   { id: 'resources', title: 'Make activities and resources usable', intro: 'Connect linked information visually, with ruled lists and cell lines in tables.', blocks: [
     { title: 'Schedule / timetable', use: 'A table with cell lines and a navy header row.', kind: 'schedule' },
+    { title: 'Community Centre timetable', use: 'Two weeks of sessions from the live Team Screen feed, chosen with week tabs. Each day has a date tile and a navy top rule; the next open day turns orange. Each activity shows its icon, time, name, age group, fortnightly sessions, off-site locations and how to join. Past days fold away on phones. A help line and "Print this fortnight" sit underneath. From What’s on.', kind: 'communityTimetable' },
     { title: 'Download / resource list', use: 'Publications separated by short orange rules, with format and size.', kind: 'downloads' },
     { title: 'Related content / next steps', use: 'A small set of onward links.', kind: 'related' },
     { title: 'Link list', use: 'Direct routes separated by short orange rules.', kind: 'links' },
@@ -94,7 +95,7 @@ const groups = [
   ]},
 ];
 
-const fullWidth = new Set(['hero', 'pageBanner', 'pageBannerCream', 'pageBannerFullBleed', 'pageBannerText', 'splitBanner', 'statement', 'pathways', 'homepagePathways', 'values', 'cards', 'image', 'editorialImage', 'captionedImage', 'mosaicGallery', 'virtualTour', 'stats', 'listing', 'quotes', 'editorialQuote', 'connectedSteps', 'contact', 'schedule', 'logos', 'awards', 'donate', 'newsletter', 'heritageIntro', 'timeline', 'heritageStories']);
+const fullWidth = new Set(['hero', 'pageBanner', 'pageBannerCream', 'pageBannerFullBleed', 'pageBannerText', 'splitBanner', 'statement', 'pathways', 'homepagePathways', 'values', 'cards', 'image', 'editorialImage', 'captionedImage', 'mosaicGallery', 'virtualTour', 'stats', 'listing', 'quotes', 'editorialQuote', 'connectedSteps', 'contact', 'schedule', 'communityTimetable', 'logos', 'awards', 'donate', 'newsletter', 'heritageIntro', 'timeline', 'heritageStories']);
 
 export default function BrandBlockInventory() {
   return <div className="bi">

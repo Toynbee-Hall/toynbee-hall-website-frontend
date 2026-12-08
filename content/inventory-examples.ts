@@ -11,6 +11,7 @@ import debtAdvice from './pages/audit-0415-debt-advice.json';
 import ashbeeHall from './pages/audit-0440-the-ashbee-hall.json';
 import gifts from './pages/audit-0456-leave-a-gift-in-your-will.json';
 import play from './pages/audit-0495-play.json';
+import whatsOn from './pages/whats-on.json';
 import type { ContentBlock } from './types';
 
 /*
@@ -137,6 +138,8 @@ export const inventoryExamples: Record<string, ContentBlock | undefined> = {
   /* Six or more photographs, from the Ashbee Hall gallery */
   mosaicGallery: blocksOf(ashbeeHall).find(block => block.type === 'imageGallery'),
   virtualTour: blocksOf(ashbeeHall).find(block => block.type === 'virtualTour'),
+  /* The live two-week Community Centre timetable, as on What's on */
+  communityTimetable: blocksOf(whatsOn).find(block => block.type === 'communityTimetable'),
   /* History and heritage: the homepage history section, and the timeline and heritage cards on About us */
   heritageIntro: home.find(block => block.type === 'splitBanner'),
   timeline: aboutBlocks.find(block => block.type === 'timeline'),

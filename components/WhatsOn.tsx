@@ -1,5 +1,5 @@
 import type { WhatsOnBlock } from '../content/types';
-import { formatTime, upcomingSessions } from '../content/community-timetable';
+import { formatTime, formatTimeRange, upcomingSessions } from '../content/community-timetable';
 
 /*
  * Homepage "What's on at Toynbee Hall": the next Community Centre sessions from the live Team Screen feed, grouped
@@ -28,7 +28,7 @@ export default async function WhatsOn({ block }: { block: WhatsOnBlock }) {
                 {(session.audience || session.location) && <p>{[session.audience, session.location].filter(Boolean).join(' · ')}</p>}
                 {session.joining && <p>{session.joining}</p>}
               </div>
-              <p className="bi-whats-on-time"><time dateTime={`${session.date}T${session.start}`}>{formatTime(session.start)}</time> to <time dateTime={`${session.date}T${session.end}`}>{formatTime(session.end)}</time></p>
+              <p className="bi-whats-on-time"><time dateTime={`${session.date}T${session.start}`}>{formatTimeRange(session.start, session.end).split(' to ')[0]}</time> to <time dateTime={`${session.date}T${session.end}`}>{formatTime(session.end)}</time></p>
             </li>)}</ul>
           </div>)
           : <p className="bi-whats-on-unavailable">{community.unavailable ?? 'See the timetable for this term’s sessions.'}</p>}

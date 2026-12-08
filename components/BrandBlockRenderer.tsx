@@ -11,6 +11,7 @@ import ReportContents from './ReportContents';
 import VirtualTour from './VirtualTour';
 import CardBiography from './CardBiography';
 import WhatsOn from './WhatsOn';
+import CommunityTimetable from './CommunityTimetable';
 
 /*
  * Renders the shared content blocks using only the Toynbee Hall Brand Guidelines (2024):
@@ -210,6 +211,9 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
 
     case 'whatsOn':
       return <WhatsOn block={block}/>;
+
+    case 'communityTimetable':
+      return <CommunityTimetable block={block}/>;
 
     case 'cardGrid': {
       const icons = block.imageStyle === 'icon';

@@ -12,17 +12,22 @@
   "banner": "full-bleed",
   "blocks": [
     {
-      "type": "resourceList",
+      "type": "communityTimetable",
+      "id": "timetable",
       "heading": "Community Centre timetable",
-      "intro": "Our weekly timetable for autumn 2026. Most sessions are drop-in: check the timetable and come along. The Community Centre is generally open from 10am to 4pm.",
-      "resources": [
-        {
-          "title": "Community Centre timetable: autumn 2026",
-          "href": "/wp-content/uploads/2026/10/Autumn-Timetable-for-Community-Centre-1.pdf",
-          "format": "PDF",
-          "date": "Autumn 2026"
-        }
-      ]
+      "intro": "Join us on Mondays, Wednesdays and Thursdays. Some activities run every other week. Choose a week to see what’s on.",
+      "feed": "https://team.toynbeehall.org.uk/screen/api/display/community-centre",
+      "onSiteLocations": [
+        "Community Centre",
+        "Meeting Room"
+      ],
+      "help": "Questions about a session? Call the Community Centre on 020 3856 9721.",
+      "printLabel": "Print this fortnight",
+      "unavailable": "The live timetable isn’t available at the moment. You can download the autumn timetable, or call the Community Centre on 020 3856 9721.",
+      "fallbackLink": {
+        "label": "Download the autumn 2026 timetable (PDF)",
+        "href": "/wp-content/uploads/2026/10/Autumn-Timetable-for-Community-Centre-1.pdf"
+      }
     },
     {
       "type": "longForm",
@@ -43,6 +48,21 @@
             {
               "text": "free play sessions for children and their families",
               "href": "/play/"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Finding the Community Centre"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Community Centre is at Toynbee Hall, 28 Commercial Street, London E1 6LS, a two-minute walk from Aldgate East station. It is generally open from 10am to 4pm on the days we run sessions.",
+          "links": [
+            {
+              "text": "28 Commercial Street, London E1 6LS",
+              "href": "/contact-us/how-to-find-us/"
             }
           ]
         }
