@@ -1197,3 +1197,23 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 /* A mouse can drag the timeline cards; snapping waits until the drag ends */
 @media (pointer: fine) { .timeline-track { cursor: grab; } }
 .timeline-track.is-dragging { cursor: grabbing; scroll-snap-type: none; user-select: none; }
+
+/* Cookie banner (components/CookieConsent.tsx): fixed to the bottom of the window until the visitor chooses.
+   Accept and reject are the same size and style, so neither is pushed. */
+.cookie-banner { position: fixed; inset: auto 0 0; z-index: 1000; border-top: 4px solid var(--orange); background: var(--white); color: var(--deep-slate); box-shadow: 0 -8px 24px color-mix(in srgb, var(--deep-slate) 14%, transparent); }
+.cookie-banner:focus-visible { outline: 3px solid var(--navy); outline-offset: -6px; }
+.cookie-banner-inner { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 40px; width: min(100% - 40px, var(--content-width)); margin-inline: auto; padding-block: 20px; }
+.cookie-banner-copy { flex: 1 1 520px; }
+.cookie-banner h2 { margin: 0 0 4px; color: var(--navy); font-size: 20px; font-weight: 500; line-height: 1.3; }
+.cookie-banner p { margin: 0; font-size: 16px; line-height: 1.5; }
+.cookie-banner p a { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+.cookie-banner-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.cookie-banner-actions button { min-height: 48px; padding: 10px 20px; border: 2px solid var(--navy); background: var(--navy); color: var(--white); font-size: 16px; font-weight: 500; cursor: pointer; }
+.cookie-banner-actions button:hover { border-color: var(--deep-slate); background: var(--deep-slate); }
+.cookie-banner-actions button:focus-visible, .cookie-banner p a:focus-visible { outline: 3px solid var(--orange); outline-offset: 2px; }
+@media (max-width: 700px) {
+  .cookie-banner-inner { padding-block: 16px; }
+  .cookie-banner-actions { width: 100%; }
+  .cookie-banner-actions button { flex: 1 1 100%; }
+}
+@media print { .cookie-banner { display: none; } }

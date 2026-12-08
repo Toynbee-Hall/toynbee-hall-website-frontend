@@ -21,11 +21,43 @@
         },
         {
           "type": "paragraph",
-          "text": "This website does not set any cookies when you visit it, and it does not use analytics or advertising cookies. You can browse it without accepting any cookies. The only cookies it uses are set by our accessibility toolbar, and only if you choose to open it."
+          "text": "This website only sets optional cookies if you agree. When you first visit, we ask whether you accept analytics cookies. If you reject them, or don’t choose, none are set. Our accessibility toolbar also sets cookies, but only if you choose to open it."
         },
         {
           "type": "paragraph",
-          "text": "If we add optional cookies in the future, such as analytics to help us understand how people use the website, we will ask for your permission before setting them, let you change your choice at any time, and list them on this page."
+          "text": "You can change your choice at any time with Cookie settings at the bottom of every page. We remember your choice in your browser for a year, then ask again.",
+          "links": [
+            {
+              "text": "Cookie settings",
+              "href": "#cookie-settings"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Analytics cookies (Google Analytics)"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you accept analytics cookies, we use Google Analytics to count visits and see which pages people use and how they find us. This helps us improve the website. Google Analytics doesn’t tell us who you are, and we don’t use it for advertising. It sets two cookies:"
+        },
+        {
+          "type": "list",
+          "items": [
+            "_ga tells visits apart, so we can count how many people use the website. It lasts two years.",
+            "_ga_4YEMFBFJ39 keeps track of your current visit. It lasts two years."
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "If you change your mind and reject analytics cookies, we stop Google Analytics and delete these cookies. Google’s privacy policy explains how it handles data.",
+          "links": [
+            {
+              "text": "Google’s privacy policy",
+              "href": "https://policies.google.com/privacy"
+            }
+          ]
         },
         {
           "type": "heading",
@@ -65,6 +97,16 @@
         {
           "type": "paragraph",
           "text": "Some of our pages link to services run by other organisations, such as our online donation form, YouTube and Spotify for videos and podcasts, Google Maps, and Microsoft Forms, Jotform and Alchemer for research surveys. When you visit those services, they may set their own cookies. Check their cookie policies for details."
+        },
+        {
+          "type": "paragraph",
+          "text": "Our venue pages include a 3D tour from Matterport. Nothing from Matterport loads until you press the tour to start it; it may then set its own cookies. Matterport’s privacy policy explains how it handles data.",
+          "links": [
+            {
+              "text": "Matterport’s privacy policy",
+              "href": "https://matterport.com/privacy-policy"
+            }
+          ]
         },
         {
           "type": "heading",

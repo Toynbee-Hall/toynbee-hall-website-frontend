@@ -6,10 +6,26 @@
   ],
   "strapline": "For a fairer future since 1884",
   "headerLinks": [
-    { "label": "Donate", "href": "/donate/", "primary": true },
-    { "label": "Careers", "href": "/get-involved/work-for-us/", "icon": "careers" },
-    { "label": "Our Impact", "href": "/about-us/our-impact/", "icon": "impact" },
-    { "label": "Contact Us", "href": "/contact-us/", "icon": "contact" }
+    {
+      "label": "Donate",
+      "href": "/donate/",
+      "primary": true
+    },
+    {
+      "label": "Careers",
+      "href": "/get-involved/work-for-us/",
+      "icon": "careers"
+    },
+    {
+      "label": "Our Impact",
+      "href": "/about-us/our-impact/",
+      "icon": "impact"
+    },
+    {
+      "label": "Contact Us",
+      "href": "/contact-us/",
+      "icon": "contact"
+    }
   ],
   "footer": {
     "summary": "For a fairer future since 1884.",
@@ -136,6 +152,10 @@
         "href": "/cookies/"
       },
       {
+        "label": "Cookie settings",
+        "href": "#cookie-settings"
+      },
+      {
         "label": "Sitemap",
         "href": "/sitemap/"
       },
@@ -211,5 +231,23 @@
         ]
       }
     ]
+  },
+  "analytics": {
+    "$comment": "Google Analytics 4 (the property the old site used through ExactMetrics). It loads only after a visitor accepts analytics cookies, and only on the live hosts, so staging and local copies send nothing.",
+    "measurementId": "G-4YEMFBFJ39",
+    "liveHosts": [
+      "www.toynbeehall.org.uk",
+      "toynbeehall.org.uk"
+    ],
+    "banner": {
+      "heading": "Can we use analytics cookies?",
+      "body": "We’d like to use Google Analytics cookies to understand how people use our website, so we can improve it. We won’t set them unless you accept.",
+      "accept": "Accept analytics cookies",
+      "reject": "Reject analytics cookies",
+      "link": {
+        "label": "Read about cookies",
+        "href": "/cookies/"
+      }
+    }
   }
 }

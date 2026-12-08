@@ -22,7 +22,12 @@ The live address comes from `NEXT_PUBLIC_SITE_URL` (default `https://www.toynbee
    - Check the `toynbeehall.org.uk` property is verified. Domain verification by DNS carries over; an HTML-file or meta-tag check from the old site does not.
    - Submit `https://www.toynbeehall.org.uk/sitemap.xml`.
    - Use URL inspection on the homepage and a few key pages, and request indexing.
-2. **Google Analytics:** the new site doesn't include the tracking tag yet. It needs the GA4 measurement ID (`G-…`), and a cookie consent banner before it can load, because analytics cookies need consent under UK rules (PECR).
+2. **Google Analytics (GA4, `G-4YEMFBFJ39`, the property the old site used through ExactMetrics):**
+   - It loads only after a visitor accepts analytics cookies in the banner. Rejecting is one click and deletes any `_ga` cookies.
+   - It only runs on www.toynbeehall.org.uk and toynbeehall.org.uk, so staging and local copies send nothing. It can't be tested end to end until the switch.
+   - After the switch, accept cookies on the live site and check Reports, then Realtime, in GA.
+   - Settings are in `site.analytics` in `content/site.json`; the code is `components/CookieConsent.tsx`.
+   - Expect lower visitor numbers than the old site recorded, because only people who accept are counted.
 3. **Link previews:**
    - Paste a few links into Teams, WhatsApp or Slack to check them.
    - Previews are cached. To refresh an old one, use the Facebook Sharing Debugger (also used by WhatsApp) and the LinkedIn Post Inspector.
