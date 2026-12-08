@@ -14,9 +14,13 @@ export function generateStaticParams() {
   return Array.from(uniquePaths.values(), slug => ({ slug }));
 }
 
+/* Next.js passes non-ASCII address segments (such as an emoji) still percent-encoded, so decode them before comparing with page routes */
+const decode = (segment: string) => { try { return decodeURIComponent(segment); } catch { return segment; } };
+const normalize = (path: string) => `/${path.split('/').filter(Boolean).map(decode).join('/')}/`;
+
 function findPage(slug: string[]) {
-  const requestedPath = `/${slug.join('/')}/`.replace(/\/+/g, '/');
-  return Object.values(pages).find(page => [page.route || `/${page.slug}/`, ...(page.aliases ?? [])].some(route => `/${route.split('/').filter(Boolean).join('/')}/` === requestedPath));
+  const requestedPath = normalize(slug.join('/'));
+  return Object.values(pages).find(page => [page.route || `/${page.slug}/`, ...(page.aliases ?? [])].some(route => normalize(route) === requestedPath));
 }
 
 /* Fallback pages for generic routes, titled from the address */
