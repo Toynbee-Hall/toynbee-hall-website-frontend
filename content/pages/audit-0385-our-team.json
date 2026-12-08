@@ -35,6 +35,11 @@
         },
         {
           "title": "Kate Barron",
+          "image": {
+            "src": "/images/staff/kate-barron.jpg",
+            "alt": "Headshot of Kate Barron, Interim Director of Advice Services, smiling, in a black and white striped top",
+            "focalPoint": "50% 30%"
+          },
           "meta": "Interim Director of Advice Services",
           "more": {
             "summary": "Read biography",
