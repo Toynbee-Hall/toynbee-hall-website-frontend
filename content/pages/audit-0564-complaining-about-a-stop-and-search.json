@@ -8,6 +8,7 @@
     "alt": "Complaining about a stop and search"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

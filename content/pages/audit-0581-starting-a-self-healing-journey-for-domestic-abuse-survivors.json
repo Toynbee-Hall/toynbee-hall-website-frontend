@@ -8,6 +8,7 @@
     "alt": "Starting a self-healing journey For Domestic Abuse survivors"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

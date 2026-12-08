@@ -8,6 +8,7 @@
     "alt": "Preparing for a remote hearing"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

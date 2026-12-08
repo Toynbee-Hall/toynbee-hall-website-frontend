@@ -8,6 +8,7 @@
     "alt": "A guide on remote hearings"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

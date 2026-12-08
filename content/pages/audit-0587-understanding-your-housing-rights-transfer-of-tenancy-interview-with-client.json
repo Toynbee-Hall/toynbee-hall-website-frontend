@@ -8,6 +8,7 @@
     "alt": "Transfer of tenancy – interview with client"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

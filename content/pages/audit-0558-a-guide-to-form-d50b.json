@@ -8,6 +8,7 @@
     "alt": "A guide to form D50B"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

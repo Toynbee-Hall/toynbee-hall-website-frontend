@@ -8,6 +8,7 @@
     "alt": "Sharing your invisible disability with your employer"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

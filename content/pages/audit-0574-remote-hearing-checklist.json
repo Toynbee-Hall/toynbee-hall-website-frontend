@@ -4,6 +4,7 @@
   "title": "Remote Video Hearing Checklist",
   "intro": "",
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

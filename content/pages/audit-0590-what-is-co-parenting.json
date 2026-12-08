@@ -8,6 +8,7 @@
     "alt": "What is co-parenting?"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

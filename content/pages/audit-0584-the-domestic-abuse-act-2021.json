@@ -8,6 +8,7 @@
     "alt": "Domestic Abuse Act 2021 preview image"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

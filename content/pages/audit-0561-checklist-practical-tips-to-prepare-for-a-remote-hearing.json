@@ -8,6 +8,7 @@
     "alt": "Checklist - practical tips to perapre for remote hearing"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

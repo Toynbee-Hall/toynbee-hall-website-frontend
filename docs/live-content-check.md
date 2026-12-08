@@ -13,7 +13,7 @@ The live site now shows a "One moment, please…" bot check to scripts, includin
 | 368 news and blog posts, 22 events, 29 listings, 2 reports | Complete. The only differences are the "— Toynbee Hall" title suffix and images converted from PNG to JPG. |
 | 82 designed pages (brand template) | Rewritten in the page review, so most wording differs on purpose. The facts, headings, links and images were checked one by one. Everything is covered or was left out on purpose (see `page-review-follow-ups.md`), except the two gaps fixed below. |
 | 24 live addresses with no page | Test, login, membership and sample pages, plus four pages merged elsewhere, which redirect. None need carrying over. |
-| 33 training resources (`/training-resources/…`) | **Not complete.** The live pages hold a document or video that was never captured, and the files aren't in the media backup. Each page shows only its title, a thumbnail and a "View the original resource" button that links to the same address on the live site. After launch that address will be this page, so the button will loop. |
+| 34 training resources (`/training-resources/…`) | **Not complete.** The live pages hold a document or video that was never captured, and the files aren't in the media backup. Each page shows only its title, a thumbnail and a "View the original resource" button that links to the same address on the live site. After launch that address will be this page, so the button will loop. |
 
 ## Fixed in this check
 
@@ -22,6 +22,6 @@ The live site now shows a "One moment, please…" bot check to scripts, includin
 - **Event and resource pages:** these 58 pages still used the old orange header and the older renderer. They now use the brand split banner, breadcrumbs, brand content blocks and a white side panel for event details or downloads, like the news stories.
 - **Event titles:** removed " - Toynbee Hall" from four event titles.
 
-## Needs a decision
+## Hidden for now (8 December 2026)
 
-- **Training resources:** get the 33 files from the WordPress media library or the resource owner and add them as downloads. Otherwise hide the pages before the live site is switched off.
+- **Training resources:** the 34 pages are set to `"hidden": true`, so they return "page not found", and they are removed from the `/training-resources/`, `/resource-cat/…` and `/resource-types/…` listings. To bring one back, add its file as a download (or a video embed for the interviews and panel discussion), remove `"hidden"`, and add it back to the listings.

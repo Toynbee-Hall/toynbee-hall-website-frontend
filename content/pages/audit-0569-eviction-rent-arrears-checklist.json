@@ -8,6 +8,7 @@
     "alt": "Rent arrears eviction checklist"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

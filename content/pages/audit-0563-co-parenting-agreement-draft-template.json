@@ -8,6 +8,7 @@
     "alt": "Co-parenting agreement draft template"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }

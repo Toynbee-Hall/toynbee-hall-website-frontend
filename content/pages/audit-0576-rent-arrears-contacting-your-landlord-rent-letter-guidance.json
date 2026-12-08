@@ -8,6 +8,7 @@
     "alt": "Rent arrears - contacting your landlord letter guidance"
   },
   "template": "resource",
+  "hidden": true,
   "downloads": [],
   "blocks": []
 }
