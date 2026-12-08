@@ -49,13 +49,6 @@
           "text": "Donate to the Big Give between 3rd Dec and 10th Dec and see your donation doubled!"
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/11/TBG-Logo-Horisonal-Black-Details@2x-1024x272.png",
-            "alt": "Photograph from Toynbee Hall"
-          }
-        },
-        {
           "type": "paragraph",
           "text": "You can help us to support young people to run their own social action projects and create lasting social change in East London By donating during the Big Give Christmas Challenge, the UK’s largest online match-funding campaign. By donating to us during the Big Give, you will see your donation doubled at no extra cost to you. Every penny donated will go towards our youth work. Find out more and donate here.",
           "links": [

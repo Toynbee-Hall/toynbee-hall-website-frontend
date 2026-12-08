@@ -61,13 +61,6 @@
           ]
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/08/IT-Class-1024x966.jpg",
-            "alt": "Micheal takes part in an IT class at our Community Centre"
-          }
-        },
-        {
           "type": "paragraph",
           "text": "We have demand for more initiatives such as the Buddy Scheme – but so far we’ve only been able to help those who already have technology and an internet connection. We are trying to source tablets, laptops and smart phones for those who have none, and work out how to get them access to data. But at the moment some of the people who would benefit the most from the social interaction and access to support that online technology provides are being left behind. And that compounds their isolation."
         },
@@ -95,13 +88,6 @@
           "type": "heading",
           "level": 3,
           "text": "Support Toynbee Hall’s Emergency Community Response"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/05/Copy-of-Emergency-Appeal-Banner-2.png",
-            "alt": "Emergency appeal Support our respsonse"
-          }
         },
         {
           "type": "paragraph",

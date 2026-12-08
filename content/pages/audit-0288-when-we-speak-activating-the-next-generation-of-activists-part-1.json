@@ -28,13 +28,6 @@
           "text": "Debbie"
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/06/WhatsApp-Image-2020-03-06-at-13.05.36-e1593012296651-748x1024.jpeg",
-            "alt": "Photograph from Toynbee Hall"
-          }
-        },
-        {
           "type": "paragraph",
           "text": "Toynbee hall has been an amazing experience for me by allowing a project that I had always visualised to actually come to life."
         },
@@ -54,13 +47,6 @@
           "type": "heading",
           "level": 3,
           "text": "Hiba"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/06/IMG-20200430-WA0016.jpg",
-            "alt": "Photograph from Toynbee Hall"
-          }
         },
         {
           "type": "paragraph",

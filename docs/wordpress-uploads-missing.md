@@ -1,6 +1,8 @@
 # WordPress uploads not found in the backup
 
-The site backup from 10 November 2026 (`wp-content/uploads`) held 742 of the 784 files the pages link to. These 42 were not in it, so their links still point at the live site, which blocks automated requests. Download them from the WordPress media library into `public/wp-content/uploads/` at the same year/month path, change each link to start with `/wp-content/uploads/`, and upload them to the server (see `docs/wordpress-uploads.md`). Or remove the image from the page.
+**8 December 2026: resolved.** The site backup from 10 November 2026 (`wp-content/uploads`) held 742 of the 784 files the pages linked to. Checked against the live site on 8 December, 40 of the other 42 were missing there too, so those pages already showed broken images or links: the images (38 in news posts, one event photo and the Eric Moonman photo) were removed from the pages, the 2022 invitation to tender link was removed, and the 2022–23 impact report link now points to Our impact. The other two, the November 2026 MP briefings on `/research/mpbriefings/`, were downloaded to `public/wp-content/uploads/2026/11/` and need uploading to the server (see `docs/wordpress-uploads.md`). No page links to the old site's uploads any more.
+
+The original list, for reference:
 
 | File | Used on |
 | --- | --- |

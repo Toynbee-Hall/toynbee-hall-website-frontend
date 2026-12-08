@@ -154,13 +154,7 @@
         },
         {
           "type": "paragraph",
-          "text": "Catch up on Eleanor’s Heritage Blog from the beginning by reading Part 1 here.",
-          "links": [
-            {
-              "text": "here",
-              "href": "/blog/116/eleanoreys-heritage-blog-part-1-eo-welcome-to-the-archive"
-            }
-          ]
+          "text": "Catch up on Eleanor’s Heritage Blog from the beginning by reading Part 1 here."
         }
       ]
     }

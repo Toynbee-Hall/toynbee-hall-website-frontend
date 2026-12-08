@@ -19,13 +19,6 @@
           "text": "Donate to Toynbee Hall on theBigGive.org.uk from 12pm on #GivingTuesday 27th November and your donation will be doubled!"
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/11/TBG-Logo-Horizontal-Black-Details@2x1-300x80.png",
-            "alt": "The Big Give 2018"
-          }
-        },
-        {
           "type": "paragraph",
           "text": "For the fifth year running, Toynbee Hall is taking part in the Big Give Christmas Challenge, raising funds for our new youth project, Toynbee Hall Youth Action. During the challenge this year we aim to raise over £22,000 to support young people living in Tower Hamlets and the City of London to realise their potential.",
           "links": [

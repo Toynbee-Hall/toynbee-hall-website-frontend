@@ -570,5 +570,41 @@
     "destination": "/free-advice/",
     "reason": "hidden",
     "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/gift-aid/",
+    "destination": "/donate/",
+    "reason": "hidden",
+    "note": "Gift Aid declaration form hidden; Gift Aid is added in the Blackbaud donation form"
+  },
+  {
+    "source": "/community-led-public-art-projections/",
+    "destination": "/whats-on/",
+    "reason": "hidden",
+    "note": "Hidden until communications confirm the call for art is open; remove this redirect when the page is shown again"
+  },
+  {
+    "source": "/general-advice/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Hidden in the page review; remove this redirect when the page is shown again"
+  },
+  {
+    "source": "/proms-at-st-judes/",
+    "destination": "/support-us/",
+    "reason": "hidden",
+    "note": "Hidden in the page review; remove this redirect when the page is shown again"
+  },
+  {
+    "source": "/whats-on/play-christchurch-gardens/",
+    "destination": "/play/",
+    "reason": "hidden",
+    "note": "Hidden in the page review; remove this redirect when the page is shown again"
+  },
+  {
+    "source": "/get-involved/volunteer/",
+    "destination": "/support-us/",
+    "reason": "hidden",
+    "note": "Hidden pending the stakeholder's review; remove this redirect when the page is shown again"
   }
 ]

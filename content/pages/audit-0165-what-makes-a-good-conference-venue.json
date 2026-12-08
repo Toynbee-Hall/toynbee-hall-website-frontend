@@ -112,13 +112,6 @@
           "text": "The venue manager will be able to assist you with ideas and show you a portfolio of different layouts from previous conferences. This is particularly useful when you don’t know how to set up a conference room, or what would actually work for your function."
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/06/Toynbee-Hall-Lecture-Hall-1-1024x683.jpg",
-            "alt": "empty conference hall"
-          }
-        },
-        {
           "type": "heading",
           "level": 2,
           "text": "Catering"

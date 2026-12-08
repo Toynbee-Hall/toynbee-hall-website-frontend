@@ -54,11 +54,11 @@
         },
         {
           "type": "paragraph",
-          "text": "Download the report here.",
+          "text": "Read our impact reports on our Our impact page.",
           "links": [
             {
-              "text": "Download the report here.",
-              "href": "https://www.toynbeehall.org.uk/wp-content/uploads/2023/12/ToynbeeHall_ImpactReport_22-23-DIGITAL.pdf"
+              "text": "Our impact page",
+              "href": "/about-us/our-impact/"
             }
           ]
         }

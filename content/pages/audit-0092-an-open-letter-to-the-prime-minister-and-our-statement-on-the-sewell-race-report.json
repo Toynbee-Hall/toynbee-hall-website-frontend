@@ -45,13 +45,6 @@
           ]
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2021/02/cropped-Our-People-thumbnail-image-1.png",
-            "alt": "Photograph from Toynbee Hall"
-          }
-        },
-        {
           "type": "heading",
           "level": 3,
           "text": "The open letter courtesy of Runnymede Trust"

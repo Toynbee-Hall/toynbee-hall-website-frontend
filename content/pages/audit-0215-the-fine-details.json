@@ -10,13 +10,6 @@
       "type": "longForm",
       "sections": [
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2018/09/REDEVELOPMENT@TOYNBEEHALL-September-13-2018-DSC09858-1024x768.jpg",
-            "alt": "Photograph from Toynbee Hall"
-          }
-        },
-        {
           "type": "paragraph",
           "text": "The official opening of Toynbee Hall’s wonderfully restored old hall is fast approaching and finishing touches of the redevelopment are being put in place."
         },

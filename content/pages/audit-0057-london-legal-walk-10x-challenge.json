@@ -34,20 +34,6 @@
         {
           "type": "image",
           "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/10/Agnes-3-rotated.jpg",
-            "alt": "Photograph from Toynbee Hall"
-          }
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2020/10/Felicity-1-768x1024.jpg",
-            "alt": "Photograph from Toynbee Hall"
-          }
-        },
-        {
-          "type": "image",
-          "image": {
             "src": "/wp-content/uploads/2020/10/Miry-1-768x1024.jpg",
             "alt": "Photograph from Toynbee Hall"
           }

@@ -44,13 +44,6 @@
           ]
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/07/IMG_3588-1024x683.jpg",
-            "alt": "Our last ESOL group at their graduation ceremony"
-          }
-        },
-        {
           "type": "heading",
           "level": 3,
           "text": "Where is the class?"

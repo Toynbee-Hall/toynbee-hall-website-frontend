@@ -44,13 +44,6 @@
           ]
         },
         {
-          "type": "image",
-          "image": {
-            "src": "https://www.toynbeehall.org.uk/wp-content/uploads/2019/01/Front-cover-image.png",
-            "alt": "2018 Impact Review"
-          }
-        },
-        {
           "type": "heading",
           "level": 2,
           "text": "Read our 2018 Impact Review"
