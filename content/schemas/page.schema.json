@@ -1529,6 +1529,10 @@
                     "type": "number",
                     "minimum": 1
                   },
+                  "amountParam": {
+                    "type": "string",
+                    "description": "Address parameter for the amount, such as Blackbaud's onetimeamt or rgamt; replaces amount and frequency."
+                  },
                   "amounts": {
                     "type": "array",
                     "minItems": 2,
@@ -1571,6 +1575,33 @@
             "secondaryLink": {
               "$ref": "#/$defs/link"
             }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "description": "The donation provider's own secure form, embedded in the page (Blackbaud Raiser's Edge NXT).",
+          "required": ["type", "heading", "blackbaud", "failureMessage"],
+          "properties": {
+            "type": { "const": "donationEmbed" },
+            "id": { "type": "string" },
+            "eyebrow": { "type": "string" },
+            "heading": { "type": "string" },
+            "intro": { "type": "string" },
+            "blackbaud": {
+              "type": "object",
+              "description": "The values from Blackbaud's embed code: newBlackbaudDonationFormZoned(environment, envId, formId, zone).",
+              "required": ["envId", "formId", "zone"],
+              "properties": {
+                "environment": { "type": "string", "description": "Defaults to renxt." },
+                "envId": { "type": "string" },
+                "formId": { "type": "string" },
+                "zone": { "type": "string" }
+              },
+              "additionalProperties": false
+            },
+            "failureMessage": { "type": "string", "description": "Shown if the form can't load." },
+            "fallbackLink": { "$ref": "#/$defs/link" }
           },
           "additionalProperties": false
         },

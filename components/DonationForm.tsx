@@ -30,8 +30,8 @@ export default function DonationForm({ block }: { block: DonationFormBlock }) {
     event.preventDefault();
     if (!valid) { document.getElementById(`${id}-other`)?.focus(); return; }
     const url = new URL(block.action, window.location.href);
-    url.searchParams.set('amount', String(amount));
-    url.searchParams.set('frequency', current.id);
+    if (current.amountParam) url.searchParams.set(current.amountParam, String(amount));
+    else { url.searchParams.set('amount', String(amount)); url.searchParams.set('frequency', current.id); }
     window.location.assign(url.toString());
   };
 

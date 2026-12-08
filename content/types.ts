@@ -136,11 +136,21 @@ export type DonationAppealBlock = {
  * A quick donation panel: one-off or monthly, suggested amounts with an impact line each, your own amount and Gift Aid.
  * `action` is the secure payment page; the chosen `amount` and `frequency` are added to its address.
  * In `submitLabel` and `giftAid`, {amount} is the chosen amount and {withGiftAid} that amount plus 25%.
+ * A frequency's `amountParam` (such as Blackbaud's `onetimeamt` or `rgamt`) replaces `amount` and `frequency` in the address.
  */
 export type DonationFormBlock = {
   type: 'donationForm'; id?: string; eyebrow?: string; heading: string; intro?: string; image?: Media;
-  frequencies: { id: string; label: string; legend?: string; submitLabel: string; defaultAmount?: number; amounts: { value: number; impact?: string }[] }[];
+  frequencies: { id: string; label: string; legend?: string; submitLabel: string; defaultAmount?: number; amountParam?: string; amounts: { value: number; impact?: string }[] }[];
   otherLabel?: string; giftAid?: string; action: string; note?: string; secondaryLink?: Link;
+};
+/**
+ * The donation provider's own secure form, embedded in the page (Blackbaud Raiser's Edge NXT donation forms).
+ * `blackbaud` holds the values from the provider's embed code; `failureMessage` and `fallbackLink` show if it can't load.
+ */
+export type DonationEmbedBlock = {
+  type: 'donationEmbed'; id?: string; eyebrow?: string; heading: string; intro?: string;
+  blackbaud: { environment?: string; envId: string; formId: string; zone: string };
+  failureMessage: string; fallbackLink?: Link;
 };
 /** Milestones on a horizontal, swipeable timeline. `dateTime` is a machine-readable year for single dates. */
 export type TimelineBlock = {
@@ -226,7 +236,7 @@ export type ContentBlock =
   | CardGridBlock | StatementBlock | NewsListBlock | ImageTextBlock | NewsletterSignupBlock
   | LogoGridBlock | EnquiryFormBlock | GalleryBlock | ImpactStatsBlock | StepsBlock | InfoPanelBlock
   | ContactRoutesBlock | ScheduleBlock | ResourceListBlock | AccordionBlock
-  | DonationAppealBlock | DonationFormBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | VirtualTourBlock | ChangeModelBlock | WhatsOnBlock | CommunityTimetableBlock;
+  | DonationAppealBlock | DonationFormBlock | DonationEmbedBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | VirtualTourBlock | ChangeModelBlock | WhatsOnBlock | CommunityTimetableBlock;
 
 /**
  * Fields shared by every page record. `noindex` keeps a page (such as a form completion step) out of search results and the sitemaps.

@@ -15,7 +15,7 @@
       "id": "donate-form",
       "eyebrow": "Donate now",
       "heading": "Make a donation",
-      "intro": "Choose how much and how often you’d like to give. It only takes a few minutes.",
+      "intro": "Choose how much you’d like to give. It only takes a few minutes.",
       "image": {
         "src": "/wp-content/uploads/2024/01/cropped-toynebee-6-web-1.jpg",
         "alt": "Two women helping each other in a LinkAge Plus sewing class"
@@ -40,34 +40,32 @@
               "value": 80,
               "impact": "£80 could pay for specialist legal and welfare benefits advice for someone at risk of domestic violence or homelessness."
             }
-          ]
-        },
-        {
-          "id": "monthly",
-          "label": "Monthly",
-          "legend": "Choose a monthly amount",
-          "submitLabel": "Give {amount} a month",
-          "defaultAmount": 10,
-          "amounts": [
-            {
-              "value": 5,
-              "impact": "£5 a month adds up to £60 a year towards free advice and community activities in Tower Hamlets."
-            },
-            {
-              "value": 10,
-              "impact": "£10 a month could provide a data top-up every month for a young person keeping up with their schoolwork."
-            },
-            {
-              "value": 22,
-              "impact": "£22 a month could help a digital volunteer connect a new isolated person to the digital world every month."
-            }
-          ]
+          ],
+          "amountParam": "onetimeamt"
         }
       ],
       "otherLabel": "Or enter your own amount",
-      "giftAid": "If you’re a UK taxpayer, Gift Aid could make your {amount} worth {withGiftAid} to us, at no extra cost to you. You can add it on the next page.",
-      "action": "https://www.toynbeehall.org.uk/donate/#donate-form",
-      "note": "You’ll complete your donation securely on the next page."
+      "giftAid": "If you’re a UK taxpayer, Gift Aid could make your {amount} worth {withGiftAid} to us, at no extra cost to you. You can add it in the secure form below.",
+      "action": "/donate/#donate-online",
+      "note": "You’ll complete your donation in the secure form below, run by our payment provider, Blackbaud."
+    },
+    {
+      "type": "donationEmbed",
+      "id": "donate-online",
+      "eyebrow": "Secure online donation",
+      "heading": "Complete your donation",
+      "intro": "Check your amount, add your details and choose whether to add Gift Aid. Payments are handled securely by Blackbaud.",
+      "blackbaud": {
+        "environment": "renxt",
+        "envId": "p-8Mf5WvBCn0Clez65ixHESg",
+        "formId": "d0199399-2550-4013-989b-d1fa0d31299e",
+        "zone": "eur"
+      },
+      "failureMessage": "The secure donation form didn’t load. Please try again later, or call our fundraising team on 020 7392 2949.",
+      "fallbackLink": {
+        "label": "Email the fundraising team",
+        "href": "mailto:fundraising@toynbeehall.org.uk"
+      }
     },
     {
       "type": "longForm",

@@ -6,6 +6,7 @@ import InlineLinks from './InlineLinks';
 import CountUp from './CountUp';
 import ChangeModel from './ChangeModel';
 import DonationForm from './DonationForm';
+import DonationEmbed from './DonationEmbed';
 import HorizontalScroller from './HorizontalScroller';
 import ReportContents from './ReportContents';
 import VirtualTour from './VirtualTour';
@@ -508,6 +509,9 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
 
     case 'donationForm':
       return <DonationForm block={block}/>;
+
+    case 'donationEmbed':
+      return <DonationEmbed block={block}/>;
 
     case 'newsletterSignup': {
       const id = `bi-signup-${slugify(block.heading)}`;

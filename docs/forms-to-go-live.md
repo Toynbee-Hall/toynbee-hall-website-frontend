@@ -2,15 +2,17 @@
 
 None of the site's own forms send anything yet. Each one either links to the same form on the previous website, or does nothing. Once toynbeehall.org.uk points at this site, a link to "the current website" goes back to the page it was clicked on.
 
-A form sends its answers once its block has an `action` (the address that receives the answers). Until then, `fallbackLink` shows a button in its place and greys out the fields. The blocks are `enquiryForm`, `newsletterSignup` and `donationForm` in `components/BrandBlockRenderer.tsx` and `components/DonationForm.tsx`.
+A form sends its answers once its block has an `action` (the address that receives the answers). Until then, `fallbackLink` shows a button in its place and greys out the fields. The blocks are `enquiryForm`, `newsletterSignup`, `donationForm` and `donationEmbed` in `components/BrandBlockRenderer.tsx` and `components/DonationForm.tsx`.
 
-## 1. Donations (most urgent)
+## 1. Donations: connected to Blackbaud
 
-| Page | Form | Now |
-|---|---|---|
-| `/donate/` | Make a donation: one-off or monthly, preset amounts or another amount, with Gift Aid shown | The button goes to `https://www.toynbeehall.org.uk/donate/#donate-form?amount=…&frequency=…`. After launch, that is this page, so **no one can donate**. |
+Done on 8 December. `/donate/` now embeds the Blackbaud (Raiser's Edge NXT) donation form the old site used through its `[sc name="donate_paypal"]` shortcode: environment `p-8Mf5WvBCn0Clez65ixHESg`, form `d0199399-2550-4013-989b-d1fa0d31299e`, zone `eur`.
 
-It needs the address of the secure payment page (Blackbaud or another provider) in `action`. The form adds `amount` (in pounds) and `frequency` (`one-off` or `monthly`), so the payment page needs to accept those, or the names need changing in `DonationForm.tsx`. Its note says "You'll complete your donation securely on the next page".
+- **The journey:** the "Make a donation" panel (on Donate and in the header's Donate pop-up) sends the donor to `/donate/?onetimeamt=…#donate-online`. Blackbaud's form sits there, with the amount filled in, and takes the donor's details, Gift Aid and card payment.
+- **One-off only:** this Blackbaud form only takes one-off gifts. It ignored a monthly amount (`rgamt`) when tested, so the panel's Monthly option was taken out. Regular gifts go through the "Bank transfer or regular gift" card (standing order or Direct Debit through the fundraising team). If recurring gifts are switched on in Blackbaud, add the monthly choice back in `content/pages/donate.json` with `"amountParam": "rgamt"`.
+- **Amounts:** the panel suggests £10, £22 and £80, while the Blackbaud form's own buttons are £25, £50 and £100. The chosen amount still carries over as its "other amount".
+- **If it doesn't load:** the page says so and gives the fundraising team's phone number and email.
+- **Still to check:** make a real test donation on staging (or ask Blackbaud for a test mode), and confirm the thank-you email and the record in Raiser's Edge.
 
 ## 2. Venue hire quotes (6 pages): connected to HubSpot
 

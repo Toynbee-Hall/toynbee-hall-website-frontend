@@ -1209,6 +1209,12 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
   .bi-donate-media { min-height: 0; aspect-ratio: 16 / 9; }
 }
 
+/* The provider's secure donation form (Blackbaud), embedded under the donation panel; the form draws its own fields */
+.bi-donate-embed { display: grid; gap: 16px; width: min(100%, 760px); margin-inline: auto; scroll-margin-top: calc(var(--header-offset, 72px) + 24px); }
+.bi-donate-embed-intro, .bi-donate-embed-status { color: var(--deep-slate); }
+.bi-donate-embed-status a { color: var(--bi-navy); }
+.bi-donate-embed-form { min-height: 200px; }
+
 /* Longer card text, such as a trustee biography, opened in a pop-up from a button on the card */
 .bi-card-more { width: 100%; margin-top: auto; padding-top: 8px; }
 .bi-card-more-button { display: inline-flex; align-items: center; min-height: 44px; padding: 0; border: 0; background: none; color: var(--bi-navy); font: inherit; font-weight: 500; cursor: pointer; }
