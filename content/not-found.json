@@ -1,0 +1,21 @@
+{
+  "$comment": "The 404 page (app/not-found.tsx). The pathway cards come from the homepage hero in content/homepage.json.",
+  "pageTitle": "Page not found | Toynbee Hall",
+  "eyebrow": "Page not found",
+  "title": "Sorry, we can’t find that page",
+  "intro": "Our website has changed, so the page may have moved, or the address may be mistyped. Try searching, or choose where you’d like to go.",
+  "image": {
+    "src": "/wp-content/uploads/2025/04/Delegates-4-scaled.jpg",
+    "alt": "Visitors at Toynbee Hall looking at a historic map of the area"
+  },
+  "searchLabel": "Search the Toynbee Hall website",
+  "searchPlaceholder": "Search for advice, activities, research…",
+  "pathwaysHeading": "Where would you like to go?",
+  "helpHeading": "Still can’t find it?",
+  "links": [
+    { "label": "Contact us", "href": "/contact-us/" },
+    { "label": "Donate", "href": "/donate/" },
+    { "label": "Visit us", "href": "/visit-us/" },
+    { "label": "Sitemap", "href": "/sitemap/" }
+  ]
+}
