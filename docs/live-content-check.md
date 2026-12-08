@@ -24,4 +24,4 @@ The live site now shows a "One moment, please…" bot check to scripts, includin
 
 ## Hidden for now (8 December 2026)
 
-- **Training resources:** the 34 pages are set to `"hidden": true`, so they return "page not found", and they are removed from the `/training-resources/`, `/resource-cat/…` and `/resource-types/…` listings. To bring one back, add its file as a download (or a video embed for the interviews and panel discussion), remove `"hidden"`, and add it back to the listings.
+- **Training resources:** the 34 pages are set to `"hidden": true`, and their addresses redirect temporarily to `/free-advice/` (reason `hidden` in `content/redirects.json`), and they are removed from the `/training-resources/`, `/resource-cat/…` and `/resource-types/…` listings. To bring one back, add its file as a download (or a video embed for the interviews and panel discussion), remove `"hidden"` and its redirect, and add it back to the listings.

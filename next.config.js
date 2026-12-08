@@ -6,9 +6,10 @@ const toPath = path => (path === '/' ? path : path.replace(/\/+$/, ''));
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'standalone',
-  /* Merged, removed and duplicate addresses from the page review (content/redirects.json) */
+  /* Merged, removed and duplicate addresses from the page review (content/redirects.json). Pages hidden for now
+     (reason "hidden") redirect temporarily, so browsers and search engines don't remember it when they come back */
   async redirects() {
-    return redirects.map(({ source, destination }) => ({ source: toPath(source), destination, permanent: true }));
+    return redirects.map(({ source, destination, reason }) => ({ source: toPath(source), destination, permanent: reason !== 'hidden' }));
   },
 }
 

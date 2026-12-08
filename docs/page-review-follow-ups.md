@@ -55,7 +55,7 @@ Keep sending questions to Lizzie and the team until launch. They will answer qui
 
 ## How the changes work
 
-- **Redirects:** `content/redirects.json` holds every merged, removed and duplicate address. `next.config.js` serves them as permanent redirects.
+- **Redirects:** `content/redirects.json` holds every merged, removed and duplicate address. `next.config.js` serves them as permanent redirects, apart from those with the reason `hidden`, which are temporary. The 34 hidden training resources redirect temporarily to `/free-advice/`; remove a page's redirect when it is brought back.
 - **Merged pages:** useful content from these pages was moved into the page they merge into. The source page records were then deleted.
 - **Removed pages:** removed pages either redirect to a useful page or now return "not found". The protected pages (`/about-us/our-people`, `/test/`) and member-account pages were only removed from this site. Nothing on the live WordPress site was changed or deleted.
 - **Placeholder pages:** the early local placeholder pages (`/benefits/`, `/housing/`, `/our-team/` and so on) duplicated live pages. They now redirect to the canonical live addresses, and the menus and links point there too.

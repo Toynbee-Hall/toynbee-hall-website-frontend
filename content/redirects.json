@@ -366,5 +366,209 @@
     "source": "/get-involved/support-us/our-supporters/",
     "destination": "/support-us/",
     "reason": "remove"
+  },
+  {
+    "source": "/training-resources/a-guide-on-remote-hearings/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/a-guide-to-form-d50b/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/a-panel-discussion-on-reasonable-adjustments/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/breaking-point/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/checklist-practical-tips-to-prepare-for-a-remote-hearing/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/claydens-interview-about-his-experiences-of-being-stopped-and-searched/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/co-parenting-agreement-draft-template/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/complaining-about-a-stop-and-search/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/coparenting/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/dealing-with-domestic-abuse-know-your-rights/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/domestic-abuse-2/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/domestic-abuse/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/eviction-rent-arrears-checklist/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/how-can-i-prepare-for-a-remote-hearing/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/illegal-evictions-know-your-rights/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/making-an-unfair-dismissal-claim/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/reasonable-adjustment-know-your-rights/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/remote-hearing-checklist/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/remote-hearings-know-your-rights/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/rent-arrears-contacting-your-landlord-rent-letter-guidance/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/rent-arrerars-know-your-rights/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/request-reasonable-adjustments-a-template/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/resource-sample/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/sharing-your-invisible-disability-with-your-employer/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/starting-a-self-healing-journey-for-domestic-abuse-survivors/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/supermarket-discrimination-know-your-rights/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/tenancy-transfer-know-your-rights/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/the-domestic-abuse-act-2021/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/transcript-of-reasonable-adjustments-panel-discussion/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/transferring-your-tenancy-joint-to-sole-tenancy/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/understanding-your-housing-rights-transfer-of-tenancy-interview-with-client/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/unfair-dismissal-know-your-rights/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/what-are-reasonable-adjustments-know-your-rights-if-youre-a-disabled-person-in-the-workplace/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
+  },
+  {
+    "source": "/training-resources/what-is-co-parenting/",
+    "destination": "/free-advice/",
+    "reason": "hidden",
+    "note": "Training resource hidden until its file is added; temporary redirect"
   }
 ]
