@@ -38,21 +38,6 @@
         {
           "type": "paragraph",
           "text": "You may be able to get extra help with energy bills and other costs, depending on your circumstances and the benefits you receive. The support available changes often, so contact City Advice to find out what you might be entitled to now."
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "If you need urgent help"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you are homeless, at risk of losing your home in the next few days, or have a court date for a possession hearing, contact City Advice straight away. Outside our opening hours, Shelter’s emergency helpline can help: call 0808 800 4444.",
-          "links": [
-            {
-              "text": "Shelter’s emergency helpline",
-              "href": "https://england.shelter.org.uk/get_help/helpline"
-            }
-          ]
         }
       ]
     },

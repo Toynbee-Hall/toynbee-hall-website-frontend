@@ -3,7 +3,7 @@
   "route": "/cityadvice/employment-rights/",
   "title": "Employment rights advice",
   "eyebrow": "City Advice",
-  "intro": "Knowing your rights at work can help you deal with problems. City Advice can help with redundancy, dismissal, discrimination and other work-related issues.",
+  "intro": "When you work you sometimes have to deal with difficult situations or issues. Knowing your rights at work can help you to deal with the problems and issues you may face.",
   "template": "brand",
   "image": {
     "src": "/wp-content/uploads/2018/06/Emily-Abel-and-Eleanor-10042018.jpg",
@@ -14,9 +14,8 @@
       "type": "longForm",
       "sections": [
         {
-          "type": "heading",
-          "level": 2,
-          "text": "We can help with"
+          "type": "paragraph",
+          "text": "City Advice can help you with your rights on work related issues, including redundancy, dismissals and any form of discrimination if you live, work or study in the City of London. We can help with:"
         },
         {
           "type": "list",
@@ -26,36 +25,6 @@
             "Workplace pensions",
             "Holidays, time off, sick leave, and maternity and paternity leave",
             "Discrimination in the workplace"
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "If you have a deadline coming up"
-        },
-        {
-          "type": "paragraph",
-          "text": "Many employment tribunal claims have strict time limits, and you usually need to contact Acas for early conciliation first. If you think you may need to make a claim, get advice as soon as possible and check the Acas guidance on time limits.",
-          "links": [
-            {
-              "text": "Acas guidance on time limits",
-              "href": "https://www.acas.org.uk/employment-tribunal-time-limits"
-            }
-          ]
-        },
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "City Advice or the employment clinic?"
-        },
-        {
-          "type": "paragraph",
-          "text": "City Advice gives ongoing advice to people in the City of London on all kinds of work problems. Our Free Legal Advice Centre also runs an employment clinic, which gives one-off written legal advice and is open to more people.",
-          "links": [
-            {
-              "text": "employment clinic",
-              "href": "/free-advice/employment/"
-            }
           ]
         },
         {

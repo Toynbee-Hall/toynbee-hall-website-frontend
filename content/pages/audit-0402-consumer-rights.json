@@ -3,7 +3,7 @@
   "route": "/cityadvice/consumer-rights/",
   "title": "Consumer rights advice",
   "eyebrow": "City Advice",
-  "intro": "City Advice offers free, impartial and confidential advice on your consumer rights, and can be your first port of call before you go to Trading Standards.",
+  "intro": "City Advice can help you understand your consumer rights. We offer free, impartial and confidential consumer rights advice to anyone who lives, works or studies in the City of London. When you buy goods or services the law protects your rights as a consumer.",
   "template": "brand",
   "image": {
     "src": "/wp-content/uploads/2023/12/toynebee-8-scaled.jpg",
@@ -35,7 +35,7 @@
         },
         {
           "type": "paragraph",
-          "text": "When you buy goods or services you have consumer rights, which protect you from unfair treatment. The City Advice team can advise you on your rights and how to take action, and will help you with any letters or emails to support your case."
+          "text": "City Advice provides support and advice on issues around buying goods or services. We can act as the first port of call before you go to Trading Standards. When you buy goods or services you have consumer rights, which protect you from unfair treatment. The City Advice team can advise you on your rights and how to take action, and will help you with any letters or emails to support your case."
         },
         {
           "type": "paragraph",
