@@ -651,7 +651,7 @@
   },
   {
     "source": "/know-your-rights/",
-    "destination": "/cityadvice/helpguides/",
+    "destination": "/cityadvice/",
     "reason": "remove",
     "note": "Old address linked from an older news post; the page no longer exists"
   },
@@ -744,5 +744,11 @@
     "destination": "/linkage-plus/",
     "reason": "remove",
     "note": "Old address linked from an older news post; the page no longer exists"
+  },
+  {
+    "source": "/cityadvice/helpguides/",
+    "destination": "/cityadvice/",
+    "reason": "remove",
+    "note": "The City Advice help guides were out of date and have been removed"
   }
 ]

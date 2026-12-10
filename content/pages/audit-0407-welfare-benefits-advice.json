@@ -165,11 +165,6 @@
           "label": "City Advice",
           "href": "/cityadvice/",
           "description": "All the ways City Advice can help."
-        },
-        {
-          "label": "Help guides",
-          "href": "/cityadvice/helpguides/",
-          "description": "Easy-read guides to the support available."
         }
       ]
     }

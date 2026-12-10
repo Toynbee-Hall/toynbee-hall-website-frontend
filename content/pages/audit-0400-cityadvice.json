@@ -107,21 +107,6 @@
       ]
     },
     {
-      "type": "resourceList",
-      "heading": "Help guides",
-      "intro": "Easy-read guides to help you understand what support is available and how to get it. Rules change often, so contact City Advice for advice on your own situation.",
-      "resources": [
-        {
-          "title": "Read our help guides",
-          "href": "/cityadvice/helpguides/",
-          "cover": {
-            "src": "/wp-content/uploads/2024/01/How-to-cope-with-the-Cost-of-Living-Crisis-Part-1-thumbnail.jpg",
-            "alt": "Cover of the How to cope with the Cost of Living Crisis guide"
-          }
-        }
-      ]
-    },
-    {
       "type": "callout",
       "heading": "Become a Community Advocate for City Advice",
       "body": "We are looking for volunteer advocates to spread the word about City Advice in the City of London, for a few hours each month. You can also help us support and evaluate the service, and gain volunteering experience. If you’re interested, email city.advice@toynbeehall.org.uk.",
