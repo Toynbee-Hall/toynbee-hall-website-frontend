@@ -15,8 +15,8 @@
       "sections": [
         {
           "type": "heading",
-          "level": 2,
-          "text": "We can help if you’re treated unfairly or when things go wrong"
+          "level": 3,
+          "text": "We can help if you’re treated unfairly or when things go wrong, this includes:"
         },
         {
           "type": "list",
@@ -35,80 +35,50 @@
         },
         {
           "type": "paragraph",
-          "text": "City Advice provides support and advice on issues around buying goods or services. We can act as the first port of call before you go to Trading Standards. When you buy goods or services you have consumer rights, which protect you from unfair treatment. The City Advice team can advise you on your rights and how to take action, and will help you with any letters or emails to support your case."
+          "text": "City Advice provides support and advice on issues around buying goods or services. We can act as the first port of call before you go to trading standards. When you buy goods or services you have consumer rights, these are there to protect you from unfair treatment. The City Advice team can advise you on your rights, on how to take action and will help you with any correspondence to help your case."
         },
         {
           "type": "paragraph",
-          "text": "GOV.UK also explains your consumer rights and the law.",
+          "text": "The Direct Gov website has a consumer rights section that contains information on your rights and the law.",
           "links": [
             {
-              "text": "GOV.UK also explains your consumer rights",
+              "text": "Direct Gov website",
               "href": "https://www.gov.uk/consumer-protection-rights"
             }
           ]
-        }
-      ]
-    },
-    {
-      "type": "longForm",
-      "sections": [
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Who can use City Advice"
         },
         {
           "type": "paragraph",
-          "text": "City Advice is a free advice service for people who live in the City of London Square Mile or on a City of London Corporation estate. Check this map to see whether you live inside the City boundary, or see the list of City of London estates.",
+          "text": "Call the Advice Line: 020 7392 2919 (Mon-Fri, 10am – 4pm), or email city.advice@toynbeehall.org.uk.",
           "links": [
             {
-              "text": "Check this map",
-              "href": "https://www.google.co.uk/maps/place/City+of+London,+London/@51.5150435,-0.0932851,15z"
-            },
-            {
-              "text": "list of City of London estates",
-              "href": "https://www.cityoflondon.gov.uk/services/housing-and-homelessness/housing-estates"
+              "text": "city.advice@toynbeehall.org.uk",
+              "href": "mailto:city.advice@toynbeehall.org.uk"
             }
           ]
         },
         {
           "type": "paragraph",
-          "text": "If you live elsewhere, our other free advice services may be able to help.",
-          "links": [
-            {
-              "text": "other free advice services",
-              "href": "/free-advice/"
-            }
-          ]
+          "text": "Or you can complete the online form below and someone will get back to you."
         }
       ]
     },
     {
-      "type": "contactRoutes",
-      "heading": "How to get advice",
-      "contacts": [
+      "type": "linkList",
+      "heading": "Find out more about",
+      "items": [
         {
-          "name": "By phone",
-          "phone": "0800 808 5853",
-          "hours": "8am to 8pm, 7 days a week"
-        },
-        {
-          "name": "By email",
-          "email": "city.advice@toynbeehall.org.uk"
-        },
-        {
-          "name": "In person",
-          "description": "Drop in to the Advice Hub at Toynbee Hall on Thursdays between 10am and 12pm, or ask for a face-to-face appointment.",
-          "address": "Advice Hub at Toynbee Hall, 28 Commercial Street, London, E1 6LS",
-          "hours": "Thursdays, 10am to 12pm"
+          "label": "City Advice",
+          "href": "/cityadvice/",
+          "description": "City Advice is a free advice service exclusively for people who live work or study in the City of London* or live in a City of London Estate and can help with a range of issues."
         }
       ]
     },
     {
       "type": "formEmbed",
       "id": "ask-for-help",
-      "heading": "Ask City Advice for help",
-      "intro": "Fill in our short online form and one of our advisers will get back to you.",
+      "heading": "Complete our online form",
+      "intro": "Fill out this form and one of our advisors will get back to you",
       "src": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=n7WTeSOPeE6Rd-ZLHBrvQuGDTEEXyDFCh3qSWdhBCtVUOEsySFYzMzBXVkgzSktMU1c2REZPMjlTQy4u&embed=true",
       "title": "City Advice request for help form (Microsoft Forms)",
       "link": {
@@ -118,24 +88,24 @@
       "privacy": {
         "label": "How we use your details",
         "href": "/data-protection-privacy-gdpr/"
-      },
-      "asks": [
-        "Whether you live in the City of London Square Mile or on a City of London Corporation estate",
-        "What you need help with",
-        "Your home postcode",
-        "Your name, phone number and email address",
-        "A short description of your problem"
-      ],
-      "note": "It takes about five minutes."
+      }
     },
     {
-      "type": "linkList",
-      "heading": "More from City Advice",
-      "items": [
+      "type": "longForm",
+      "sections": [
         {
-          "label": "City Advice",
-          "href": "/cityadvice/",
-          "description": "All the ways City Advice can help."
+          "type": "paragraph",
+          "text": "*The City of London Square Mile refers to the small specific area traditionally known as the ‘Square Mile’ or ‘The City’. See the map below to see if you live, work or study in the City of London."
+        },
+        {
+          "type": "paragraph",
+          "text": "Check this map to see if you’re eligible for this service.",
+          "links": [
+            {
+              "text": "Check this map to see if you’re eligible for this service.",
+              "href": "https://www.google.co.uk/maps/place/City+of+London,+London/@51.5150422,-0.1107947,14z/data=!3m1!4b1!4m5!3m4!1s0x487603554edf855f:0xa1185c8d19184c0!8m2!3d51.5123443!4d-0.0909852"
+            }
+          ]
         }
       ]
     }

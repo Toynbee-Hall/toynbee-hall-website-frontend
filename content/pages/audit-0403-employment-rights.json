@@ -1,7 +1,7 @@
 {
   "slug": "audit-403-employment-rights",
   "route": "/cityadvice/employment-rights/",
-  "title": "Employment rights advice",
+  "title": "Employment Rights",
   "eyebrow": "City Advice",
   "intro": "When you work you sometimes have to deal with difficult situations or issues. Knowing your rights at work can help you to deal with the problems and issues you may face.",
   "template": "brand",
@@ -23,20 +23,30 @@
             "Redundancy and dismissal",
             "Contracts and working hours",
             "Workplace pensions",
-            "Holidays, time off, sick leave, and maternity and paternity leave",
+            "Holidays, time off, sick leave, maternity and paternity leave",
             "Discrimination in the workplace"
           ]
         },
         {
           "type": "paragraph",
-          "text": "Acas and GOV.UK have more information about your rights at work.",
+          "text": "Call the Advice Line: 020 7392 2919 (Mon-Fri, 10am – 4pm), or email city.advice@toynbeehall.org.uk.",
           "links": [
             {
-              "text": "Acas",
-              "href": "https://www.acas.org.uk"
-            },
+              "text": "city.advice@toynbeehall.org.uk",
+              "href": "mailto:city.advice@toynbeehall.org.uk"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "text": "Or you can complete the online form below and someone will get back to you."
+        },
+        {
+          "type": "paragraph",
+          "text": "The ACAS website has a range of information, advice and other services devoted to preventing and resolving employment disputes. The Direct Gov website has a section on working, jobs and pensions related services.",
+          "links": [
             {
-              "text": "GOV.UK",
+              "text": "Direct Gov website",
               "href": "https://www.gov.uk/browse/working"
             }
           ]
@@ -44,76 +54,21 @@
       ]
     },
     {
-      "type": "longForm",
-      "sections": [
-        {
-          "type": "heading",
-          "level": 2,
-          "text": "Who can use City Advice"
-        },
-        {
-          "type": "paragraph",
-          "text": "City Advice is a free advice service for people who live in the City of London Square Mile or on a City of London Corporation estate. Check this map to see whether you live inside the City boundary, or see the list of City of London estates.",
-          "links": [
-            {
-              "text": "Check this map",
-              "href": "https://www.google.co.uk/maps/place/City+of+London,+London/@51.5150435,-0.0932851,15z"
-            },
-            {
-              "text": "list of City of London estates",
-              "href": "https://www.cityoflondon.gov.uk/services/housing-and-homelessness/housing-estates"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "If you live elsewhere, our other free advice services may be able to help.",
-          "links": [
-            {
-              "text": "other free advice services",
-              "href": "/free-advice/"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "type": "quoteGrid",
-      "heading": "How we’ve helped others",
+      "type": "linkList",
+      "heading": "Find out more about",
       "items": [
         {
-          "quote": "I emailed City Advice for help about a dispute with my employer over statutory sick pay. I became ill due to complications with my pregnancy but my employer refused to pay me for any sick days as I hadn’t told them I was pregnant. I didn’t know what my rights were but thankfully City Advice were able to explain my entitlements and they also helped me to draft a letter to my employer. It worked, my employer paid me all my statutory sick pay which was such a relief.",
-          "name": "Rahanna",
-          "detail": "City Advice client"
-        }
-      ]
-    },
-    {
-      "type": "contactRoutes",
-      "heading": "How to get advice",
-      "contacts": [
-        {
-          "name": "By phone",
-          "phone": "0800 808 5853",
-          "hours": "8am to 8pm, 7 days a week"
-        },
-        {
-          "name": "By email",
-          "email": "city.advice@toynbeehall.org.uk"
-        },
-        {
-          "name": "In person",
-          "description": "Drop in to the Advice Hub at Toynbee Hall on Thursdays between 10am and 12pm, or ask for a face-to-face appointment.",
-          "address": "Advice Hub at Toynbee Hall, 28 Commercial Street, London, E1 6LS",
-          "hours": "Thursdays, 10am to 12pm"
+          "label": "City Advice",
+          "href": "/cityadvice/",
+          "description": "City Advice is a free advice service exclusively for people who live work or study in the City of London* or live in a City of London Estate and can help with a range of issues."
         }
       ]
     },
     {
       "type": "formEmbed",
       "id": "ask-for-help",
-      "heading": "Ask City Advice for help",
-      "intro": "Fill in our short online form and one of our advisers will get back to you.",
+      "heading": "Complete the online form",
+      "intro": "Fill out this form and one of our advisors will get back to you.",
       "src": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=n7WTeSOPeE6Rd-ZLHBrvQuGDTEEXyDFCh3qSWdhBCtVUOEsySFYzMzBXVkgzSktMU1c2REZPMjlTQy4u&embed=true",
       "title": "City Advice request for help form (Microsoft Forms)",
       "link": {
@@ -123,24 +78,35 @@
       "privacy": {
         "label": "How we use your details",
         "href": "/data-protection-privacy-gdpr/"
-      },
-      "asks": [
-        "Whether you live in the City of London Square Mile or on a City of London Corporation estate",
-        "What you need help with",
-        "Your home postcode",
-        "Your name, phone number and email address",
-        "A short description of your problem"
-      ],
-      "note": "It takes about five minutes."
+      }
     },
     {
-      "type": "linkList",
-      "heading": "More from City Advice",
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "paragraph",
+          "text": "*The City of London Square Mile refers to the small specific area traditionally known as the ‘Square Mile’ or ‘The City’. See the map below to see if you live, work or study in the City of London."
+        },
+        {
+          "type": "paragraph",
+          "text": "Check this map to see if you’re eligible for this service.",
+          "links": [
+            {
+              "text": "Check this map to see if you’re eligible for this service.",
+              "href": "https://www.google.co.uk/maps/place/City+of+London,+London/@51.5150422,-0.1107947,14z/data=!3m1!4b1!4m5!3m4!1s0x487603554edf855f:0xa1185c8d19184c0!8m2!3d51.5123443!4d-0.0909852"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "quoteGrid",
+      "heading": "How we’ve helped others with their employment rights issues",
       "items": [
         {
-          "label": "City Advice",
-          "href": "/cityadvice/",
-          "description": "All the ways City Advice can help."
+          "quote": "I emailed City Advice for help about a dispute with my employer over statutory sick pay. I became ill due to complications with my pregnancy but my employer refused to pay me for any sick days as I hadn’t told them I was pregnant. I didn’t know what my rights were but thankfully City Advice were able to explain my entitlements and they also helped me to draft a letter to my employer. It worked, my employer paid me all my statutory sick pay which was such a relief.",
+          "name": "Rahanna",
+          "detail": "City Advice client"
         }
       ]
     }

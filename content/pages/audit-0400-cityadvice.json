@@ -3,7 +3,7 @@
   "route": "/cityadvice/",
   "title": "City Advice",
   "eyebrow": "Advice",
-  "intro": "City Advice is a free advice service for people who live in the City of London Square Mile or on a City of London Corporation estate.",
+  "intro": "City Advice is a free advice service exclusively for people who live in the City of London Square Mile* or live in a City of London estate.",
   "template": "brand",
   "image": {
     "src": "/wp-content/uploads/2023/12/toynebee-6-scaled.jpg",
@@ -16,29 +16,24 @@
         {
           "type": "heading",
           "level": 2,
-          "text": "Who can use City Advice"
+          "text": "*What is the City of London Square Mile?"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "To be able to use this service, you must live in the City of London Square Mile (inside the red line on the map) or live in a City of London Corporation Estate."
         },
         {
           "type": "paragraph",
-          "text": "City Advice is a free advice service for people who live in the City of London Square Mile or on a City of London Corporation estate. Check this map to see whether you live inside the City boundary, or see the list of City of London estates.",
+          "text": "See here for a list of City of London estates. Check this map in more detail to see if you’re eligible for this service.",
           "links": [
             {
-              "text": "Check this map",
-              "href": "https://www.google.co.uk/maps/place/City+of+London,+London/@51.5150435,-0.0932851,15z"
+              "text": "See here for a list of City of London estates.",
+              "href": "https://www.cityoflondon.gov.uk/services/housing-and-homelessness/housing-estates"
             },
             {
-              "text": "list of City of London estates",
-              "href": "https://www.cityoflondon.gov.uk/services/housing-and-homelessness/housing-estates"
-            }
-          ]
-        },
-        {
-          "type": "paragraph",
-          "text": "If you live elsewhere, our other free advice services may be able to help.",
-          "links": [
-            {
-              "text": "other free advice services",
-              "href": "/free-advice/"
+              "text": "Check this map",
+              "href": "https://www.google.co.uk/maps/place/City+of+London,+London/@51.5150435,-0.0932851,15z/data=!3m1!4b1!4m5!3m4!1s0x487603554edf855f:0xa1185c8d19184c0!8m2!3d51.5123443!4d-0.0909852"
             }
           ]
         }
@@ -46,7 +41,7 @@
     },
     {
       "type": "cardGrid",
-      "heading": "We can help with",
+      "heading": "We can help with:",
       "columns": 3,
       "items": [
         {
@@ -57,7 +52,7 @@
         },
         {
           "title": "Housing",
-          "description": "We can help with worries about your housing situation, such as deposits, disrepair and homelessness.",
+          "description": "We can help you with any worries that you have about your housing situation such as deposits, disrepair, homelessness.",
           "href": "/cityadvice/housing/",
           "linkLabel": "Housing advice"
         },
@@ -75,13 +70,13 @@
         },
         {
           "title": "Employment rights",
-          "description": "We can help with work-related issues, including redundancy, dismissal and discrimination.",
+          "description": "We can help with work related issues, including redundancy, dismissals and discrimination.",
           "href": "/cityadvice/employment-rights/",
           "linkLabel": "Employment rights advice"
         },
         {
           "title": "Family issues",
-          "description": "We can advise you on your rights and options, including the legal options for your finances, children and property."
+          "description": "We can advise you on your rights and options, this could include the legal options for your finances, children and property."
         }
       ]
     },
@@ -90,35 +85,94 @@
       "heading": "How to get advice",
       "contacts": [
         {
-          "name": "By phone",
+          "name": "Phone",
           "phone": "0800 808 5853",
-          "hours": "8am to 8pm, 7 days a week"
+          "hours": "8am-8pm, 7 days a week"
         },
         {
-          "name": "By email",
+          "name": "Email",
           "email": "city.advice@toynbeehall.org.uk"
         },
         {
           "name": "In person",
-          "description": "Drop in to the Advice Hub at Toynbee Hall on Thursdays between 10am and 12pm, or ask for a face-to-face appointment.",
-          "address": "Advice Hub at Toynbee Hall, 28 Commercial Street, London, E1 6LS",
-          "hours": "Thursdays, 10am to 12pm"
+          "description": "Arrange a face-to-face appointment or visit our weekly drop-in sessions (see below)."
+        }
+      ]
+    },
+    {
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Drop-in sessions at Toynbee Hall every Thursday"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "If you would like to speak to an advisor in person, please drop in to the Advice Hub at Toynbee Hall on Thursdays between 10am – 12pm."
+        },
+        {
+          "type": "paragraph",
+          "text": "Go to:"
+        },
+        {
+          "type": "paragraph",
+          "text": "Advice Hub at Toynbee Hall, 28 Commercial Street, London, E1 6LS"
+        }
+      ]
+    },
+    {
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "heading",
+          "level": 2,
+          "text": "Become a Community Advocate for City Advice"
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Help more people benefit from the free, expert advice available to people in the City of London."
+        },
+        {
+          "type": "heading",
+          "level": 3,
+          "text": "Why become an advocate?"
+        },
+        {
+          "type": "paragraph",
+          "text": "We want more people to benefit from our service. We are looking for volunteer advocates to help spread the word in the City of London, so more people are made aware of City Advice and the type of help and advice we can assist with."
+        },
+        {
+          "type": "paragraph",
+          "text": "This is a volunteer role for a few hours each month to help promote the service provided by City Advice within the community so more people become aware of how to get the support and advice available. There will also be an opportunity to help support and evaluate the service provided and gain some volunteering experience."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you are interested, please email: city.advice@toynbeehall.org.uk",
+          "links": [
+            {
+              "text": "city.advice@toynbeehall.org.uk",
+              "href": "mailto:city.advice@toynbeehall.org.uk"
+            }
+          ]
         }
       ]
     },
     {
       "type": "callout",
-      "heading": "Become a Community Advocate for City Advice",
-      "body": "We are looking for volunteer advocates to spread the word about City Advice in the City of London, for a few hours each month. You can also help us support and evaluate the service, and gain volunteering experience. If you’re interested, email city.advice@toynbeehall.org.uk.",
+      "heading": "If you do not live in the City of London Square mile…",
+      "body": "Click the link below to find out what Advice Services are available to you",
       "link": {
-        "label": "Email City Advice",
-        "href": "mailto:city.advice@toynbeehall.org.uk"
+        "label": "Find out more",
+        "href": "/free-advice/"
       }
     },
     {
       "type": "quoteGrid",
       "heading": "How we’ve helped others",
-      "intro": "Some names have been changed to protect privacy.",
+      "intro": "Some names have been changed to protect privacy",
       "items": [
         {
           "quote": "I just can’t fault them, they are so helpful, and remain open and welcoming when I come back for advice on different things. It’s a great service. I don’t know where I’d be without it.",
