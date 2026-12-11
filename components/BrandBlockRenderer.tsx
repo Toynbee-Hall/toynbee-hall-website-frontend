@@ -15,6 +15,7 @@ import WhatsOn from './WhatsOn';
 import CommunityTimetable from './CommunityTimetable';
 import EnquiryForm from './EnquiryForm';
 import NewsletterSignup from './NewsletterSignup';
+import SiteAssistant from './SiteAssistant';
 import { BoundaryMap } from './BoundaryMap';
 
 /*
@@ -557,6 +558,15 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
         {block.paragraphs.map((p, i) => <p key={i}>{p}</p>)}
         {block.privacy && <p className="bi-small">{block.privacy.text} <a href={block.privacy.link.href}>{block.privacy.link.label}</a></p>}
       </div>}/>;
+    }
+
+    case 'siteAssistant': {
+      const id = `bi-assistant-${slugify(block.heading)}`;
+      return <SiteAssistant block={block} id={id} intro={<>
+        {block.eyebrow && <Label>{block.eyebrow}</Label>}
+        <Heading id={id} heading={block.heading}/>
+        {block.intro && <p className="bi-lead">{block.intro}</p>}
+      </>}/>;
     }
 
     case 'enquiryForm': {

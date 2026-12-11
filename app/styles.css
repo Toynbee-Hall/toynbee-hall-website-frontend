@@ -1231,3 +1231,94 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .cookie-banner-actions button { flex: 1 1 100%; }
 }
 @media print { .cookie-banner { display: none; } }
+
+/* "I'm looking for…" assistant (siteAssistant block, components/SiteAssistant.tsx) */
+.site-assistant {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(24px, 4vw, 56px);
+  padding: clamp(24px, 4vw, 48px);
+  background: var(--blue-tint);
+}
+.site-assistant-intro > :last-child { margin-bottom: 0; }
+.site-assistant-panel { display: grid; gap: 16px; align-content: start; min-width: 0; }
+.site-assistant-log {
+  display: grid;
+  gap: 16px;
+  max-height: min(60vh, 520px);
+  overflow-y: auto;
+  padding: 20px;
+  background: var(--white);
+  border: 1px solid var(--border);
+}
+.site-assistant-log:focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.site-assistant-turn { max-width: 92%; color: var(--deep-slate); }
+.site-assistant-turn :is(p, ul, ol) { margin: 0 0 10px; }
+.site-assistant-turn > :last-child { margin-bottom: 0; }
+.site-assistant-turn :is(ul, ol) { padding-left: 22px; }
+.site-assistant-turn a { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+.site-assistant-visitor { justify-self: end; padding: 12px 16px; background: var(--orange-tint); }
+.site-assistant-assistant { justify-self: start; padding-left: 16px; border-left: 3px solid var(--orange); }
+.site-assistant .site-assistant-who { margin-bottom: 4px; color: var(--navy); font-size: 14px; font-weight: 500; }
+.site-assistant-sources { margin-top: 12px; padding-top: 12px; border-top: 1px solid var(--border); font-size: 14px; }
+.site-assistant-sources p { margin: 0 0 4px; font-weight: 500; }
+.site-assistant-sources ul { margin: 0; }
+.site-assistant-sources li { margin-bottom: 4px; }
+.site-assistant-thinking { margin: 0; color: var(--grey); font-style: normal; }
+.site-assistant-error { padding: 12px 16px; border-left: 4px solid var(--orange); background: var(--white); color: var(--deep-slate); }
+.site-assistant-error p { margin: 0; }
+.site-assistant-suggestions p { margin: 0 0 8px; color: var(--deep-slate); font-size: 14px; }
+.site-assistant-suggestions ul { display: flex; flex-wrap: wrap; gap: 8px; margin: 0; padding: 0; list-style: none; }
+.site-assistant-suggestions button,
+.site-assistant-restart {
+  min-height: 44px;
+  padding: 8px 16px;
+  border: 1px solid var(--navy);
+  border-radius: 22px;
+  background: var(--white);
+  color: var(--navy);
+  font: inherit;
+  font-size: 15px;
+  font-weight: 400;
+  cursor: pointer;
+}
+.site-assistant-suggestions button:hover, .site-assistant-restart:hover { background: var(--navy); color: var(--white); }
+.site-assistant-suggestions button:disabled { opacity: .6; cursor: default; }
+.site-assistant-form { display: grid; gap: 6px; }
+.site-assistant-form label { color: var(--navy); font-weight: 500; }
+.site-assistant-row { display: flex; gap: 8px; }
+.site-assistant-row input {
+  flex: 1;
+  min-width: 0;
+  min-height: 48px;
+  padding: 10px 14px;
+  border: 1px solid var(--grey);
+  border-radius: 0;
+  background: var(--white);
+  color: var(--deep-slate);
+  font: inherit;
+  font-weight: 300;
+}
+.site-assistant-send {
+  min-height: 48px;
+  padding: 10px 24px;
+  border: 0;
+  background: var(--navy);
+  color: var(--white);
+  font: inherit;
+  font-weight: 500;
+  cursor: pointer;
+}
+.site-assistant-send:hover { background: var(--deep-slate); }
+.site-assistant-send[aria-disabled="true"] { opacity: .7; cursor: progress; }
+.site-assistant :is(input, button):focus-visible { outline: 3px solid var(--navy); outline-offset: 3px; }
+.site-assistant-footer { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.site-assistant-footer p { flex: 1 1 260px; margin: 0; color: var(--deep-slate); font-size: 14px; }
+.site-assistant-footer a { color: var(--navy); text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 900px) {
+  .site-assistant { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 520px) {
+  .site-assistant-row { flex-direction: column; }
+  .site-assistant-turn { max-width: 100%; }
+}

@@ -46,6 +46,31 @@
       }
     },
     {
+      "type": "siteAssistant",
+      "eyebrow": "Ask us",
+      "heading": "Not sure where to start?",
+      "intro": "Tell us what you’re looking for and our assistant will point you to the right service, activity or page.",
+      "inputLabel": "What are you looking for?",
+      "placeholder": "I’m looking for…",
+      "submitLabel": "Ask",
+      "suggestionsLabel": "Or try one of these:",
+      "suggestions": [
+        "I’m looking for free debt advice",
+        "I’m looking for activities for my children",
+        "I’m looking to hire a room for an event",
+        "I’m looking to volunteer"
+      ],
+      "assistantName": "Toynbee Hall assistant",
+      "thinkingLabel": "Thinking…",
+      "sourcesLabel": "Where to find out more",
+      "restartLabel": "Start again",
+      "failureMessage": "Sorry, the assistant isn’t available right now. Please try again later or contact us.",
+      "disclaimer": {
+        "text": "Answers are written by AI from our website, so please check the details on the page it links to. Please don’t share personal information here.",
+        "link": { "label": "Contact us", "href": "/contact-us/" }
+      }
+    },
+    {
       "type": "whatsOn",
       "id": "whats-on",
       "heading": "What’s on at Toynbee Hall",
