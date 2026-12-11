@@ -1639,10 +1639,10 @@
             "intro": { "type": "string" },
             "blackbaud": {
               "type": "object",
-              "description": "The values from Blackbaud's embed code: newBlackbaudDonationFormZoned(environment, envId, formId, zone).",
+              "description": "The values from Blackbaud's standard form embed code: the loader script's data-envid (envId) and data-zone (zone), and the form container's data-blackbaud-standard-form-id (formId) and data-svc-id (environment).",
               "required": ["envId", "formId", "zone"],
               "properties": {
-                "environment": { "type": "string", "description": "Defaults to renxt." },
+                "environment": { "type": "string", "description": "The form container's data-svc-id. Defaults to renxt." },
                 "envId": { "type": "string" },
                 "formId": { "type": "string" },
                 "zone": { "type": "string" }

@@ -165,7 +165,7 @@ export type DonationFormBlock = {
 };
 /**
  * The donation provider's own secure form, embedded in the page (Blackbaud Raiser's Edge NXT donation forms).
- * `blackbaud` holds the values from the provider's embed code; `failureMessage` and `fallbackLink` show if it can't load.
+ * `blackbaud` holds the values from the provider's standard form embed code (`environment` is the container's `data-svc-id`); `failureMessage` and `fallbackLink` show if it can't load.
  */
 export type DonationEmbedBlock = {
   type: 'donationEmbed'; id?: string; eyebrow?: string; heading: string; intro?: string;
