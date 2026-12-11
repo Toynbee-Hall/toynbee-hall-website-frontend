@@ -3,6 +3,7 @@ import { optionParts } from '../content/form-options';
 import { BoundaryMap } from './BoundaryMap';
 import type { ContentBlock, Link, LongFormBlock, Media } from '../content/types';
 import Timeline from './Timeline';
+import SiteAssistant from './SiteAssistant';
 import InlineLinks from './InlineLinks';
 
 const slugify = (text: string) => text.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
@@ -309,6 +310,10 @@ export default function ContentBlockRenderer({ block, heroHeadingLevel = 1 }: { 
       return <section className="content-block donation-appeal"><div>{block.eyebrow && <p className="eyebrow">{block.eyebrow}</p>}<h2>{block.heading}</h2><p>{block.body}</p>{block.impact && <p className="donation-impact">{block.impact}</p>}<div className="donation-actions"><ActionLink link={block.primaryLink}/>{block.secondaryLink && <a className="text-link" href={block.secondaryLink.href}>{block.secondaryLink.label} <b aria-hidden="true">↗</b></a>}</div></div></section>;
     case 'timeline':
       return <Timeline block={block} className="content-block" headingClassName="section-title" eyebrowClassName="eyebrow" linkClassName="text-link"/>;
+    case 'siteAssistant': {
+      const id = `assistant-${block.heading.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`;
+      return <div className="content-block"><SiteAssistant block={block} id={id} intro={<>{block.eyebrow && <p className="eyebrow">{block.eyebrow}</p>}<SectionHeading id={id} heading={block.heading}/>{block.intro && <p className="block-intro">{block.intro}</p>}</>}/></div>;
+    }
     case 'relatedContent':
       return <section className="content-block related-content">{block.heading && <h2>{block.heading}</h2>}<ul>{block.items.map((item, i) => <li key={`${item.href}-${i}`}><article>{item.image && <MediaFigure image={item.image} className="related-image"/>}<div>{item.type && <p className="eyebrow">{item.type}</p>}<h3><a href={item.href}>{item.title}</a></h3>{item.summary && <p>{item.summary}</p>}<a className="text-link" href={item.href}>Read more <b aria-hidden="true">↗</b></a></div></article></li>)}</ul></section>;
   }

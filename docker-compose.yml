@@ -10,6 +10,9 @@ services:
       # Newsletter sign-ups (app/api/newsletter/route.ts). Set in .env beside this file on the server, not in git
       DOTDIGITAL_API_USER: ${DOTDIGITAL_API_USER:-}
       DOTDIGITAL_API_PASSWORD: ${DOTDIGITAL_API_PASSWORD:-}
+      # The homepage assistant (app/api/assistant/route.ts): the CustomGPT API key and, optionally, the agent's project id
+      CUSTOMGPT_API_KEY: ${CUSTOMGPT_API_KEY:-}
+      CUSTOMGPT_PROJECT_ID: ${CUSTOMGPT_PROJECT_ID:-}
     networks:
       - toynbee-network
 

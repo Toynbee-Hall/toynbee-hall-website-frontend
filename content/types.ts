@@ -107,6 +107,14 @@ export type NewsletterSignupBlock = {
   /** A key in `newsletter.lists` in content/site.json: the Dotdigital list to add people to, through /api/newsletter */
   list?: string; successMessage?: string; failureMessage?: string;
 };
+/** The "I'm looking for…" assistant, answered by the CustomGPT agent through /api/assistant (components/SiteAssistant.tsx) */
+export type SiteAssistantBlock = {
+  type: 'siteAssistant'; eyebrow?: string; heading: string; intro?: string;
+  inputLabel: string; placeholder?: string; submitLabel: string;
+  suggestionsLabel?: string; suggestions?: string[];
+  assistantName: string; thinkingLabel: string; sourcesLabel: string; restartLabel: string;
+  failureMessage: string; disclaimer?: { text: string; link?: Link };
+};
 /** A drop-down choice: shown and sent as the same text, or shown as `label` and sent as `value` */
 export type FieldOption = string | { label: string; value: string };
 /**
@@ -256,7 +264,7 @@ export type ContentBlock =
   | CardGridBlock | StatementBlock | NewsListBlock | ImageTextBlock | NewsletterSignupBlock
   | LogoGridBlock | EnquiryFormBlock | GalleryBlock | ImpactStatsBlock | StepsBlock | InfoPanelBlock
   | ContactRoutesBlock | ScheduleBlock | ResourceListBlock | AccordionBlock
-  | DonationAppealBlock | DonationFormBlock | DonationEmbedBlock | FormEmbedBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | VirtualTourBlock | ChangeModelBlock | WhatsOnBlock | CommunityTimetableBlock;
+  | DonationAppealBlock | DonationFormBlock | DonationEmbedBlock | FormEmbedBlock | RelatedContentBlock | SplitBannerBlock | TimelineBlock | MapBlock | VirtualTourBlock | ChangeModelBlock | WhatsOnBlock | CommunityTimetableBlock | SiteAssistantBlock;
 
 /**
  * Fields shared by every page record. `noindex` keeps a page (such as a form completion step) out of search results and the sitemaps.

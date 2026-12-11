@@ -865,6 +865,83 @@
           "required": [
             "type",
             "heading",
+            "inputLabel",
+            "submitLabel",
+            "assistantName",
+            "thinkingLabel",
+            "sourcesLabel",
+            "restartLabel",
+            "failureMessage"
+          ],
+          "properties": {
+            "type": {
+              "const": "siteAssistant"
+            },
+            "eyebrow": {
+              "type": "string"
+            },
+            "heading": {
+              "type": "string"
+            },
+            "intro": {
+              "type": "string"
+            },
+            "inputLabel": {
+              "type": "string"
+            },
+            "placeholder": {
+              "type": "string"
+            },
+            "submitLabel": {
+              "type": "string"
+            },
+            "suggestionsLabel": {
+              "type": "string"
+            },
+            "suggestions": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            },
+            "assistantName": {
+              "type": "string"
+            },
+            "thinkingLabel": {
+              "type": "string"
+            },
+            "sourcesLabel": {
+              "type": "string"
+            },
+            "restartLabel": {
+              "type": "string"
+            },
+            "failureMessage": {
+              "type": "string"
+            },
+            "disclaimer": {
+              "type": "object",
+              "required": [
+                "text"
+              ],
+              "properties": {
+                "text": {
+                  "type": "string"
+                },
+                "link": {
+                  "$ref": "#/$defs/link"
+                }
+              },
+              "additionalProperties": false
+            }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": [
+            "type",
+            "heading",
             "paragraphs",
             "fields",
             "submitLabel"
