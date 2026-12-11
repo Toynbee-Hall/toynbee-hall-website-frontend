@@ -61,6 +61,15 @@
         "formId": "95aa4eb9-a559-4f6c-ac4d-a122d176ffbe",
         "zone": "eur"
       },
+      "primaryLabel": "Card",
+      "alternatives": [
+        {
+          "id": "paypal",
+          "label": "PayPal",
+          "note": "PayPal can only be used for one-off donations. To give regularly, choose Card.",
+          "formId": "d0199399-2550-4013-989b-d1fa0d31299e"
+        }
+      ],
       "failureMessage": "The secure donation form didn’t load. Please try again later, or call our fundraising team on 020 7392 2949.",
       "fallbackLink": {
         "label": "Email the fundraising team",

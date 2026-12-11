@@ -1649,6 +1649,25 @@
               },
               "additionalProperties": false
             },
+            "primaryLabel": { "type": "string", "description": "Toggle label for the main form when alternatives are given. Defaults to Card." },
+            "primaryNote": { "type": "string", "description": "Shown under the toggle while the main form is chosen." },
+            "choiceLegend": { "type": "string", "description": "Screen-reader legend for the toggle. Defaults to How would you like to pay?" },
+            "alternatives": {
+              "type": "array",
+              "description": "Other Blackbaud standard forms the visitor can switch to, such as a one-off PayPal form.",
+              "items": {
+                "type": "object",
+                "required": ["id", "label", "formId"],
+                "properties": {
+                  "id": { "type": "string" },
+                  "label": { "type": "string" },
+                  "note": { "type": "string", "description": "Shown under the toggle while this form is chosen." },
+                  "formId": { "type": "string", "description": "The form container's data-blackbaud-standard-form-id." },
+                  "environment": { "type": "string", "description": "The form container's data-svc-id. Defaults to the main form's." }
+                },
+                "additionalProperties": false
+              }
+            },
             "failureMessage": { "type": "string", "description": "Shown if the form can't load." },
             "fallbackLink": { "$ref": "#/$defs/link" }
           },

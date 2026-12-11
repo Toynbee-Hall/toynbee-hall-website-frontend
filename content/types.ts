@@ -170,6 +170,9 @@ export type DonationFormBlock = {
 export type DonationEmbedBlock = {
   type: 'donationEmbed'; id?: string; eyebrow?: string; heading: string; intro?: string;
   blackbaud: { environment?: string; envId: string; formId: string; zone: string };
+  /** Other Blackbaud forms the visitor can switch to (for example a one-off PayPal form), shown as a toggle above the form */
+  primaryLabel?: string; primaryNote?: string; choiceLegend?: string;
+  alternatives?: { id: string; label: string; note?: string; formId: string; environment?: string }[];
   failureMessage: string; fallbackLink?: Link;
 };
 /** Milestones on a horizontal, swipeable timeline. `dateTime` is a machine-readable year for single dates. */

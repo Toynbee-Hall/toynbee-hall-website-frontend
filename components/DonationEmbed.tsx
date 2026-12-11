@@ -15,6 +15,9 @@ import type { DonationEmbedBlock } from '../content/types';
  * is already there and won't run again by itself. `onReady` (which runs on every mount once the script has loaded)
  * then asks Blackbaud's donor form loader to draw the form again; it skips containers that already hold an iframe.
  * If the script fails, or no form appears within 20 seconds, the fallback text and link show instead.
+ * With `alternatives` (other Blackbaud forms, such as a one-off PayPal form), a toggle above the form lets the visitor
+ * choose between the main form (`primaryLabel`) and each alternative. Every form is drawn up front and only the
+ * chosen one shows.
  * Styles: `.bi-donate-embed*` in app/brand-inventory.css.
  */
 
@@ -27,6 +30,11 @@ export default function DonationEmbed({ block }: { block: DonationEmbedBlock }) 
   const id = block.id ?? 'donate-online';
   const { environment = 'renxt', envId, formId, zone } = block.blackbaud;
   const [status, setStatus] = useState<'loading' | 'ready' | 'failed'>('loading');
+  const choices = block.alternatives?.length
+    ? [{ id: 'main', label: block.primaryLabel ?? 'Card', formId, environment, note: block.primaryNote }, ...block.alternatives]
+    : [];
+  const [choice, setChoice] = useState('main');
+  const note = choices.find(c => c.id === choice)?.note;
   const formRef = useRef<HTMLDivElement>(null);
 
   /* Show the form once Blackbaud has put its iframe in the container, or give up after the timeout */
@@ -64,8 +72,18 @@ export default function DonationEmbed({ block }: { block: DonationEmbedBlock }) 
     {block.intro && <p className="bi-donate-embed-intro">{block.intro}</p>}
     {status === 'loading' && <p className="bi-donate-embed-status" role="status">Loading the secure donation form…</p>}
     {status === 'failed' && <p className="bi-donate-embed-status" role="alert">{fallback}</p>}
-    <div className="bi-donate-embed-form" ref={formRef} hidden={status === 'failed'}
+    {choices.length > 0 && status !== 'failed' && <fieldset className="bi-donate-toggle">
+      <legend className="bi-visually-hidden">{block.choiceLegend ?? 'How would you like to pay?'}</legend>
+      {choices.map(c => <span key={c.id}>
+        <input type="radio" id={`${id}-${c.id}`} name={`${id}-method`} value={c.id} checked={c.id === choice} onChange={() => setChoice(c.id)}/>
+        <label htmlFor={`${id}-${c.id}`}>{c.label}</label>
+      </span>)}
+    </fieldset>}
+    {note && status !== 'failed' && <p className="bi-donate-embed-note" aria-live="polite">{note}</p>}
+    <div className="bi-donate-embed-form" ref={formRef} hidden={status === 'failed' || choice !== 'main'}
       data-blackbaud-standard-form-id={formId} data-svc-id={environment}/>
+    {block.alternatives?.map(a => <div key={a.id} className="bi-donate-embed-form" hidden={status === 'failed' || choice !== a.id}
+      data-blackbaud-standard-form-id={a.formId} data-svc-id={a.environment ?? environment}/>)}
     <noscript><p className="bi-donate-embed-status">{fallback}</p></noscript>
   </section>;
 }
