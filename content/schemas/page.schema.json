@@ -332,6 +332,21 @@
             },
             "link": {
               "$ref": "#/$defs/link"
+            },
+            "outline": {
+              "type": "array",
+              "description": "Outline an area instead of marking a point: [latitude, longitude] pairs in order, drawn as a red line on a still OpenStreetMap map.",
+              "minItems": 3,
+              "items": {
+                "type": "array",
+                "minItems": 2,
+                "maxItems": 2,
+                "items": { "type": "number" }
+              }
+            },
+            "outlineLabel": {
+              "type": "string",
+              "description": "Names the red line in the key under the map."
             }
           },
           "additionalProperties": false

@@ -15,6 +15,7 @@ import WhatsOn from './WhatsOn';
 import CommunityTimetable from './CommunityTimetable';
 import EnquiryForm from './EnquiryForm';
 import NewsletterSignup from './NewsletterSignup';
+import { BoundaryMap } from './BoundaryMap';
 
 /*
  * Renders the shared content blocks using only the Toynbee Hall Brand Guidelines (2024):
@@ -423,7 +424,9 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
           {block.address && <address>{block.address.map(line => <span key={line}>{line}</span>)}</address>}
           {block.link && <div className="bi-actions"><TextLink link={block.link}/></div>}
         </div>
-        <div className="bi-map-frame"><iframe title={block.mapTitle} src={mapEmbedUrl(block.latitude, block.longitude)} loading="lazy" referrerPolicy="no-referrer"/></div>
+        {block.outline
+          ? <BoundaryMap outline={block.outline} title={block.mapTitle} label={block.outlineLabel}/>
+          : <div className="bi-map-frame"><iframe title={block.mapTitle} src={mapEmbedUrl(block.latitude, block.longitude)} loading="lazy" referrerPolicy="no-referrer"/></div>}
       </section>;
     }
 

@@ -15,6 +15,8 @@
   --blue-tint: #edf3fb;
   --yellow-tint: #fff6df;
   --border: #d6dce0;
+  /* Only for boundary lines on maps, which the copy calls "the red line" */
+  --map-boundary: #d4351c;
   --content-width: 1240px;
   /* Vertical rhythm: space around the page body, the gap between blocks, and the reading measure */
   --section-space: clamp(64px, 9vw, 128px);
@@ -1190,6 +1192,18 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 /* Map block on standard pages */
 .map-block address { font-style: normal; }
 .map-block iframe { display: block; width: 100%; aspect-ratio: 16 / 10; margin-block: 16px; border: 1px solid var(--border); }
+.map-block .boundary-map { margin-block: 16px; }
+
+/* Boundary map: OpenStreetMap tiles with an area outlined in red (components/BoundaryMap.tsx) */
+.boundary-map { margin: 0; }
+.boundary-map-canvas { position: relative; overflow: hidden; border: 1px solid var(--border); background: var(--blue-tint); }
+.boundary-map-canvas img { position: absolute; display: block; max-width: none; }
+.boundary-map-canvas svg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.boundary-map-canvas path { fill: color-mix(in srgb, var(--map-boundary) 10%, transparent); stroke: var(--map-boundary); stroke-width: 4; stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.boundary-map figcaption { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; margin-top: 8px; color: var(--deep-slate); font-size: 14px; line-height: 1.4; }
+.boundary-map figcaption a { color: inherit; }
+.boundary-map-key { display: inline-flex; align-items: center; gap: 8px; }
+.boundary-map-key span { display: inline-block; width: 28px; height: 0; border-top: 4px solid var(--map-boundary); }
 
 /* Longer card text, such as a biography, folded under a summary button */
 .card-more summary { display: inline-flex; align-items: center; min-height: 44px; color: var(--navy); font-weight: 500; cursor: pointer; }

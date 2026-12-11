@@ -1,5 +1,6 @@
 import type { ReactNode } from 'react';
 import { optionParts } from '../content/form-options';
+import { BoundaryMap } from './BoundaryMap';
 import type { ContentBlock, Link, LongFormBlock, Media } from '../content/types';
 import Timeline from './Timeline';
 import InlineLinks from './InlineLinks';
@@ -161,7 +162,9 @@ export default function ContentBlockRenderer({ block, heroHeadingLevel = 1 }: { 
     case 'map': {
       const bbox = [block.longitude - 0.006, block.latitude - 0.0032, block.longitude + 0.006, block.latitude + 0.0032].map(n => n.toFixed(5)).join(',');
       return <section className="content-block map-block"><h2>{block.heading}</h2>{block.intro && <p>{block.intro}</p>}{block.address && <address>{block.address.map(line => <span key={line}>{line}<br/></span>)}</address>}
-        <iframe title={block.mapTitle} src={`https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${block.latitude},${block.longitude}`} loading="lazy" referrerPolicy="no-referrer"/>{block.link && <ActionLink link={block.link}/>}</section>;
+        {block.outline
+          ? <BoundaryMap outline={block.outline} title={block.mapTitle} label={block.outlineLabel}/>
+          : <iframe title={block.mapTitle} src={`https://www.openstreetmap.org/export/embed.html?bbox=${bbox}&layer=mapnik&marker=${block.latitude},${block.longitude}`} loading="lazy" referrerPolicy="no-referrer"/>}{block.link && <ActionLink link={block.link}/>}</section>;
     }
     case 'callout':
       return <aside className="content-block callout-block"><h2>{block.heading}</h2><p>{block.body}</p>{block.link && <ActionLink link={block.link}/>}</aside>;

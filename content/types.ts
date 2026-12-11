@@ -32,6 +32,10 @@ export type MapBlock = {
   /** Names the map for screen readers, such as "Map showing Toynbee Hall on Commercial Street" */
   mapTitle: string;
   link?: Link;
+  /** Outline an area instead of marking a point: [latitude, longitude] pairs in order, drawn as a red line on a still OpenStreetMap map */
+  outline?: [number, number][];
+  /** Names the red line in the key under the map, such as "City of London boundary" */
+  outlineLabel?: string;
 };
 /** A 3D virtual tour: heading and intro above a photograph with a large "3D tour" badge, which loads the tour in the page when clicked */
 export type VirtualTourBlock = {
