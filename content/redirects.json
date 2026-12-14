@@ -572,12 +572,6 @@
     "note": "Training resource hidden until its file is added; temporary redirect"
   },
   {
-    "source": "/gift-aid/",
-    "destination": "/donate/",
-    "reason": "hidden",
-    "note": "Gift Aid declaration form hidden; Gift Aid is added in the Blackbaud donation form"
-  },
-  {
     "source": "/community-led-public-art-projections/",
     "destination": "/whats-on/",
     "reason": "hidden",

@@ -114,14 +114,16 @@ export type FieldOption = string | { label: string; value: string };
  * `action` posts the form to an address instead; with neither, the fields are greyed out and `fallbackLink` shows.
  */
 export type EnquiryFormBlock = {
-  type: 'enquiryForm'; eyebrow?: string; heading: string; intro?: string; action?: string;
+  type: 'enquiryForm'; eyebrow?: string; heading: string; action?: string;
+  /** Shown above the form; a blank line starts a new paragraph, and `introLinks` turn phrases in it into links */
+  intro?: string; introLinks?: Array<{ text: string; href: string }>;
   hubspot?: {
     portalId: string; formId: string; region?: string;
     /** The HubSpot form's consent settings: the processing notice shown above the button, and an optional marketing tick box */
     consent?: { processingText: string; communications?: { subscriptionTypeId: number; label: string } };
   };
   submitLabel: string; successMessage?: string; failureMessage?: string; privacy?: Link; fallbackLink?: Link;
-  fields: Array<{ name: string; label: string; type: 'text' | 'email' | 'tel' | 'textarea' | 'select' | 'checkbox'; required?: boolean; options?: FieldOption[]; hint?: string }>;
+  fields: Array<{ name: string; label: string; type: 'text' | 'email' | 'tel' | 'date' | 'textarea' | 'select' | 'checkbox'; required?: boolean; options?: FieldOption[]; hint?: string }>;
 };
 export type LogoGridBlock = { type: 'logoGrid'; label: string; heading?: string; logos: Media[] };
 export type GalleryBlock = { type: 'imageGallery'; heading?: string; intro?: string; images: Media[] };

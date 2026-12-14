@@ -565,7 +565,7 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
       return <section className="bi-block" aria-labelledby={id}>
         {block.eyebrow && <Label>{block.eyebrow}</Label>}
         <Heading id={id} heading={block.heading}/>
-        {block.intro && <p className="bi-lead">{block.intro}</p>}
+        {block.intro?.split('\n\n').map((paragraph, i) => <p className="bi-lead" key={i}><InlineLinks text={paragraph} links={block.introLinks}/></p>)}
         <EnquiryForm block={block} id={id} fallback={fallback || undefined}/>
       </section>;
     }

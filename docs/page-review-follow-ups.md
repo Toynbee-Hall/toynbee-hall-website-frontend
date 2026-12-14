@@ -54,7 +54,7 @@ Keep sending questions to Lizzie and the team until launch. They will answer qui
 
 ## How the changes work
 
-- **Redirects:** `content/redirects.json` holds every merged, removed and duplicate address. `next.config.js` serves them as permanent redirects, apart from those with the reason `hidden`, which are temporary. The 34 hidden training resources redirect temporarily to `/free-advice/`, and since 8 December the six other hidden pages redirect temporarily to the nearest live page (Gift Aid to Donate, General advice to Free advice, Community Led Public Art Projections to What's on, Play Christchurch Gardens to Play, Proms at St Jude's and Volunteer to Support us). Remove a page's redirect when it is brought back.
+- **Redirects:** `content/redirects.json` holds every merged, removed and duplicate address. `next.config.js` serves them as permanent redirects, apart from those with the reason `hidden`, which are temporary. The 34 hidden training resources redirect temporarily to `/free-advice/`, and since 8 December the other hidden pages redirect temporarily to the nearest live page (General advice to Free advice, Community Led Public Art Projections to What's on, Play Christchurch Gardens to Play, Proms at St Jude's and Volunteer to Support us). Remove a page's redirect when it is brought back.
 - **Merged pages:** useful content from these pages was moved into the page they merge into. The source page records were then deleted.
 - **Removed pages:** removed pages either redirect to a useful page or now return "not found". The protected pages (`/about-us/our-people`, `/test/`) and member-account pages were only removed from this site. Nothing on the live WordPress site was changed or deleted.
 - **Placeholder pages:** the early local placeholder pages (`/benefits/`, `/housing/`, `/our-team/` and so on) duplicated live pages. They now redirect to the canonical live addresses, and the menus and links point there too.
@@ -117,7 +117,6 @@ Where the live pages contradict each other, I didn't guess. Each rewritten page 
     - Play in Christchurch Gardens (`/whats-on/play-christchurch-gardens/`): activity stopped.
     - General Advice (`/general-advice/`): until the service lead confirms the Wednesday civil legal session still runs. Removed from the visitor sitemap.
     - Community Led Public Art Projections (`/community-led-public-art-projections/`): until communications confirm the call for art is open. If it is, shorten the 13 rules. **7 December:** replace the Google form with a contact link to the communications inbox. Removed from the Community Centre menu, the visitor sitemap and the projector news article.
-    - Gift Aid Declaration Form (`/gift-aid/`): until Fundraising confirm whether a separate Gift Aid route is used and who receives the forms. The form also needs field labels and a privacy link. Removed from the visitor sitemap.
     - Proms at St Jude's (`/proms-at-st-judes/`): until Fundraising update it: it still invites people to the 2025 festival (the partner site promotes 2027), links the broken 2022–23 impact report and repeats the donation form three times. Removed from the visitor sitemap.
 
 ## Decisions on the 16 split pages (December 2026)
@@ -137,6 +136,6 @@ Where the live pages contradict each other, I didn't guess. Each rewritten page 
 | `/donate-paypal/` | Merge into Donate | Redirects to `/donate/`; PayPal links removed from Donate. Fundraising to confirm whether PayPal is offered. |
 | `/get-involved/support-us/our-commitment-to-our-supporters/` | Rewrite | Clear sections, the four complaint stages as steps, and the missing Fundraising Regulator link. Lizzie and the data protection lead to approve the promises. |
 | `/get-involved/support-us/our-supporters/` | Remove | Redirects to `/support-us/`. |
-| `/gift-aid/` | Hide until confirmed | See Hidden pages. |
+| `/gift-aid/` | Restored (14 December) | Rebuilt from the old site's Contact Form 7 form with the same wording and fields, labelled, with a privacy link and the Gift Aid logo. Back in the visitor sitemap; the redirect to Donate is removed. It can't send yet: see `docs/forms-to-go-live.md`. |
 | `/proms-at-st-judes/` | Hide until confirmed | See Hidden pages. |
 | `/get-involved/volunteer/` | Keep hidden for review | See Hidden pages. |

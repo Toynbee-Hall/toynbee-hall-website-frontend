@@ -80,7 +80,14 @@ The seven e-newsletter forms were connected to Dotdigital on 8 December. They ad
 
 **Supporter updates** (`/subscribe-to-our-supporter-mailing-list/`): on the old site this was a plain contact form that emailed someone. Since 8 December it sends to the HubSpot form "Supporter mailing list" (form `894a8555-8d13-4e31-9952-bc099dd91ad8`): first name, last name, email and "Which parts of our work are you interested in supporting?" (all required). The notice above the button says signing up means agreeing to receive supporter updates. HubSpot only has a "Toynbee Hall Trading" subscription type, so it doesn't record a marketing subscription. If fundraising wants one, create a "Supporter updates" subscription type in HubSpot and add it to the form's `consent.communications`.
 
-## 6. Forms on other websites (these work, so check they're still open)
+## 6. Gift Aid declaration (`/gift-aid/`): needs a destination
+
+Restored on 14 December. On the old site this was a Contact Form 7 form that emailed someone. The new page asks for the same things: title, first name, surname, address, town/city, postcode, email, the UK taxpayer declaration (required tick box), full name and date. Gift Aid on online donations is still taken in the Blackbaud form on Donate; this page is for supporters who give another way, such as by bank transfer, cheque or at an event.
+
+- **Until it's connected:** the fields are greyed out and the button emails casey.vanroose@toynbeehall.org.uk with the subject "Gift Aid declaration". The page introduction tells people they can fill out the form or email that address with the same details.
+- **To connect it:** create a HubSpot form "Gift Aid declaration" and add `hubspot` (`portalId` `5559737`, `formId`, `region` `na1`) to the form block in `content/pages/audit-0465-gift-aid.json`, then remove `fallbackLink`. The field names are HubSpot's own contact properties `salutation`, `firstname`, `lastname`, `address`, `city`, `zip` and `email`, plus three custom properties to create: `gift_aid_declaration` (single checkbox), `gift_aid_full_name` (text) and `gift_aid_declaration_date` (date). HMRC needs the declaration records kept, so set who is told in the form's notification options, and check which inbox received the old site's Gift Aid emails.
+
+## 7. Forms on other websites (these work, so check they're still open)
 
 | Page | Form | Where it goes |
 |---|---|---|

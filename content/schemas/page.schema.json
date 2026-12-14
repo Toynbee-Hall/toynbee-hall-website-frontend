@@ -1739,6 +1739,10 @@
             "intro": {
               "type": "string"
             },
+            "introLinks": {
+              "type": "array",
+              "items": { "type": "object", "required": ["text", "href"], "properties": { "text": { "type": "string" }, "href": { "type": "string" } }, "additionalProperties": false }
+            },
             "action": {
               "type": "string"
             },
@@ -1804,6 +1808,7 @@
                       "text",
                       "email",
                       "tel",
+                      "date",
                       "textarea",
                       "select",
                       "checkbox"

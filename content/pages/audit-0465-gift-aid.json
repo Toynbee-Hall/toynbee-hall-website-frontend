@@ -1,8 +1,8 @@
 {
   "slug": "audit-465-gift-aid",
   "route": "/gift-aid/",
-  "hidden": true,
   "title": "Gift Aid Declaration Form",
+  "eyebrow": "Support us",
   "intro": "",
   "image": {
     "src": "/images/home/toynbee-hall-courtyard.jpg",
@@ -12,69 +12,98 @@
   "template": "brand",
   "blocks": [
     {
-      "type": "longForm",
-      "sections": [
+      "type": "logoGrid",
+      "label": "Gift Aid",
+      "heading": "Boost your donation by 25p of Gift Aid for every £1 you donate",
+      "logos": [
         {
-          "type": "paragraph",
-          "text": "First Name:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Surname:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Address:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Town/City:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Postcode:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Email:"
-        },
-        {
-          "type": "heading",
-          "level": 3,
-          "text": "Boost your donation by 25p of Gift Aid for every £1 you donate"
-        },
-        {
-          "type": "image",
-          "image": {
-            "src": "/wp-content/uploads/2024/06/cropped-Gift_Aid_UK_Logo.svg-e1718876286771.webp",
-            "alt": "Logo"
-          }
-        },
-        {
-          "type": "paragraph",
-          "text": "I want to Gift Aid this pledge and any donations I make to Toynbee Hall in the future or have made in the past four years"
-        },
-        {
-          "type": "paragraph",
-          "text": "I am a UK taxpayer and understand that if I pay less Income Tax and/or Capital Gains Tax than the amount of Gift Aid claimed on all my donations in that tax year it is my responsibility to pay any difference (please tick)"
-        },
-        {
-          "type": "paragraph",
-          "text": "If you pay Income Tax at the higher or additional rate and want to receive the additional tax relief due to you, you must include all your Gift Aid donations on your Self-Assessment tax return or ask HM Revenue and Customs to adjust your tax code."
-        },
-        {
-          "type": "paragraph",
-          "text": "Please notify us if you want to cancel this declaration, change your name, or home address, or no longer pay sufficient tax on your income and/or capital gains."
-        },
-        {
-          "type": "paragraph",
-          "text": "Full name:"
-        },
-        {
-          "type": "paragraph",
-          "text": "Date:"
+          "src": "/images/gift-aid-it-logo.webp",
+          "alt": "Gift Aid it"
         }
       ]
+    },
+    {
+      "type": "enquiryForm",
+      "heading": "Your Gift Aid declaration",
+      "intro": "Fill out this form, or email us with your title, first name and surname, address, town or city, postcode and email address. In your email, please confirm that you are a UK taxpayer and want to Gift Aid your donations to Toynbee Hall, and include the date.\n\nI want to Gift Aid this pledge and any donations I make to Toynbee Hall in the future or have made in the past four years",
+      "introLinks": [
+        {
+          "text": "email us",
+          "href": "mailto:casey.vanroose@toynbeehall.org.uk?subject=Gift%20Aid%20declaration"
+        }
+      ],
+      "fields": [
+        {
+          "name": "salutation",
+          "label": "Title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "firstname",
+          "label": "First name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "lastname",
+          "label": "Surname",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "address",
+          "label": "Address",
+          "type": "textarea",
+          "required": true
+        },
+        {
+          "name": "city",
+          "label": "Town/City",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "zip",
+          "label": "Postcode",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "email",
+          "label": "Email",
+          "type": "email",
+          "required": true
+        },
+        {
+          "name": "gift_aid_declaration",
+          "label": "I am a UK taxpayer and understand that if I pay less Income Tax and/or Capital Gains Tax than the amount of Gift Aid claimed on all my donations in that tax year it is my responsibility to pay any difference (please tick)",
+          "type": "checkbox",
+          "required": true,
+          "hint": "If you pay Income Tax at the higher or additional rate and want to receive the additional tax relief due to you, you must include all your Gift Aid donations on your Self-Assessment tax return or ask HM Revenue and Customs to adjust your tax code. Please notify us if you want to cancel this declaration, change your name, or home address, or no longer pay sufficient tax on your income and/or capital gains."
+        },
+        {
+          "name": "gift_aid_full_name",
+          "label": "Full name",
+          "type": "text"
+        },
+        {
+          "name": "gift_aid_declaration_date",
+          "label": "Date",
+          "type": "date"
+        }
+      ],
+      "submitLabel": "Send",
+      "privacy": {
+        "label": "Read our privacy notice",
+        "href": "/data-protection-privacy-gdpr/"
+      },
+      "fallbackLink": {
+        "label": "Email your declaration",
+        "href": "mailto:casey.vanroose@toynbeehall.org.uk?subject=Gift%20Aid%20declaration"
+      },
+      "successMessage": "Thank you. We’ve received your Gift Aid declaration.",
+      "failureMessage": "Please try again, or email casey.vanroose@toynbeehall.org.uk."
     }
   ]
 }
