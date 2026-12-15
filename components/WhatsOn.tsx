@@ -1,5 +1,5 @@
 import type { WhatsOnBlock } from '../content/types';
-import { formatTime, formatTimeRange, upcomingSessions } from '../content/community-timetable';
+import { closureNotices, formatTime, formatTimeRange, upcomingSessions } from '../content/community-timetable';
 
 /*
  * Homepage "What's on at Toynbee Hall": the next Community Centre sessions from the live Team Screen feed, grouped
@@ -10,7 +10,8 @@ import { formatTime, formatTimeRange, upcomingSessions } from '../content/commun
 
 export default async function WhatsOn({ block }: { block: WhatsOnBlock }) {
   const { community, advice, hire } = block;
-  const days = await upcomingSessions(community.feed, community.count ?? 3);
+  const days = await upcomingSessions(community.feed, community.count ?? 3, community.closures);
+  const notices = closureNotices(community.closures);
   const headingId = `${block.id ?? 'whats-on'}-heading`;
 
   return <section className="bi-block bi-whats-on" id={block.id} aria-labelledby={headingId}>
@@ -18,6 +19,7 @@ export default async function WhatsOn({ block }: { block: WhatsOnBlock }) {
     <div className="bi-whats-on-grid">
       <div className="bi-whats-on-panel bi-whats-on-community">
         <h3>{community.heading}</h3>
+        {notices.map(notice => <p className="bi-timetable-notice" role="note" key={notice}>{notice}</p>)}
         {days?.length
           ? days.map(day => <div className="bi-whats-on-day" key={day.date}>
             <h4 className="bi-label"><time dateTime={day.date}>{day.label}</time></h4>

@@ -1420,6 +1420,9 @@ html:has(.bi-dialog[open]) { overflow: hidden; }
 .bi-timetable a.bi-phone { color: var(--bi-navy); white-space: nowrap; }
 .bi-timetable-day.is-past .bi-timetable-sessions { opacity: .75; }
 .bi-timetable-empty, .bi-timetable-unavailable p { color: var(--bi-grey); font-size: 18px; }
+/* A dated closure notice, such as the holidays, above the timetable and in the homepage "What's on" panel */
+.bi-timetable-notice { max-width: var(--bi-measure); margin: 0 0 clamp(24px, 3vw, 32px); padding: 16px 20px; border-left: 4px solid var(--bi-orange); background: var(--bi-yellow-tint); color: var(--deep-slate); font-size: 18px; line-height: 1.45; }
+.bi-whats-on-community .bi-timetable-notice { margin: 16px 0 0; font-size: 16px; }
 .bi-timetable-foot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 32px; margin-top: clamp(28px, 4vw, 40px); }
 .bi-timetable-foot p { margin: 0; color: var(--deep-slate); font-size: 17px; }
 .bi-timetable-print { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 10px 22px; border: 2px solid var(--bi-navy); background: var(--bi-white); color: var(--bi-navy); font: inherit; font-size: 16px; font-weight: 500; cursor: pointer; }

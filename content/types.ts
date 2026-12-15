@@ -239,7 +239,7 @@ export type ChangeModelBlock = {
  */
 export type WhatsOnBlock = {
   type: 'whatsOn'; id?: string; heading: string;
-  community: { heading: string; feed: string; count?: number; link: Link; unavailable?: string };
+  community: { heading: string; feed: string; count?: number; link: Link; unavailable?: string; closures?: CentreClosure[] };
   advice: { heading: string; items: { label: string; href: string; icon: string }[]; link: Link };
   hire: { heading: string; text: string; image: Media; link: Link };
 };
@@ -254,7 +254,10 @@ export type CommunityTimetableBlock = {
   /** Locations inside Toynbee Hall; the first is the usual one and isn't repeated, and any other location is shown as off-site */
   onSiteLocations?: string[];
   help?: string; printLabel?: string; unavailable: string; fallbackLink?: Link;
+  closures?: CentreClosure[];
 };
+/** Dates when the whole Community Centre is closed, such as the holidays: no sessions show from `from` to `to` (inclusive), and `notice` shows until `to` has passed */
+export type CentreClosure = { from: string; to: string; notice: string };
 export type ContentBlock =
   | ReportContentsBlock | ReportPillarBlock | ReportChapterBlock
   | RichTextBlock | LongFormBlock | LinkListBlock | QuoteBlock | QuoteGridBlock | CalloutBlock | HeroBlock

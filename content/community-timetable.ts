@@ -1,3 +1,4 @@
+import type { CentreClosure } from './types';
 
 /*
  * The Community Centre timetable from Team Screen, the live feed behind the office screens
@@ -38,6 +39,9 @@ const fromDay = (day: number) => new Date(day * 86_400_000).toISOString().slice(
 const weekday = (date: string) => new Date(toDay(date) * 86_400_000).getUTCDay();
 const isDate = (value?: string): value is string => !!value && /^\d{4}-\d{2}-\d{2}$/.test(value);
 const isTime = (value?: string): value is string => !!value && /^\d{2}:\d{2}$/.test(value);
+
+const closureOn = (closures: CentreClosure[] | undefined, date: string) =>
+  closures?.find(closure => isDate(closure.from) && isDate(closure.to) && date >= closure.from && date <= closure.to);
 
 function runsOn(activity: FeedActivity, date: string) {
   if (activity.enabled === false || !isTime(activity.start) || !isTime(activity.end)) return false;
@@ -93,8 +97,8 @@ async function loadActivities(feedUrl: string): Promise<FeedActivity[] | undefin
   }
 }
 
-/* The activities that run on a date, in time order */
-const runningOn = (activities: FeedActivity[], date: string) => activities
+/* The activities that run on a date, in time order; none while the centre is closed */
+const runningOn = (activities: FeedActivity[], date: string, closures?: CentreClosure[]) => closureOn(closures, date) ? [] : activities
   .filter(activity => runsOn(activity, date))
   .sort((a, b) => a.start.localeCompare(b.start) || a.end.localeCompare(b.end) || a.name.localeCompare(b.name));
 
@@ -113,7 +117,7 @@ async function toSession(activity: FeedActivity, date: string, feedUrl: string):
 const notFinished = (date: string, end: string, today: { date: string; time: string }) => date > today.date || (date === today.date && end > today.time);
 
 /** The next `count` sessions (including any running now), grouped by day; undefined if the feed can't be read */
-export async function upcomingSessions(feedUrl: string, count = 3, now = new Date()): Promise<TimetableDay[] | undefined> {
+export async function upcomingSessions(feedUrl: string, count = 3, closures?: CentreClosure[], now = new Date()): Promise<TimetableDay[] | undefined> {
   const activities = await loadActivities(feedUrl);
   if (!activities) return undefined;
 
@@ -121,7 +125,7 @@ export async function upcomingSessions(feedUrl: string, count = 3, now = new Dat
   const found: Array<{ activity: FeedActivity; date: string }> = [];
   for (let offset = 0; offset < lookAheadDays && found.length < count; offset += 1) {
     const date = fromDay(toDay(today.date) + offset);
-    runningOn(activities, date)
+    runningOn(activities, date, closures)
       .filter(activity => notFinished(date, activity.end, today))
       .forEach(activity => { if (found.length < count) found.push({ activity, date }); });
   }
@@ -138,7 +142,8 @@ export async function upcomingSessions(feedUrl: string, count = 3, now = new Dat
 /** past: before today, or today once every session has finished; next: the first day with a session still to come (`today` if that is today) */
 export type DayStatus = 'past' | 'today' | 'next' | 'upcoming';
 export type FortnightDay = { date: string; weekday: string; dayOfMonth: number; month: string; isToday: boolean; status: DayStatus; sessions: TimetableSession[] };
-export type FortnightWeek = { label: string; range: string; days: FortnightDay[] };
+/** `closed`: the notice of a closure that covers the whole working week (Monday to Friday) */
+export type FortnightWeek = { label: string; range: string; days: FortnightDay[]; closed?: string };
 
 const monthName = (date: string, style: 'long' | 'short') => new Date(toDay(date) * 86_400_000).toLocaleDateString('en-GB', { month: style, timeZone: 'UTC' });
 /* "7 to 13 December", or "28 December to 3 January" across months */
@@ -151,14 +156,14 @@ const weekRange = (first: string, last: string) => first.slice(5, 7) === last.sl
  * next week once this week's last session has finished, so people are always led to the next open day.
  * Undefined if the feed can't be read.
  */
-export async function fortnightTimetable(feedUrl: string, now = new Date()): Promise<FortnightWeek[] | undefined> {
+export async function fortnightTimetable(feedUrl: string, closures?: CentreClosure[], now = new Date()): Promise<FortnightWeek[] | undefined> {
   const activities = await loadActivities(feedUrl);
   if (!activities) return undefined;
 
   const today = londonNow(now);
   const thisMonday = toDay(today.date) - ((weekday(today.date) + 6) % 7);
   const datesFrom = (monday: number) => Array.from({ length: 7 }, (_, i) => fromDay(monday + i));
-  const stillToCome = datesFrom(thisMonday).some(date => runningOn(activities, date).some(activity => notFinished(date, activity.end, today)));
+  const stillToCome = datesFrom(thisMonday).some(date => runningOn(activities, date, closures).some(activity => notFinished(date, activity.end, today)));
   const firstMonday = stillToCome ? thisMonday : thisMonday + 7;
   const labels = stillToCome ? ['This week', 'Next week'] : ['Next week', 'The week after'];
 
@@ -166,7 +171,7 @@ export async function fortnightTimetable(feedUrl: string, now = new Date()): Pro
   return Promise.all([firstMonday, firstMonday + 7].map(async (monday, index) => {
     const dates = datesFrom(monday);
     const days = await Promise.all(dates.map(async date => {
-      const running = runningOn(activities, date);
+      const running = runningOn(activities, date, closures);
       if (!running.length) return undefined;
       const open = running.some(activity => notFinished(date, activity.end, today));
       let status: DayStatus = open ? 'upcoming' : 'past';
@@ -177,8 +182,16 @@ export async function fortnightTimetable(feedUrl: string, now = new Date()): Pro
         sessions: await Promise.all(running.map(activity => toSession(activity, date, feedUrl))),
       };
     }));
-    return { label: labels[index], range: weekRange(dates[0], dates[6]), days: days.filter((day): day is FortnightDay => !!day) };
+    const weekClosure = closureOn(closures, dates[0]);
+    const closed = weekClosure && dates.slice(0, 5).every(date => closureOn(closures, date) === weekClosure) ? weekClosure.notice : undefined;
+    return { label: labels[index], range: weekRange(dates[0], dates[6]), days: days.filter((day): day is FortnightDay => !!day), closed };
   }));
 }
+
+/** The notices of closures that haven't ended yet, in London time */
+export const closureNotices = (closures: CentreClosure[] | undefined, now = new Date()) => {
+  const today = londonNow(now).date;
+  return (closures ?? []).filter(closure => isDate(closure.to) && closure.to >= today).map(closure => closure.notice);
+};
 
 export { formatTime, formatTimeRange } from './format-time';

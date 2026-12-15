@@ -23,6 +23,20 @@
     }
   ],
   "$defs": {
+    "centreClosures": {
+      "type": "array",
+      "description": "Dates when the whole Community Centre is closed, such as the holidays. No sessions show from `from` to `to` (inclusive), and `notice` shows until `to` has passed.",
+      "items": {
+        "type": "object",
+        "required": ["from", "to", "notice"],
+        "properties": {
+          "from": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "to": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+          "notice": { "type": "string" }
+        },
+        "additionalProperties": false
+      }
+    },
     "link": {
       "type": "object",
       "required": [
@@ -264,7 +278,8 @@
             "help": { "type": "string", "description": "A line under the timetable. Phone numbers become call links." },
             "printLabel": { "type": "string" },
             "unavailable": { "type": "string", "description": "Shown if the feed can't be read." },
-            "fallbackLink": { "$ref": "#/$defs/link" }
+            "fallbackLink": { "$ref": "#/$defs/link" },
+            "closures": { "$ref": "#/$defs/centreClosures" }
           },
           "additionalProperties": false
         },
@@ -2210,6 +2225,9 @@
                 "feed": {
                   "type": "string",
                   "format": "uri"
+                },
+                "closures": {
+                  "$ref": "#/$defs/centreClosures"
                 },
                 "count": {
                   "type": "integer",

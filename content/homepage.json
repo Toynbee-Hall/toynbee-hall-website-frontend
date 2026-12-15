@@ -53,6 +53,13 @@
         "heading": "Community Centre",
         "feed": "https://team.toynbeehall.org.uk/screen/api/display/community-centre",
         "count": 3,
+        "closures": [
+          {
+            "from": "2026-12-19",
+            "to": "2027-01-03",
+            "notice": "The Community Centre is closed for the holidays from Saturday 19 December to Sunday 3 January. We reopen on Monday 4 January 2027."
+          }
+        ],
         "link": {
           "label": "See the full timetable",
           "href": "/whats-on/#timetable"

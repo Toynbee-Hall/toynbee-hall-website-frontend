@@ -28,7 +28,14 @@
       "fallbackLink": {
         "label": "Download the autumn 2026 timetable (PDF)",
         "href": "/wp-content/uploads/2026/10/Autumn-Timetable-for-Community-Centre-1.pdf"
-      }
+      },
+      "closures": [
+        {
+          "from": "2026-12-19",
+          "to": "2027-01-03",
+          "notice": "The Community Centre is closed for the holidays from Saturday 19 December to Sunday 3 January. We reopen on Monday 4 January 2027."
+        }
+      ]
     },
     {
       "type": "longForm",

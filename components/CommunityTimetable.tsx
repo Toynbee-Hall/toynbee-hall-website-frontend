@@ -1,5 +1,5 @@
 import type { CommunityTimetableBlock } from '../content/types';
-import { fortnightTimetable, type FortnightWeek } from '../content/community-timetable';
+import { closureNotices, fortnightTimetable, type FortnightWeek } from '../content/community-timetable';
 import TimetableWeeks from './TimetableWeeks';
 
 /*
@@ -30,7 +30,8 @@ function introFor(block: CommunityTimetableBlock, weeks: FortnightWeek[] | undef
 }
 
 export default async function CommunityTimetable({ block }: { block: CommunityTimetableBlock }) {
-  const weeks = await fortnightTimetable(block.feed);
+  const weeks = await fortnightTimetable(block.feed, block.closures);
+  const notices = closureNotices(block.closures);
   const headingId = `${block.id ?? 'timetable'}-heading`;
   const intro = introFor(block, weeks);
 
@@ -39,6 +40,7 @@ export default async function CommunityTimetable({ block }: { block: CommunityTi
       <h2 className="bi-heading" id={headingId}>{block.heading}</h2>
       {intro && <p className="bi-lead">{intro}</p>}
     </div>
+    {notices.map(notice => <p className="bi-timetable-notice" role="note" key={notice}>{notice}</p>)}
     {weeks
       ? <TimetableWeeks weeks={weeks} onSite={block.onSiteLocations ?? []} help={block.help} printLabel={block.printLabel ?? 'Print this fortnight'}/>
       : <div className="bi-timetable-unavailable">

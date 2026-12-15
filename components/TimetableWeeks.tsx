@@ -98,7 +98,7 @@ export default function TimetableWeeks({ weeks, onSite, help, printLabel }: { we
               </ul>
             </li>;
           })}</ol>
-        : <p className="bi-timetable-empty">There are no sessions this week.</p>}
+        : <p className="bi-timetable-empty">{w.closed ?? 'There are no sessions this week.'}</p>}
     </div>)}
 
     <div className="bi-timetable-foot">
