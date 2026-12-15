@@ -70,6 +70,8 @@ export type HeroBlock = {
   video?: { src: string; type?: string; sources?: { src: string; type: string }[] };
   /** Pathway cards shown as translucent glass panels over the bottom of the video or photograph, under a visible label (brand blocks only) */
   pathways?: { label: string; items: CardGridBlock['items'] };
+  /** The assistant's question box as a glass panel over the video, above the pathways (brand blocks only) */
+  assistant?: SiteAssistantSettings;
   link?: Link; secondaryLink?: Link;
 };
 export type CardGridBlock = {
@@ -108,8 +110,9 @@ export type NewsletterSignupBlock = {
   list?: string; successMessage?: string; failureMessage?: string;
 };
 /** The "I'm looking for…" assistant, answered by the CustomGPT agent through /api/assistant (components/SiteAssistant.tsx) */
-export type SiteAssistantBlock = {
-  type: 'siteAssistant'; eyebrow?: string; heading: string; intro?: string;
+export type SiteAssistantBlock = { type: 'siteAssistant'; eyebrow?: string; heading: string; intro?: string } & SiteAssistantSettings;
+/** What the assistant says and shows: shared by the `siteAssistant` block and the homepage hero's `assistant` */
+export type SiteAssistantSettings = {
   inputLabel: string; placeholder?: string; submitLabel: string;
   suggestionsLabel?: string; suggestions?: string[];
   assistantName: string; thinkingLabel: string; sourcesLabel: string; restartLabel: string;

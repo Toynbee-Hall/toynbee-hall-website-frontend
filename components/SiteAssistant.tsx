@@ -1,7 +1,7 @@
 'use client';
 
 import { Fragment, useEffect, useRef, useState, type FormEvent, type ReactNode } from 'react';
-import type { SiteAssistantBlock } from '../content/types';
+import type { SiteAssistantSettings } from '../content/types';
 
 type Source = { title: string; href: string };
 type Turn = { role: 'visitor' | 'assistant'; text: string; sources?: Source[] };
@@ -48,8 +48,9 @@ function Answer({ text }: { text: string }) {
  * The `siteAssistant` block: visitors type what they're looking for, or pick a suggestion, and Toynbee Hall's
  * CustomGPT agent answers through /api/assistant (app/api/assistant/route.ts), with links to the pages it used.
  * The conversation continues until the visitor starts again or leaves the page.
+ * Without an `intro` (the homepage hero), it shows just the question box, labelled by its own question.
  */
-export default function SiteAssistant({ block, id, intro }: { block: SiteAssistantBlock; id: string; intro: ReactNode }) {
+export default function SiteAssistant({ block, id, intro, className = '' }: { block: SiteAssistantSettings; id: string; intro?: ReactNode; className?: string }) {
   const [turns, setTurns] = useState<Turn[]>([]);
   const [sessionId, setSessionId] = useState<string>();
   const [sending, setSending] = useState(false);
@@ -90,8 +91,8 @@ export default function SiteAssistant({ block, id, intro }: { block: SiteAssista
   const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); void ask(draft); };
   const restart = () => { setTurns([]); setSessionId(undefined); setFailure(undefined); input.current?.focus(); };
 
-  return <section className="site-assistant" aria-labelledby={id}>
-    <div className="site-assistant-intro">{intro}</div>
+  return <section className={`site-assistant ${className}`.trim()} aria-labelledby={intro ? id : `${id}-question-label`}>
+    {intro && <div className="site-assistant-intro">{intro}</div>}
     <div className="site-assistant-panel">
       {(turns.length > 0 || sending) && <div className="site-assistant-log" ref={log} role="log" aria-live="polite" aria-label="Conversation" tabIndex={0}>
         {turns.map((turn, i) => <div className={`site-assistant-turn site-assistant-${turn.role}`} key={i}>
@@ -112,7 +113,7 @@ export default function SiteAssistant({ block, id, intro }: { block: SiteAssista
         </li>)}</ul>
       </div>}
       <form className="site-assistant-form" onSubmit={onSubmit}>
-        <label htmlFor={`${id}-question`}>{block.inputLabel}</label>
+        <label id={`${id}-question-label`} htmlFor={`${id}-question`}>{block.inputLabel}</label>
         <div className="site-assistant-row">
           <input id={`${id}-question`} ref={input} type="text" value={draft} onChange={event => setDraft(event.target.value)}
             placeholder={block.placeholder} maxLength={600} autoComplete="off" enterKeyHint="send"/>

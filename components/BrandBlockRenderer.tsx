@@ -197,7 +197,8 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
           <Title className={block.headingHidden ? 'bi-visually-hidden' : 'bi-cover-title'}>{block.headingLines.map(line => <span key={line}>{line}</span>)}</Title>
           {block.body && <p>{block.body}</p>}
           {(block.link || block.secondaryLink) && <div className="bi-actions">{block.link && <Button link={block.link}/>}{block.secondaryLink && <TextLink link={block.secondaryLink}/>}</div>}
-          {/* Pathway cards as translucent glass panels over the foot of the video */}
+          {/* The assistant's question box, then the pathway cards, as translucent glass panels over the foot of the video */}
+          {block.assistant && <SiteAssistant block={block.assistant} id="bi-hero-assistant" className="bi-glass-assistant"/>}
           {pathways && <div className="bi-glass-pathways">
             <h2 className="bi-glass-label">{pathways.label}</h2>
             <ul>{pathways.items.map(card => <li key={card.title}>
