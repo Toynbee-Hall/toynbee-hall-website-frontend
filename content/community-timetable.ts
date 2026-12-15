@@ -1,4 +1,5 @@
 import type { CentreClosure } from './types';
+import localTimetable from './community-centre-activities.json';
 
 /*
  * The Community Centre timetable from Team Screen, the live feed behind the office screens
@@ -6,7 +7,8 @@ import type { CentreClosure } from './types';
  * Fetched on the server and cached for five minutes. Times are London times. The dated sessions are worked out once
  * here (start and end dates, weekly, fortnightly or monthly repeats, and cancelled dates) and used by both the homepage
  * "What's on" list (`upcomingSessions`) and the two-week timetable on /whats-on/ (`fortnightTimetable`), so a change in
- * Team Screen shows in both. A session stays listed until it finishes.
+ * Team Screen shows in both. A session stays listed until it finishes. While content/community-centre-activities.json
+ * lists any activities, they are shown instead of the feed's (with the feed's icons); empty it to use Team Screen again.
  */
 
 type FeedActivity = {
@@ -85,8 +87,29 @@ async function iconFor(activity: FeedActivity, feedUrl: string) {
 
 const dayLabel = (date: string) => new Date(toDay(date) * 86_400_000).toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC' });
 
-/** The activities in the feed; undefined if it can't be read */
+/* Stand-in activities kept in content/community-centre-activities.json while Team Screen can't be updated */
+const localActivities = localTimetable.activities as FeedActivity[];
+const sameActivity = (a: string, b: string) => {
+  const [x, y] = [a.toLowerCase(), b.toLowerCase()];
+  return x.startsWith(y) || y.startsWith(x);
+};
+
+/**
+ * The activities to show: the local list when it has any, with icons from the matching Team Screen activity by name,
+ * otherwise the Team Screen feed. Undefined if neither can be read.
+ */
 async function loadActivities(feedUrl: string): Promise<FeedActivity[] | undefined> {
+  const feed = await loadFeed(feedUrl);
+  if (!localActivities.length) return feed;
+  return localActivities.map(activity => {
+    if (activity.icon || activity.iconUrl) return activity;
+    const match = feed?.find(item => sameActivity(item.name, activity.name));
+    return match ? { ...activity, icon: match.icon, iconUrl: match.iconUrl } : activity;
+  });
+}
+
+/** The activities in the Team Screen feed; undefined if it can't be read */
+async function loadFeed(feedUrl: string): Promise<FeedActivity[] | undefined> {
   try {
     const response = await fetch(feedUrl, { next: { revalidate: cacheSeconds }, headers: { accept: 'application/json' } });
     if (!response.ok) return undefined;

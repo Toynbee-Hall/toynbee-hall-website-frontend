@@ -1,0 +1,18 @@
+{
+  "note": "Used in place of the Team Screen feed while Team Screen can't be updated. Same fields as the feed's activities (day: 1 Monday … 6 Saturday; repeat: weekly, fortnightly, monthly or once). Icons come from the matching Team Screen activity by name. Empty the list to go back to the live feed.",
+  "activities": [
+    { "id": "songbirds", "name": "Songbirds", "audience": "Over 50s", "day": 1, "start": "10:30", "end": "12:30", "repeat": "fortnightly", "anchorDate": "2027-01-04" },
+    { "id": "tai-chi", "name": "Tai Chi", "audience": "Over 50s", "day": 1, "start": "11:00", "end": "12:00", "repeat": "fortnightly", "anchorDate": "2026-12-14" },
+    { "id": "bingo", "name": "Bingo with Michael", "audience": "Ages 18+", "day": 1, "start": "12:30", "end": "13:30" },
+    { "id": "seated-exercise", "name": "Seated Exercise", "audience": "Over 50s", "day": 1, "start": "14:00", "end": "14:50" },
+    { "id": "socialising-time", "name": "Socialising Time", "audience": "Ages 18+", "day": 1, "start": "15:00", "end": "16:00" },
+    { "id": "yoga", "name": "Yoga", "audience": "Over 50s", "day": 3, "start": "11:00", "end": "11:45" },
+    { "id": "film-club", "name": "Film Club", "audience": "Ages 18+", "day": 3, "start": "12:00", "end": "14:00" },
+    { "id": "it-support", "name": "IT and Tech Support Drop-in with ELBA", "location": "Meeting Room", "audience": "Over 50s", "day": 3, "start": "12:00", "end": "14:00" },
+    { "id": "painting", "name": "Painting with Husna", "audience": "Over 50s", "day": 3, "start": "14:00", "end": "16:00" },
+    { "id": "ballet", "name": "Ballet (term time only)", "audience": "Over 50s", "day": 4, "start": "10:00", "end": "11:30", "startDate": "2027-01-21" },
+    { "id": "upcycling", "name": "Upcycling & Community Art", "location": "Meeting Room", "audience": "Over 50s", "day": 4, "start": "12:00", "end": "14:00" },
+    { "id": "english-conversation", "name": "English Conversation Club & Shared Reading", "audience": "Ages 18+", "day": 4, "start": "14:00", "end": "16:00", "joining": "To book please call 07943 277 512" },
+    { "id": "community-saunas", "name": "Community Saunas — Hackney", "location": "Hackney", "audience": "Over 50s", "day": 4, "start": "14:30", "end": "16:00", "joining": "To book please call 07943 277 512" }
+  ]
+}
