@@ -1099,13 +1099,16 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi .bi-glass-assistant .site-assistant-restart { border-color: var(--bi-white); }
 .bi .bi-glass-assistant :is(.site-assistant-suggestions button, .site-assistant-restart) { border-radius: 0; }
 .bi .bi-glass-assistant :is(input, button, a):focus-visible { outline-color: var(--bi-white); }
+/* With the assistant in place of the cards, the box sits low over the video, so more of the video shows */
+.bi-home .bi-section-hero:first-child .bi-cover-with-pathways .bi-cover-copy:has(> .bi-glass-assistant:last-child) { padding-bottom: clamp(16px, 3vh, 28px); }
+.bi .bi-glass-assistant:last-child { margin-bottom: 0; }
 /* The suggestions' label sits on the same line as them */
 .bi .bi-glass-assistant .site-assistant-suggestions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
 .bi .bi-glass-assistant .site-assistant-suggestions > p { margin: 0; }
-/* Square corners, as on the site's other forms; the visitor's own questions in navy with white text; the Ask button is liquid glass in brand orange, with deep slate text as on other orange surfaces */
+/* Square corners, as on the site's other forms; the visitor's own questions in light blue with deep slate text; the Ask button is liquid glass in brand orange, with deep slate text as on other orange surfaces */
 .bi .bi-glass-assistant .site-assistant-row { gap: 10px; }
-.bi .bi-glass-assistant .site-assistant-visitor { background: var(--bi-navy); }
-.bi .bi-glass-assistant .site-assistant-visitor :is(p, .site-assistant-who) { color: var(--bi-white); }
+.bi .bi-glass-assistant .site-assistant-visitor { background: var(--bi-light-blue); }
+.bi .bi-glass-assistant .site-assistant-visitor :is(p, .site-assistant-who) { color: var(--deep-slate); }
 .bi .bi-glass-assistant .site-assistant-row input { border-radius: 0; }
 .bi .bi-glass-assistant .site-assistant-send {
   min-width: 88px; border: 1px solid color-mix(in srgb, var(--bi-white) 55%, transparent); border-radius: 0;
