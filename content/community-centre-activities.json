@@ -8,7 +8,7 @@
     { "id": "socialising-time", "name": "Socialising Time", "audience": "Ages 18+", "day": 1, "start": "15:00", "end": "16:00" },
     { "id": "yoga", "name": "Yoga", "audience": "Over 50s", "day": 3, "start": "11:00", "end": "11:45" },
     { "id": "film-club", "name": "Film Club", "audience": "Ages 18+", "day": 3, "start": "12:00", "end": "14:00" },
-    { "id": "it-support", "name": "IT and Tech Support Drop-in with ELBA", "location": "Meeting Room", "audience": "Over 50s", "day": 3, "start": "12:00", "end": "14:00" },
+    { "id": "it-support", "name": "IT and Tech Support Drop-in with ELBA", "location": "Meeting Room", "audience": "Ages 18+", "day": 3, "start": "12:00", "end": "14:00" },
     { "id": "painting", "name": "Painting with Husna", "audience": "Over 50s", "day": 3, "start": "14:00", "end": "16:00" },
     { "id": "ballet", "name": "Ballet (term time only)", "audience": "Over 50s", "day": 4, "start": "10:00", "end": "11:30", "startDate": "2027-01-21" },
     { "id": "upcycling", "name": "Upcycling & Community Art", "location": "Meeting Room", "audience": "Over 50s", "day": 4, "start": "12:00", "end": "14:00" },
