@@ -1091,13 +1091,52 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
   box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bi-white) 55%, transparent), 0 16px 40px color-mix(in srgb, var(--deep-slate) 28%, transparent);
   -webkit-backdrop-filter: blur(20px) saturate(170%); backdrop-filter: blur(20px) saturate(170%);
 }
-.bi .bi-glass-assistant .site-assistant-panel { gap: 12px; }
+.bi .bi-glass-assistant .site-assistant-panel { grid-template-columns: minmax(0, 1fr); gap: 12px; }
 .bi .bi-glass-assistant .site-assistant-form label { color: var(--bi-white); font-size: clamp(20px, 2vw, 26px); font-weight: 400; line-height: 1.2; }
 .bi .bi-glass-assistant .site-assistant-row input { border-color: var(--bi-white); }
 .bi .bi-glass-assistant .site-assistant-log { max-height: min(40vh, 360px); }
 .bi .bi-glass-assistant :is(.site-assistant-footer :is(p, a), .site-assistant-suggestions p) { color: var(--bi-white); }
 .bi .bi-glass-assistant .site-assistant-restart { border-color: var(--bi-white); }
 .bi .bi-glass-assistant :is(input, button, a):focus-visible { outline-color: var(--bi-white); }
+/* The suggestions' label sits on the same line as them */
+.bi .bi-glass-assistant .site-assistant-suggestions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.bi .bi-glass-assistant .site-assistant-suggestions > p { margin: 0; }
+/* Rounded to match the glass; the Ask button is liquid glass in brand orange, with deep slate text as on other orange surfaces */
+.bi .bi-glass-assistant .site-assistant-row { gap: 10px; }
+.bi .bi-glass-assistant .site-assistant-row input { border-radius: 14px; }
+.bi .bi-glass-assistant .site-assistant-send {
+  min-width: 88px; border: 1px solid color-mix(in srgb, var(--bi-white) 55%, transparent); border-radius: 14px;
+  background: linear-gradient(170deg, color-mix(in srgb, var(--bi-white) 38%, transparent), transparent 55%), color-mix(in srgb, var(--bi-orange) 84%, transparent);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bi-white) 70%, transparent), inset 0 -2px 6px color-mix(in srgb, var(--bi-orange) 60%, var(--deep-slate)), 0 8px 24px color-mix(in srgb, var(--bi-orange) 35%, transparent);
+  -webkit-backdrop-filter: blur(16px) saturate(180%); backdrop-filter: blur(16px) saturate(180%);
+  color: var(--deep-slate); transition: background-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+.bi .bi-glass-assistant .site-assistant-send:hover { background-color: var(--bi-orange); box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bi-white) 70%, transparent), 0 10px 28px color-mix(in srgb, var(--bi-orange) 50%, transparent); transform: translateY(-1px); }
+.bi .bi-glass-assistant .site-assistant-send:active { transform: translateY(0); }
+@supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+  .bi .bi-glass-assistant .site-assistant-send { background: var(--bi-orange); }
+}
+@media (prefers-reduced-motion: reduce) { .bi .bi-glass-assistant .site-assistant-send { transition: none; transform: none; } }
+/* Phones: a compact box, so more of the video shows. The question stays on one row with the Ask button, the
+   suggestions scroll sideways in one row (their label kept for screen readers), and the small print is smaller */
+@media (max-width: 600px) {
+  .bi .bi-glass-assistant { box-sizing: border-box; width: 100%; min-width: 0; margin-bottom: 16px; padding: 14px; border-radius: 18px; }
+  .bi .bi-glass-assistant :is(.site-assistant-panel, .site-assistant-suggestions) { min-width: 0; max-width: 100%; }
+  .bi .bi-glass-assistant .site-assistant-panel { gap: 10px; }
+  .bi .bi-glass-assistant .site-assistant-form label { font-size: 19px; }
+  .bi .bi-glass-assistant .site-assistant-row { flex-direction: row; gap: 8px; }
+  .bi .bi-glass-assistant .site-assistant-row input { min-height: 46px; padding: 8px 12px; }
+  .bi .bi-glass-assistant .site-assistant-send { min-width: 0; min-height: 46px; padding: 8px 16px; }
+  .bi .bi-glass-assistant .site-assistant-suggestions > p { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .bi .bi-glass-assistant .site-assistant-suggestions ul { flex-wrap: nowrap; gap: 6px; margin-inline: -14px; padding-inline: 14px; overflow-x: auto; scrollbar-width: none; }
+  .bi .bi-glass-assistant .site-assistant-suggestions ul::-webkit-scrollbar { display: none; }
+  .bi .bi-glass-assistant .site-assistant-suggestions li { flex: none; }
+  .bi .bi-glass-assistant .site-assistant-suggestions button { padding: 6px 14px; font-size: 14px; white-space: nowrap; }
+  .bi .bi-glass-assistant .site-assistant-footer { gap: 8px; }
+  .bi .bi-glass-assistant .site-assistant-footer p { flex-basis: 100%; font-size: 12px; line-height: 1.4; }
+  .bi .bi-glass-assistant .site-assistant-restart { min-height: 44px; padding: 6px 14px; font-size: 14px; }
+  .bi .bi-glass-assistant .site-assistant-log { max-height: 34vh; padding: 14px; }
+}
 /* Without backdrop blur, the panels fall back to a firmer deep slate so the copy stays readable */
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .bi-glass-card, .bi .bi-glass-assistant { background: color-mix(in srgb, var(--deep-slate) 72%, transparent); }
