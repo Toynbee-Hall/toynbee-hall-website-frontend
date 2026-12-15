@@ -1088,15 +1088,18 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 /* The homepage assistant (hero `assistant`, components/AssistantDialog.tsx). At rest, a compact bar of liquid glass, as
    on the pathway cards, low over the video in their place: the white "I'm looking for…" and the question box with an
    orange glass Ask button with white text (the orange deepened to keep it readable, about 4.5:1). Focusing it opens the dialog, in the same
-   glass, which grows out of the bar into the middle of the screen over a dimmed page. Square corners throughout, as on
-   the site's other forms. */
+   glass, which grows out of the bar into the middle of the screen over a dimmed page. Rounded corners, as on the pathway cards. */
 .bi :is(.bi-glass-assistant, .site-assistant-dialog) {
   border: 1px solid color-mix(in srgb, var(--bi-white) 38%, transparent);
   background: linear-gradient(140deg, color-mix(in srgb, var(--bi-white) 24%, transparent), color-mix(in srgb, var(--bi-white) 6%, transparent) 60%), color-mix(in srgb, var(--deep-slate) 34%, transparent);
   box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bi-white) 55%, transparent), 0 16px 40px color-mix(in srgb, var(--deep-slate) 28%, transparent);
   -webkit-backdrop-filter: blur(20px) saturate(170%); backdrop-filter: blur(20px) saturate(170%);
 }
-.bi .bi-glass-assistant { display: block; box-sizing: border-box; width: 100%; max-width: 640px; min-width: 0; padding: clamp(14px, 1.6vw, 20px); }
+.bi .bi-glass-assistant { display: block; box-sizing: border-box; width: 100%; max-width: 640px; min-width: 0; padding: clamp(14px, 1.6vw, 20px) clamp(14px, 1.6vw, 20px) clamp(22px, 2.2vw, 28px); }
+/* Rounded corners, as on the pathway cards */
+.bi :is(.bi-glass-assistant, .site-assistant-dialog) { border-radius: 20px; }
+.bi .site-assistant-dialog .site-assistant-log { border-radius: 14px; }
+.bi .site-assistant-dialog .site-assistant-visitor { border-radius: 14px 14px 4px 14px; }
 /* Without backdrop blur, a firmer deep slate keeps the white copy readable */
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
   .bi :is(.bi-glass-assistant, .site-assistant-dialog) { background: color-mix(in srgb, var(--deep-slate) 80%, transparent); }
@@ -1108,9 +1111,9 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 /* The bar sits where the pathway cards' foot was, a little above the bottom of the video */
 .bi .bi-glass-assistant { margin-bottom: clamp(20px, 4vh, 40px); }
 .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-row { flex-direction: row; gap: 8px; }
-.bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-row input { min-width: 0; border-color: var(--bi-white); border-radius: 0; }
+.bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-row input { min-width: 0; border-color: var(--bi-white); border-radius: 14px; }
 .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-send {
-  min-width: 80px; padding-inline: 18px; border: 1px solid color-mix(in srgb, var(--bi-white) 55%, transparent); border-radius: 0;
+  min-width: 80px; padding-inline: 18px; border: 1px solid color-mix(in srgb, var(--bi-white) 55%, transparent); border-radius: 14px;
   background: linear-gradient(170deg, color-mix(in srgb, var(--bi-white) 18%, transparent), transparent 50%), color-mix(in srgb, color-mix(in srgb, var(--bi-orange) 80%, black) 92%, transparent);
   box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bi-white) 60%, transparent), inset 0 -2px 6px color-mix(in srgb, var(--bi-orange) 60%, var(--deep-slate)), 0 8px 24px color-mix(in srgb, var(--bi-orange) 35%, transparent);
   color: var(--bi-white); font-weight: 500; text-shadow: 0 1px 2px color-mix(in srgb, var(--deep-slate) 45%, transparent); transition: background-color .2s ease, box-shadow .2s ease;
@@ -1128,7 +1131,7 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 }
 .bi .site-assistant-dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .bi .site-assistant-dialog-head h2 { margin: 0; color: var(--bi-white); font-size: clamp(22px, 2.2vw, 28px); font-weight: 500; line-height: 1.2; }
-.bi .site-assistant-close { display: grid; flex: none; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--bi-white); border-radius: 0; background: color-mix(in srgb, var(--bi-white) 14%, transparent); color: var(--bi-white); cursor: pointer; }
+.bi .site-assistant-close { display: grid; flex: none; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--bi-white); border-radius: 50%; background: color-mix(in srgb, var(--bi-white) 14%, transparent); color: var(--bi-white); cursor: pointer; }
 .bi .site-assistant-close:hover { background: var(--bi-white); color: var(--bi-navy); }
 .bi .site-assistant-dialog .site-assistant-panel { display: flex; flex: 1 1 auto; flex-direction: column; gap: 12px; min-height: 0; }
 .bi .site-assistant-dialog .site-assistant-log { flex: 1 1 auto; align-content: start; min-height: 120px; max-height: none; padding: 16px; border-color: var(--bi-cell-line); }
@@ -1140,7 +1143,7 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi .site-assistant-dialog .site-assistant-footer :is(p, a) { color: var(--bi-white); }
 .bi .site-assistant-dialog .site-assistant-footer p { font-size: 13px; line-height: 1.45; }
 .bi .site-assistant-dialog .site-assistant-restart { border-color: var(--bi-white); }
-.bi .site-assistant-dialog :is(.site-assistant-suggestions button, .site-assistant-restart) { border-radius: 0; }
+.bi .site-assistant-dialog :is(.site-assistant-suggestions button, .site-assistant-restart) { border-radius: 22px; }
 .bi .site-assistant-dialog .site-assistant-visitor { background: var(--bi-light-blue); }
 .bi .site-assistant-dialog .site-assistant-visitor :is(p, .site-assistant-who) { color: var(--deep-slate); }
 .bi :is(.site-assistant-bar, .site-assistant-dialog) :is(input, button, a):focus-visible { outline: 3px solid var(--bi-white); outline-offset: 2px; }
@@ -1151,7 +1154,7 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 /* Phones: a smaller bar, and an open dialog that fills the screen inside the page margins once there is a conversation,
    with the question box at the foot */
 @media (max-width: 600px) {
-  .bi .bi-glass-assistant { padding: 12px; }
+  .bi .bi-glass-assistant { padding: 12px 12px 18px; border-radius: 18px; }
   .bi .site-assistant-bar .site-assistant-form label { font-size: 18px; }
   .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-row input { min-height: 46px; padding: 8px 12px; }
   .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-send { min-width: 0; min-height: 46px; padding: 8px 16px; }
