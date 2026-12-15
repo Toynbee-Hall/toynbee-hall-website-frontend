@@ -43,6 +43,8 @@
   hyphens: none;
   text-align: left;
 }
+/* Phones: the site's narrow side space (--mobile-gutter in app/styles.css) */
+@media (max-width: 700px) { .bi { --bi-gutter: var(--mobile-gutter, 15px); } }
 /* Base element rules use :where() so they carry no specificity and component classes always win */
 :where(.bi) *, :where(.bi) *::before, :where(.bi) *::after { box-sizing: border-box; }
 :where(.bi) :where(h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote, fieldset) { margin: 0; }

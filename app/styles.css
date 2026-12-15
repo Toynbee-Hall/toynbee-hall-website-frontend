@@ -1,6 +1,8 @@
 /* Outfit is stored in the site (app/brand-font.ts) and set on <html> as --bi-font */
 
 :root {
+  /* Space at each side of the page on phones (700px and narrower) */
+  --mobile-gutter: 15px;
   --orange: #f16e00;
   --deep-slate: #1f2933;
   --grey: #636466;
@@ -431,11 +433,11 @@ html:has(.header-bar-sticky) { --header-offset: 72px; scroll-padding-top: 96px; 
     min-height: 490px;
     align-items: end;
   }
-  .hero-full-bleed .hero-copy { width: calc(100% - 40px); padding: 210px 0 42px; }
-  .banner-options { width: calc(100% - 40px); padding-top: 32px; }
+  .hero-full-bleed .hero-copy { width: calc(100% - 2 * var(--mobile-gutter)); padding: 210px 0 42px; }
+  .banner-options { width: calc(100% - 2 * var(--mobile-gutter)); padding-top: 32px; }
   .banner-layout { grid-template-columns: minmax(0, 1fr); min-height: 0; }
   .page-hero .page-hero-inner { min-height: 0; }
-  .page-hero-watermark .banner-layout-copy { padding-inline: 20px; }
+  .page-hero-watermark .banner-layout-copy { padding-inline: var(--mobile-gutter); }
   .banner-layout-watermark .banner-layout-media { height: clamp(170px, 50vw, 275px); }
   .banner-layout-watermark .banner-layout-copy::before { right: -110px; bottom: -130px; }
   .split-banner-image-left .banner-layout-media { order: 0; }
@@ -986,7 +988,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .event-header-inner { gap: 26px; }
   .event-layout, .resource-layout { padding-top: 38px; padding-bottom: 56px; }
   .hero-no-image { min-height: 0; }
-  .hero-no-image .hero-copy { width: 100%; padding: 56px 20px; }
+  .hero-no-image .hero-copy { width: 100%; padding: 56px var(--mobile-gutter); }
   .hero-secondary-link { margin-left: 0; }
   .listing-content { padding-top: 36px; padding-bottom: 58px; }
   .listing-grid, .contact-routes ul, .related-content > ul { grid-template-columns: 1fr; }
@@ -1064,13 +1066,13 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 }
 
 @media (max-width: 700px) {
-  .wrap { width: calc(100% - 40px); }
+  .wrap { width: calc(100% - 2 * var(--mobile-gutter)); }
   .brand-logo { width: 72px; }
   .hero { min-height: 575px; }
   .hero-image { inset: 0; }
   .hero-image img { object-position: center; }
   .hero-image::after { background: linear-gradient(0deg, var(--white) 0%, #ffffffed 38%, #ffffff00 85%); }
-  .hero-copy { width: auto; padding: 280px 20px 80px; }
+  .hero-copy { width: auto; padding: 280px var(--mobile-gutter) 80px; }
   .hero .hero-heading { font-size: 46px; }
   .hero-copy > p:not(.eyebrow) { max-width: 390px; font-size: 17px; }
   .intro { padding-top: 64px; padding-bottom: 72px; }
@@ -1102,12 +1104,12 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .venue.venue-editorial .venue-figure, .venue.venue-editorial.venue-image-right .venue-figure { --cut-rx: 85%; --cut-ry: 34%; --cut-depth: 13%; --cut-x: 50%; --cut-y: calc(100% - var(--cut-depth) + var(--cut-ry)); --star-x: 50%; --star-y: calc(100% - var(--cut-depth) * .5); --cut-stroke: 8px; }
   .venue-editorial .venue-figure::after { width: 22px; }
   .venue.venue-editorial, .venue.venue-editorial:not(.venue-image-right) { grid-template-columns: 1fr; }
-  main > .venue-editorial:not(.venue-image-right) .venue-copy { padding-inline: 20px; }
+  main > .venue-editorial:not(.venue-image-right) .venue-copy { padding-inline: var(--mobile-gutter); }
   .logo-grid { padding-top: 56px; padding-bottom: 64px; }
   .logo-grid ul { grid-template-columns: repeat(2, 1fr); gap: 9px; }
   .logo-grid img { height: 56px; }
-  .venue-copy { padding: 48px 24px; }
-  main > .venue-editorial.venue-image-right .venue-copy { padding-inline-start: 20px; }
+  .venue-copy { padding: 48px var(--mobile-gutter); }
+  main > .venue-editorial.venue-image-right .venue-copy { padding-inline-start: var(--mobile-gutter); }
   .venue-copy h2 { font-size: 36px; }
   .newsletter { padding: 58px 0; }
   .newsletter-inner { grid-template-columns: 1fr; gap: 24px; }
@@ -1136,7 +1138,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   .inventory-index { position: static; }
   .inventory-index .wrap { display: grid; grid-template-columns: 1fr; }
   .inventory-index a { min-height: 46px; border-bottom: 1px solid var(--border); }
-  .inventory-group, .inventory-group:nth-of-type(even) { width: 100%; max-width: none; padding: 58px 20px; scroll-margin-top: 16px; }
+  .inventory-group, .inventory-group:nth-of-type(even) { width: 100%; max-width: none; padding: 58px var(--mobile-gutter); scroll-margin-top: 16px; }
   .inventory-block-grid { grid-template-columns: minmax(0, 1fr); }
   .inventory-foundation { padding: 58px 0; }
   .inventory-foundation-grid { grid-template-columns: 1fr; gap: 18px; }
