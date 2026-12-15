@@ -24,7 +24,7 @@ function travel(dialog: HTMLElement, from: DOMRect, closing: boolean) {
  * bar and keeps the conversation for next time; Start again clears it.
  */
 export default function AssistantDialog({ block, id, className, suggestions, onUnavailable }: {
-  block: SiteAssistantSettings; id: string; className: string; suggestions: Suggestion[]; onUnavailable: () => void;
+  block: SiteAssistantSettings; id: string; className: string; suggestions?: Suggestion[]; onUnavailable: () => void;
 }) {
   const assistant = useAssistant(block, onUnavailable);
   const { draft, setDraft, input, ask } = assistant;

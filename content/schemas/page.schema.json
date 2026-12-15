@@ -453,8 +453,17 @@
                 },
                 "suggestions": {
                   "type": "array",
+                  "description": "Suggestions shown in the dialog. Each is asked as written, or shown as `label` and asked as `question`. Without them, the pathway card titles are used.",
                   "items": {
-                    "type": "string"
+                    "oneOf": [
+                      { "type": "string" },
+                      {
+                        "type": "object",
+                        "required": ["label", "question"],
+                        "properties": { "label": { "type": "string" }, "question": { "type": "string" } },
+                        "additionalProperties": false
+                      }
+                    ]
                   }
                 },
                 "assistantName": {

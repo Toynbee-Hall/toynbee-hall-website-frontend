@@ -114,7 +114,8 @@ export type SiteAssistantBlock = { type: 'siteAssistant'; eyebrow?: string; head
 /** What the assistant says and shows: shared by the `siteAssistant` block and the homepage hero's `assistant` */
 export type SiteAssistantSettings = {
   inputLabel: string; placeholder?: string; submitLabel: string;
-  suggestionsLabel?: string; suggestions?: string[];
+  /** Each suggestion is shown and asked as the same text, or shown as `label` and asked as `question`. Without them, the homepage hero uses its pathway card titles */
+  suggestionsLabel?: string; suggestions?: (string | { label: string; question: string })[];
   assistantName: string; thinkingLabel: string; sourcesLabel: string; restartLabel: string;
   failureMessage: string; disclaimer?: { text: string; link?: Link };
   /** The accessible name of the homepage dialog's close button (default "Close") */

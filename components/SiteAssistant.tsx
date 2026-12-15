@@ -100,7 +100,7 @@ export function AssistantPanel({ block, id, assistant, suggestions, labelledBy }
   block: SiteAssistantSettings; id: string; assistant: Assistant; suggestions?: Suggestion[]; labelledBy?: string;
 }) {
   const { turns, sending, failure, draft, setDraft, input, ask, restart } = assistant;
-  const chips = suggestions ?? block.suggestions?.map(text => ({ label: text, question: text }));
+  const chips = suggestions ?? block.suggestions?.map(item => typeof item === 'string' ? { label: item, question: item } : item);
   const log = useRef<HTMLDivElement>(null);
   useEffect(() => { log.current?.scrollTo({ top: log.current.scrollHeight, behavior: 'smooth' }); }, [turns, sending]);
   const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); void ask(draft); };

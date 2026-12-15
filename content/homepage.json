@@ -19,6 +19,12 @@
         "placeholder": "e.g. free debt advice",
         "submitLabel": "Ask",
         "closeLabel": "Close",
+        "suggestions": [
+          { "label": "Advice", "question": "I’m looking for advice" },
+          { "label": "Community activities", "question": "I’m looking for community activities" },
+          "I want to donate",
+          { "label": "Venue hire", "question": "I’m looking for venue hire" }
+        ],
         "suggestionsLabel": "Or choose one:",
         "assistantName": "Toynbee Hall assistant",
         "thinkingLabel": "Thinking…",

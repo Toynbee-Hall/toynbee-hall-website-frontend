@@ -11,7 +11,7 @@ import type { Suggestion } from './SiteAssistant';
  * of the site without the CustomGPT key, keep them. Then the question box takes their place, with the card titles
  * as its suggestions. If an answer then fails, the cards come back under the error message.
  */
-export default function HeroAssistant({ settings, suggestions, children }: { settings: SiteAssistantSettings; suggestions: Suggestion[]; children: ReactNode }) {
+export default function HeroAssistant({ settings, suggestions, children }: { settings: SiteAssistantSettings; suggestions?: Suggestion[]; children: ReactNode }) {
   const [available, setAvailable] = useState(false);
   const [failed, setFailed] = useState(false);
 

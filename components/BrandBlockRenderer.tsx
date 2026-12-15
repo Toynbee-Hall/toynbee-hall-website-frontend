@@ -211,7 +211,7 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
           {(block.link || block.secondaryLink) && <div className="bi-actions">{block.link && <Button link={block.link}/>}{block.secondaryLink && <TextLink link={block.secondaryLink}/>}</div>}
           {/* The assistant's question box, or the pathway cards as its fallback, as translucent glass panels over the foot of the video */}
           {block.assistant ? <HeroAssistant settings={block.assistant}
-            suggestions={(pathways?.items ?? []).map(card => ({ label: card.title, question: `I’m looking for ${card.title.toLowerCase()}` }))}>{pathwayCards}</HeroAssistant> : pathwayCards}
+            suggestions={block.assistant.suggestions ? undefined : (pathways?.items ?? []).map(card => ({ label: card.title, question: `I’m looking for ${card.title.toLowerCase()}` }))}>{pathwayCards}</HeroAssistant> : pathwayCards}
         </div>
         {block.image && (block.video ? <HeroVideo video={block.video} image={block.image}/> : <Figure image={block.image} className="bi-cover-media"/>)}
       </section>;
