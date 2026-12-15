@@ -15,9 +15,10 @@
         "sources": [{ "src": "/video/home/toynbee-hall-hero-2026.webm", "type": "video/webm; codecs=\"av01.0.05M.10\"" }]
       },
       "assistant": {
-        "inputLabel": "What are you looking for?",
-        "placeholder": "I’m looking for…",
+        "inputLabel": "I’m looking for…",
+        "placeholder": "e.g. free debt advice",
         "submitLabel": "Ask",
+        "closeLabel": "Close",
         "suggestionsLabel": "Or choose one:",
         "assistantName": "Toynbee Hall assistant",
         "thinkingLabel": "Thinking…",

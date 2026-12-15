@@ -428,7 +428,7 @@
             },
             "assistant": {
               "type": "object",
-              "description": "The assistant’s question box as a glass panel over the hero video, above the pathways (brand blocks only).",
+              "description": "The assistant over the hero video in place of the pathways: a compact bar that opens as a dialog (brand blocks only).",
               "required": [
                 "inputLabel",
                 "submitLabel",
@@ -468,6 +468,10 @@
                 },
                 "restartLabel": {
                   "type": "string"
+                },
+                "closeLabel": {
+                  "type": "string",
+                  "description": "The accessible name of the homepage dialog’s close button (default “Close”)."
                 },
                 "failureMessage": {
                   "type": "string"
@@ -994,6 +998,10 @@
             },
             "restartLabel": {
               "type": "string"
+            },
+            "closeLabel": {
+              "type": "string",
+              "description": "The accessible name of the homepage dialog’s close button (default “Close”)."
             },
             "failureMessage": {
               "type": "string"

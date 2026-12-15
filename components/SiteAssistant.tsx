@@ -46,26 +46,14 @@ function Answer({ text }: { text: string }) {
   })}</>;
 }
 
-/*
- * The `siteAssistant` block: visitors type what they're looking for, or pick a suggestion, and Toynbee Hall's
- * CustomGPT agent answers through /api/assistant (app/api/assistant/route.ts), with links to the pages it used.
- * The conversation continues until the visitor starts again or leaves the page.
- * Without an `intro` (the homepage hero), it shows just the question box, labelled by its own question.
- * `suggestions` replaces the block's own; `onUnavailable` is told when an answer fails for a reason other than the visitor's.
- */
-export default function SiteAssistant({ block, id, intro, className = '', suggestions, onUnavailable }: {
-  block: SiteAssistantSettings; id: string; intro?: ReactNode; className?: string; suggestions?: Suggestion[]; onUnavailable?: () => void;
-}) {
-  const chips = suggestions ?? block.suggestions?.map(text => ({ label: text, question: text }));
+/** The conversation and how to ask: shared by the `siteAssistant` block and the homepage hero's dialog (components/AssistantDialog.tsx) */
+export function useAssistant(block: SiteAssistantSettings, onUnavailable?: () => void) {
   const [turns, setTurns] = useState<Turn[]>([]);
   const [sessionId, setSessionId] = useState<string>();
   const [sending, setSending] = useState(false);
   const [failure, setFailure] = useState<string>();
   const [draft, setDraft] = useState('');
-  const log = useRef<HTMLDivElement>(null);
   const input = useRef<HTMLInputElement>(null);
-
-  useEffect(() => { log.current?.scrollTo({ top: log.current.scrollHeight, behavior: 'smooth' }); }, [turns, sending]);
 
   const ask = async (question: string) => {
     const message = question.trim();
@@ -98,43 +86,68 @@ export default function SiteAssistant({ block, id, intro, className = '', sugges
       input.current?.focus();
     }
   };
-
-  const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); void ask(draft); };
   const restart = () => { setTurns([]); setSessionId(undefined); setFailure(undefined); input.current?.focus(); };
 
-  return <section className={`site-assistant ${className}`.trim()} aria-labelledby={intro ? id : `${id}-question-label`}>
-    {intro && <div className="site-assistant-intro">{intro}</div>}
-    <div className="site-assistant-panel">
-      {(turns.length > 0 || sending) && <div className="site-assistant-log" ref={log} role="log" aria-live="polite" aria-label="Conversation" tabIndex={0}>
-        {turns.map((turn, i) => <div className={`site-assistant-turn site-assistant-${turn.role}`} key={i}>
-          <p className="site-assistant-who">{turn.role === 'visitor' ? 'You' : block.assistantName}</p>
-          {turn.role === 'visitor' ? <p>{turn.text}</p> : <Answer text={turn.text}/>}
-          {turn.sources && turn.sources.length > 0 && <div className="site-assistant-sources">
-            <p>{block.sourcesLabel}</p>
-            <ul>{turn.sources.map(source => <li key={source.href}><a href={source.href}>{source.title}</a></li>)}</ul>
-          </div>}
-        </div>)}
-        {sending && <p className="site-assistant-thinking" role="status">{block.thinkingLabel}</p>}
-      </div>}
-      {failure && <div className="site-assistant-error" role="alert"><p>{failure}</p></div>}
-      <form className="site-assistant-form" onSubmit={onSubmit}>
-        <label id={`${id}-question-label`} htmlFor={`${id}-question`}>{block.inputLabel}</label>
-        <div className="site-assistant-row">
-          <input id={`${id}-question`} ref={input} type="text" value={draft} onChange={event => setDraft(event.target.value)}
-            placeholder={block.placeholder} maxLength={600} autoComplete="off" enterKeyHint="send"/>
-          <button className="site-assistant-send" type="submit" aria-disabled={sending || undefined}>{sending ? block.thinkingLabel : block.submitLabel}</button>
-        </div>
-      </form>
-      {turns.length === 0 && chips && chips.length > 0 && <div className="site-assistant-suggestions">
-        <p id={`${id}-suggestions`}>{block.suggestionsLabel}</p>
-        <ul aria-labelledby={`${id}-suggestions`}>{chips.map(chip => <li key={chip.label}>
-          <button type="button" onClick={() => void ask(chip.question)} disabled={sending}>{chip.label}</button>
-        </li>)}</ul>
-      </div>}
-      <div className="site-assistant-footer">
-        {block.disclaimer && <p>{block.disclaimer.text}{block.disclaimer.link && <> <a href={block.disclaimer.link.href}>{block.disclaimer.link.label}</a></>}</p>}
-        {turns.length > 0 && <button type="button" className="site-assistant-restart" onClick={restart}>{block.restartLabel}</button>}
+  return { turns, sending, failure, draft, setDraft, input, ask, restart };
+}
+export type Assistant = ReturnType<typeof useAssistant>;
+
+/*
+ * The conversation, any error, the question box, the suggestions (until the first question) and the small print.
+ * `labelledBy` names an element elsewhere (the dialog's title) that labels the question box instead of its own label.
+ */
+export function AssistantPanel({ block, id, assistant, suggestions, labelledBy }: {
+  block: SiteAssistantSettings; id: string; assistant: Assistant; suggestions?: Suggestion[]; labelledBy?: string;
+}) {
+  const { turns, sending, failure, draft, setDraft, input, ask, restart } = assistant;
+  const chips = suggestions ?? block.suggestions?.map(text => ({ label: text, question: text }));
+  const log = useRef<HTMLDivElement>(null);
+  useEffect(() => { log.current?.scrollTo({ top: log.current.scrollHeight, behavior: 'smooth' }); }, [turns, sending]);
+  const onSubmit = (event: FormEvent<HTMLFormElement>) => { event.preventDefault(); void ask(draft); };
+
+  return <div className="site-assistant-panel">
+    {(turns.length > 0 || sending) && <div className="site-assistant-log" ref={log} role="log" aria-live="polite" aria-label="Conversation" tabIndex={0}>
+      {turns.map((turn, i) => <div className={`site-assistant-turn site-assistant-${turn.role}`} key={i}>
+        <p className="site-assistant-who">{turn.role === 'visitor' ? 'You' : block.assistantName}</p>
+        {turn.role === 'visitor' ? <p>{turn.text}</p> : <Answer text={turn.text}/>}
+        {turn.sources && turn.sources.length > 0 && <div className="site-assistant-sources">
+          <p>{block.sourcesLabel}</p>
+          <ul>{turn.sources.map(source => <li key={source.href}><a href={source.href}>{source.title}</a></li>)}</ul>
+        </div>}
+      </div>)}
+      {sending && <p className="site-assistant-thinking" role="status">{block.thinkingLabel}</p>}
+    </div>}
+    {failure && <div className="site-assistant-error" role="alert"><p>{failure}</p></div>}
+    <form className="site-assistant-form" onSubmit={onSubmit}>
+      {!labelledBy && <label id={`${id}-question-label`} htmlFor={`${id}-question`}>{block.inputLabel}</label>}
+      <div className="site-assistant-row">
+        <input id={`${id}-question`} ref={input} type="text" value={draft} onChange={event => setDraft(event.target.value)} aria-labelledby={labelledBy}
+          placeholder={block.placeholder} maxLength={600} autoComplete="off" enterKeyHint="send"/>
+        <button className="site-assistant-send" type="submit" aria-disabled={sending || undefined}>{sending ? block.thinkingLabel : block.submitLabel}</button>
       </div>
+    </form>
+    {turns.length === 0 && chips && chips.length > 0 && <div className="site-assistant-suggestions">
+      <p id={`${id}-suggestions`}>{block.suggestionsLabel}</p>
+      <ul aria-labelledby={`${id}-suggestions`}>{chips.map(chip => <li key={chip.label}>
+        <button type="button" onClick={() => void ask(chip.question)} disabled={sending}>{chip.label}</button>
+      </li>)}</ul>
+    </div>}
+    <div className="site-assistant-footer">
+      {block.disclaimer && <p>{block.disclaimer.text}{block.disclaimer.link && <> <a href={block.disclaimer.link.href}>{block.disclaimer.link.label}</a></>}</p>}
+      {turns.length > 0 && <button type="button" className="site-assistant-restart" onClick={restart}>{block.restartLabel}</button>}
     </div>
+  </div>;
+}
+
+/*
+ * The `siteAssistant` block: visitors type what they're looking for, or pick a suggestion, and Toynbee Hall's
+ * CustomGPT agent answers through /api/assistant (app/api/assistant/route.ts), with links to the pages it used.
+ * The conversation continues until the visitor starts again or leaves the page.
+ */
+export default function SiteAssistant({ block, id, intro }: { block: SiteAssistantSettings; id: string; intro: ReactNode }) {
+  const assistant = useAssistant(block);
+  return <section className="site-assistant" aria-labelledby={id}>
+    <div className="site-assistant-intro">{intro}</div>
+    <AssistantPanel block={block} id={id} assistant={assistant}/>
   </section>;
 }

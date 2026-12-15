@@ -2,7 +2,8 @@
 
 import { useEffect, useState, type ReactNode } from 'react';
 import type { SiteAssistantSettings } from '../content/types';
-import SiteAssistant, { type Suggestion } from './SiteAssistant';
+import AssistantDialog from './AssistantDialog';
+import type { Suggestion } from './SiteAssistant';
 
 /*
  * The homepage hero's assistant, with its pathway cards (`children`, rendered on the server) as the fallback.
@@ -25,7 +26,7 @@ export default function HeroAssistant({ settings, suggestions, children }: { set
 
   if (!available) return <>{children}</>;
   return <>
-    <SiteAssistant block={settings} id="bi-hero-assistant" className="bi-glass-assistant" suggestions={suggestions} onUnavailable={() => setFailed(true)}/>
+    <AssistantDialog block={settings} id="bi-hero-assistant" className="bi-glass-assistant" suggestions={suggestions} onUnavailable={() => setFailed(true)}/>
     {failed && children}
   </>;
 }

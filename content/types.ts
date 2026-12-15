@@ -117,6 +117,8 @@ export type SiteAssistantSettings = {
   suggestionsLabel?: string; suggestions?: string[];
   assistantName: string; thinkingLabel: string; sourcesLabel: string; restartLabel: string;
   failureMessage: string; disclaimer?: { text: string; link?: Link };
+  /** The accessible name of the homepage dialog's close button (default "Close") */
+  closeLabel?: string;
 };
 /** A drop-down choice: shown and sent as the same text, or shown as `label` and sent as `value` */
 export type FieldOption = string | { label: string; value: string };

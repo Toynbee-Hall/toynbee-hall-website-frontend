@@ -1085,53 +1085,73 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi-glass-text { grid-column: 1 / -1; color: color-mix(in srgb, var(--bi-white) 88%, transparent); font-size: 15px; line-height: 1.45; }
 .bi-glass-arrow { grid-row: 1; grid-column: 3; font-size: 20px; line-height: 1; transition: translate .2s ease; }
 .bi-glass-card:hover .bi-glass-arrow { translate: 4px 0; }
-/* The assistant's question box (hero `assistant`), over the foot of the video in place of the pathway cards: a solid white
-   brand panel with an orange top rule, a navy question, square corners as on the site's other forms, and an orange Ask
-   button with deep slate text, as on other orange surfaces. Visitors' own questions are light blue; the answers keep
-   their orange rule */
+/* The homepage assistant (hero `assistant`, components/AssistantDialog.tsx). At rest, a compact white bar low over the
+   video in place of the pathway cards: an orange top rule, the navy "I'm looking for…", and the question box with an
+   orange Ask button (deep slate text, as on other orange surfaces). Focusing it opens the dialog, which grows out of the
+   bar into the middle of the screen over a dimmed page. Square corners throughout, as on the site's other forms. */
 .bi .bi-glass-assistant {
-  display: block; max-width: 760px; margin-bottom: clamp(20px, 4vh, 40px); padding: clamp(16px, 2vw, 24px);
+  display: block; box-sizing: border-box; width: 100%; max-width: 640px; min-width: 0; padding: clamp(14px, 1.6vw, 20px);
   border-top: 4px solid var(--bi-orange); background: var(--bi-white);
   box-shadow: 0 16px 40px color-mix(in srgb, var(--deep-slate) 30%, transparent);
 }
-.bi .bi-glass-assistant .site-assistant-panel { grid-template-columns: minmax(0, 1fr); gap: 12px; }
-.bi .bi-glass-assistant .site-assistant-form label { color: var(--bi-navy); font-size: clamp(20px, 2vw, 24px); font-weight: 500; line-height: 1.2; }
-.bi .bi-glass-assistant .site-assistant-log { max-height: min(40vh, 360px); padding: 16px; border-color: var(--bi-cell-line); }
-.bi .bi-glass-assistant .site-assistant-suggestions p { color: var(--bi-grey); }
-.bi .bi-glass-assistant .site-assistant-footer p { color: var(--bi-grey); }
-.bi .bi-glass-assistant :is(.site-assistant-suggestions button, .site-assistant-restart) { border-radius: 0; }
-/* With the assistant in place of the cards, the box sits low over the video, so more of the video shows */
-.bi-home .bi-section-hero:first-child .bi-cover-with-pathways .bi-cover-copy:has(> .bi-glass-assistant:last-child) { padding-bottom: clamp(16px, 3vh, 28px); }
-.bi .bi-glass-assistant:last-child { margin-bottom: 0; }
-/* The suggestions' label sits on the same line as them */
-.bi .bi-glass-assistant .site-assistant-suggestions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
-.bi .bi-glass-assistant .site-assistant-suggestions > p { margin: 0; }
-.bi .bi-glass-assistant .site-assistant-row { gap: 10px; }
-.bi .bi-glass-assistant .site-assistant-visitor { background: var(--bi-light-blue); }
-.bi .bi-glass-assistant .site-assistant-visitor :is(p, .site-assistant-who) { color: var(--deep-slate); }
-.bi .bi-glass-assistant .site-assistant-row input { border-radius: 0; }
-.bi .bi-glass-assistant .site-assistant-send { min-width: 88px; border-radius: 0; background: var(--bi-orange); color: var(--deep-slate); transition: background-color .2s ease; }
-.bi .bi-glass-assistant .site-assistant-send:hover { background: color-mix(in srgb, var(--bi-orange) 80%, var(--bi-white)); }
-@media (prefers-reduced-motion: reduce) { .bi .bi-glass-assistant .site-assistant-send { transition: none; } }
-/* Phones: a compact box, so more of the video shows. The question stays on one row with the Ask button, the
-   suggestions scroll sideways in one row (their label kept for screen readers), and the small print is smaller */
+.bi .bi-glass-assistant.is-open { visibility: hidden; }
+.bi-cover-copy:has(.site-assistant-bar.is-open) { z-index: 40; }
+.bi .site-assistant-bar .site-assistant-form { gap: 8px; }
+.bi .site-assistant-bar .site-assistant-form label { color: var(--bi-navy); font-size: clamp(19px, 1.8vw, 22px); font-weight: 500; line-height: 1.2; }
+/* With the assistant in place of the cards, the bar sits low over the video, so more of the video shows */
+.bi-home .bi-section-hero:first-child .bi-cover-with-pathways .bi-cover-copy:has(> .bi-glass-assistant):not(:has(> .bi-glass-pathways)) { padding-bottom: clamp(16px, 3vh, 28px); }
+.bi .bi-glass-assistant ~ .bi-glass-pathways { margin-top: clamp(20px, 4vh, 40px); }
+.bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-row { flex-direction: row; gap: 8px; }
+.bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-row input { min-width: 0; border-color: var(--bi-grey); border-radius: 0; }
+.bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-send { min-width: 80px; padding-inline: 18px; border-radius: 0; background: var(--bi-orange); color: var(--deep-slate); transition: background-color .2s ease; }
+.bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-send:hover { background: color-mix(in srgb, var(--bi-orange) 80%, var(--bi-white)); }
+
+/* The open dialog: over a dimmed page, centred in the visible screen (above a phone's keyboard), with the conversation
+   scrolling and the question box at the foot */
+.bi .site-assistant-modal { position: fixed; z-index: 40; inset: 0; }
+.bi .site-assistant-backdrop { position: absolute; inset: 0; background: color-mix(in srgb, var(--deep-slate) 62%, transparent); animation: bi-assistant-fade .28s ease both; }
+.bi .site-assistant-viewport { position: absolute; inset: 0 0 auto; display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); place-items: center; box-sizing: border-box; height: 100dvh; padding: clamp(var(--mobile-gutter, 15px), 4vh, 48px) var(--bi-gutter); pointer-events: none; }
+.bi .site-assistant-dialog {
+  display: flex; flex-direction: column; gap: 14px; box-sizing: border-box; width: min(720px, 100%); max-height: min(100%, 780px);
+  padding: clamp(16px, 2vw, 24px); border-top: 4px solid var(--bi-orange); background: var(--bi-white);
+  box-shadow: 0 24px 64px color-mix(in srgb, var(--deep-slate) 40%, transparent); pointer-events: auto; transform-origin: top left;
+}
+.bi .site-assistant-dialog-head { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.bi .site-assistant-dialog-head h2 { margin: 0; color: var(--bi-navy); font-size: clamp(22px, 2.2vw, 28px); font-weight: 500; line-height: 1.2; }
+.bi .site-assistant-close { display: grid; flex: none; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--bi-navy); border-radius: 0; background: var(--bi-white); color: var(--bi-navy); cursor: pointer; }
+.bi .site-assistant-close:hover { background: var(--bi-navy); color: var(--bi-white); }
+.bi .site-assistant-dialog .site-assistant-panel { display: flex; flex: 1 1 auto; flex-direction: column; gap: 12px; min-height: 0; }
+.bi .site-assistant-dialog .site-assistant-log { flex: 1 1 auto; align-content: start; min-height: 120px; max-height: none; padding: 16px; border-color: var(--bi-cell-line); }
+.bi .site-assistant-dialog .site-assistant-error { order: 2; }
+.bi .site-assistant-dialog .site-assistant-suggestions { order: 3; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 12px; }
+.bi .site-assistant-dialog .site-assistant-suggestions > p { margin: 0; color: var(--bi-grey); }
+.bi .site-assistant-dialog .site-assistant-form { order: 4; }
+.bi .site-assistant-dialog .site-assistant-footer { order: 5; }
+.bi .site-assistant-dialog .site-assistant-footer p { color: var(--bi-grey); font-size: 13px; line-height: 1.45; }
+.bi .site-assistant-dialog :is(.site-assistant-suggestions button, .site-assistant-restart) { border-radius: 0; }
+.bi .site-assistant-dialog .site-assistant-visitor { background: var(--bi-light-blue); }
+.bi .site-assistant-dialog .site-assistant-visitor :is(p, .site-assistant-who) { color: var(--deep-slate); }
+.bi :is(.site-assistant-bar, .site-assistant-dialog) :is(input, button, a):focus-visible { outline: 3px solid var(--bi-navy); outline-offset: 2px; }
+@keyframes bi-assistant-fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-send { transition: none; } }
+
+/* Phones: a smaller bar, and an open dialog that fills the screen inside the page margins once there is a conversation,
+   with the question box at the foot */
 @media (max-width: 600px) {
-  .bi .bi-glass-assistant { box-sizing: border-box; width: 100%; min-width: 0; margin-bottom: 16px; padding: 14px; }
-  .bi .bi-glass-assistant :is(.site-assistant-panel, .site-assistant-suggestions) { min-width: 0; max-width: 100%; }
-  .bi .bi-glass-assistant .site-assistant-panel { gap: 10px; }
-  .bi .bi-glass-assistant .site-assistant-form label { font-size: 19px; }
-  .bi .bi-glass-assistant .site-assistant-row { flex-direction: row; gap: 8px; }
-  .bi .bi-glass-assistant .site-assistant-row input { min-height: 46px; padding: 8px 12px; }
-  .bi .bi-glass-assistant .site-assistant-send { min-width: 0; min-height: 46px; padding: 8px 16px; }
-  .bi .bi-glass-assistant .site-assistant-suggestions > p { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-  .bi .bi-glass-assistant .site-assistant-suggestions ul { flex-wrap: nowrap; gap: 6px; margin-inline: -14px; padding-inline: 14px; overflow-x: auto; scrollbar-width: none; }
-  .bi .bi-glass-assistant .site-assistant-suggestions ul::-webkit-scrollbar { display: none; }
-  .bi .bi-glass-assistant .site-assistant-suggestions li { flex: none; }
-  .bi .bi-glass-assistant .site-assistant-suggestions button { padding: 6px 14px; font-size: 14px; white-space: nowrap; }
-  .bi .bi-glass-assistant .site-assistant-footer { gap: 8px; }
-  .bi .bi-glass-assistant .site-assistant-footer p { flex-basis: 100%; font-size: 12px; line-height: 1.4; }
-  .bi .bi-glass-assistant .site-assistant-restart { min-height: 44px; padding: 6px 14px; font-size: 14px; }
-  .bi .bi-glass-assistant .site-assistant-log { max-height: 34vh; padding: 14px; }
+  .bi .bi-glass-assistant { padding: 12px; }
+  .bi .site-assistant-bar .site-assistant-form label { font-size: 18px; }
+  .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-row input { min-height: 46px; padding: 8px 12px; }
+  .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-send { min-width: 0; min-height: 46px; padding: 8px 16px; }
+  .bi .site-assistant-viewport { padding: var(--mobile-gutter, 15px); }
+  .bi .site-assistant-dialog { max-height: 100%; padding: 14px; gap: 10px; }
+  .bi .site-assistant-dialog:has(.site-assistant-log) { height: 100%; }
+  .bi .site-assistant-dialog-head h2 { font-size: 21px; }
+  .bi .site-assistant-dialog .site-assistant-suggestions > p { flex-basis: 100%; font-size: 14px; }
+  .bi .site-assistant-dialog .site-assistant-suggestions button { padding: 6px 12px; font-size: 14px; }
+  .bi .site-assistant-dialog .site-assistant-footer { gap: 8px; }
+  .bi .site-assistant-dialog .site-assistant-footer p { flex-basis: 100%; font-size: 12px; }
+  .bi .site-assistant-dialog .site-assistant-log { padding: 12px; }
+  .bi .site-assistant-dialog .site-assistant-turn { max-width: 100%; }
 }
 /* Without backdrop blur, the panels fall back to a firmer deep slate so the copy stays readable */
 @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
