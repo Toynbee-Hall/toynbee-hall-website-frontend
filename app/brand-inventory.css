@@ -1087,7 +1087,7 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi-glass-card:hover .bi-glass-arrow { translate: 4px 0; }
 /* The homepage assistant (hero `assistant`, components/AssistantDialog.tsx). At rest, a compact bar of liquid glass, as
    on the pathway cards, low over the video in their place: the white "I'm looking for…" and the question box with an
-   orange glass Ask button (deep slate text, as on other orange surfaces). Focusing it opens the dialog, in the same
+   orange glass Ask button with white text (the orange deepened to keep it readable, about 4.5:1). Focusing it opens the dialog, in the same
    glass, which grows out of the bar into the middle of the screen over a dimmed page. Square corners throughout, as on
    the site's other forms. */
 .bi :is(.bi-glass-assistant, .site-assistant-dialog) {
@@ -1105,18 +1105,17 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi-cover-copy:has(.site-assistant-bar.is-open) { z-index: 40; }
 .bi .site-assistant-bar .site-assistant-form { gap: 8px; }
 .bi .site-assistant-bar .site-assistant-form label { color: var(--bi-white); font-size: clamp(19px, 1.8vw, 22px); font-weight: 500; line-height: 1.2; }
-/* With the assistant in place of the cards, the bar sits low over the video, so more of the video shows */
-.bi-home .bi-section-hero:first-child .bi-cover-with-pathways .bi-cover-copy:has(> .bi-glass-assistant):not(:has(> .bi-glass-pathways)) { padding-bottom: clamp(16px, 3vh, 28px); }
-.bi .bi-glass-assistant ~ .bi-glass-pathways { margin-top: clamp(20px, 4vh, 40px); }
+/* The bar sits where the pathway cards' foot was, a little above the bottom of the video */
+.bi .bi-glass-assistant { margin-bottom: clamp(20px, 4vh, 40px); }
 .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-row { flex-direction: row; gap: 8px; }
 .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-row input { min-width: 0; border-color: var(--bi-white); border-radius: 0; }
 .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-send {
   min-width: 80px; padding-inline: 18px; border: 1px solid color-mix(in srgb, var(--bi-white) 55%, transparent); border-radius: 0;
-  background: linear-gradient(170deg, color-mix(in srgb, var(--bi-white) 38%, transparent), transparent 55%), color-mix(in srgb, var(--bi-orange) 84%, transparent);
-  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bi-white) 70%, transparent), inset 0 -2px 6px color-mix(in srgb, var(--bi-orange) 60%, var(--deep-slate)), 0 8px 24px color-mix(in srgb, var(--bi-orange) 35%, transparent);
-  color: var(--deep-slate); transition: background-color .2s ease, box-shadow .2s ease;
+  background: linear-gradient(170deg, color-mix(in srgb, var(--bi-white) 18%, transparent), transparent 50%), color-mix(in srgb, color-mix(in srgb, var(--bi-orange) 80%, black) 92%, transparent);
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bi-white) 60%, transparent), inset 0 -2px 6px color-mix(in srgb, var(--bi-orange) 60%, var(--deep-slate)), 0 8px 24px color-mix(in srgb, var(--bi-orange) 35%, transparent);
+  color: var(--bi-white); font-weight: 500; text-shadow: 0 1px 2px color-mix(in srgb, var(--deep-slate) 45%, transparent); transition: background-color .2s ease, box-shadow .2s ease;
 }
-.bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-send:hover { background-color: var(--bi-orange); box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bi-white) 70%, transparent), 0 10px 28px color-mix(in srgb, var(--bi-orange) 50%, transparent); }
+.bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-send:hover { background-color: color-mix(in srgb, var(--bi-orange) 72%, black); box-shadow: inset 0 1px 0 color-mix(in srgb, var(--bi-white) 70%, transparent), 0 10px 28px color-mix(in srgb, var(--bi-orange) 50%, transparent); }
 
 /* The open dialog: over a dimmed page, centred in the visible screen (above a phone's keyboard), with the conversation
    scrolling and the question box at the foot */
