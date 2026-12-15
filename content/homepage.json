@@ -18,6 +18,7 @@
         "inputLabel": "What are you looking for?",
         "placeholder": "I’m looking for…",
         "submitLabel": "Ask",
+        "suggestionsLabel": "Or choose one:",
         "assistantName": "Toynbee Hall assistant",
         "thinkingLabel": "Thinking…",
         "sourcesLabel": "Where to find out more",

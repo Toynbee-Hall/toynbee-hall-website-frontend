@@ -16,6 +16,7 @@ import CommunityTimetable from './CommunityTimetable';
 import EnquiryForm from './EnquiryForm';
 import NewsletterSignup from './NewsletterSignup';
 import SiteAssistant from './SiteAssistant';
+import HeroAssistant from './HeroAssistant';
 import { BoundaryMap } from './BoundaryMap';
 
 /*
@@ -191,25 +192,26 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
     case 'hero': {
       const Title = pageTitle ? 'h1' : 'h3';
       const pathways = block.pathways;
+      const pathwayCards = pathways && <div className="bi-glass-pathways">
+        <h2 className="bi-glass-label">{pathways.label}</h2>
+        <ul>{pathways.items.map(card => <li key={card.title}>
+          <a className="bi-glass-card" href={card.href}>
+            {card.image && <span className="bi-glass-icon" aria-hidden="true" style={{ maskImage: `url("${card.image.src}")`, WebkitMaskImage: `url("${card.image.src}")` }}/>}
+            <span className="bi-glass-title">{card.title}</span>
+            {card.description && <span className="bi-glass-text">{card.description}</span>}
+            <span className="bi-glass-arrow" aria-hidden="true">→</span>
+          </a>
+        </li>)}</ul>
+      </div>;
       return <section className={`bi-cover${pathways ? ' bi-cover-with-pathways' : ''}`}>
         <div className="bi-cover-copy">
           {block.eyebrow && <Label>{block.eyebrow}</Label>}
           <Title className={block.headingHidden ? 'bi-visually-hidden' : 'bi-cover-title'}>{block.headingLines.map(line => <span key={line}>{line}</span>)}</Title>
           {block.body && <p>{block.body}</p>}
           {(block.link || block.secondaryLink) && <div className="bi-actions">{block.link && <Button link={block.link}/>}{block.secondaryLink && <TextLink link={block.secondaryLink}/>}</div>}
-          {/* The assistant's question box, then the pathway cards, as translucent glass panels over the foot of the video */}
-          {block.assistant && <SiteAssistant block={block.assistant} id="bi-hero-assistant" className="bi-glass-assistant"/>}
-          {pathways && <div className="bi-glass-pathways">
-            <h2 className="bi-glass-label">{pathways.label}</h2>
-            <ul>{pathways.items.map(card => <li key={card.title}>
-              <a className="bi-glass-card" href={card.href}>
-                {card.image && <span className="bi-glass-icon" aria-hidden="true" style={{ maskImage: `url("${card.image.src}")`, WebkitMaskImage: `url("${card.image.src}")` }}/>}
-                <span className="bi-glass-title">{card.title}</span>
-                {card.description && <span className="bi-glass-text">{card.description}</span>}
-                <span className="bi-glass-arrow" aria-hidden="true">→</span>
-              </a>
-            </li>)}</ul>
-          </div>}
+          {/* The assistant's question box, or the pathway cards as its fallback, as translucent glass panels over the foot of the video */}
+          {block.assistant ? <HeroAssistant settings={block.assistant}
+            suggestions={(pathways?.items ?? []).map(card => ({ label: card.title, question: `I’m looking for ${card.title.toLowerCase()}` }))}>{pathwayCards}</HeroAssistant> : pathwayCards}
         </div>
         {block.image && (block.video ? <HeroVideo video={block.video} image={block.image}/> : <Figure image={block.image} className="bi-cover-media"/>)}
       </section>;

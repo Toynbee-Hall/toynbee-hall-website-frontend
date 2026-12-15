@@ -5,6 +5,8 @@ import type { SiteAssistantSettings } from '../content/types';
 
 type Source = { title: string; href: string };
 type Turn = { role: 'visitor' | 'assistant'; text: string; sources?: Source[] };
+/** A suggestion shown as `label` that asks `question` (the homepage hero's, from its pathway card titles) */
+export type Suggestion = { label: string; question: string };
 
 const reasons: Record<string, string> = {
   busy: 'You’ve asked a lot of questions in a short time. Please wait a minute and try again.',
@@ -49,8 +51,12 @@ function Answer({ text }: { text: string }) {
  * CustomGPT agent answers through /api/assistant (app/api/assistant/route.ts), with links to the pages it used.
  * The conversation continues until the visitor starts again or leaves the page.
  * Without an `intro` (the homepage hero), it shows just the question box, labelled by its own question.
+ * `suggestions` replaces the block's own; `onUnavailable` is told when an answer fails for a reason other than the visitor's.
  */
-export default function SiteAssistant({ block, id, intro, className = '' }: { block: SiteAssistantSettings; id: string; intro?: ReactNode; className?: string }) {
+export default function SiteAssistant({ block, id, intro, className = '', suggestions, onUnavailable }: {
+  block: SiteAssistantSettings; id: string; intro?: ReactNode; className?: string; suggestions?: Suggestion[]; onUnavailable?: () => void;
+}) {
+  const chips = suggestions ?? block.suggestions?.map(text => ({ label: text, question: text }));
   const [turns, setTurns] = useState<Turn[]>([]);
   const [sessionId, setSessionId] = useState<string>();
   const [sending, setSending] = useState(false);
@@ -79,9 +85,14 @@ export default function SiteAssistant({ block, id, intro, className = '' }: { bl
       if (result?.ok) {
         setSessionId(result.sessionId);
         setTurns(current => [...current, { role: 'assistant', text: result.answer, sources: result.sources }]);
-      } else setFailure(reasons[result?.reason ?? ''] ?? block.failureMessage);
+      } else {
+        const reason = result?.reason ?? '';
+        setFailure(reasons[reason] ?? block.failureMessage);
+        if (!reasons[reason]) onUnavailable?.();
+      }
     } catch {
       setFailure(block.failureMessage);
+      onUnavailable?.();
     } finally {
       setSending(false);
       input.current?.focus();
@@ -106,12 +117,6 @@ export default function SiteAssistant({ block, id, intro, className = '' }: { bl
         {sending && <p className="site-assistant-thinking" role="status">{block.thinkingLabel}</p>}
       </div>}
       {failure && <div className="site-assistant-error" role="alert"><p>{failure}</p></div>}
-      {turns.length === 0 && block.suggestions && <div className="site-assistant-suggestions">
-        <p id={`${id}-suggestions`}>{block.suggestionsLabel}</p>
-        <ul aria-labelledby={`${id}-suggestions`}>{block.suggestions.map(suggestion => <li key={suggestion}>
-          <button type="button" onClick={() => void ask(suggestion)} disabled={sending}>{suggestion}</button>
-        </li>)}</ul>
-      </div>}
       <form className="site-assistant-form" onSubmit={onSubmit}>
         <label id={`${id}-question-label`} htmlFor={`${id}-question`}>{block.inputLabel}</label>
         <div className="site-assistant-row">
@@ -120,6 +125,12 @@ export default function SiteAssistant({ block, id, intro, className = '' }: { bl
           <button className="site-assistant-send" type="submit" aria-disabled={sending || undefined}>{sending ? block.thinkingLabel : block.submitLabel}</button>
         </div>
       </form>
+      {turns.length === 0 && chips && chips.length > 0 && <div className="site-assistant-suggestions">
+        <p id={`${id}-suggestions`}>{block.suggestionsLabel}</p>
+        <ul aria-labelledby={`${id}-suggestions`}>{chips.map(chip => <li key={chip.label}>
+          <button type="button" onClick={() => void ask(chip.question)} disabled={sending}>{chip.label}</button>
+        </li>)}</ul>
+      </div>}
       <div className="site-assistant-footer">
         {block.disclaimer && <p>{block.disclaimer.text}{block.disclaimer.link && <> <a href={block.disclaimer.link.href}>{block.disclaimer.link.label}</a></>}</p>}
         {turns.length > 0 && <button type="button" className="site-assistant-restart" onClick={restart}>{block.restartLabel}</button>}

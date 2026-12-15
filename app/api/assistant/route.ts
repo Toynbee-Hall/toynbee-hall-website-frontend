@@ -62,6 +62,11 @@ function localHref(url: string) {
   } catch { return undefined; }
 }
 
+/* Whether the assistant can answer here: the homepage hero shows it only then, and keeps its pathway cards otherwise. No CustomGPT call */
+export function GET() {
+  return Response.json({ available: Boolean(process.env.CUSTOMGPT_API_KEY) }, { headers: { 'Cache-Control': 'no-store' } });
+}
+
 export async function POST(request: Request) {
   const key = process.env.CUSTOMGPT_API_KEY;
   if (!key) { console.error('Site assistant: CUSTOMGPT_API_KEY is not set'); return reply({ ok: false, reason: 'unavailable' }, 503); }
