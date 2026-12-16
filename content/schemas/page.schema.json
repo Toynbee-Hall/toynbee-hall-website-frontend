@@ -445,6 +445,10 @@
                 "placeholder": {
                   "type": "string"
                 },
+                "followUpPlaceholder": {
+                  "type": "string",
+                  "description": "The question box’s placeholder once the visitor has asked something."
+                },
                 "submitLabel": {
                   "type": "string"
                 },
@@ -983,6 +987,10 @@
             },
             "placeholder": {
               "type": "string"
+            },
+            "followUpPlaceholder": {
+              "type": "string",
+              "description": "The question box’s placeholder once the visitor has asked something."
             },
             "submitLabel": {
               "type": "string"

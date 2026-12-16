@@ -17,6 +17,7 @@
       "assistant": {
         "inputLabel": "I’m looking for…",
         "placeholder": "e.g. free debt advice",
+        "followUpPlaceholder": "Ask a follow-up question…",
         "submitLabel": "Ask",
         "closeLabel": "Close",
         "suggestions": [

@@ -122,7 +122,7 @@ export function AssistantPanel({ block, id, assistant, suggestions, labelledBy }
       {!labelledBy && <label id={`${id}-question-label`} htmlFor={`${id}-question`}>{block.inputLabel}</label>}
       <div className="site-assistant-row">
         <input id={`${id}-question`} ref={input} type="text" value={draft} onChange={event => setDraft(event.target.value)} aria-labelledby={labelledBy}
-          placeholder={block.placeholder} maxLength={600} autoComplete="off" enterKeyHint="send"/>
+          placeholder={turns.length > 0 ? block.followUpPlaceholder ?? block.placeholder : block.placeholder} maxLength={600} autoComplete="off" enterKeyHint="send"/>
         <button className="site-assistant-send" type="submit" aria-disabled={sending || undefined}>{sending ? block.thinkingLabel : block.submitLabel}</button>
       </div>
     </form>

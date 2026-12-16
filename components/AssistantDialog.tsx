@@ -27,7 +27,7 @@ export default function AssistantDialog({ block, id, className, suggestions, onU
   block: SiteAssistantSettings; id: string; className: string; suggestions?: Suggestion[]; onUnavailable: () => void;
 }) {
   const assistant = useAssistant(block, onUnavailable);
-  const { draft, setDraft, input, ask } = assistant;
+  const { draft, setDraft, input, ask, turns } = assistant;
   const [open, setOpen] = useState(false);
   const [closing, setClosing] = useState(false);
   const bar = useRef<HTMLDivElement>(null);
@@ -106,7 +106,7 @@ export default function AssistantDialog({ block, id, className, suggestions, onU
         <label htmlFor={`${id}-bar-question`}>{block.inputLabel}</label>
         <div className="site-assistant-row">
           <input id={`${id}-bar-question`} ref={barInput} type="text" value={draft} onChange={event => setDraft(event.target.value)}
-            onFocus={show} onClick={show} placeholder={block.placeholder} maxLength={600} autoComplete="off" aria-haspopup="dialog"/>
+            onFocus={show} onClick={show} placeholder={turns.length > 0 ? block.followUpPlaceholder ?? block.placeholder : block.placeholder} maxLength={600} autoComplete="off" aria-haspopup="dialog"/>
           <button className="site-assistant-send" type="submit" aria-haspopup="dialog">{block.submitLabel}</button>
         </div>
       </form>

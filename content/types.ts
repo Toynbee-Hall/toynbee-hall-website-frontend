@@ -118,6 +118,8 @@ export type SiteAssistantSettings = {
   suggestionsLabel?: string; suggestions?: (string | { label: string; question: string })[];
   assistantName: string; thinkingLabel: string; sourcesLabel: string; restartLabel: string;
   failureMessage: string; disclaimer?: { text: string; link?: Link };
+  /** The question box's placeholder once the visitor has asked something (default: `placeholder`) */
+  followUpPlaceholder?: string;
   /** The accessible name of the homepage dialog's close button (default "Close") */
   closeLabel?: string;
 };

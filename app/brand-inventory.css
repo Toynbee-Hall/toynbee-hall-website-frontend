@@ -1110,6 +1110,8 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi .site-assistant-bar .site-assistant-form label { color: var(--bi-white); font-size: clamp(19px, 1.8vw, 22px); font-weight: 500; line-height: 1.2; }
 /* The bar sits where the pathway cards' foot was, a little above the bottom of the video */
 .bi .bi-glass-assistant { margin-bottom: clamp(20px, 4vh, 40px); }
+/* Desktop: centred across the video, and a little higher */
+@media (min-width: 901px) { .bi .bi-glass-assistant { margin-inline: auto; margin-bottom: clamp(48px, 9vh, 96px); } }
 .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-row { flex-direction: row; gap: 8px; }
 .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-row input { min-width: 0; border-color: var(--bi-white); border-radius: 14px; }
 .bi :is(.site-assistant-bar, .site-assistant-dialog) .site-assistant-send {
