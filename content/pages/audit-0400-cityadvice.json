@@ -11,6 +11,15 @@
   },
   "blocks": [
     {
+      "type": "callout",
+      "heading": "Looking to book an event at Toynbee Hall?",
+      "body": "If you scanned a QR code on our events and venue hire material, you can find our venue spaces and request a quote on our events page.",
+      "link": {
+        "label": "Enquire about venue hire",
+        "href": "/events/#bi-form-get-a-quote-for-venue-hire"
+      }
+    },
+    {
       "type": "map",
       "id": "square-mile-map",
       "heading": "*What is the City of London Square Mile?",
