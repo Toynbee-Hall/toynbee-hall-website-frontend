@@ -1004,7 +1004,7 @@ html:has(.bi-report-contents) { scroll-padding-top: calc(var(--header-offset, 72
 .bi-aside-categories li + li { border-top: 1px solid var(--bi-cell-line); }
 .bi-aside-categories a { display: flex; align-items: center; justify-content: space-between; gap: 12px; min-height: 48px; text-decoration: none; }
 .bi-aside-categories a[aria-current] { font-weight: 600; }
-.bi-aside-count { min-width: 32px; padding: 2px 8px; background: var(--bi-yellow-tint); color: var(--bi-navy); font-size: 14px; font-weight: 600; text-align: center; }
+.bi-aside-count { min-width: 32px; padding: 2px 8px; background: var(--bi-orange-tint); color: var(--bi-navy); font-size: 14px; font-weight: 600; text-align: center; }
 .bi-aside-cta p { font-size: 16px; }
 .bi-aside-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin-top: 18px; }
 /* Event details and resource downloads (event and resource pages) */
