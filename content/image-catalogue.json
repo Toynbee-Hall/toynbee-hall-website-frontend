@@ -1982,6 +1982,21 @@
       "banner": true,
       "width": 1350,
       "height": 900
+    },
+    {
+      "src": "/images/news/proms-at-st-judes-cheque-2026.jpg",
+      "alt": "Three representatives of Proms at St Jude’s and a Toynbee Hall colleague holding a large £32,500 cheque in front of a Christmas tree in the Lecture Hall",
+      "tags": [
+        "people",
+        "partners",
+        "fundraising",
+        "celebration",
+        "group-photo",
+        "lecture-hall"
+      ],
+      "banner": false,
+      "width": 2000,
+      "height": 1333
     }
   ]
 }
