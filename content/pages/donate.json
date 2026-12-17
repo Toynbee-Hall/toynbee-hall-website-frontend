@@ -15,7 +15,7 @@
       "id": "donate-form",
       "eyebrow": "Donate now",
       "heading": "Make a donation",
-      "intro": "Choose how much you’d like to give. It only takes a few minutes.",
+      "intro": "Choose a one-off or recurring gift and how much you’d like to give. You can pick how often a recurring gift is taken, from weekly to yearly, in the secure form.",
       "image": {
         "src": "/wp-content/uploads/2024/01/cropped-toynebee-6-web-1.jpg",
         "alt": "Two women helping each other in a LinkAge Plus sewing class"
@@ -42,6 +42,19 @@
             }
           ],
           "amountParam": "onetimeamt"
+        },
+        {
+          "id": "recurring",
+          "label": "Recurring",
+          "legend": "Choose a regular amount",
+          "submitLabel": "Donate {amount} regularly",
+          "defaultAmount": 10,
+          "amounts": [
+            { "value": 5 },
+            { "value": 10 },
+            { "value": 20 }
+          ],
+          "amountParam": "rgamt"
         }
       ],
       "otherLabel": "Or enter your own amount",
