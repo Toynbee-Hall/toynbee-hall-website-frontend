@@ -1,0 +1,54 @@
+{
+  "slug": "news-celebrating-more-than-30-years-of-support-from-proms-at-st-judes",
+  "route": "/17/12/2026/celebrating-more-than-30-years-of-support-from-proms-at-st-judes/",
+  "title": "Celebrating more than 30 years of support from Proms at St Jude’s",
+  "intro": "For more than 30 years, our friends at Proms at St Jude’s have generously supported Toynbee Hall through their annual music and literature festival, bringing people together through the arts while raising vital funds to support our work with children and young people.",
+  "image": {
+    "src": "/images/news/proms-at-st-judes-cheque-2026.jpg",
+    "alt": "A Toynbee Hall colleague stands beside three representatives of Proms at St Jude’s holding a large cheque made out to Toynbee Hall for £32,500, in front of a Christmas tree in the wood-panelled Lecture Hall. A screen beside them reads “Thank you, Proms at St Jude’s”."
+  },
+  "template": "article",
+  "publishedAt": "2026-12-17",
+  "category": "News",
+  "blocks": [
+    {
+      "type": "longForm",
+      "sections": [
+        {
+          "type": "paragraph",
+          "text": "This year, their trustees made a wonderful donation of £27,500, alongside a further £5,000 in match funding for our Big Give Christmas Challenge, bringing their total contribution to £32,500."
+        },
+        {
+          "type": "paragraph",
+          "text": "Their match funding played an important role in the success of our Christmas campaign, which raised £17,217. This funding will enable us to recruit, train and pay 10 young people to become peer researchers, giving them opportunities to investigate the challenges facing their generation, gain valuable paid work experience and influence the decisions that shape their futures."
+        },
+        {
+          "type": "paragraph",
+          "text": "Over the course of our partnership, Proms at St Jude’s has raised more than £840,000 for our work with young people. Their continued generosity demonstrates the lasting difference that communities can make when they come together in support of a shared cause."
+        },
+        {
+          "type": "paragraph",
+          "text": "As we look ahead to 2027, long-standing partnerships like this remain incredibly important to Toynbee Hall, helping us create opportunities, amplify the voices of young people and tackle poverty and inequality."
+        },
+        {
+          "type": "paragraph",
+          "text": "We would like to extend our heartfelt thanks to the trustees, organisers, volunteers, performers and everyone who attends and supports Proms at St Jude’s."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thank you for your continued friendship, generosity and commitment to helping us build a fairer future."
+        },
+        {
+          "type": "paragraph",
+          "text": "Find out more about Proms at St Jude’s and their incredible work.",
+          "links": [
+            {
+              "text": "Find out more about Proms at St Jude’s",
+              "href": "https://www.promsatstjudes.org.uk/"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
