@@ -594,6 +594,9 @@
             "type": {
               "const": "cardGrid"
             },
+            "showWith": {
+              "const": "assistant"
+            },
             "variant": {
               "const": "pathways"
             },

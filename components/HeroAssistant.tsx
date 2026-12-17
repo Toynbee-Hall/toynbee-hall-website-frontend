@@ -24,6 +24,14 @@ export default function HeroAssistant({ settings, suggestions, children }: { set
     return () => { current = false; };
   }, []);
 
+  /* While the question box shows in place of the hero's cards, card grids with "showWith": "assistant" show the cards further down */
+  useEffect(() => {
+    const root = document.documentElement;
+    if (available && !failed) root.dataset.assistant = 'on';
+    else delete root.dataset.assistant;
+    return () => { delete root.dataset.assistant; };
+  }, [available, failed]);
+
   if (!available) return <>{children}</>;
   return <>
     <AssistantDialog block={settings} id="bi-hero-assistant" className="bi-glass-assistant" suggestions={suggestions} onUnavailable={() => setFailed(true)}/>

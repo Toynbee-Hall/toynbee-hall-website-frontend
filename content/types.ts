@@ -81,6 +81,8 @@ export type CardGridBlock = {
   imageStyle?: 'icon' | 'logo' | 'photo';
   /** 'scroll': one row of cards that scrolls sideways, with previous and next buttons (brand blocks only) */
   layout?: 'scroll';
+  /** 'assistant': show the cards only while the homepage hero's assistant is showing (in place of its pathway cards); brand blocks only */
+  showWith?: 'assistant';
   /** Brand pages: centre the heading and intro above the cards */
   align?: 'center';
   /** `more`: longer text, such as a biography, folded away under a summary button (for cards without a link) */

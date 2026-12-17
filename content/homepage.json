@@ -69,6 +69,55 @@
       }
     },
     {
+      "type": "cardGrid",
+      "variant": "pathways",
+      "showWith": "assistant",
+      "align": "center",
+      "id": "explore",
+      "heading": "Explore what we do",
+      "numbered": true,
+      "imageStyle": "icon",
+      "items": [
+        {
+          "title": "Advice",
+          "description": "Free, expert debt and legal advice and help with benefit applications",
+          "href": "/free-advice/",
+          "theme": "blue",
+          "image": {
+            "src": "/images/pathway-icons/advice.svg",
+            "alt": ""
+          }
+        },
+        {
+          "title": "Community activities",
+          "description": "Free activities and events in our Community Centre, including play sessions for children and families",
+          "href": "/whats-on/",
+          "image": {
+            "src": "/images/pathway-icons/community.svg",
+            "alt": ""
+          }
+        },
+        {
+          "title": "Research and policy",
+          "description": "Community-led research and campaigns for change",
+          "href": "/research/our-approach/",
+          "image": {
+            "src": "/images/pathway-icons/research.svg",
+            "alt": ""
+          }
+        },
+        {
+          "title": "Venue hire",
+          "description": "Use our historic buildings for your events",
+          "href": "/events/",
+          "image": {
+            "src": "/images/pathway-icons/venue.svg",
+            "alt": ""
+          }
+        }
+      ]
+    },
+    {
       "type": "whatsOn",
       "id": "whats-on",
       "heading": "What’s on at Toynbee Hall",

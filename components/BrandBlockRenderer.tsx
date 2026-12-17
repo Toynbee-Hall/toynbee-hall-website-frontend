@@ -246,7 +246,7 @@ export default function BrandBlockRenderer({ block, pageTitle = false }: { block
         </article>;
       });
       const style = `${pathways ? ' bi-cards-pathways' : ''}${logos ? ' bi-cards-logos' : ''}${photos ? ' bi-cards-photos' : ''}`;
-      return <section className={`bi-block${pathways ? ' bi-block-pathways' : ''}${block.align === 'center' ? ' bi-block-centred' : ''}`} id={block.id}>
+      return <section className={`bi-block${pathways ? ' bi-block-pathways' : ''}${block.align === 'center' ? ' bi-block-centred' : ''}${block.showWith === 'assistant' ? ' bi-shows-with-assistant' : ''}`} id={block.id}>
         {(block.eyebrow || block.heading || block.intro) && <div className="bi-block-head">{block.eyebrow && <Label>{block.eyebrow}</Label>}{block.heading && <Heading heading={block.heading} accent={block.headingAccent}/>}{block.intro && <p className="bi-lead">{block.intro}</p>}</div>}
         {scroll
           ? <HorizontalScroller label={block.heading ?? 'Cards'} className={`bi-cards-row${style}`}>{cards}</HorizontalScroller>
