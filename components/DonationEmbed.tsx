@@ -17,7 +17,8 @@ import type { DonationEmbedBlock } from '../content/types';
  * If the script fails, or no form appears within 20 seconds, the fallback text and link show instead.
  * With `alternatives` (other Blackbaud forms, such as a one-off PayPal form), a toggle above the form lets the visitor
  * choose between the main form (`primaryLabel`) and each alternative. Every form is drawn up front and only the
- * chosen one shows.
+ * chosen one shows. `variants` are other versions of the main form (for example one that opens on recurring giving):
+ * when the page address has a variant's `param`, that form shows in the main form's place.
  * Styles: `.bi-donate-embed*` in app/brand-inventory.css.
  */
 
@@ -34,6 +35,12 @@ export default function DonationEmbed({ block }: { block: DonationEmbedBlock }) 
     ? [{ id: 'main', label: block.primaryLabel ?? 'Card', formId, environment, note: block.primaryNote }, ...block.alternatives]
     : [];
   const [choice, setChoice] = useState('main');
+  /* A `variants` form takes the main form's place when the page address has its `param`, such as `rgamt` from the donation panel */
+  const [variant, setVariant] = useState<string | null>(null);
+  useEffect(() => {
+    const params = new URLSearchParams(window.location.search);
+    setVariant(block.variants?.find(v => params.has(v.param))?.formId ?? null);
+  }, [block.variants]);
   const note = choices.find(c => c.id === choice)?.note;
   const formRef = useRef<HTMLDivElement>(null);
 
@@ -80,8 +87,10 @@ export default function DonationEmbed({ block }: { block: DonationEmbedBlock }) 
       </span>)}
     </fieldset>}
     {note && status !== 'failed' && <p className="bi-donate-embed-note" aria-live="polite">{note}</p>}
-    <div className="bi-donate-embed-form" ref={formRef} hidden={status === 'failed' || choice !== 'main'}
+    <div className="bi-donate-embed-form" ref={formRef} hidden={status === 'failed' || choice !== 'main' || variant !== null}
       data-blackbaud-standard-form-id={formId} data-svc-id={environment}/>
+    {block.variants?.map(v => <div key={v.formId} className="bi-donate-embed-form" hidden={status === 'failed' || choice !== 'main' || variant !== v.formId}
+      data-blackbaud-standard-form-id={v.formId} data-svc-id={v.environment ?? environment}/>)}
     {block.alternatives?.map(a => <div key={a.id} className="bi-donate-embed-form" hidden={status === 'failed' || choice !== a.id}
       data-blackbaud-standard-form-id={a.formId} data-svc-id={a.environment ?? environment}/>)}
     <noscript><p className="bi-donate-embed-status">{fallback}</p></noscript>

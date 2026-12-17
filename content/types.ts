@@ -191,6 +191,8 @@ export type DonationEmbedBlock = {
   /** Other Blackbaud forms the visitor can switch to (for example a one-off PayPal form), shown as a toggle above the form */
   primaryLabel?: string; primaryNote?: string; choiceLegend?: string;
   alternatives?: { id: string; label: string; note?: string; formId: string; environment?: string }[];
+  /** Versions of the main form shown in its place when the page address has `param` (for example a recurring-first form for `rgamt`) */
+  variants?: { param: string; formId: string; environment?: string }[];
   failureMessage: string; fallbackLink?: Link;
 };
 /** Milestones on a horizontal, swipeable timeline. `dateTime` is a machine-readable year for single dates. */

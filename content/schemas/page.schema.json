@@ -1849,6 +1849,20 @@
                 "additionalProperties": false
               }
             },
+            "variants": {
+              "type": "array",
+              "description": "Versions of the main form shown in its place when the page address has param, such as a form that opens on recurring giving for rgamt.",
+              "items": {
+                "type": "object",
+                "required": ["param", "formId"],
+                "properties": {
+                  "param": { "type": "string" },
+                  "formId": { "type": "string", "description": "The form container's data-blackbaud-standard-form-id." },
+                  "environment": { "type": "string", "description": "The form container's data-svc-id. Defaults to the main form's." }
+                },
+                "additionalProperties": false
+              }
+            },
             "failureMessage": { "type": "string", "description": "Shown if the form can't load." },
             "fallbackLink": { "$ref": "#/$defs/link" }
           },

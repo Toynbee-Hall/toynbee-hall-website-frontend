@@ -75,6 +75,9 @@
         "zone": "eur"
       },
       "primaryLabel": "Card",
+      "variants": [
+        { "param": "rgamt", "formId": "0a0d573e-313b-4b28-8f57-b8828b5dc796" }
+      ],
       "alternatives": [
         {
           "id": "paypal",
