@@ -157,8 +157,18 @@
       "readLabel": "Read more",
       "items": [
         {
-          "date": "24 November 2026",
+          "date": "17 December 2026",
           "theme": "blue",
+          "title": "Celebrating more than 30 years of support from Proms at St Jude’s",
+          "summary": "For more than 30 years, our friends at Proms at St Jude’s have generously supported Toynbee Hall through their annual music and literature festival, bringing people together through the arts while raising vital funds to support our work with children and young people.",
+          "href": "/17/12/2026/celebrating-more-than-30-years-of-support-from-proms-at-st-judes/",
+          "image": {
+            "src": "/images/news/proms-at-st-judes-cheque-2026.jpg",
+            "alt": "A Toynbee Hall colleague stands beside three representatives of Proms at St Jude’s holding a large cheque made out to Toynbee Hall for £32,500, in front of a Christmas tree in the wood-panelled Lecture Hall. A screen beside them reads “Thank you, Proms at St Jude’s”."
+          }
+        },
+        {
+          "date": "24 November 2026",
           "title": "Toynbee Hall receives double recognition at the National Charity Awards 2026",
           "summary": "We’re delighted to share more fantastic news for Toynbee Hall, having received Highly Commended recognition in two categories at the National Charity Today Awards™ 2026, held in Peterborough.",
           "href": "/24/11/2026/toynbee-hall-receives-double-recognition-at-the-national-charity-awards-2026/",
@@ -215,16 +225,6 @@
           "image": {
             "src": "/images/home/news-pro-bono-week-2026.png",
             "alt": "Victorian engraving of Toynbee Hall, with people walking in the street outside."
-          }
-        },
-        {
-          "date": "5 November 2026",
-          "title": "Worried about money this Christmas?",
-          "summary": "As London’s Christmas lights begin to go on, many people are already worrying about how they’ll afford the weeks ahead. For some of the people supported by Toynbee Hall, making ends meet means juggling two or three jobs alongside caring responsibilities, and still struggling to cover the bills.",
-          "href": "/05/11/2026/worried-about-money-this-christmas/",
-          "image": {
-            "src": "/images/home/news-worried-about-money-christmas.png",
-            "alt": "Two men smiling in front of BBC Broadcasting House, with the BBC Radio London and Toynbee Hall logos and the words Talk Money Week."
           }
         }
       ]
